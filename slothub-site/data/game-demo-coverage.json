@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T21:19:04.675Z",
+  "generatedAt": "2026-11-28T22:09:38.396Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1689,
+  "gameCount": 1691,
   "providerCount": 372,
-  "sourcePageCount": 3416,
+  "sourcePageCount": 3420,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 491
+    "not-verified": 493
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48308,6 +48308,38 @@
           "requestedUrl": "https://bng.games/game/wolf_night/",
           "httpStatus": 200,
           "notes": "Official exact single-game page and both language APIs returned HTTP 200."
+        }
+      ]
+    },
+    {
+      "slug": "fu-wa-fishing-rsg",
+      "name": "福娃捕魚",
+      "provider": "rsg",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3002.html",
+          "httpStatus": 200,
+          "notes": "Official exact fishing game page returned HTTP 200."
+        }
+      ]
+    },
+    {
+      "slug": "ocean-emperor-rsg",
+      "name": "八爪天下海霸王",
+      "provider": "rsg",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
+          "httpStatus": 200,
+          "notes": "Official exact fishing game page returned HTTP 200."
         }
       ]
     }
