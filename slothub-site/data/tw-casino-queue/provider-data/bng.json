@@ -3,9 +3,10 @@
   "harvestedAt": "2026-11-29",
   "catalogSources": [
     "https://bng.games/games/",
-    "https://bng.games/api/games"
+    "https://bng.games/api/games",
+    "https://asia.bng.games/api/games"
   ],
-  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. Built-in browser access host unavailable. No IP change or paid browser used.",
+  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used.",
   "publishedGameAudit": {
     "checkedAt": "2026-11-28",
     "scope": "28 published BNG queue games from PR #39, #41 and #43",
@@ -1564,17 +1565,7 @@
     "Q00096",
     "Q00097",
     "Q00098",
-    "Q00100",
     "Q00101",
-    "Q00102",
-    "Q00103",
-    "Q00107",
-    "Q00109",
-    "Q00110",
-    "Q00111",
-    "Q00113",
-    "Q00114",
-    "Q00115",
     "Q00116",
     "Q00117",
     "Q00118",
@@ -2657,6 +2648,210 @@
       ],
       "officialName": "Pink Joker / Super Pink Joker candidates",
       "matchNote": "name-uncertain: 2026-11-29 BNG official catalog and https://bng.games/api/games/pink_joker and https://bng.games/api/games/super_pink_joker each HTTP 200. These are distinct games; no first-party bilingual title or Game ID uniquely maps 粉紅小丑: 集鴻運. No page or image assigned."
+    },
+    {
+      "queueIds": [
+        "Q00100"
+      ],
+      "officialName": "China Festival",
+      "officialGameId": "china_festival",
+      "officialPageUrl": "https://bng.games/game/china_festival/",
+      "officialImageUrl": "https://bng.games/media/public/china_festival/china_festival_banner_ksmec.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "盛世慶典",
+        "盛世庆典"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug china_festival links China Festival to 盛世庆典; studio provider_name=bng. Official banner HTTP 200, valid .png bytes, SHA256 ab0ba48ee8b2d1192db3e69107f9894f655056174a49c1e9d4771c1f3b627e0d. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00102"
+      ],
+      "officialName": "Lotus Charm",
+      "officialGameId": "lotus_charm",
+      "officialPageUrl": "https://bng.games/game/lotus_charm/",
+      "officialImageUrl": "https://bng.games/media/public/lotus_charm/lotus_charm_banner_fcoyx.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "蓮花奇緣－超百搭集鴻運",
+        "莲花奇缘-超百搭集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug lotus_charm links Lotus Charm to 莲花奇缘-超百搭集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 1f059e76fd85b114e05019bd6e4812dbc23a89bc94c814557210512f1b94dc50. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00103"
+      ],
+      "officialName": "Rocket Wins",
+      "officialGameId": "rocket_wins",
+      "officialPageUrl": "https://bng.games/game/rocket_wins/",
+      "officialImageUrl": "https://bng.games/media/public/rocket_wins/rocket_wins_banner_wezrp.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "煙花富貴",
+        "烟花富贵"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug rocket_wins links Rocket Wins to 烟花富贵; studio provider_name=bng. Official banner HTTP 200, valid .png bytes, SHA256 c63868e58697fc03f5c026bb42bc32e38eb0e2387e28f3f76fded0b20fce68e0. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00107"
+      ],
+      "officialName": "Power Crown: Hold and Win",
+      "officialGameId": "power_crown",
+      "officialPageUrl": "https://bng.games/game/power_crown/",
+      "officialImageUrl": "https://bng.games/media/public/power_crown/power_crown_banner_tdsde.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "至尊皇冠：集鴻運",
+        "至尊皇冠: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug power_crown links Power Crown: Hold and Win to 至尊皇冠: 集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .png bytes, SHA256 57b1b8bcc239f5f6dc995f67fc86dd30309e928e1c274bb2b1c148fdede81610. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00109"
+      ],
+      "officialName": "Queen of the Sun",
+      "officialGameId": "queen_of_the_sun",
+      "officialPageUrl": "https://bng.games/game/queen_of_the_sun/",
+      "officialImageUrl": "https://bng.games/media/public/queen_of_the_sun/queen_of_the_sun_banner_emsjb.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "烈日女神－集鴻運",
+        "烈日女神-集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug queen_of_the_sun links Queen of the Sun to 烈日女神-集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 9fdba31d1d62f597dd8de67340e55aa8617a5501f1dd8d6da93555e3f5ad393a. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00110"
+      ],
+      "officialName": "Scarab Boost",
+      "officialGameId": "scarab_boost",
+      "officialPageUrl": "https://bng.games/game/scarab_boost/",
+      "officialImageUrl": "https://bng.games/media/public/scarab_boost/scarab_boost_banner_yavgj.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "聖甲降臨－集鴻運",
+        "圣甲降临-集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug scarab_boost links Scarab Boost to 圣甲降临-集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 87fbb112ec05b03e358ee864d8c4163aedd7ef40733b23fb15981f1ee8118eed. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00111"
+      ],
+      "officialName": "Royal Coins 2: Hold and Win",
+      "officialGameId": "royal_coins_2",
+      "officialPageUrl": "https://bng.games/game/royal_coins_2/",
+      "officialImageUrl": "https://bng.games/media/public/royal_coins_2/royal_coins_2_banner_tcgjo.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "皇家錢滾滾 2：集鴻運",
+        "皇家钱滚滚2: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug royal_coins_2 links Royal Coins 2: Hold and Win to 皇家钱滚滚2: 集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .png bytes, SHA256 43744a8f5af52b58a465bb51a08f15421931b6d772ebfabeeedbcae1b3d6eef7. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00113"
+      ],
+      "officialName": "Gold Express",
+      "officialGameId": "gold_express",
+      "officialPageUrl": "https://bng.games/game/gold_express/",
+      "officialImageUrl": "https://bng.games/media/public/golden_express/golden_express_banner_iayrp.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "黃金特快車－集鴻運",
+        "黄金特快车-集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug gold_express links Gold Express to 黄金特快车-集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 e0106feb322e36ce495cd7fb3499e6a8e6229c1940466194fb05164b6697ac2c. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00114"
+      ],
+      "officialName": "Sky Coins",
+      "officialGameId": "sky_coins",
+      "officialPageUrl": "https://bng.games/game/sky_coins/",
+      "officialImageUrl": "https://bng.games/media/public/sky_coins/sky_coins_banner_uwesp.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "天燈賜福",
+        "天灯赐福"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug sky_coins links Sky Coins to 天灯赐福; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 fbb9641f40fbd277dc06a4c51c252867f02365a01ea8ff98d7444565826f3fd9. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": [
+        "Q00115"
+      ],
+      "officialName": "Wolf Night Hold and Win",
+      "officialGameId": "wolf_night",
+      "officialPageUrl": "https://bng.games/game/wolf_night/",
+      "officialImageUrl": "https://bng.games/media/public/wolf_night/wolf_night_banner_nwkpk.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "月夜狼嚎－集鴻運",
+        "月夜狼嚎-集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese official APIs HTTP 200; identical slug wolf_night links Wolf Night Hold and Win to 月夜狼嚎-集鸿运; studio provider_name=bng. Official banner HTTP 200, valid .jpg bytes, SHA256 b204b574cbe2b7ef9cafb2c03e3c8eee33ad65e5d2e36e59e67952cbfc2a7cc7. Exact /play/ redirects to tokenised HTML but rendered Demo not verified; RTP, volatility and whole-game maximum not published in checked API."
+    },
+    {
+      "queueIds": ["Q00101"],
+      "officialName": "3 Pots Riches Extra: Hold and Win",
+      "officialGameId": "3pots_extra",
+      "officialPageUrl": "https://bng.games/game/3pots_extra/",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": ["3鍋富翁強化: 集鴻運", "3锅富翁强化: 集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "2026-11-29 BNG English and Asian Chinese single-game APIs HTTP 200 and same slug confirm the bilingual game identity. However, the English official description explicitly says this game is by Playson. BNG is the catalog publisher, so do not assign a BNG Game page or use its banner as developer-owned media until Playson first-party identity and image are checked."
     }
   ],
   "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.",
