@@ -23,6 +23,6 @@ sources:
   - { label: RSG 官方《魔龍傳奇》單款頁（作品身份、類型、線數、最高倍數、發行月份、玩法與圖片）, url: https://www.rsg-games.com/zh-TW/games_detail_119.html, checkedAt: 2026-10-14 }
   - { label: RSG 官方《魔龍傳奇》精確免費試玩入口（gameid 119）, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=119", checkedAt: 2026-10-14 }
 demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=119", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-14
-updatedAt: 2026-10-14
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

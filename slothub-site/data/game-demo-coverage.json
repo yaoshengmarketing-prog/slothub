@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T16:32:00Z",
+  "generatedAt": "2026-11-28T21:28:34.625Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1679,
+  "gameCount": 1681,
   "providerCount": 372,
-  "sourcePageCount": 3386,
+  "sourcePageCount": 3390,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 481
+    "not-verified": 483
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48148,6 +48148,38 @@
           "requestedUrl": "https://bng.games/game/3_china_pots/",
           "httpStatus": 200,
           "notes": "Official exact single-game page and API returned 200."
+        }
+      ]
+    },
+    {
+      "slug": "fu-wa-fishing-rsg",
+      "name": "福娃捕魚",
+      "provider": "rsg",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3002.html",
+          "httpStatus": 200,
+          "notes": "Official exact fishing game page returned HTTP 200."
+        }
+      ]
+    },
+    {
+      "slug": "ocean-emperor-rsg",
+      "name": "八爪天下海霸王",
+      "provider": "rsg",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
+          "httpStatus": 200,
+          "notes": "Official exact fishing game page returned HTTP 200."
         }
       ]
     }
