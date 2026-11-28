@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T22:54:47.821Z",
+  "generatedAt": "2026-11-28T22:09:38.396Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1700,
+  "gameCount": 1691,
   "providerCount": 372,
-  "sourcePageCount": 3447,
+  "sourcePageCount": 3420,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 502
+    "not-verified": 493
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -47929,12 +47929,12 @@
     },
     {
       "slug": "fire-coins-bng",
-      "name": "烈焰金幣: 集鴻運",
+      "name": "Fire Coins: Hold and Win",
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "BNG English and Asian Chinese exact-game APIs returned HTTP 200 and the same game ID; exact /play/ returned HTTP 200 HTML but rendered gameplay was not visually verified. Official image remains verified.",
+      "checkedAt": "2026-11-28",
+      "evidence": "Official BNG exact game page, API identity, description and image SHA256 verified by terminal GET. Exact /play/ path returned HTTP 200, text/html; charset=utf-8; playable rendering was not visually verified.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://bng.games/game/fire_coins/",
@@ -48340,150 +48340,6 @@
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "3-chillies-and-joker-bng",
-      "name": "3色辣小丑: 集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/3_chillies_and_joker/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "3-egypt-chests-bng",
-      "name": "3埃及寶盒",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/3_egypt_chests/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "3-pirate-barrels-bng",
-      "name": "3海盜秘寶: 集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/3_pirate_barrels/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "hawaii-riches-bng",
-      "name": "熱浪海灘: 紅利金庫",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/hawaii_riches/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "lightning-clovers-bng",
-      "name": "閃電四葉草: 擊紅利",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/light_clovers/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "magic-apple-2-bng",
-      "name": "致命毒蘋果2-集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/magic_apple_2/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "pearl-ocean-bng",
-      "name": "深海珍寶: 集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/pearl_ocean/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "power-sun-bng",
-      "name": "烈陽之力",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/power_sun/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
-        }
-      ]
-    },
-    {
-      "slug": "solar-queen-bng",
-      "name": "天后",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official BNG bilingual exact-game API, title, description and image SHA256 verified. Exact /play/ path returned HTTP 200 and redirected to tokenised game HTML; rendered gameplay was not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/solar_queen/",
-          "httpStatus": 200,
-          "notes": "Official exact single-game page and API returned 200."
         }
       ]
     }
