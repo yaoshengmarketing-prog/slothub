@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T22:09:38.396Z",
+  "generatedAt": "2026-11-28T23:06:54.648Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1691,
+  "gameCount": 1697,
   "providerCount": 372,
-  "sourcePageCount": 3420,
+  "sourcePageCount": 3438,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 493
+    "not-verified": 499
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48340,6 +48340,102 @@
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
+        }
+      ]
+    },
+    {
+      "slug": "triple-fortune-atg",
+      "name": "幸運三重",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/triple-fortune",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
+        }
+      ]
+    },
+    {
+      "slug": "plinko-atg",
+      "name": "彈珠",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/plinko",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
+        }
+      ]
+    },
+    {
+      "slug": "mines-atg",
+      "name": "挖鑽石",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/mines",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
+        }
+      ]
+    },
+    {
+      "slug": "hilo-atg",
+      "name": "猜高低",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/hilo",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
+        }
+      ]
+    },
+    {
+      "slug": "ring-atg",
+      "name": "轉盤",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/ring",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
+        }
+      ]
+    },
+    {
+      "slug": "dice-atg",
+      "name": "骰子比大小",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Exact ATG Traditional Chinese and English single-game pages returned HTTP 200 with matching product slug; official image bytes and visible title were checked. The exact pages did not expose a verified playable Demo link.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.atg-games.com/zh-tw/games/arcade/dice",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page and product description."
         }
       ]
     }
