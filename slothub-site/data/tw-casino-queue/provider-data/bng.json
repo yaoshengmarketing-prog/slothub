@@ -2614,5 +2614,22 @@
       "matchNote": "name-uncertain: 2026-11-29 BNG official catalog and https://bng.games/api/games/diamonds_power and https://bng.games/api/games/diamonds_power_xxl each HTTP 200; these are distinct games and no first-party Chinese/Game ID mapping for 超能寶鑽: 集鴻運 was found. No page or image assigned."
     }
   ],
-  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。"
+  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.",
+  "latestNameMatchAudit": {
+    "checkedAt": "2026-11-29",
+    "queueIds": [
+      "Q00093",
+      "Q00094",
+      "Q00095"
+    ],
+    "officialSources": [
+      "https://bng.games/api/games",
+      "https://bng.games/api/games/lion_gems",
+      "https://bng.games/api/games/lion_coins",
+      "https://bng.games/api/games/energy_coins",
+      "https://bng.games/api/games/more_energy_coins",
+      "https://bng.games/api/games/sherwood_coins"
+    ],
+    "result": "All candidate single-game API pages checked returned HTTP 200; no official bilingual mapping confirms any unique queue-title match. Lion and energy names have multiple plausible variants; Sherwood Coins has Robin Hood imagery and theme but no official Chinese-title mapping. Remain blocked pending first-party bilingual evidence."
+  }
 }
