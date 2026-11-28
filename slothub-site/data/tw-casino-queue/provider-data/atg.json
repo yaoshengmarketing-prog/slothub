@@ -179,17 +179,17 @@
     },
     {
       "queueIds": ["Q00425"], "officialName": "Stairs",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/climb-stairs",
+      "officialPageUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs",
       "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/climb-stairs/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["爬樓梯"], "matchConfidence": "medium", "matchNote": "原廠 Stairs 頁描述逐級爬樓梯；尚待大廳圖或 ID。"
+      "rtp": 98.2, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["爬樓梯"], "matchConfidence": "high", "matchNote": "2026-11-29 ATG official exact zh-TW page identifies 爬樓梯 on the climb-stairs slug, release 2026-06-09 and 98.2% return rate. Official image HTTP 200 image/webp, 34900 bytes, SHA256 24f1d07a6692a1202b2965a9e8fc99e1f5361edd29f161e9e771a49659e2407f. Demo not visually verified."
     },
     {
       "queueIds": ["Q00426"], "officialName": "Coinflip",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/coinflip",
+      "officialPageUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip",
       "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/coinflip/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["翻硬幣"], "matchConfidence": "medium", "matchNote": "原廠 Coinflip 頁描述猜硬幣正反；尚待大廳圖或 ID。"
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["翻硬幣"], "matchConfidence": "high", "matchNote": "2026-11-29 ATG official exact zh-TW page identifies 翻硬幣 on the coinflip slug, release 2026-03-31. The zh-TW page currently shows 97%, while the English page shows 99.02%; return rate withheld pending original-studio reconciliation. Official image HTTP 200 image/webp, 57256 bytes, SHA256 fdf41f7daacb1e3dd82c9b0322fe46caeaf715dfe1f0115b92293b6824ce58dc. Demo not visually verified."
     },
     {
       "queueIds": ["Q00576"], "officialName": "Blackjack",
@@ -217,5 +217,11 @@
       "Q00423"
     ],
     "skipNote": "Q00420, Q00421 and Q00423 were three consecutive no-official-page blockers; exact titles absent from the official zh-TW catalog and no exact first-party page or image was found. No paid browser or IP switch. Switch to next provider."
+  },
+  "followupAudit": {
+    "checkedAt": "2026-11-29",
+    "verifiedQueueIds": ["Q00425", "Q00426"],
+    "blockedQueueIds": ["Q00424", "Q00427"],
+    "catalogHttp": "ATG official zh-TW catalog returned HTTP 200. Exact zh-TW Stairs and Coinflip product pages and original images were checked; images returned HTTP 200 image/webp with readable bytes and visual title confirmation. Q00424 and Q00427 exact titles were absent from the catalog and no standalone first-party page or image was found. No paid browser or IP switch."
   }
 }
