@@ -1,6 +1,6 @@
 ---
 name: 礦工哥布林
-aliases: []
+aliases: [哥布林礦工]
 relatedGames: []
 provider: rsg
 primaryType: slots
