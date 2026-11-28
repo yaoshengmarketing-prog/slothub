@@ -2146,7 +2146,7 @@
         "火爆金幣"
       ],
       "matchConfidence": "high",
-      "matchNote": "2026-11-28 BNG 官方 /api/games/fire_coins 與單款頁 HTTP 200；BNG 署名、英文名、官方介紹與圖片路徑一致。圖片 HTTP 200，text/plain、655327 bytes、SHA256 d2d88348bb08db56baa1cf808b320c2cdad06156c4c1f9029bc9848e355220b4。中文名依台灣大廳譯名，官方公開資料無中文對照。Demo HTTP 200, text/html; charset=utf-8 但未目視核實。"
+      "matchNote": "2026-11-28 BNG 官方 /api/games/fire_coins 與單款頁 HTTP 200，英文名、介紹與圖片路徑一致；圖片 HTTP 200，text/plain、655327 bytes、SHA256 d2d88348bb08db56baa1cf808b320c2cdad06156c4c1f9029bc9848e355220b4。2026-11-29 Playson 官方單款頁及發行新聞明確署名原開發商，2023-10-19 發行；BNG 的 provider_name 是此目錄署名，不足以證明原開發商。Q00120 與 Q00040 為同一英文遊戲，併入既有頁。中文名依台灣大廳譯名，官方公開資料無中文對照。Demo HTTP 200, text/html; charset=utf-8 但未目視核實。"
     },
     {
       "queueIds": [
@@ -2895,8 +2895,20 @@
       "Q00120": "https://www.playson.com/game/fire-coins-hold-and-win",
       "Q00122": "https://www.playson.com/article/playson-cranks-up-the-heat-in-3-chillies-and-joker-hold-and-win",
       "Q00126": "https://playson.com/index.php/article/reel-in-the-catch-of-the-day-with-playsons-pearl-ocean-hold-and-win",
-      "Q00131": "https://www.playson.com/en/games?order=desc&sort=name"
+      "Q00131": "https://playson.com/game/solar-queen"
     },
-    "existingPageRisk": "Q00120 fire-coins-bng is already published on main under BNG. It was not altered in this queue blocker PR; a separate source-backed correction should assign the verified studio and image under the site workflow."
+    "existingPageRisk": "Q00040 fire-coins-bng was published under BNG in PR #43. This correction changes its provider, first-party source and release date to Playson while retaining the existing slug to avoid an unapproved redirect. The BNG catalog image remains explicitly attributed as a distributor-supplied image; Playson direct GET was HTTP 403 Cloudflare challenge and the built-in browser host was unavailable. No paid browser or IP switch used. Demo remains not-verified. Q00120 is the duplicate queue title."
+  },
+  "postMergeIdentityAudit": {
+    "checkedAt": "2026-11-29",
+    "queueIds": ["Q00119", "Q00120", "Q00122", "Q00131", "Q00266"],
+    "firstPartyStudioEvidence": {
+      "Q00119": "https://playson.com/article/embark-on-a-quest-for-treasures-in-playsons-3-pirate-barrels-hold-and-win",
+      "Q00120": "https://playson.com/game/fire-coins-hold-and-win",
+      "Q00122": "https://www.playson.com/article/playson-cranks-up-the-heat-in-3-chillies-and-joker-hold-and-win",
+      "Q00131": "https://playson.com/game/solar-queen"
+    },
+    "pigUpEvidence": "https://bng.games/api/games/pig_up returned HTTP 200, application/json with game name Pig Up, original banner path and feature description. No first-party Chinese title or lobby Game ID mapping to Q00266 was obtained. The launcher's rendered game was not verified; Demo stays not-verified.",
+    "access": "Playson direct GET for Fire Coins returned HTTP 403 Cloudflare challenge on 2026-11-29. Indexed first-party game and release pages supplied identity and 2023-10-19 date. Built-in browser access host unavailable; no paid browser or IP switch."
   }
 }

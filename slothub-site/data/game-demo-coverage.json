@@ -47930,11 +47930,11 @@
     {
       "slug": "fire-coins-bng",
       "name": "Fire Coins: Hold and Win",
-      "provider": "bng",
+      "provider": "playson",
       "status": "not-verified",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-11-28",
-      "evidence": "Official BNG exact game page, API identity, description and image SHA256 verified by terminal GET. Exact /play/ path returned HTTP 200, text/html; charset=utf-8; playable rendering was not visually verified.",
+      "evidence": "Playson first-party game page and release news establish original studio; BNG distributor API and image SHA256 were verified by terminal GET. Exact BNG /play/ path returned HTTP 200, text/html; charset=utf-8; playable rendering was not visually verified. Playson direct GET returned HTTP 403 Cloudflare challenge on 2026-11-29; no IP switch was used.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://bng.games/game/fire_coins/",
