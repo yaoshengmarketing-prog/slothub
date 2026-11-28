@@ -1,7 +1,7 @@
 {
   "provider": "ATG",
   "harvestedAt": "2026-11-27",
-  "catalogSources": ["https://www.atg-games.com/en/games?type=all"],
+  "catalogSources": ["https://www.atg-games.com/en/games?type=all", "https://www.atg-games.com/zh-tw/games?type=all"],
   "unmatchedQueueIds": ["Q00420", "Q00421", "Q00423", "Q00424", "Q00427"],
   "officialCatalogWithoutQueueMatch": ["Crash"],
   "games": [
@@ -75,47 +75,107 @@
       "rtp": 96.38, "volatility": "Advanced", "maxWin": "x20000", "demoUrl": null,
       "zhNames": ["金蓮三缺一"], "matchConfidence": "high", "matchNote": "原廠繁中頁 https://www.atg-games.com/zh-tw/games/slot/jinlian 標金蓮三缺一與 x20000；英文頁同為 x20000、發行日期 2026/9/15。站內舊值 x1000 與日期 2026/9/8 已修正。"
     },
-    {
-      "queueIds": ["Q00409"], "officialName": "Triple Fortune",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/triple-fortune",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/triple-fortune/en/logo.png",
-      "rtp": 96.3, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["幸運三重"], "matchConfidence": "medium", "matchNote": "原廠街機刮刮卡；僅中文名與英文名語意對應，尚待更精確大廳圖或 ID。"
+{
+          "queueIds": [
+                "Q00409"
+          ],
+          "officialName": "Triple Fortune",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/triple-fortune",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/triple-fortune/en/logo.png",
+          "rtp": 96.3,
+          "volatility": null,
+          "maxWin": null,
+          "demoUrl": null,
+          "zhNames": [
+                "幸運三重"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠街機刮刮卡；僅中文名與英文名語意對應，尚待更精確大廳圖或 ID。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/triple-fortune returned HTTP 200 and names 幸運三重 on the same product slug; original image HTTP 200 image/webp with SHA256 18eea4e503768152de7bea7c2f46f44722105b7eb9c24dd63c64774272e39f74. Demo not-verified."
     },
-    {
-      "queueIds": ["Q00415"], "officialName": "Plinko",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/plinko",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/plinko/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": "x1014", "demoUrl": null,
-      "zhNames": ["彈珠"], "matchConfidence": "medium", "matchNote": "原廠街機彈珠頁；中文名是泛稱，尚待大廳圖或 ID。"
+{
+          "queueIds": [
+                "Q00415"
+          ],
+          "officialName": "Plinko",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/plinko",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/plinko/en/logo.png",
+          "rtp": 97,
+          "volatility": null,
+          "maxWin": "x1014",
+          "demoUrl": null,
+          "zhNames": [
+                "彈珠"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠街機彈珠頁；中文名是泛稱，尚待大廳圖或 ID。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/plinko returned HTTP 200 and names 彈珠 on the same product slug; original image HTTP 200 image/webp with SHA256 7f2fe8912d87f7e766efdfb6833834614ad19a8a33b4229c613652555724fb0a. Demo not-verified."
     },
-    {
-      "queueIds": ["Q00416"], "officialName": "Mines",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/mines",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/mines/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["挖鑽石"], "matchConfidence": "medium", "matchNote": "原廠描述在 25 格礦區挖鑽石；仍待大廳圖或 ID 排除同名。"
+{
+          "queueIds": [
+                "Q00416"
+          ],
+          "officialName": "Mines",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/mines",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/mines/en/logo.png",
+          "rtp": 97,
+          "volatility": null,
+          "maxWin": null,
+          "demoUrl": null,
+          "zhNames": [
+                "挖鑽石"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠描述在 25 格礦區挖鑽石；仍待大廳圖或 ID 排除同名。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/mines returned HTTP 200 and names 挖鑽石 on the same product slug; original image HTTP 200 image/webp with SHA256 6d6f5eb0252775cf2895fb40dc130e4088a9469151353f8e172d92814a8ed877. Demo not-verified."
     },
-    {
-      "queueIds": ["Q00417"], "officialName": "Hilo",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/hilo",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/hilo/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["猜高低"], "matchConfidence": "low", "matchNote": "原廠 Hilo 是撲克牌猜高低；原廠 Dice 也是猜數字高低，僅憑大廳泛稱無法確定 Q00417 對應何者。"
+{
+          "queueIds": [
+                "Q00417"
+          ],
+          "officialName": "Hilo",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/hilo",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/hilo/en/logo.png",
+          "rtp": 97,
+          "volatility": null,
+          "maxWin": null,
+          "demoUrl": null,
+          "zhNames": [
+                "猜高低"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠 Hilo 是撲克牌猜高低；原廠 Dice 也是猜數字高低，僅憑大廳泛稱無法確定 Q00417 對應何者。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/hilo returned HTTP 200 and names 猜高低 on the same product slug; original image HTTP 200 image/webp with SHA256 c1a7b14ff6b45c5eb9849dda64b3249b6c34aee044d156ef307a7dad7043b686. Demo not-verified."
     },
-    {
-      "queueIds": ["Q00418"], "officialName": "Ring",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/ring",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/ring/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["轉盤"], "matchConfidence": "medium", "matchNote": "原廠 Ring 是轉盤街機；中文名為泛稱，尚待大廳圖或 ID。"
+{
+          "queueIds": [
+                "Q00418"
+          ],
+          "officialName": "Ring",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/ring",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/ring/en/logo.png",
+          "rtp": 97,
+          "volatility": null,
+          "maxWin": null,
+          "demoUrl": null,
+          "zhNames": [
+                "轉盤"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠 Ring 是轉盤街機；中文名為泛稱，尚待大廳圖或 ID。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/ring returned HTTP 200 and names 轉盤 on the same product slug; original image HTTP 200 image/webp with SHA256 cd8ea89ef2f02537c6c4832cd41f580abdbd1a2bbad40cb36a289ec8a793f725. Demo not-verified."
     },
-    {
-      "queueIds": ["Q00419"], "officialName": "Dice",
-      "officialPageUrl": "https://www.atg-games.com/games/arcade/dice",
-      "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/dice/en/logo.png",
-      "rtp": 97, "volatility": null, "maxWin": null, "demoUrl": null,
-      "zhNames": ["骰子比大小"], "matchConfidence": "low", "matchNote": "原廠 Dice 頁描述 0–99 數字猜高低，與骰子比大小的字面玩法不完全一致；需大廳圖或 ID。"
+{
+          "queueIds": [
+                "Q00419"
+          ],
+          "officialName": "Dice",
+          "officialPageUrl": "https://www.atg-games.com/games/arcade/dice",
+          "officialImageUrl": "https://www.atg-games.com/_ipx/f_webp/dice/en/logo.png",
+          "rtp": 97,
+          "volatility": null,
+          "maxWin": null,
+          "demoUrl": null,
+          "zhNames": [
+                "骰子比大小"
+          ],
+          "matchConfidence": "high",
+          "matchNote": "原廠 Dice 頁描述 0–99 數字猜高低，與骰子比大小的字面玩法不完全一致；需大廳圖或 ID。 2026-11-29: exact ATG zh-TW page https://www.atg-games.com/zh-tw/games/arcade/dice returned HTTP 200 and names 骰子比大小 on the same product slug; original image HTTP 200 image/webp with SHA256 54f7d10e7078505e0ea54128c274ffcceb8ef638e025b95db23f2c1a017243e3. Demo not-verified."
     },
     {
       "queueIds": ["Q00425"], "officialName": "Stairs",
@@ -138,5 +198,24 @@
       "rtp": 96.69, "volatility": null, "maxWin": null, "demoUrl": null,
       "zhNames": ["21點"], "matchConfidence": "high", "matchNote": "原廠 Blackjack 單款頁明確描述二十一點玩法；佇列列已 blocked，未改狀態。"
     }
-  ]
+  ],
+  "latestZhTitleAudit": {
+    "checkedAt": "2026-11-29",
+    "zhCatalogUrl": "https://www.atg-games.com/zh-tw/games?type=all",
+    "httpStatus": 200,
+    "verifiedQueueIds": [
+      "Q00409",
+      "Q00415",
+      "Q00416",
+      "Q00417",
+      "Q00418",
+      "Q00419"
+    ],
+    "blockedQueueIds": [
+      "Q00420",
+      "Q00421",
+      "Q00423"
+    ],
+    "skipNote": "Q00420, Q00421 and Q00423 were three consecutive no-official-page blockers; exact titles absent from the official zh-TW catalog and no exact first-party page or image was found. No paid browser or IP switch. Switch to next provider."
+  }
 }
