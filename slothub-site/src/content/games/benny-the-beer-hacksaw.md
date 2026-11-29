@@ -11,6 +11,10 @@ gameId: "1356"
 rtpVariants: [96.17, 94.17, 92.28, 88.26]
 volatilityOriginal: "3 / 5"
 maxWinMultiplier: 10000
+rtp: 96.17
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2023-10-05
 image: { src: /assets/games/benny-the-beer-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Benny the Beer 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1356.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

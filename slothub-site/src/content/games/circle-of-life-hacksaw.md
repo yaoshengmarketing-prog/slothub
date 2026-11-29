@@ -9,6 +9,10 @@ summary: "Hacksaw Gaming 官方說明 Tree 符號參與得獎後會固定、向�
 features: [wild, scatter, free-spins, respins, multiplier]
 bonusFeatures: ["Tree of Life", "Circle of Life", "Origin：3 個 FS 啟動", "Eternal：4 個 FS 啟動", "Rebirth：5 個 FS 啟動"]
 gameId: "2019"
+rtp: 96.33
+maxWinMultiplier: 15000
+volatility: high
+volatilityNormalized: high
 image: { src: /assets/games/circle-of-life-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Circle of Life 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2019.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

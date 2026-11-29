@@ -9,6 +9,8 @@ summary: "Hacksaw Gaming 官方介紹 VS 符號參與得獎時會展開成覆蓋
 features: [wild, multiplier, free-spins]
 bonusFeatures: ["DuelReels","FS DuelReels"]
 gameId: "2148"
+maxWinMultiplier: 15000
+releaseDate: 2026-03-12
 image: { src: /assets/games/eternal-duel-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Eternal Duel 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2148.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
