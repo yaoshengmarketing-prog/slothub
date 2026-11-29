@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 3 Buzzing Wilds™ 採 5x4 盤面與二十條得獎線。Wild 可轉換相鄰符號或形成整軸 Wild；至少三個蜂巢 Scatter 可啟動獎勵，並從三種不同 Wild 效果中選擇。
 rtp: 96.03
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2023-07-13
 features: [wild, scatter]
 bonusFeatures: [5x4 grid with twenty paylines, Wilds can create a Wild reel or transform adjacent symbols into Wilds, three or more beehive Scatters trigger bonus selection among three Wild mechanics]
 gameId: "vs20wildparty"

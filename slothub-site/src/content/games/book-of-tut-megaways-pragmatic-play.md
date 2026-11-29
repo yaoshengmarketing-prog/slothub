@@ -7,6 +7,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Book of Tut Megaways™ 採六軸動態列數，最多 117649 種得獎方式。基本遊戲可隨機選出擴展符號；至少三個 Scatter 可啟動十次免費旋轉，指定擴展符號在獎勵回合持續生效。
+maxWinMultiplier: 10000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2023-09-11
 features: [free-spins, wild, scatter]
 bonusFeatures: [six reels with up to 117649 ways, random expanding symbol in base game, three or more Scatters award ten Free Spins with a persistent chosen expanding symbol, three additional Scatters retrigger ten Free Spins, optional ante bet]
 gameId: "vswaystut"

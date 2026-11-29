@@ -10,6 +10,8 @@ summary: Pragmatic Play 官方 7 Clovers of Fortune 採 Connect and Collect 功�
 maxWinMultiplier: 4454
 maxWinLabelOriginal: "maximum wins up to 4,454x"
 rtp: 96.47
+reels: "6"
+rtpVariants: [96.47]
 features: [wild, scatter, free-spins, respins, cash-collection]
 bonusFeatures: [adjacent Connect and Collect symbols unlock varied bonuses, three to five pot Scatters grant ten to twenty Free Spins, connected jackpot icons may pay Minor Major or Grand]
 gameId: "vswayssevenc"

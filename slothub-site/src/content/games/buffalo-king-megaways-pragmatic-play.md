@@ -7,6 +7,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Buffalo King Megaways 採六個消除轉輪與超過二十萬種得獎方式。四至六個 Bonus 符號可啟動十二至二十二次免費旋轉；其間 Wild 帶有二、三或五倍倍數，更多 Bonus 符號可追加旋轉。官方 RTP 為 96.52%。
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2021-04-29
 features: [cascading, wild, multiplier, free-spins]
 bonusFeatures: [Bonus symbol retrigger]
 gameId: "vswaysbufking"

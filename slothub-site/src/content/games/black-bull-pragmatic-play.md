@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Black Bull 是 5x4 轉輪遊戲，設有金錢收集機制，現金袋可在每次旋轉收集數值。六枚或更多金幣落在轉輪上會啟動免費旋轉；官方說明獎勵過程可持續出現 Wild、額外免費旋轉等效果。最高獎金為投注額的 4,500 倍，官方列出的 RTP 為 96.51%。
+maxWinMultiplier: 4500
 features: [free-spins, wild]
 bonusFeatures: [5x4 reels, Money collect mechanic, Six or more golden coins trigger free spins, 4500x maximum win]
 gameId: "vs20trswild2"

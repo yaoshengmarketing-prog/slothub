@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bubble Up! 以海洋符號組合及泡泡框為主題；3 至 6 個相同符號得獎，得獎組合中的金錢符號最高可達 10,000 倍。基本及獎勵遊戲可出現 2×2 至 6×6 的泡泡框，框內金錢符號給獎。3 至 6 個珍珠 Scatter 觸發初始 6 次免費旋轉與最多 4 種功能修飾。
+maxWinMultiplier: 10000
+releaseDate: 2026-08-24
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [3-6 matching symbols, bubble frames from 2x2 to 6x6, money symbols up to 10,000x, overlapping frame boosts up to 10x, 3-6 pearl Scatter, six initial Free Spins, 1-4 bonus modifiers]
 gameId: "vs20bblup"

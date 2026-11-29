@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Alien Invaders 由底排至少三個相同符號啟動得獎與連續消除。每次旋轉中，每消除 10 個符號可提高得獎乘數；3 個 Scatter 可觸發 7 次免費旋轉，額外 Scatter 增加次數，獎勵中的乘數可跨旋轉保留。
 rtp: 96.5
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2025-07-10
 features: [free-spins, multiplier, wild]
 bonusFeatures: [bottom row matches activate reels and symbol explosions, every ten exploded symbols increase the spin multiplier, three scatters trigger seven free spins with three more per additional scatter, feature multiplier persists between free spins]
 gameId: "vs20alieninv"

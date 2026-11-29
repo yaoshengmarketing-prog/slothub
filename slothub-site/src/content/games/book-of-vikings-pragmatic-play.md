@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Book of Vikings 是 5×3、十條賠付線的維京主題遊戲。官方單款頁指出免費旋轉有擴展符號，並列出 RTP 96.50%。
+volatility: high
+volatilityNormalized: high
+releaseDate: 2021-07-22
 features: [free-spins]
 bonusFeatures: [Expanding symbol during Free Spins]
 gameId: "vs10bookviking"
