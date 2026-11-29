@@ -20,6 +20,7 @@ sources:
   - { label: "PG SOFT 官方 Dragon Legend 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/19/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Dragon Legend 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/f912c332-0ad4-438c-be7a-7e99a6fc9403.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2018-08-10
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

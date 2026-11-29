@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Amazon Xtreme™ 使用 10 條賠付線。免費旋轉前可選擇六種改變玩法的效果，並在獎勵回合尋找更多漁夫以提升倍數。
+rtp: 96.07
 features: [free-spins, multiplier]
 bonusFeatures: [10 paylines, Choose six game-altering mechanics before Free Spins, Collect additional fishermen to unlock an increasing multiplier]
 gameId: "vs10bbextreme"
@@ -20,6 +21,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-06 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/BBAEx_EN_339x180.png", checkedAt: 2026-11-06 }
 demo: { status: not-verified, checkedAt: 2026-11-06, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-06
-updatedAt: 2026-11-06
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

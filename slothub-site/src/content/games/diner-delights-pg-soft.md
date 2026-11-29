@@ -21,6 +21,7 @@ sources:
   - { label: "PG SOFT 官方 Diner Delights 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/126/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Diner Delights 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/3dbea863-a99d-4dbb-b85f-dd19472c981e.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2022-11-08
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

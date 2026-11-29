@@ -21,6 +21,7 @@ sources:
   - { label: "PG SOFT 官方 Destiny of Sun & Moon 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/112/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Destiny of Sun & Moon 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/45b6cabc-48db-499f-be93-dd06e4b818fd.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2022-02-21
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
