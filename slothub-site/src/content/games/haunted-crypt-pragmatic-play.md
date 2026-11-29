@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Haunted Crypt 是 5×3 老虎機，基本遊戲可選 Value 或 Speed 模式；Speed 模式提高觸發免費旋轉的機會。基本遊戲的 Wild 倍數最高 10 倍，3 個 Scatter 觸發初始 10 次免費旋轉。功能中，Wild 會留下電光框，框的倍數在後續每次旋轉增加 1 倍；Wild 再落入框內會額外增加 1 倍，其他 Wild 也可能把框內符號轉成 Wild。
+rtp: 96.51
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [5x3 layout, Value and Speed base modes, Speed mode increases Free Spins chance, base Wild multiplier up to 10x, three Scatters trigger ten Free Spins, five spins may be retriggered, feature Wilds leave electrified frames, frame multipliers rise by 1x each spin, further Wilds can turn framed symbols into Wilds]
 gameId: "vs20dhousehm"
