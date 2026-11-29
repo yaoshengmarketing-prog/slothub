@@ -1,6 +1,8 @@
 - 2026-11-29, backfill round 1 PG SOFT part 1: confirmed the first 15 published PG game pages against their exact official page HTML. Its serialized session-volatility code maps 1=Low, 2=Medium, 3=High, consistent with the provider's game-information PDFs and existing original/normalized labels. Added the absent volatility schema field; Azteca Legacy also received the official original and normalized labels. RTP in the same payload agreed with existing frontmatter for all 15.
 
 # Queue operation memory
+- 2026-11-29, round 31 AvatarUX batch 43 sync: merged main queue and provider records, retained all ten batch 43 pages and their own records, and regenerated the combined Demo coverage.
+- 2026-11-29, round 30 AvatarUX batch 43: Ten exact first-party slot pages and images were matched across Q03189-Q03201. Q03195 lacked a reliable English-title match; Q03196 and Q03199 were official Instaplay titles, inconsistent with the slot queue category. These three rows remain blocked. All published math values came from the official single-game pages.
 - 2026-11-29, backfill round 1 Hacksaw: the cited first-party game pages supply four fields for 3 Cursed Chests, three for Immortal Desire, and explicit volatility for Divine Drop and Slayers Inc. Preserved provider wording, full RTP variant sets, and source URLs in matching harvest rows; other unpublished values remain missing.
 - 2026-11-29, Hacksaw follow-up: the official Divine Drop and Slayers Inc product pages also state whole-game max wins of 10,000x and 15,000x, respectively; those values are distinct from feature multipliers and were added to their pages and harvest rows.
 
