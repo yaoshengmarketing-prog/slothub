@@ -6,6 +6,10 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方玩法中，Gooey Gun 會向左射出 Gooey Wild；Bonus Choice 會依 FS 符號數量提供不同的獎勵遊戲選擇。"
+maxWinMultiplier: 12500
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2024-12-12
 bonusFeatures: ["Gooey Guns","Bonus Choice"]
 gameId: "1608"
 image: { src: /assets/games/donut-division-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Donut Division 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1608.jpg", retrievedAt: 2026-11-29 }

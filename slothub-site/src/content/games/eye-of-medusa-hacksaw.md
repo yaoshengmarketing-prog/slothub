@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明 Medusa 符號可令高獎符號石化，於掉落結束時揭示倍數；低獎得獎時 Medusa 留在盤面，讓符號繼續掉落。"
+volatility: medium
+volatilityNormalized: medium
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10,000x"
 reels: "5"

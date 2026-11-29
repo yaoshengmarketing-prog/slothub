@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明「6」符號在盤面有獎且掉落完成後啟動 Wailing Wheel，可取得現金獎、加算或相乘倍數；每轉獎金先累積於 Total Win Bar。"
+releaseDate: 2026-01-29
 rtp: 96.35
 maxWinMultiplier: 20000
 features: [scatter, free-spins, cascading, multiplier]

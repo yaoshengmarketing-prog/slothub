@@ -6,6 +6,9 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: Hacksaw Gaming 官方單款頁介紹 Donny 與 Danny 符號可組成 LootLine；Danny 符號展開為 Dollar-Reels 後參與得獎。
+maxWinMultiplier: 12500
+volatility: medium
+volatilityNormalized: medium
 features: [multiplier]
 bonusFeatures: ["LootLines", "Dollar-Reels"]
 gameId: "2004"

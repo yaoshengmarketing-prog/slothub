@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明 Tribute 符號沿得獎線由左至右以加算或相乘方式合成 LootLine 倍數；免費旋轉可把未得獎 Tribute 儲存於 LootBar。"
+releaseDate: 2025-04-24
 volatility: high
 volatilityNormalized: high
 maxWinMultiplier: 15000

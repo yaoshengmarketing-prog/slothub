@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gods of Giza™ 採埃及主題 5x5 盤面，三個以上相鄰相同符號形成獲勝群集並觸發消除。每次中獎會產生 Wild；至少四個 Scatter 可觸發十五次免費旋轉，更多 Scatter 可增加旋轉次數。
+rtp: 96.01
+maxWinMultiplier: 5000
+releaseDate: 2023-04-06
 features: [free-spins, wild, scatter, cascading]
 bonusFeatures: [5x5 grid, Clusters of three or more adjacent symbols, Cascading wins, Each win creates a Wild, Some Wilds carry countdown reduced by participating wins, Four Scatters trigger fifteen Free Spins, Up to 120 Free Spins with more Scatters]
 gameId: "vs10gizagods"
