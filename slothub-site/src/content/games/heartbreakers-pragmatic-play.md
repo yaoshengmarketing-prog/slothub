@@ -5,6 +5,7 @@ aliases: []
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.53
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Heartbreakers 是 5×4 遊戲，每次旋轉的五軸上方各有最高 100 倍倍數。綠、紅、黃瓶符號分別按所在軸倍數、額外隨機倍數或五軸倍數總和給獎。3 個 Scatter 啟動 3 次重轉；瓶符號落下會提高對應軸倍數並重設重轉次數，最後將五軸倍數相加計獎。
 features: [multiplier, scatter, respins]
