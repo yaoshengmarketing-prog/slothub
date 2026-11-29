@@ -19,6 +19,7 @@
 - 2026-11-29, manual round 27 AvatarUX: ten exact first-party game pages and catalog images supplied RTP variant sets, variance, win potential and release dates. TikiPop is the original game rather than TikiPop Spooky Temples; 20 Power Joker has an official URL ending in power-poker. Q03128 maps to existing PopRocks and was skipped.
 
 - 2026-11-29, manual round 29 Hacksaw batch 37: ten exact official pages, IDs and images were matched; King Carrot and Rotten lacked official single-game pages, and the Chinese title for Q01486 did not map reliably. Official math fields were preserved where published.
+- 2026-11-29, round 30 Pragmatic Play batch 44: Q03841-Q03850 matched ten existing published pages to exact first-party game pages and gameSymbol IDs. Basic Game Info RTP was verified for all ten; Heart of Cleopatra and The Big Dawgs received previously missing official RTP. Muertos Multiplier Megaways received the official 10,000x max win. Unpublished volatility and dates remain blank.
 - 2026-11-29, manual round 29 Hacksaw batch 36: matched ten queue games to official single-game pages, game IDs, mechanics and first-party images; recorded each unpublished data field in provider-data.
 
 - 2026-11-29, manual round 29 AvatarUX batch 39: Ten exact first-party game pages and images verified. Official RTP variants and other published stats were included; four intervening queue titles remain blocked for contradictory or unconfirmed official identity.
