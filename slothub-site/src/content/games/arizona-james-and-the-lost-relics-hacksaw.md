@@ -9,6 +9,13 @@ summary: Hacksaw Gaming 官方單款頁介紹 Pistol Reveals：百搭符號參�
 features: [wild, multiplier]
 bonusFeatures: ["Pistol Reveals", "Reload Symbols"]
 gameId: "2492"
+rtp: 96
+maxWinMultiplier: 25000
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2026-08-25
+rtpVariants: [96, 94, 92, 86]
+volatilityOriginal: "3 / 5"
 image: { src: /assets/games/arizona-james-and-the-lost-relics-hacksaw.jpg, alt: Hacksaw Gaming 官方 Arizona James and The Lost Relics 遊戲圖, sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2492.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

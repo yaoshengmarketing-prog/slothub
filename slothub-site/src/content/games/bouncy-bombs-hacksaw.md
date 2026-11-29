@@ -11,6 +11,8 @@ gameId: "1422"
 maxWinMultiplier: 10000
 reels: "6"
 rows: 5
+rtp: 96.22
+releaseDate: 2024-03-21
 image: { src: /assets/games/bouncy-bombs-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Bouncy Bombs 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1422.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

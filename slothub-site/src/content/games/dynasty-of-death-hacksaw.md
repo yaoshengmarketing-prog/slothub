@@ -9,6 +9,9 @@ summary: "Hacksaw Gaming 官方介紹 VS 符號若參與得獎會擴展成覆蓋
 features: [wild, multiplier, free-spins]
 bonusFeatures: ["DuelReels","Cash Prizes"]
 gameId: "2082"
+rtp: 96.27
+maxWinMultiplier: 12500
+releaseDate: 2026-04-30
 image: { src: /assets/games/dynasty-of-death-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Dynasty of Death 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2082.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

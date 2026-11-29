@@ -14,6 +14,10 @@ winMechanism: cluster-pays
 features: [cascading, wild, multiplier, free-spins]
 bonusFeatures: ["Super Cascades","Blessing Bar"]
 gameId: "2190"
+rtp: 96.21
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2026-03-17
 image: { src: /assets/games/dusk-princess-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Dusk Princess 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2190.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
