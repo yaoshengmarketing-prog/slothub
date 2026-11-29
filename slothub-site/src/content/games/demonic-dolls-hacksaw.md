@@ -13,6 +13,9 @@ volatilityOriginal: "3 / 5"
 maxWinMultiplier: 10000
 winMechanism: cluster-pays
 releaseDate: 2026-10-06
+rtp: 96.26
+volatility: medium
+volatilityNormalized: medium
 image: { src: /assets/games/demonic-dolls-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Demonic Dolls 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2091.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
