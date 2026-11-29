@@ -16,6 +16,7 @@ reels: 5x3
 rows: 3
 winCount: 20
 releaseDate: 2026-04-01
+rtp: 96.18
 image: { src: /assets/games/crypto-crown-20-avatarux.jpg, alt: "AvatarUX 官方 Crypto Crown 20 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/03/bg_landscape-1-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
