@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Angel vs Sinner 是天使與惡魔主題的 5×5 老虎機，設有 20 條賠付線。心形符號可化為帶 2 至 100 倍的擴展 Wild；三個 Scatter 可啟動十次免費旋轉。
+rtp: 96.56
+maxWinMultiplier: 15000
+maxWinLabelOriginal: "maximum win of up to 15,000x"
 features: [wild, scatter, free-spins, multiplier, sticky-symbols]
 bonusFeatures: [heart symbol can transform into expanding multiplier Wild, three Scatters grant ten Free Spins, expanding Wilds stay sticky throughout the bonus]
 gameId: "vs15fghtmultlv"
@@ -19,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Angel vs Sinner 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Angel-vs-Sinner_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/angel-vs-sinner/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
