@@ -5,6 +5,8 @@ aliases: [Hot Chilli]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.52
+releaseDate: 2019-08-08
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hot Chilli™ 是 3 軸 3 列的老虎機。第 1 至第 3 軸出現三個相同符號可得獎，部分不同符號也可組成得獎；辣椒符號帶有 2、3、4 或 5 倍的得獎倍數。官方頁列示 RTP 96.52%，並稱最高得獎可達 888 倍，但未明示倍數基準。
 reels: 3x3

@@ -4,6 +4,8 @@ originalName: "Mayan Stackways"
 displayNameZhHant: "瑪雅疊疊樂"
 provider: hacksaw-gaming
 primaryType: slots
+volatility: medium-high
+volatilityNormalized: medium-high
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明 Stackways 在每軸堆疊最多 10 個符號，最高形成 100,000 種得獎路徑；Stack Spins 與 Mayan Gold 是兩種獎勵功能。"
 releaseDate: 2023-05-11
