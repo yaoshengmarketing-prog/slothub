@@ -4,6 +4,7 @@ originalName: "Fire my Laser"
 displayNameZhHant: "發射我的雷射"
 provider: hacksaw-gaming
 primaryType: slots
+releaseDate: 2024-01-19
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明炸彈和雷射擊毀盤面上的付費符號後依賠付表計獎，移除符號後產生掉落；護盾須被擊中指定次數才會解鎖倍數或免費旋轉。"
 maxWinMultiplier: 15000

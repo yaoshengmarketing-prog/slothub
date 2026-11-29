@@ -5,6 +5,7 @@ aliases: []
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 91.93
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hockey League 單款頁描述五轉輪、20 條賠線。免費旋轉回合最多提供 10 次旋轉，並有神秘 Scatter 符號。官方頁列示 RTP 91.93%。
 winMechanism: paylines

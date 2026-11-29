@@ -5,6 +5,8 @@ aliases: [Honey Honey Honey]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.5
+releaseDate: 2019-10-31
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Honey Honey Honey™ 是 5 軸 3 列、20 條賠線的蜜蜂主題老虎機。選擇蜜蜂可觸發帶有特殊功能的隨機得獎；免費旋轉可選黏著符號或大型符號。官方頁列示 RTP 96.50%，官方 Demo 進入畫面標示最高 800 倍。
 reels: 5x3

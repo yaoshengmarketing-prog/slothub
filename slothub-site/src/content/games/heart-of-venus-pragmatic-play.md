@@ -5,6 +5,7 @@ aliases: [Hearts of Venus]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.5
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方目錄與單款頁標題使用 Heart of Venus；同頁內文、作品圖及官方 Demo 標題使用 Hearts of Venus。6×5 盤面任意位置出現至少 8 個相同符號得獎並觸發 Tumble；心形倍數可標記位置，參與連續得獎時累增。3 至 6 個 Scatter 觸發初始 6 次免費旋轉與倍數強化。
 winMechanism: pay-anywhere

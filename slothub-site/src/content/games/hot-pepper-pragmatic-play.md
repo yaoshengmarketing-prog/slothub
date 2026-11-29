@@ -5,6 +5,8 @@ aliases: [Hot Pepper]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.45
+releaseDate: 2022-12-08
 subtypes: [video-slots]
 winMechanism: cluster-pays
 summary: Pragmatic Play 官方 Hot Pepper™ 採 7x7 盤面，五個以上相鄰相同符號可形成 cluster 獎。中獎符號移除後由新符號補入；每次 cluster 中獎會在一個補入位置留下帶倍率的 Wild。Level-up 可提高 Wild 倍率，獎勵回合直接進入第五級。官方列出的 RTP 為 96.45%，最高獎為 10000 倍。
