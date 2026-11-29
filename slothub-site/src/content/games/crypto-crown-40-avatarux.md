@@ -5,15 +5,13 @@ displayNameZhHant: "加密皇冠 40"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方介紹：5×4、40 條支付線；擴展 Wild、四級 Jackpot 與 Gamble 功能。"
+summary: "AvatarUX 官方介紹：5×4 遊戲搭配擴展 Wild、四級 Jackpot 與 Gamble 功能。"
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "x5,000"
 releaseDate: 2026-03-06
-winMechanism: paylines
-winCount: 40
 image: { src: /assets/games/crypto-crown-40-avatarux.jpg, alt: "AvatarUX 官方 Crypto Crown 40 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/02/bg_landscape-722x540.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
@@ -27,4 +25,4 @@ lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
 
-5×4、40 條支付線；擴展 Wild、四級 Jackpot 與 Gamble 功能。
+5×4 遊戲搭配擴展 Wild、四級 Jackpot 與 Gamble 功能。
