@@ -21,3 +21,5 @@
 - 2026-11-29, manual round 29 Hacksaw batch 36: matched ten queue games to official single-game pages, game IDs, mechanics and first-party images; recorded each unpublished data field in provider-data.
 
 - 2026-11-29, manual round 29 AvatarUX batch 39: Ten exact first-party game pages and images verified. Official RTP variants and other published stats were included; four intervening queue titles remain blocked for contradictory or unconfirmed official identity.
+- 2026-11-29, manual round 28 AvatarUX: Ten new games matched exact first-party pages and dedicated images. Preserved all official RTP variants, volatility, win potential, and release dates; left conflicting RTP/payout mechanism values unfilled. 80s Pop and Florida Man lacked sufficient official page/image evidence.
+- 2026-11-29, manual round 28 Hacksaw batch 35: Ten exact catalog IDs, first-party read-more pages and JPEGs confirmed; five intervening titles lacked a reliable name mapping or first-party single-game page. The blocked items were nonconsecutive, so the queue continued through Q01463.
