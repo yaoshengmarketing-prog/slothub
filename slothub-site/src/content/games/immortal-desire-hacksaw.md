@@ -6,6 +6,13 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方 Immortal Desire 是 5 軸 4 列的吸血鬼題材遊戲。Blood Reel 會提高吸血鬼符號的得獎效果，並設有 Blood Moon 與 Dark Awakening 兩種獎勵。"
+rtp: 96.24
+rtpVariants: [96.24, 94.12, 92.27, 88.25]
+volatility: high
+volatilityOriginal: "4 / 5"
+volatilityNormalized: high
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "Max win: 10,000x"
 features: [wild, multiplier, free-spins]
 bonusFeatures: ["Blood Reel", "Blood Moon", "Dark Awakening"]
 gameId: "1364"

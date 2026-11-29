@@ -1,0 +1,24 @@
+---
+name: "Aliens Among Us"
+originalName: "Aliens Among Us"
+displayNameZhHant: "外星人在我們之中"
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方介紹外星人符號是 Wild Multiplier；落在相應顏色的軸並形成得獎組合時，可展開為整軸外星人圖案。"
+bonusFeatures: ["Alien Reels","Beam Me Up"]
+gameId: "2158"
+rtpVariants: [96.36, 94.26, 92.33, 88.24]
+volatilityOriginal: "4 / 5"
+maxWinMultiplier: 15000
+image: { src: /assets/games/aliens-among-us-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Aliens Among Us 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2158.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Aliens Among Us 單款頁", url: "https://www.hacksawgaming.com/games/aliens-among-us", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Aliens Among Us 單款玩法", url: "https://www.hacksawgaming.com/games/aliens-among-us", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/2158.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---

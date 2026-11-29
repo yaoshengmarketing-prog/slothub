@@ -6,6 +6,11 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: Hacksaw Gaming 官方 Slayers Inc 是 5 軸 4 列、14 條得獎線的作品。VS 符號可展開為整軸百搭，並透過 DuelReels 對決決定該軸倍數。
+volatility: very-high
+volatilityOriginal: "5/5"
+volatilityNormalized: very-high
+maxWinMultiplier: 15000
+maxWinLabelOriginal: "Maxwin: 15, 000x"
 features: [wild, multiplier]
 bonusFeatures: ["DuelReels"]
 gameId: "1482"
