@@ -6,6 +6,14 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方 3 Cursed Chests: Hold & Win 的綠、紅、藍壺符號會為對應寶箱充能。綠色寶箱可觸發百搭重轉，紅色寶箱可開啟 Cursed Coins 的 Hold & Win 獎勵。"
+rtp: 96.3
+rtpVariants: [96.3, 94.37, 92.3, 86.29]
+volatility: medium
+volatilityOriginal: "3 / 5"
+volatilityNormalized: medium
+maxWinMultiplier: 2500
+maxWinLabelOriginal: "Max win: 2 500x"
+releaseDate: 2026-05-28
 features: [scatter]
 bonusFeatures: ["Hold & Win"]
 gameId: "2296"
