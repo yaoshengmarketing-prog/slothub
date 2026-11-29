@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Cash Box™ 採 5x3 盤面，保險箱符號可能打開顯示現金獎值；同次出現至少三個現金獎值可獲得其合計獎金。作品另有 Mini、Major、Grand 獎項，以及免費旋轉功能。
+maxWinMultiplier: 5000
 features: [free-spins, cash-collection, jackpot]
 bonusFeatures: [5x3 grid, Cash Box symbols may reveal cash values after spin, three or more cash values pay their total, Mini Major and Grand jackpot symbols can appear, three or more Free Spins symbols trigger ten starting spins with possible retriggers]
 gameId: "vs20cashmachine"
@@ -19,6 +20,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Cash-Box_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

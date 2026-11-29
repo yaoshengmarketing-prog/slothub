@@ -10,6 +10,7 @@ volatility: high
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 100000
+releaseDate: 2021-05-14
 maxWinLabelOriginal: "Maximum Win: x100000"
 reels: "6 reels × 6 rows"
 gameId: "103"

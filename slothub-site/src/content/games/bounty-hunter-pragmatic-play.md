@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bounty Hunter 的第 1 軸 Collector 可收取盤面金額符號並累增乘數；第 5 軸 Multiplier 符號可帶最高 100 倍乘數。3 至 5 個 Scatter 觸發 8、12 或 16 次免費旋轉，期間 Collector 的累進乘數跨旋轉保留，最高 100 倍。
+maxWinMultiplier: 10000
+releaseDate: 2025-09-18
 features: [multiplier, free-spins, cash-collection]
 bonusFeatures: [Collector on reel one collects money symbols and raises a progressive multiplier, reel-five Multiplier can apply up to 100x on the spin, three to five scatters trigger eight to sixteen Free Spins, Collector multiplier persists across feature spins up to 100x]
 gameId: "vs20bhunter"

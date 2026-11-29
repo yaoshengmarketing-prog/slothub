@@ -7,6 +7,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Burger Load it up with Xtra cheese 採五乘三盤面，基本遊戲中三個以上熱狗符號可帶來即時獎勵。三個以上 Scatter 啟動十次免費旋轉；獎勵回合可擴大盤面，並出現 Wild、Pop 與調味料倍數等特殊符號。
+maxWinMultiplier: 3000
+releaseDate: 2024-03-25
+volatility: high
+volatilityNormalized: high
 features: [free-spins, wild, multiplier]
 bonusFeatures: [three or more Hot Dog symbols in base game can award an instant prize, three or more Scatters trigger ten Free Spins, Expand symbols can add up to three rows during the bonus, Ketchup can add random 2x 3x or 5x multipliers and Mustard can turn non-winning symbols into wins]
 gameId: "vs10bburger"
