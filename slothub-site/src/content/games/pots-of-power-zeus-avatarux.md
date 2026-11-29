@@ -14,6 +14,8 @@ maxWinLabelOriginal: "10,000x"
 winMechanism: paylines
 winCount: 25
 releaseDate: 2026-05-19
+rtpVariants: [96.1, 94.09, 90.56]
+rtp: 96.10
 image: { src: /assets/games/pots-of-power-zeus-avatarux.png, alt: "AvatarUX 官方 Pots of Power: Zeus 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/03/Web-BG-150x150-Pots-of-Power_Zeus-1.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

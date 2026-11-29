@@ -13,6 +13,7 @@ volatilityNormalized: high
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "5,000x"
 releaseDate: 2026-05-08
+rtp: 96
 image: { src: /assets/games/crypto-crown-10-avatarux.png, alt: "AvatarUX 官方 Crypto Crown 10 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/03/Crypto-Crown-10-150X150.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
