@@ -7,7 +7,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: "Pragmatic Play 官方發行稿介紹加多鐸卡神廟主題、6×5 盤面與 Scatter 免費旋轉；官方單款頁對賠付線的描述與發行稿不一致，成獎方式待核對。"
 rtp: 96.5
-volatility: high
 volatilityNormalized: high
 gameId: "vs20gatotgates"
 rtpVariants: [96.50]

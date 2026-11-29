@@ -10,16 +10,13 @@
       "slug": "fury-of-odin-megaways-pragmatic-play",
       "fieldsFilled": {
         "rtp": 95.97,
-        "maxWinMultiplier": 15000,
-        "volatility": "high",
-        "releaseDate": "2022-12-01"
+        "maxWinMultiplier": 15000
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/fury-of-odin-megaways",
-            "https://eiislots.com/en/game/pragmatic/fury-of-odin-megaways"
+            "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/"
           ]
         },
         "maxWinMultiplier": {
@@ -27,18 +24,20 @@
           "urls": [
             "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/"
           ]
-        },
+        }
+      },
+      "missingFields": {
         "volatility": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/fury-of-odin-megaways",
+            "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/",
             "https://eiislots.com/en/game/pragmatic/fury-of-odin-megaways"
           ]
         },
         "releaseDate": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/fury-of-odin-megaways",
+            "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/",
             "https://eiislots.com/en/game/pragmatic/fury-of-odin-megaways"
           ]
         }
@@ -47,21 +46,21 @@
     {
       "slug": "gates-of-gatot-kaca-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.5,
-        "volatility": "high"
+        "rtp": 96.5
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-gatot-kaca",
-            "https://eiislots.com/en/game/pragmatic/gates-of-gatot-kaca"
+            "https://www.pragmaticplay.com/en/games/gates-of-gatot-kaca/"
           ]
-        },
+        }
+      },
+      "missingFields": {
         "volatility": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-gatot-kaca",
+            "https://www.pragmaticplay.com/en/games/gates-of-gatot-kaca/",
             "https://eiislots.com/en/game/pragmatic/gates-of-gatot-kaca"
           ]
         }
@@ -70,18 +69,11 @@
     {
       "slug": "gates-of-olympus-2500-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.52,
         "maxWinMultiplier": 25000,
         "volatility": "high",
         "releaseDate": "2026-09-28"
       },
       "fieldSources": {
-        "rtp": {
-          "type": "official",
-          "urls": [
-            "https://www.pragmaticplay.com/en/campaign/gates-of-olympus-2500/"
-          ]
-        },
         "maxWinMultiplier": {
           "type": "official",
           "urls": [
@@ -100,20 +92,20 @@
             "https://www.pragmaticplay.com/en/campaign/gates-of-olympus-2500/"
           ]
         }
-      }
+      },
+      "conflictNote": "Official game page HTML source states RTP 96.51%, while the official campaign page visibly states 96.52%; RTP left missing pending resolution. URLs: https://www.pragmaticplay.com/en/games/gates-of-olympus-2500/ and https://www.pragmaticplay.com/en/campaign/gates-of-olympus-2500/."
     },
     {
       "slug": "gates-of-olympus-pop-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 97.05,
+        "rtp": 96.54,
         "releaseDate": "2026-08-31"
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-olympus-pop",
-            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-pop"
+            "https://www.pragmaticplay.com/en/games/gates-of-olympus-pop/"
           ]
         },
         "releaseDate": {
@@ -128,18 +120,10 @@
     {
       "slug": "gates-of-olympus-super-scatter-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.5,
         "maxWinMultiplier": 50000,
         "releaseDate": "2025-04-28"
       },
       "fieldSources": {
-        "rtp": {
-          "type": "two-independent-databases",
-          "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-olympus-super-scatter",
-            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-super-scatter"
-          ]
-        },
         "maxWinMultiplier": {
           "type": "official",
           "urls": [
@@ -153,22 +137,29 @@
           ]
         }
       },
-      "conflictNote": "Volatility conflicts (high/medium)."
+      "conflictNote": "Volatility conflicts (high/medium).",
+      "missingFields": {
+        "rtp": {
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/gates-of-olympus-super-scatter/",
+            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-super-scatter"
+          ]
+        }
+      }
     },
     {
       "slug": "gates-of-olympus-xmas-1000-pragmatic-play",
       "fieldsFilled": {
         "rtp": 96.5,
         "maxWinMultiplier": 15000,
-        "volatility": "high",
         "releaseDate": "2024-12-02"
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-olympus-xmas-1000",
-            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-xmas-1000"
+            "https://www.pragmaticplay.com/en/games/gates-of-olympus-xmas-1000/"
           ]
         },
         "maxWinMultiplier": {
@@ -177,17 +168,19 @@
             "https://www.pragmaticplay.com/en/news/pragmatic-play-supercharges-the-festive-season-with-gates-of-olympus-xmas-1000/"
           ]
         },
-        "volatility": {
-          "type": "two-independent-databases",
-          "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-olympus-xmas-1000",
-            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-xmas-1000"
-          ]
-        },
         "releaseDate": {
           "type": "official",
           "urls": [
             "https://www.pragmaticplay.com/en/news/pragmatic-play-supercharges-the-festive-season-with-gates-of-olympus-xmas-1000/"
+          ]
+        }
+      },
+      "missingFields": {
+        "volatility": {
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/gates-of-olympus-xmas-1000/",
+            "https://eiislots.com/en/game/pragmatic/gates-of-olympus-xmas-1000"
           ]
         }
       }
@@ -201,10 +194,9 @@
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gates-of-valhalla",
-            "https://eiislots.com/en/game/pragmatic/gates-of-valhalla"
+            "https://www.pragmaticplay.com/en/games/gates-of-valhalla/"
           ]
         },
         "maxWinMultiplier": {
@@ -225,58 +217,64 @@
     {
       "slug": "gears-of-horus-pragmatic-play",
       "fieldsFilled": {
-        "maxWinMultiplier": 10000,
-        "releaseDate": "2024-03-04"
+        "rtp": 96.09
       },
       "fieldSources": {
-        "maxWinMultiplier": {
-          "type": "two-independent-databases",
+        "rtp": {
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gears-of-horus",
+            "https://www.pragmaticplay.com/en/games/gears-of-horus/"
+          ]
+        }
+      },
+      "conflictNote": "RTP conflicts (95.09/96.06); volatility conflicts (high/medium).",
+      "missingFields": {
+        "maxWinMultiplier": {
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/gears-of-horus/",
             "https://eiislots.com/en/game/pragmatic/gears-of-horus"
           ]
         },
         "releaseDate": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gears-of-horus",
+            "https://www.pragmaticplay.com/en/games/gears-of-horus/",
             "https://eiislots.com/en/game/pragmatic/gears-of-horus"
           ]
         }
-      },
-      "conflictNote": "RTP conflicts (95.09/96.06); volatility conflicts (high/medium)."
+      }
     },
     {
       "slug": "gem-elevator-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.53,
-        "maxWinMultiplier": 10000,
-        "releaseDate": "2024-08-29"
+        "rtp": 96.53
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-elevator",
-            "https://eiislots.com/en/game/pragmatic/gem-elevator"
+            "https://www.pragmaticplay.com/en/games/gem-elevator/"
           ]
-        },
+        }
+      },
+      "conflictNote": "Volatility conflicts (high/low).",
+      "missingFields": {
         "maxWinMultiplier": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-elevator",
+            "https://www.pragmaticplay.com/en/games/gem-elevator/",
             "https://eiislots.com/en/game/pragmatic/gem-elevator"
           ]
         },
         "releaseDate": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-elevator",
+            "https://www.pragmaticplay.com/en/games/gem-elevator/",
             "https://eiislots.com/en/game/pragmatic/gem-elevator"
           ]
         }
-      },
-      "conflictNote": "Volatility conflicts (high/low)."
+      }
     },
     {
       "slug": "gem-fire-fortune-pragmatic-play",
@@ -287,10 +285,9 @@
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-fire-fortune",
-            "https://eiislots.com/en/game/pragmatic/gem-fire-fortune"
+            "https://www.pragmaticplay.com/en/games/gem-fire-fortune/"
           ]
         },
         "maxWinMultiplier": {
@@ -311,98 +308,95 @@
     {
       "slug": "gem-trio-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.5,
-        "maxWinMultiplier": 20000,
-        "releaseDate": "2025-07-28"
+        "rtp": 96.53,
+        "maxWinMultiplier": 20000
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-trio",
-            "https://eiislots.com/en/game/pragmatic/gem-trio"
+            "https://www.pragmaticplay.com/en/games/gem-trio/"
           ]
         },
         "maxWinMultiplier": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-trio",
-            "https://eiislots.com/en/game/pragmatic/gem-trio"
-          ]
-        },
-        "releaseDate": {
-          "type": "two-independent-databases",
-          "urls": [
-            "https://www.aboutslots.com/casino-slots/gem-trio",
-            "https://eiislots.com/en/game/pragmatic/gem-trio"
+            "https://www.pragmaticplay.com/en/games/gem-trio/"
           ]
         }
       },
-      "conflictNote": "Volatility conflicts (high/low)."
+      "conflictNote": "Volatility conflicts (high/low).",
+      "missingFields": {
+        "releaseDate": {
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/gem-trio/",
+            "https://eiislots.com/en/game/pragmatic/gem-trio"
+          ]
+        }
+      }
     },
     {
       "slug": "gems-of-serengeti-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.4,
-        "maxWinMultiplier": 4000,
-        "releaseDate": "2022-11-17"
+        "rtp": 96.4
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gems-of-serengeti",
-            "https://eiislots.com/en/game/pragmatic/gems-of-serengeti"
+            "https://www.pragmaticplay.com/en/games/gems-of-serengeti/"
           ]
-        },
+        }
+      },
+      "conflictNote": "Volatility conflicts (high/low).",
+      "missingFields": {
         "maxWinMultiplier": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gems-of-serengeti",
+            "https://www.pragmaticplay.com/en/games/gems-of-serengeti/",
             "https://eiislots.com/en/game/pragmatic/gems-of-serengeti"
           ]
         },
         "releaseDate": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/gems-of-serengeti",
+            "https://www.pragmaticplay.com/en/games/gems-of-serengeti/",
             "https://eiislots.com/en/game/pragmatic/gems-of-serengeti"
           ]
         }
-      },
-      "conflictNote": "Volatility conflicts (high/low)."
+      }
     },
     {
       "slug": "genies-gem-bonanza-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.5,
-        "maxWinMultiplier": 10000,
-        "releaseDate": "2025-09-08"
+        "rtp": 96.5
       },
       "fieldSources": {
         "rtp": {
-          "type": "two-independent-databases",
+          "type": "official",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/genies-gem-bonanza",
-            "https://eiislots.com/en/game/pragmatic/genies-gem-bonanza"
+            "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/"
           ]
-        },
+        }
+      },
+      "conflictNote": "Volatility conflicts (high/medium).",
+      "missingFields": {
         "maxWinMultiplier": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/genies-gem-bonanza",
+            "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/",
             "https://eiislots.com/en/game/pragmatic/genies-gem-bonanza"
           ]
         },
         "releaseDate": {
-          "type": "two-independent-databases",
+          "reason": "Only one qualifying independent database remains after excluding an affiliate source; official page/news does not state this field.",
           "urls": [
-            "https://www.aboutslots.com/casino-slots/genies-gem-bonanza",
+            "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/",
             "https://eiislots.com/en/game/pragmatic/genies-gem-bonanza"
           ]
         }
-      },
-      "conflictNote": "Volatility conflicts (high/medium)."
+      }
     }
   ]
 }

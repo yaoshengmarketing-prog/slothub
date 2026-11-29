@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Genie’s Gem Bonanza 由任意位置 8 至 30 個相同符號得獎。神秘符號可變成一般符號或最高 100 倍的 Cash Coin；一般遊戲與免費旋轉都可能出現 2 至 100 倍乘數。4 個以上 Scatter 觸發至少 12 次免費旋轉。
 rtp: 96.5
-maxWinMultiplier: 10000
-releaseDate: 2025-09-08
 features: [multiplier, free-spins]
 bonusFeatures: [eight to thirty matching symbols pay anywhere, mystery symbols can become paying symbols or Cash Coins up to 100x, multiple winning multipliers are added together, four scatters trigger twelve Free Spins and each additional scatter adds two spins]
 gameId: "vs20gengembnz"
