@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Speaker 符號可重置連接的得獎線；X 符號會揭示套用於當輪總獎額的倍數。"
+rtp: 96.2
 bonusFeatures: ["Speaker Symbol","X Symbol","Pump Up the Jam"]
 gameId: "1372"
 maxWinMultiplier: 10000
