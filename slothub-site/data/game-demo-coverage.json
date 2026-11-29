@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T00:47:03.573Z",
+  "generatedAt": "2026-11-28T23:06:54.648Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1709,
+  "gameCount": 1699,
   "providerCount": 372,
-  "sourcePageCount": 3703,
+  "sourcePageCount": 3442,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 511
+    "not-verified": 501
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48448,11 +48448,7 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        {
-          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs",
-          "httpStatus": 200,
-          "notes": "Official exact Traditional Chinese game page."
-        }
+        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
       ]
     },
     {
@@ -48464,171 +48460,7 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The official Chinese and English return rates conflict and are omitted. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        {
-          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip",
-          "httpStatus": 200,
-          "notes": "Official exact Traditional Chinese game page."
-        }
-      ]
-    },
-    {
-      "slug": "lightning-clovers-bng",
-      "name": "閃電四葉草：擊紅利",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/light_clovers/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "jingle-coins-bng",
-      "name": "金鈴滿袋：集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/jingle_coins/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "maya-sun-bng",
-      "name": "瑪雅太陽",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/maya_sun/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "mammoth-peak-bng",
-      "name": "猛獁大進擊：集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/mammoth_peak/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "solar-temple-bng",
-      "name": "瑪雅盛典",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/solar_temple/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "wolf-power-megaways-bng",
-      "name": "狼魂 Megaways",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/wolf_power_mega/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "crystal-scarabs-bng",
-      "name": "水晶聖甲蟲",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/crystal_scarabs/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "little-farm-bng",
-      "name": "快樂小農莊",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/little_farm/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "more-magic-apple-bng",
-      "name": "瘋狂致命毒蘋果：集鴻運",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/more_magic_apple/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
-      ]
-    },
-    {
-      "slug": "egypt-fire-bng",
-      "name": "烈焰古埃及",
-      "provider": "bng",
-      "status": "not-verified",
-      "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
-      "inspectedUrls": [
-        {
-          "requestedUrl": "https://bng.games/game/egypt_fire/",
-          "httpStatus": 200,
-          "notes": "Official exact game page and game API returned HTTP 200."
-        }
+        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
       ]
     }
   ]
