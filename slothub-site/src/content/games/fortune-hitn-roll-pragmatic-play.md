@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fortune Hit’n Roll 是 5×5 阿茲特克主題老虎機，設有 40 條賠付線。Wild 可能轉為黏著 Forged Wild，在每次轉動後上下移動並逐步增加倍數；三個 Scatter 帶來九次免費旋轉。
+rtp: 96.57
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2024-10-07
 features: [wild, sticky-symbols, scatter, free-spins, multiplier]
 bonusFeatures: [Forged Wilds move up or down and gain one multiplier step each spin, three Scatters grant nine Free Spins, all Wilds stay sticky throughout Free Spins]
 gameId: "vs40wildrun"

@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Fortune of Aztec 的每次連續消除會提高基本遊戲得獎乘數，旋轉結束後重設。4 至 14 個 Scatter 可觸發 10 至 30 次免費旋轉；獎勵中的乘數每次連續消除提高 2 倍，並保留至獎勵結束。
+rtp: 96.5
+maxWinMultiplier: 100000
+releaseDate: 2025-07-07
 features: [free-spins, multiplier]
 bonusFeatures: [base tumble multiplier increases by one per tumble and resets after the spin, four to fourteen scatters award ten to thirty free spins, free spin multiplier increases by two per tumble and persists during feature]
 gameId: "vswaysaztecgm"
