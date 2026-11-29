@@ -8,6 +8,11 @@ primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: Pragmatic Play 官方 Megaways Slot，提供最多 72,030 種得獎方式。主盤面上下的橫向符號列可帶最高 15 倍倍數，參與得獎組合時加入當次總倍數，作用於後續 Tumble 得獎並於旋轉結束後重設。3 至 6 個 Scatter 觸發 10 至 25 次免費旋轉，獎勵中橫向符號的倍數會持續累加。
 winMechanism: megaways
+rtp: 96.58
+maxWinMultiplier: 10000
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2026-10-01
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [up to 72,030 ways, top-and-bottom horizontal reels, symbol multipliers up to 15x, 3-6 Scatter, 10-25 Free Spins]
 gameId: "vswaysmgrmgw"
@@ -20,6 +25,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方單款作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/09/Forever-Split-Megaways_339x180_EN.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/forever-split-megaways/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

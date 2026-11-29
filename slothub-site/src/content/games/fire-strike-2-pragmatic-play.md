@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Fire Strike 2 為 Fire Strike 續作，設有 10 條支付線。Fire Strike Wild 可代替其他符號形成得獎組合；收集多個也可解鎖即時現金獎與獎池。官方列出的 RTP 為 96.50%。
+rtp: 96.53
+maxWinMultiplier: 25000
+releaseDate: 2022-05-05
 features: [wild, jackpot]
 bonusFeatures: [10 paylines, Fire Strike Wilds, Instant cash prizes and jackpot]
 gameId: "vs10firestrike2"
@@ -21,6 +24,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/04/FIRE-STRIKE2_339x180.png", checkedAt: 2026-11-08 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
