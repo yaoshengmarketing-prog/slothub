@@ -1,0 +1,60 @@
+{
+  "provider": "PG SOFT",
+  "harvestedAt": "2026-11-29",
+  "catalogSources": [
+    "https://www.pgsoft.com/en/games/"
+  ],
+  "games": [],
+  "backfillEvidence": [
+    {
+      "slug": "incan-wonders-pg-soft",
+      "fieldsFilled": {
+        "releaseDate": "2025-02-17"
+      },
+      "fieldSources": {
+        "releaseDate": {
+          "type": "two-independent-databases",
+          "urls": [
+            "https://slotcatalog.com/en/slots/incan-wonders",
+            "https://eiislots.com/en/game/pg-soft/incan-wonders"
+          ]
+        }
+      }
+    }
+  ],
+  "missingFields": [
+    {
+      "slug": "inferno-mayhem-pg-soft",
+      "field": "releaseDate",
+      "reason": "Only one qualifying database remains after affiliate sources were excluded.",
+      "urls": [
+        "https://eiislots.com/en/game/pg-soft/inferno-mayhem"
+      ]
+    },
+    {
+      "slug": "jack-frost-s-winter-pg-soft",
+      "field": "releaseDate",
+      "reason": "Only one qualifying database remains after affiliate sources were excluded.",
+      "urls": [
+        "https://slotcatalog.com/en/slots/Jack-Frosts-Winter"
+      ]
+    },
+    {
+      "slug": "heist-stakes-pg-soft",
+      "field": "releaseDate",
+      "reason": "Qualifying databases disagree on exact release date (2021-06-24 versus 2021-06-08).",
+      "urls": [
+        "https://slotcatalog.com/en/slots/Heist-Stakes",
+        "https://eiislots.com/en/game/pg-soft/heist-stakes"
+      ]
+    },
+    {
+      "slug": "hip-hop-panda-pg-soft",
+      "field": "releaseDate",
+      "reason": "Only one qualifying database remains after affiliate sources were excluded.",
+      "urls": [
+        "https://slotcatalog.com/en/slots/Hip-Hop-Panda"
+      ]
+    }
+  ]
+}
