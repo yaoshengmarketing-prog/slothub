@@ -8,7 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Aladdin’s Treasure 單款頁描述 4×5、50 條賠線及堆疊符號。找到神燈可獲得最高 10,500 獎勵點數，或進入最多 50 次免費旋轉、獎金乘以 2 倍的回合。官方 Demo 頁面標題使用 Aladdin’s Magical Treasure，但官方作品圖與 Demo 畫面均為 Aladdin’s Treasure，gameSymbol 相同。官方頁列示 RTP 96.58%。
 rtp: 96.58
-releaseDate: 2017-01-15
 winMechanism: paylines
 winCount: 50
 paylines: "50 lines"

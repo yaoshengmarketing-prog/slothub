@@ -8,7 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 7 Piggies™ 單款頁以 3×5、7 lines 描述盤面與賠線。小豬符號可在所有轉輪堆疊；Free Spins 期間，Scatter 穀倉可提供乘數及額外免費旋轉。官方頁列示 RTP 95.99%。
 rtp: 95.99
-releaseDate: 2017-10-17
 winMechanism: paylines
 winCount: 7
 paylines: "7 lines"
