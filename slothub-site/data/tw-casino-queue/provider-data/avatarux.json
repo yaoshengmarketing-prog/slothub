@@ -552,9 +552,11 @@
         "加密皇冠 40"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200. Official Key Features explicitly says matching symbols on consecutive reels win across 40 paylines; generic Payout type label says Pay Anywhere, but the detailed rule resolves base-game classification as paylines. Demo/paytable not accessible in browser host at this check.",
+      "matchNote": "Official single-game page and image verified. Generic Payout type says Pay Anywhere, while detailed Key Features describes 40 paylines. Full paytable/demo could not be accessed in this environment, so normalized winMechanism and winCount remain unset pending rule verification.",
       "missingFields": [
-        "rtp"
+        "rtp",
+        "winMechanism",
+        "winCount"
       ],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/crypto-crown-40/",
@@ -588,8 +590,11 @@
         "加密皇冠 5"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200. Official Key Features explicitly identifies the 3x3 base game as 5 paylines; generic Payout type label says Pay Anywhere, while the any-position statement applies specifically to Diamond Scatters. Detailed rule resolves base-game classification as paylines. Demo/paytable not accessible in browser host at this check.",
-      "missingFields": [],
+      "matchNote": "Official single-game page and image verified. Generic Payout type says Pay Anywhere, while detailed Key Features describes 5 paylines. Full paytable/demo could not be accessed in this environment, so normalized winMechanism and winCount remain unset pending rule verification.",
+      "missingFields": [
+        "winMechanism",
+        "winCount"
+      ],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/crypto-crown-5/",
         "https://avatarux.com/games/"
