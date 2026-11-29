@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Anaconda Gold 從 6×4 格位開始，連續消除可逐步擴展至 6×8。兩個森蚺符號會在格位間形成路徑並轉換經過的符號；3 至 6 個 Scatter 可觸發 10 至 25 次免費旋轉，獎勵局擴展的格位不會在每次旋轉後重設。
 rtp: 96.54
+maxWinMultiplier: 10000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2025-12-18
 features: [wild, free-spins]
 bonusFeatures: [tumble wins expand the grid from six by four to six by eight, giant symbols may cover up to six by six cells, two anacondas transform symbols along a path, three to six scatters trigger 10 to 25 Free Spins, expanded rows persist during the bonus]
 gameId: "vswaysacnd"

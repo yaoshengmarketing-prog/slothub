@@ -11,6 +11,10 @@ rtp: 96.55
 reels: "6"
 rows: 5
 rtpVariants: [96.55]
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2024-07-11
 features: [wild, cascading, multiplier]
 bonusFeatures: [Joker Wilds remain and add new Jokers during tumbles, a full extra reel can trigger multiplier bombs, ante bet offers four Joker levels]
 gameId: "vs5magicdoor"
