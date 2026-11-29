@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Fruity Treats 採七乘七盤面，五個以上相連水果符號形成群集獎勵，消除後由新符號補入。每轉隨機標記的色塊可讓中獎位置獲得倍數獎勵，三個以上 Scatter 符號可啟動免費旋轉。
+rtp: 96.05
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2024-05-02
 features: [cascading, multiplier, free-spins]
 bonusFeatures: [four randomly marked spots activate multipliers when a winning cluster forms there, marked multipliers increase by one after each tumble and add together across spots, three or more Scatter symbols award ten Free Spins, three Scatter symbols during the bonus award five additional Free Spins]
 gameId: "vs20fortbon"

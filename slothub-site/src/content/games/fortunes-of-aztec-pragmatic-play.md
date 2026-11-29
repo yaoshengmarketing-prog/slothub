@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Fortunes of Aztec™ 採四軸六列盤面，得獎符號會消除並由上方補入新符號。若某軸符號全部消除，可增加當次得獎倍率；至少三個 Scatter 可啟動免費旋轉，獎勵回合的倍率會跨旋轉保留。
+rtp: 96
 features: [cascading, free-spins, multiplier]
 bonusFeatures: [4x6 grid with tumbling wins, clearing an entire reel adds x1 to the current total win multiplier, three or more Scatters award up to twenty-five Free Spins, bonus multipliers persist between spins and retriggers can add spins]
 gameId: "vswaysstrlght"

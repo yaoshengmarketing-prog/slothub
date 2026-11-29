@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 VS 符號參與得獎時會擴展成整軸 DuelReel；低獎符號拼出 DEATH 時則會啟動涵蓋中間三軸的死神對決。"
+volatility: high
+volatilityNormalized: high
 rtp: 96.34
 rtpVariants: [96.34, 94.36, 92.23, 86.28]
 volatilityOriginal: "4/5"

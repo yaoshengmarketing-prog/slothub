@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Frightening Frankie 的 Lightning 符號可觸發 2 至 6 次免費旋轉，並逐步移除低獎符號。Lightning 遊戲中落下至少 3 個 Scatter 會轉入 Monster Trail 免費旋轉，起始所有得獎帶 2 倍乘數；收集 7 個試管可再得 10 次旋轉及最高 10 倍乘數。
+rtp: 96.53
+maxWinMultiplier: 2800
+releaseDate: 2025-10-23
 features: [wild, multiplier, free-spins]
 bonusFeatures: [Lightning symbols trigger two to six free spins and remove low-paying symbols, three scatters during Lightning spins trigger Monster Trail with a 2x win multiplier, seven test tubes award ten more spins and a multiplier up to 10x]
 gameId: "vs20frankie"

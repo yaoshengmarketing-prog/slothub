@@ -15,6 +15,7 @@ maxWinLabelOriginal: "10,000x"
 reels: 5x3
 rows: 3
 releaseDate: 2025-11-21
+rtp: 96
 image: { src: /assets/games/3-power-genies-avatarux.jpg, alt: "AvatarUX 官方 3 Power Genies 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2025/10/3PowerGenies-Web-Background-AvatarUX-1600x900px-1-1-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

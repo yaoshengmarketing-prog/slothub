@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Fist 符號參與得獎後形成百搭軸；三個 Megamultiplier 符號同時落下會直接給予官方標示的最高獎項。"
+volatility: very-high
+volatilityNormalized: very-high
 rtp: 96.23
 rtpVariants: [96.23, 94.29, 92.28, 86.28]
 volatilityOriginal: "5/5"
