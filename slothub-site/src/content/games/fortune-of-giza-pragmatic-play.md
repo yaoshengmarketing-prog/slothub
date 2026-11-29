@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fortune of Giza 以古埃及金字塔與沙漠為主題，設有黏著 Wild，可協助形成得獎組合，並提供額外獎勵回合。官方列出的 RTP 為 96.51%。
+rtp: 96.51
+releaseDate: 2022-06-09
 features: [wild]
 bonusFeatures: [Sticky Wild symbols, Ancient Egypt bonus round]
 gameId: "vs20amuleteg"

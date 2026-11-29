@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Frozen Tropics™ 採六軸 3-4-4-4-4-3 盤面。冰塊中的符號參與得獎後解凍，消除時會留下適用於當次連續得獎的倍率；至少三個 Scatter 可啟動十次免費旋轉。
+rtp: 96.15
+maxWinMultiplier: 9000
+releaseDate: 2023-09-07
 features: [wild, scatter, cascading, free-spins, multiplier, bonus-buy]
 bonusFeatures: [six-reel 3-4-4-4-4-3 layout, ice cubes break on tumble wins, non-wild symbols leave x1 multipliers and wild symbols up to x100, three or more Scatters trigger ten Free Spins, optional 100x Free Spins purchase]
 gameId: "vswaysftropics"

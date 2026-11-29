@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明香蕉 Wild 只在形成得獎時向左或向上擴散；擴散後保留原倍數，兩個香蕉重疊時倍數相加。"
+maxWinMultiplier: 10000
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: ["Banana Spread", "Bananza：3 個 FS 啟動 10 次免費旋轉", "Banana Blitz：4 個 FS 啟動 10 次免費旋轉"]
 gameId: "1693"

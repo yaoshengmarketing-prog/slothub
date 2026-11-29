@@ -17,6 +17,7 @@ rows: 3
 winMechanism: paylines
 winCount: 5
 releaseDate: 2026-06-11
+rtp: 95.99
 image: { src: /assets/games/3-power-bears-avatarux.png, alt: "AvatarUX 官方 3 Power Bears 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/04/Web-Thumb_150x150_3-Power-Bears.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

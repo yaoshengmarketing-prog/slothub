@@ -15,6 +15,7 @@ maxWinLabelOriginal: "5,000x"
 winMechanism: paylines
 winCount: 40
 releaseDate: 2026-07-24
+rtp: 96.73
 image: { src: /assets/games/40-power-joker-avatarux.png, alt: "AvatarUX 官方 40 Power Joker 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/05/Web-Logo-Trailer-722x540-40-Power-Joker.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

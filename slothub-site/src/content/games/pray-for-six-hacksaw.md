@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明「6」符號在盤面有獎且掉落完成後啟動 Wailing Wheel，可取得現金獎、加算或相乘倍數；每轉獎金先累積於 Total Win Bar。"
+rtp: 96.35
+maxWinMultiplier: 20000
 features: [scatter, free-spins, cascading, multiplier]
 bonusFeatures: ["Wailing Wheels", "Unholy Offspring：3 個 FS 啟動 10 次免費旋轉", "Cradle of Chaos：4 個 FS 啟動 10 次免費旋轉", "Playtime in Purgatory：5 個 FS 啟動 10 次免費旋轉"]
 gameId: "2115"

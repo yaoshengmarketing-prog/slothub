@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fortune of Olympus 在一般與獎勵局可隨機落下最高 500 倍乘數，多個乘數會相加。4 至 7 個 Scatter 可觸發最多 30 次免費旋轉；獎勵局中的乘數會累積並作用於整輪後續得獎。
+rtp: 96.55
+maxWinMultiplier: 10000
+releaseDate: 2025-12-15
 features: [multiplier, free-spins]
 bonusFeatures: [random multipliers up to 500x in base and bonus games, multiple multipliers in a tumble add together, four to seven scatters trigger up to 30 Free Spins, bonus multipliers accumulate and apply to every later win]
 gameId: "vs20olympgcl"

@@ -15,6 +15,7 @@ maxWinLabelOriginal: "15,000x"
 reels: 3x3
 rows: 3
 releaseDate: 2026-07-09
+rtp: 96.02
 image: { src: /assets/games/blessings-of-caishen-avatarux.png, alt: "AvatarUX 官方 Blessings of Caishen 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/05/base-game_portrait-2-370x300.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

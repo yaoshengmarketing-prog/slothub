@@ -13,6 +13,7 @@ volatilityNormalized: high
 maxWinMultiplier: 50000
 maxWinLabelOriginal: "50,000x"
 releaseDate: 2023-02-23
+rtp: 96
 image: { src: /assets/games/looneypop-avatarux.png, alt: "AvatarUX 官方 LooneyPop 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2022/12/LooneyPop-722x540-1-1-370x300.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
