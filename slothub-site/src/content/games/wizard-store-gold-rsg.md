@@ -1,5 +1,6 @@
 ---
 name: 巫師商店黃金版
+displayNameZhHant: 巫師商店黃金版
 aliases: []
 relatedGames: []
 provider: rsg

@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000x"
 paylines: "Official field label Paylines; value 40 Lines"
-bonusFeatures: ["Publish Time: 2025.01"]
+bonusFeatures: []
+releasePeriod: "2025-01"
 gameId: "377"
 image: { src: /assets/games/safari-mystery.png, alt: JILI 官方 Safari Mystery 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/DahCmMiNzleOiBWBUyLCBzt3Dfq7wJsxUoBncWP7.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Lucky Phoenix
+displayNameZhHant: 鳳凰迎福
 originalName: Lucky Phoenix
-aliases: []
+aliases: ["Lucky Phoenix"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

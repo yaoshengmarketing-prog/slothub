@@ -2,7 +2,7 @@
 name: "Gold Express"
 originalName: "Gold Express"
 displayNameZhHant: "黃金特快車－集鴻運"
-aliases: ["黄金特快车-集鸿运"]
+aliases: ["黄金特快车-集鸿运","黃金特快車-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

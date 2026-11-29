@@ -1,7 +1,8 @@
 ---
 name: Chicken Chase
+displayNameZhHant: 農場追逐
 originalName: Chicken Chase
-aliases: [Chicken Chase™]
+aliases: ["Chicken Chase™","Chicken Chase"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

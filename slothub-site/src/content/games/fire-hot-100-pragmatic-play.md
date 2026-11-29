@@ -1,7 +1,8 @@
 ---
 name: Fire Hot 100
+displayNameZhHant: 熱火 100
 originalName: Fire Hot 100
-aliases: []
+aliases: ["Fire Hot 100"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

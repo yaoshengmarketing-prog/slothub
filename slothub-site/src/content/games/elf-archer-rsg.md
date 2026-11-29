@@ -1,5 +1,6 @@
 ---
 name: 精靈射手
+displayNameZhHant: 精靈射手
 aliases: []
 relatedGames: []
 provider: rsg

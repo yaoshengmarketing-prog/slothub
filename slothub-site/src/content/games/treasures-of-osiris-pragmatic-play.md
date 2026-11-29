@@ -1,5 +1,6 @@
 ---
 name: Treasures of Osiris
+displayNameZhHant: Treasures of Osiris
 originalName: Treasures of Osiris
 aliases: []
 relatedGames: []

@@ -1,7 +1,8 @@
 ---
 name: Mustang Trail™
+displayNameZhHant: 野馬蹤跡
 originalName: Mustang Trail™
-aliases: [Mustang Trail]
+aliases: ["Mustang Trail","Mustang Trail™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

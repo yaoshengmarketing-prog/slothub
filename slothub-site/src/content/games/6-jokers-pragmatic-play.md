@@ -1,7 +1,8 @@
 ---
 name: 6 Jokers
+displayNameZhHant: 6小丑
 originalName: 6 Jokers
-aliases: []
+aliases: ["6 Jokers"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Super Gummy Strike
+displayNameZhHant: 熊軟糖能量彈
 originalName: Super Gummy Strike
-aliases: []
+aliases: ["Super Gummy Strike"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

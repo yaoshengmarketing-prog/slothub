@@ -1,7 +1,8 @@
 ---
 name: Lucky Lightning
+displayNameZhHant: 幸運雷神
 originalName: Lucky Lightning
-aliases: [Lucky Lightning™]
+aliases: ["Lucky Lightning™","Lucky Lightning"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

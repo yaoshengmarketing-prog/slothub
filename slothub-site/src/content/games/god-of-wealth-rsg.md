@@ -1,5 +1,6 @@
 ---
 name: 財神到
+displayNameZhHant: 財神到
 aliases: []
 relatedGames: []
 provider: rsg

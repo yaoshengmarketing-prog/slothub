@@ -1,7 +1,8 @@
 ---
 name: Tut’s Treasure Tower
+displayNameZhHant: 圖特寶藏之塔
 originalName: Tut’s Treasure Tower
-aliases: []
+aliases: ["Tut’s Treasure Tower"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

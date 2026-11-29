@@ -1,5 +1,6 @@
 ---
 name: 黃金之書
+displayNameZhHant: 黃金之書
 aliases: []
 relatedGames: []
 provider: rsg

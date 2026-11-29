@@ -1,5 +1,6 @@
 ---
 name: 虎克船長
+displayNameZhHant: 虎克船長
 aliases: []
 relatedGames: []
 provider: rsg

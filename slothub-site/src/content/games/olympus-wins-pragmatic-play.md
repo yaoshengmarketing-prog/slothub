@@ -1,7 +1,8 @@
 ---
 name: Olympus Wins
+displayNameZhHant: 奧林匹斯之勝
 originalName: Olympus Wins
-aliases: [Olympus Wins Super Scatter]
+aliases: ["Olympus Wins Super Scatter","Olympus Wins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

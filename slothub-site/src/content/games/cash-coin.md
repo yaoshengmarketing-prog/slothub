@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000x"
 paylines: "Official field value: Cluster Pays"
-bonusFeatures: ["Publish Time: 2025.10"]
+bonusFeatures: []
+releasePeriod: "2025-10"
 gameId: "583"
 image: { src: /assets/games/cash-coin.png, alt: JILI 官方 Cash Coin 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/rgZTnotpyc5LrtMwwnrbCIA3Cx6pl9yMeNbnIKY9.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

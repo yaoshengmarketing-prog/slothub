@@ -1,7 +1,8 @@
 ---
 name: Hot to Burn Multiplier
+displayNameZhHant: 熱火燃燒暴增
 originalName: Hot to Burn Multiplier
-aliases: []
+aliases: ["Hot to Burn Multiplier"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

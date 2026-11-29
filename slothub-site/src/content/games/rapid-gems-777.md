@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 300
 maxWinLabelOriginal: "MAX WIN: 300x"
 paylines: "9 Lines"
-bonusFeatures: ["Publish Time: 2025.9"]
+bonusFeatures: []
+releasePeriod: "2025-09"
 gameId: "448"
 image: { src: /assets/games/rapid-gems-777.png, alt: JILI 官方 Rapid Gems 777 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/pPe5qYauzCeqMFe86it7cCLIiRQT0XsjzhjHfHPr.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

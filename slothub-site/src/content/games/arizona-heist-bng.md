@@ -2,7 +2,7 @@
 name: "Arizona Heist: Hold and Win"
 originalName: "Arizona Heist: Hold and Win"
 displayNameZhHant: "亞利桑那劫案－集鴻運"
-aliases: []
+aliases: ["亞利桑那劫案: 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

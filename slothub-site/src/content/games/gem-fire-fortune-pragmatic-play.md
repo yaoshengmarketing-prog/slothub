@@ -1,7 +1,8 @@
 ---
 name: Gem Fire Fortune
+displayNameZhHant: 寶石烈火財富
 originalName: Gem Fire Fortune
-aliases: []
+aliases: ["Gem Fire Fortune"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

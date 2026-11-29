@@ -1,7 +1,8 @@
 ---
 name: Wildies
+displayNameZhHant: 甜蜜派對
 originalName: Wildies
-aliases: []
+aliases: ["Wildies"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

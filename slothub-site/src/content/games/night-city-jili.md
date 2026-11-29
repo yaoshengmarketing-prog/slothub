@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000X"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2020.04"]
+bonusFeatures: []
+releasePeriod: "2020-04"
 gameId: "37"
 image: { src: /assets/games/night-city-jili.png, alt: JILI 官方 Night City 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/l9tglMO9cITw8GJGwWjGKfyGmMDFW3Y9muWnNsH8.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

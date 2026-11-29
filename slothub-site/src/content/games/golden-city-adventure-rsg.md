@@ -1,5 +1,6 @@
 ---
 name: 勇闖黃金城
+displayNameZhHant: 勇闖黃金城
 aliases: []
 relatedGames: []
 provider: rsg

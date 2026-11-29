@@ -1,7 +1,8 @@
 ---
 name: Aztec Smash
+displayNameZhHant: 阿茲特克猛擊
 originalName: Aztec Smash
-aliases: []
+aliases: ["Aztec Smash"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

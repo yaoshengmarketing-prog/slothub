@@ -1,7 +1,8 @@
 ---
 name: Wild Booster
+displayNameZhHant: 百搭加強器
 originalName: Wild Booster
-aliases: [Wild Booster™]
+aliases: ["Wild Booster™","Wild Booster"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

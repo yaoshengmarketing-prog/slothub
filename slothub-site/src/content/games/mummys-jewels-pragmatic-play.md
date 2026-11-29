@@ -1,7 +1,8 @@
 ---
 name: Mummy’s Jewels
+displayNameZhHant: 古墓秘寶
 originalName: Mummy’s Jewels
-aliases: [Mummy's Jewels]
+aliases: ["Mummy's Jewels","Mummy’s Jewels"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

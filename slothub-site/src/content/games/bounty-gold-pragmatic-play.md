@@ -1,7 +1,8 @@
 ---
 name: Bounty Gold
+displayNameZhHant: 賞金獵人
 originalName: Bounty Gold
-aliases: [Bounty Gold™]
+aliases: ["Bounty Gold™","Bounty Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

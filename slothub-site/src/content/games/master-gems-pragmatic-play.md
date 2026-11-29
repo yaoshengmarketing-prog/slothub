@@ -1,7 +1,8 @@
 ---
 name: Master Gems
+displayNameZhHant: 大師寶石
 originalName: Master Gems
-aliases: []
+aliases: ["Master Gems"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

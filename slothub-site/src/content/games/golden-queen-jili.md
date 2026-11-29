@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000x"
 paylines: "Official field label Paylines; value 40 paylines"
-bonusFeatures: ["Publish Time: 2020.10"]
+bonusFeatures: []
+releasePeriod: "2020-10"
 gameId: "58"
 image: { src: /assets/games/golden-queen-jili.png, alt: JILI 官方 Golden Queen 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/Aw9r80iVAeb4r93PrkruL8NskWqaEB4AKGCdGNsi.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

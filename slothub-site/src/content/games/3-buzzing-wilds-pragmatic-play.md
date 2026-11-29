@@ -1,7 +1,8 @@
 ---
 name: 3 Buzzing Wilds™
+displayNameZhHant: 喧鬧蟲蟲
 originalName: 3 Buzzing Wilds™
-aliases: [3 Buzzing Wilds]
+aliases: ["3 Buzzing Wilds","3 Buzzing Wilds™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

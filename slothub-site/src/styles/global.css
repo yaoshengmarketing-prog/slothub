@@ -632,3 +632,17 @@ main :where(section[id],h2[id]){scroll-margin-top:84px}
 .rtp-filter-policy{margin:10px 0;color:var(--muted);font-size:.8rem;line-height:1.7}
 .recorded-rtp-list{padding-left:1.2em;margin:8px 0}
 .recorded-rtp-list li small{display:block}
+
+/* Pilot 1: put the player answer before the artwork on narrow screens. */
+.game-thirty-read{margin-top:20px;padding:20px 22px;border-radius:18px;background:#11182b;color:#fff}
+.game-thirty-read h2{margin:0 0 14px;color:#d9f45f;font-size:1.12rem;letter-spacing:0}
+.game-thirty-read dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.game-thirty-read dl>div{min-width:0;padding-right:10px;border-right:1px solid #43506b}
+.game-thirty-read dl>div:last-child{border-right:0}
+.game-thirty-read dt{color:#bdc5d6;font-size:.72rem}
+.game-thirty-read dd{margin:4px 0 0;font-weight:800;font-size:1.04rem;line-height:1.3;overflow-wrap:anywhere}
+.game-thirty-read p{margin:7px 0;font-size:.84rem;line-height:1.55}
+.game-thirty-read p:last-child{margin-bottom:0}
+.game-thirty-read a{color:#d9f45f;font-weight:800}
+@media(max-width:960px){.game-file-identity{order:1}.game-file-art{order:2}}
+@media(max-width:620px){.game-file-page{padding-top:18px}.game-file-back{margin-bottom:18px}.game-file-hero{gap:25px}.game-file-identity h1,.game-file-identity h1.is-long-title,.game-file-identity h1.is-very-long-title{font-size:clamp(2.2rem,11vw,3rem);line-height:1.06}.game-file-original{margin-top:5px}.game-file-meta{margin-top:11px}.game-file-meta span{display:none}.game-thirty-read{margin-top:15px;padding:16px;border-radius:13px}.game-thirty-read dl{gap:7px}.game-thirty-read dd{font-size:.88rem}.game-thirty-read p{font-size:.77rem}.game-file-art{width:min(300px,100%);justify-self:center}.game-file-summary{margin-top:15px}}

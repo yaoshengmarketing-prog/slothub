@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
 paylines: "Official field label Paylines; value 88 LINES"
-bonusFeatures: ["Publish Time: 2024.08"]
+bonusFeatures: []
+releasePeriod: "2024-08"
 gameId: "264"
 image: { src: /assets/games/egypts-glow.png, alt: JILI 官方 Egypt's Glow 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/dDM1q1Fm2pWayR6pyYIz4NbPXnKI9vJceTkDSQXL.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

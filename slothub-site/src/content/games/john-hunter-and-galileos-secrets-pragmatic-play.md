@@ -1,7 +1,8 @@
 ---
 name: John Hunter and Galileo’s Secrets
+displayNameZhHant: 約翰・亨特與伽利略的秘密
 originalName: John Hunter and Galileo’s Secrets
-aliases: [John Hunter and Galileo's Secrets]
+aliases: ["John Hunter and Galileo's Secrets","John Hunter and Galileo’s Secrets"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

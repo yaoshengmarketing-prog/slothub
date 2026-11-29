@@ -1,5 +1,6 @@
 ---
 name: 海神
+displayNameZhHant: 海神
 aliases: []
 relatedGames: []
 provider: rsg

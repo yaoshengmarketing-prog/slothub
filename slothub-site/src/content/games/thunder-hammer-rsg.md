@@ -1,5 +1,6 @@
 ---
 name: 雷神之錘
+displayNameZhHant: 雷神之錘
 aliases: [雷神之鎚]
 relatedGames: [thunder-hammer-2-thunderstorm-rsg]
 provider: rsg

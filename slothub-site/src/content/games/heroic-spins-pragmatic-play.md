@@ -1,7 +1,8 @@
 ---
 name: Heroic Spins
+displayNameZhHant: 英雄旋轉
 originalName: Heroic Spins
-aliases: []
+aliases: ["Heroic Spins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

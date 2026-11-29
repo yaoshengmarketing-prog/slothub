@@ -1,19 +1,23 @@
 ---
 name: 魔龍傳奇
+displayNameZhHant: 魔龍傳奇
 originalName: Dragon Legend
 aliases: [魔龙传奇]
 relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots, fixed-paylines, cascading-reels]
-summary: RSG 官方單款頁列出的 20 線消除型老虎機，原廠最高倍數標示為 300X。獲勝符號消除後新符號落下並累積倍數；三個魔龍之眼啟動免費遊戲，期間可隨機把盤面符號轉為 Wild。官方發行時間僅標示為 2022.11，因此不補猜日期。
+summary: 20 條賠線搭配消除落下玩法，得獎後新符號會落下並累積倍數。出現 3 個魔龍之眼可啟動免費遊戲；原廠標示最高 300 倍。
+playSummary: 20 條賠線上的得獎符號會消除，新符號落下並累積倍數。
+freeGameTrigger: 出現 3 個魔龍之眼，啟動免費遊戲。
 maxWinMultiplier: 300
 maxWinLabelOriginal: "最大 300 倍"
 winMechanism: paylines
 winCount: 20
 paylines: 20線
 features: [cascading, multiplier, free-spins, wild, scatter, other]
-bonusFeatures: [消除落下並累積贏分倍數, 三個魔龍之眼觸發免費遊戲, 免費遊戲隨機轉換 Wild, 天降寶箱]
+bonusFeatures: [消除落下並累積贏分倍數, 三個魔龍之眼觸發免費遊戲, 免費遊戲隨機轉換百搭符號, 天降寶箱]
+releasePeriod: "2022-11"
 gameId: "119"
 image: { src: /assets/games/dragon-legend-rsg.webp, alt: RSG 官方《魔龍傳奇》遊戲圖, sourceUrl: https://www.rsg-games.com/assets/images/games/119/slot-DragonLegend-rsg-detail-banner-desktop-bg.webp, retrievedAt: 2026-10-14 }
 editorialFeatured: false

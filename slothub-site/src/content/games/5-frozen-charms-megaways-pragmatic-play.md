@@ -1,7 +1,8 @@
 ---
 name: 5 Frozen Charms Megaways™
+displayNameZhHant: 5冰凍魅力Megaways
 originalName: 5 Frozen Charms Megaways™
-aliases: [5 Frozen Charms Megaways]
+aliases: ["5 Frozen Charms Megaways","5 Frozen Charms Megaways™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

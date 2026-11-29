@@ -1,7 +1,8 @@
 ---
 name: Gold Digger
+displayNameZhHant: 矮人礦坑
 originalName: Gold Digger
-aliases: []
+aliases: ["Gold Digger"]
 relatedGames: []
 provider: boldplay
 primaryType: slots

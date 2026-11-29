@@ -1,7 +1,8 @@
 ---
 name: Big Bass Bonanza 1000
+displayNameZhHant: 瘋大鱸魚 1000
 originalName: Big Bass Bonanza 1000
-aliases: []
+aliases: ["Big Bass Bonanza 1000"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

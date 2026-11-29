@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
 paylines: "Official field label Paylines; value 20 Lines"
-bonusFeatures: ["Publish Time: 2024.06"]
+bonusFeatures: []
+releasePeriod: "2024-06"
 gameId: "180"
 image: { src: /assets/games/legacy-of-egypt.png, alt: JILI 官方 Legacy of Egypt 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/wmngGe7gHkKjth12VLoQy60S5E68qGD8SkZDrQW3.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

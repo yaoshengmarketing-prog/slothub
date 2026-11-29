@@ -1,7 +1,8 @@
 ---
 name: Colossal Cash Zone
+displayNameZhHant: 巨大的現金區域
 originalName: Colossal Cash Zone
-aliases: [Colossal Cash Zone™]
+aliases: ["Colossal Cash Zone™","Colossal Cash Zone"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

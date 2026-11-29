@@ -1,7 +1,8 @@
 ---
 name: Magician’s Secrets
+displayNameZhHant: 神秘的巫師
 originalName: Magician’s Secrets
-aliases: [Magician's Secrets, Magician’s Secrets™]
+aliases: ["Magician's Secrets","Magician’s Secrets™","Magician’s Secrets"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 1 payline"
-bonusFeatures: ["Publish Time: 2020.04"]
+bonusFeatures: []
+releasePeriod: "2020-04"
 gameId: "45"
 image: { src: /assets/games/golden-bank-jili.png, alt: JILI 官方 Golden Bank 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/CzjCNYAOnopzNiDJgdfg7I6ZqWoO2bwqxGRMV8t5.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

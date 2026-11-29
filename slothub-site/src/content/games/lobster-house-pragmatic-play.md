@@ -1,7 +1,8 @@
 ---
 name: Lobster House
+displayNameZhHant: 龍蝦歡樂屋
 originalName: Lobster House
-aliases: []
+aliases: ["Lobster House"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Anaconda Gold
+displayNameZhHant: 巨蟒秘寶
 originalName: Anaconda Gold
-aliases: []
+aliases: ["Anaconda Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

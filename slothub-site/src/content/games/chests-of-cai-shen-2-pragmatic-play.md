@@ -1,7 +1,8 @@
 ---
 name: Chests of Cai Shen 2
+displayNameZhHant: 財神聚寶盒2
 originalName: Chests of Cai Shen 2
-aliases: []
+aliases: ["Chests of Cai Shen 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

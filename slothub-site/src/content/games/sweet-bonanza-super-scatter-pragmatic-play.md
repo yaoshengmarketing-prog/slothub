@@ -1,7 +1,8 @@
 ---
 name: Sweet Bonanza Super Scatter
+displayNameZhHant: 甜入心扉 超閃耀
 originalName: Sweet Bonanza Super Scatter
-aliases: []
+aliases: ["Sweet Bonanza Super Scatter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

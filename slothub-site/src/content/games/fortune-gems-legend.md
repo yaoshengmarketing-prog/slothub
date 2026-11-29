@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 12500
 maxWinLabelOriginal: "MAX WIN: 12,500x"
 paylines: "Official field value: 1"
-bonusFeatures: ["Publish Time: 2026.03"]
+bonusFeatures: []
+releasePeriod: "2026-03"
 gameId: "812"
 image: { src: /assets/games/fortune-gems-legend.png, alt: JILI 官方 Fortune Gems Legend 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ZehOD3SxHtkhbLuDA5oRSPWHlo6DHRdjT3ijJ7KN.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

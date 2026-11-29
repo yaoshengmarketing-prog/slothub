@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1500
 maxWinLabelOriginal: "MAX WIN: 1500X"
 paylines: "Official field label Paylines; value 40 paylines"
-bonusFeatures: ["Publish Time: 2020.04"]
+bonusFeatures: []
+releasePeriod: "2020-04"
 gameId: "43"
 image: { src: /assets/games/xiyangyang-jili.png, alt: JILI 官方 XIYANGYANG 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/rv03MnyE113hguP39QJczWJ9aLo8KZuhXJAmtdSi.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

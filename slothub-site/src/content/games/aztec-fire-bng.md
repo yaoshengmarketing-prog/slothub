@@ -2,7 +2,7 @@
 name: "Aztec Fire Hold and Win"
 originalName: "Aztec Fire Hold and Win"
 displayNameZhHant: "烈焰阿茲特克－集鴻運"
-aliases: []
+aliases: ["烈焰阿茲特克-集鴻運"]
 relatedGames: [aztec-fire-2-bng]
 provider: bng
 primaryType: slots

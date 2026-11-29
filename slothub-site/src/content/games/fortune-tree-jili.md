@@ -9,7 +9,8 @@ summary: JILI 官方將 Fortune tree 列為 Slot，標示最高 1,000 倍；同�
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "6"
 image: { src: /assets/games/fortune-tree-jili.png, alt: JILI 官方 Fortune tree 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/1nJZS31DrT0NJqDfcfVDR5DGS12TiKniUahJ4efj.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

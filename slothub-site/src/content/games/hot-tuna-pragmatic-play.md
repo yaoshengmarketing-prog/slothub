@@ -1,5 +1,6 @@
 ---
 name: Hot Tuna
+displayNameZhHant: Hot Tuna
 originalName: Hot Tuna
 aliases: []
 relatedGames: []

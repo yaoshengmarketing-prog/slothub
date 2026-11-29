@@ -1,5 +1,6 @@
 ---
 name: 竹林熊貓
+displayNameZhHant: 竹林熊貓
 aliases: []
 relatedGames: []
 provider: rsg

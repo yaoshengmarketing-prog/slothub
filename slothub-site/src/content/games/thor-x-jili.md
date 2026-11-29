@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 500
 maxWinLabelOriginal: "MAX WIN: 500X"
 paylines: "Official field label Paylines; value 15 paylines"
-bonusFeatures: ["Publish Time: 2022.05"]
+bonusFeatures: []
+releasePeriod: "2022-05"
 gameId: "130"
 image: { src: /assets/games/thor-x-jili.png, alt: JILI 官方 Thor X 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/hIqrVrY2nxEAKQa7usmdsB5wzDau4xb8sj62Mncs.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

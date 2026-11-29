@@ -1,7 +1,8 @@
 ---
 name: Queenie
+displayNameZhHant: 女王
 originalName: Queenie
-aliases: [Queenie™]
+aliases: ["Queenie™","Queenie"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000X"
 paylines: "Official field label Paylines; value 20 paylines"
-bonusFeatures: ["Publish Time: 2022.07"]
+bonusFeatures: []
+releasePeriod: "2022-07"
 gameId: "126"
 image: { src: /assets/games/bone-fortune-jili.png, alt: JILI 官方 Bone Fortune 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/0NMm5znugdsgOagdTNGinTDLOCWmBljNVyKBuccK.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

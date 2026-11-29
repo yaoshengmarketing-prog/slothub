@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000X"
 paylines: "Official field label Paylines; value 2000 Ways"
-bonusFeatures: ["Publish Time: 2025.03"]
+bonusFeatures: []
+releasePeriod: "2025-03"
 gameId: "409"
 image: { src: /assets/games/super-ace-joker.png, alt: JILI 官方 Super Ace Joker 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/fCf9BfgHmfHuppyg0Dg4NJNIPutSi4qsDEJAz7A3.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

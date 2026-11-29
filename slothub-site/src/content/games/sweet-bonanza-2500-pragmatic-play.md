@@ -1,7 +1,8 @@
 ---
 name: Sweet Bonanza 2500
+displayNameZhHant: 甜入心扉 2500
 originalName: Sweet Bonanza 2500
-aliases: []
+aliases: ["Sweet Bonanza 2500"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

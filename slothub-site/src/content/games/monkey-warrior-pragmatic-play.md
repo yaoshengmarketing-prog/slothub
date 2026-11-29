@@ -1,7 +1,8 @@
 ---
 name: Monkey Warrior™
+displayNameZhHant: 酷猴戰士
 originalName: Monkey Warrior™
-aliases: [Monkey Warrior]
+aliases: ["Monkey Warrior","Monkey Warrior™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

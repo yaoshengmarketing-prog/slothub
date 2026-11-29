@@ -1,7 +1,8 @@
 ---
 name: Rainbow Gold
+displayNameZhHant: 黃金彩虹
 originalName: Rainbow Gold
-aliases: [Rainbow Gold™]
+aliases: ["Rainbow Gold™","Rainbow Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

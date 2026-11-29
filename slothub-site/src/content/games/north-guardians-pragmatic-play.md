@@ -1,7 +1,8 @@
 ---
 name: North Guardians
+displayNameZhHant: 北境守護者
 originalName: North Guardians
-aliases: [North Guardians™]
+aliases: ["North Guardians™","North Guardians"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

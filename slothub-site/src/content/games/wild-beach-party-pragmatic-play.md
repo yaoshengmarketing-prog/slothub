@@ -1,7 +1,8 @@
 ---
 name: Wild Beach Party
+displayNameZhHant: 瘋狂海灘派對
 originalName: Wild Beach Party
-aliases: [Wild Beach Party™]
+aliases: ["Wild Beach Party™","Wild Beach Party"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

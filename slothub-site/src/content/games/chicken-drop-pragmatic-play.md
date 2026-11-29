@@ -1,7 +1,8 @@
 ---
 name: Chicken Drop
+displayNameZhHant: 金雞下蛋
 originalName: Chicken Drop
-aliases: [Chicken Drop®]
+aliases: ["Chicken Drop®","Chicken Drop"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

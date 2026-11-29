@@ -1,7 +1,8 @@
 ---
 name: The Big Dawgs
+displayNameZhHant: 大人物
 originalName: The Big Dawgs
-aliases: []
+aliases: ["The Big Dawgs"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

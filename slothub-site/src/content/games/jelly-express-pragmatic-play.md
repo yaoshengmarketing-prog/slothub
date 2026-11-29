@@ -1,7 +1,8 @@
 ---
 name: Jelly Express
+displayNameZhHant: 果凍極速快線
 originalName: Jelly Express
-aliases: []
+aliases: ["Jelly Express"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

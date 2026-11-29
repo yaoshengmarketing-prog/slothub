@@ -1,5 +1,6 @@
 ---
 name: 逛夜市3
+displayNameZhHant: 逛夜市3
 aliases: []
 relatedGames: []
 provider: rsg

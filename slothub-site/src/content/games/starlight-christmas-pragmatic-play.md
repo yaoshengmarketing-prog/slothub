@@ -1,7 +1,8 @@
 ---
 name: Starlight Christmas
+displayNameZhHant: 星光聖誕系列
 originalName: Starlight Christmas
-aliases: []
+aliases: ["Starlight Christmas"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

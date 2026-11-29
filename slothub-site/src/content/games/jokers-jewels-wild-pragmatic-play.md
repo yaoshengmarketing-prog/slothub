@@ -1,7 +1,8 @@
 ---
 name: Joker’s Jewels Wild
+displayNameZhHant: 百搭小丑珠寶
 originalName: Joker’s Jewels Wild
-aliases: [Joker's Jewels Wild]
+aliases: ["Joker's Jewels Wild","Joker’s Jewels Wild"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

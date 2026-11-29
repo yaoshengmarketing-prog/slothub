@@ -1,7 +1,8 @@
 ---
 name: Drill that Gold
+displayNameZhHant: 鑽取金子
 originalName: Drill that Gold
-aliases: [Drill That Gold]
+aliases: ["Drill That Gold","Drill that Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

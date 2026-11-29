@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 888
 maxWinLabelOriginal: "MAX WIN: 888X"
 paylines: "Official field label Paylines; value 1 payline"
-bonusFeatures: ["Publish Time: 2021.07"]
+bonusFeatures: []
+releasePeriod: "2021-07"
 gameId: "100"
 image: { src: /assets/games/super-rich-jili.png, alt: JILI 官方 Super Rich 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/tVWxwz3tQMKa3TPfMjq9GIm7pwiyEKHGWmDMlO0P.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

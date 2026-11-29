@@ -2,7 +2,7 @@
 name: "Queen of the Sun"
 originalName: "Queen of the Sun"
 displayNameZhHant: "烈日女神－集鴻運"
-aliases: ["烈日女神-集鸿运"]
+aliases: ["烈日女神-集鸿运","烈日女神-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

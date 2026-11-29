@@ -1,5 +1,6 @@
 ---
 name: Heartbreakers
+displayNameZhHant: Heartbreakers
 originalName: Heartbreakers
 aliases: []
 relatedGames: []

@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 25 Lines"
-bonusFeatures: ["Publish Time: 2019"]
+bonusFeatures: []
+releasePeriod: "2019"
 gameId: "36"
 image: { src: /assets/games/bao-boon-chin-jili.png, alt: JILI 官方 Bao boon chin 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/anLonuWIeJpa4dHWHFuPuPdvjgGTGuaqj9Yg5197.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

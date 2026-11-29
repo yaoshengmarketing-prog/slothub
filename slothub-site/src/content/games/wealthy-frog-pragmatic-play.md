@@ -1,7 +1,8 @@
 ---
 name: Wealthy Frog
+displayNameZhHant: 招財蛙
 originalName: Wealthy Frog
-aliases: []
+aliases: ["Wealthy Frog"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

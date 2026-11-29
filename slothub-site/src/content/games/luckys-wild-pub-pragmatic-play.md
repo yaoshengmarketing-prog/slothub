@@ -1,7 +1,8 @@
 ---
 name: Lucky’s Wild Pub
+displayNameZhHant: 瘋狂好運酒吧
 originalName: Lucky’s Wild Pub
-aliases: [Luckys Wild Pub]
+aliases: ["Luckys Wild Pub","Lucky’s Wild Pub"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

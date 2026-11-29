@@ -2,7 +2,7 @@
 name: "Royal Coins 2: Hold and Win"
 originalName: "Royal Coins 2: Hold and Win"
 displayNameZhHant: "皇家錢滾滾 2：集鴻運"
-aliases: ["皇家钱滚滚2: 集鸿运"]
+aliases: ["皇家钱滚滚2: 集鸿运","皇家錢滾滾2: 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

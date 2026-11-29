@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 15000x"
 paylines: "Official field label Paylines; value 27 Ways"
 winMechanism: ways-to-win
 winCount: 27
-bonusFeatures: ["Publish Time: 2025.09"]
+bonusFeatures: []
+releasePeriod: "2025-09"
 gameId: "605"
 image: { src: /assets/games/jackpot-joker-fever.png, alt: JILI 官方 Jackpot Joker FEVER 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/R6pDz5WttlyqlHD8IH04zq5O8QQcdlthoI8FGvYB.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

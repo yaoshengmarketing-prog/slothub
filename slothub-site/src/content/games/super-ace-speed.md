@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 375
 maxWinLabelOriginal: "MAX WIN: 375x"
 paylines: "5 Lines"
-bonusFeatures: ["Publish Time: 2026.6"]
+bonusFeatures: []
+releasePeriod: "2026-06"
 gameId: "539"
 image: { src: /assets/games/super-ace-speed.png, alt: JILI 官方 Super Ace SPEED 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/BFQcoCLH08iggFuQ8TcBti95HBU1ciTPbZ9bhaDd.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

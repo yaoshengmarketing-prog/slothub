@@ -1,7 +1,8 @@
 ---
 name: Pixie Wings®
+displayNameZhHant: 精靈翅膀
 originalName: Pixie Wings®
-aliases: [Pixie Wings, Pixie Wings™]
+aliases: ["Pixie Wings","Pixie Wings™","Pixie Wings®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

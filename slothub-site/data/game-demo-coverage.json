@@ -2,11 +2,11 @@
   "version": 2,
   "generatedAt": "2026-11-29T15:38:58.185Z",
   "checkedAt": "2026-11-29",
-  "gameCount": 1878,
+  "gameCount": 1888,
   "providerCount": 372,
   "sourcePageCount": 4835,
   "counts": {
-    "not-verified": 660,
+    "not-verified": 670,
     "available": 1214,
     "access-restricted": 4
   },
@@ -2851,9 +2851,6 @@
       "name": "舞力全開",
       "provider": "cq9-gaming",
       "status": "available",
-      "url": "https://demojoy.com/en/games/cq9/all-wilds/",
-      "accessType": "platform-game-page",
-      "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-09-19",
       "inspectedUrls": [
@@ -2873,9 +2870,12 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
       "sameGameEvidence": "DemoJoy exact game page names All Wilds, attributes it to CQ9, and exposes the same-game Start demo action.",
-      "browserReviewedAt": "2026-09-19"
+      "browserReviewedAt": "2026-09-19",
+      "url": "https://demojoy.com/en/games/cq9/all-wilds/",
+      "accessType": "platform-game-page",
+      "presentation": "external",
+      "platformName": "DemoJoy"
     },
     {
       "slug": "almighty-goddess-zera-win-fast",
@@ -6039,9 +6039,6 @@
       "name": "Big CaiShen",
       "provider": "nextspin",
       "status": "available",
-      "url": "https://demojoy.com/en/games/nextspin/big-caishen/",
-      "accessType": "platform-game-page",
-      "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-09-19",
       "inspectedUrls": [
@@ -6056,9 +6053,12 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
       "sameGameEvidence": "DemoJoy exact game page title identifies Big CaiShen, attributes it to Nextspin, and exposes the same-game Start demo action.",
-      "browserReviewedAt": "2026-09-19"
+      "browserReviewedAt": "2026-09-19",
+      "url": "https://demojoy.com/en/games/nextspin/big-caishen/",
+      "accessType": "platform-game-page",
+      "presentation": "external",
+      "platformName": "DemoJoy"
     },
     {
       "slug": "big-catch-boom-cg-games",
@@ -7855,6 +7855,27 @@
           "httpStatus": 200
         }
       ]
+    },
+    {
+      "slug": "bountypop-avatarux",
+      "name": "BountyPop™",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/bountypop/",
+          "finalUrl": "https://avatarux.com/games/bountypop/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2021/10/bounty_pop_promo_background_square-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2021/10/bounty_pop_promo_background_square-370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "bow-of-artemis-pragmatic-play",
@@ -10937,6 +10958,27 @@
       ]
     },
     {
+      "slug": "corpse-cart-avatarux",
+      "name": "Corpse Cart",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/corpse-cart/",
+          "finalUrl": "https://avatarux.com/games/corpse-cart/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/08/bg_base_portrait-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/08/bg_base_portrait-370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
+    },
+    {
       "slug": "cosmic-cash-pragmatic-play",
       "name": "Cosmic Cash",
       "provider": "pragmatic-play",
@@ -11182,6 +11224,27 @@
           "notes": "Codex in-app browser opened exact official Demo on 2026-11-10 and visibly showed Pragmatic Play startup logo, Cowboys Gold title, reels and spin control. No spin, bet, login or age submission."
         }
       ]
+    },
+    {
+      "slug": "coyote-gold-avatarux",
+      "name": "Coyote Gold",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/coyote-gold/",
+          "finalUrl": "https://avatarux.com/games/coyote-gold/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/07/CashCoyote-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/07/CashCoyote-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "crank-it-up-pragmatic-play",
@@ -12740,6 +12803,48 @@
       ],
       "sameGameEvidence": "Hacksaw Gaming page identifies Densho and exposes its Try it action.",
       "browserReviewedAt": "2026-09-19"
+    },
+    {
+      "slug": "depths-of-fortune-2-avatarux",
+      "name": "Depths of Fortune 2",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/depths-of-fortune-2/",
+          "finalUrl": "https://avatarux.com/games/depths-of-fortune-2/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/05/bg_portrait_base-1-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/05/bg_portrait_base-1-370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
+    },
+    {
+      "slug": "depths-of-fortune-avatarux",
+      "name": "Depths of Fortune",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/depths-of-fortune/",
+          "finalUrl": "https://avatarux.com/games/depths-of-fortune/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2024/05/Depths-of-Fortune-Web-Background-AvatarUX-1600x900px--370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2024/05/Depths-of-Fortune-Web-Background-AvatarUX-1600x900px--370x300.png",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "destination-atlantis",
@@ -18859,11 +18964,11 @@
       "name": "十倍金牛",
       "provider": "pg-soft",
       "status": "available",
-      "url": "https://demojoy.com/en/games/pg-soft/fortune-ox/",
-      "accessType": "platform-game-page",
+      "url": "https://www.pgsoft.com/en/games/83/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/83/",
@@ -18881,8 +18986,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy page names Fortune Ox, attributes it to PG Soft, and exposes the exact same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -18937,11 +19041,11 @@
       "name": "金錢兔",
       "provider": "pg-soft",
       "status": "available",
-      "url": "https://demojoy.com/en/games/pg-soft/fortune-rabbit/",
-      "accessType": "platform-game-page",
+      "url": "https://www.pgsoft.com/en/games/129/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/129/",
@@ -18959,8 +19063,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy page names Fortune Rabbit, attributes it to PG Soft, and exposes the exact same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -19021,11 +19124,11 @@
       "name": "虎虎生財",
       "provider": "pg-soft",
       "status": "available",
-      "url": "https://demojoy.com/en/games/pg-soft/fortune-tiger/",
-      "accessType": "platform-game-page",
+      "url": "https://www.pgsoft.com/en/games/110/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/110/",
@@ -19043,8 +19146,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy page names Fortune Tiger, attributes it to PG Soft, and exposes the exact same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -19365,9 +19467,6 @@
       "name": "冰火奇緣",
       "provider": "fastspin",
       "status": "available",
-      "url": "https://demojoy.com/en/games/fastspin/frosty-and-flamy/",
-      "accessType": "platform-game-page",
-      "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-09-19",
       "inspectedUrls": [
@@ -19382,9 +19481,12 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
       "sameGameEvidence": "DemoJoy exact game page title identifies Frosty and Flamy, attributes it to FASTSPIN, and exposes the same-game Start demo action.",
-      "browserReviewedAt": "2026-09-19"
+      "browserReviewedAt": "2026-09-19",
+      "url": "https://demojoy.com/en/games/fastspin/frosty-and-flamy/",
+      "accessType": "platform-game-page",
+      "presentation": "external",
+      "platformName": "DemoJoy"
     },
     {
       "slug": "frozen-fortune-terra",
@@ -21208,11 +21310,11 @@
       "name": "God of Fortune",
       "provider": "naga-games",
       "status": "available",
-      "url": "https://demojoy.com/en/games/naga-games/god-of-fortune/",
-      "accessType": "platform-game-page",
+      "url": "https://nagagames.com/games/god-of-fortune/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://nagagames.com/games/god-of-fortune/",
@@ -21220,8 +21322,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy exact game page title identifies God of Fortune, attributes it to Naga Games, and exposes the same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -25682,11 +25783,11 @@
       "name": "Inner Fire",
       "provider": "evoplay",
       "status": "available",
-      "url": "https://demojoy.com/en/games/evoplay/inner-fire/",
-      "accessType": "platform-game-page",
+      "url": "https://evoplay.games/game/inner-fire/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://evoplay.games/game/inner-fire/",
@@ -25699,8 +25800,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy exact game page title identifies Inner Fire, attributes it to EVOPLAY, and exposes the same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -29189,9 +29289,9 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
       "sameGameEvidence": "DemoJoy exact game page title identifies LEPPY LOOT, attributes it to KINGMIDAS, and exposes the same-game Start demo action.",
-      "browserReviewedAt": "2026-09-19"
+      "browserReviewedAt": "2026-09-19",
+      "platformName": "DemoJoy"
     },
     {
       "slug": "leprechaun-carol-pragmatic-play",
@@ -31528,11 +31628,11 @@
       "name": "麻將胡了",
       "provider": "pg-soft",
       "status": "available",
-      "url": "https://demojoy.com/en/games/pg-soft/mahjong-ways/",
-      "accessType": "platform-game-page",
+      "url": "https://www.pgsoft.com/en/games/50/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/50/",
@@ -31550,8 +31650,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy page names Mahjong Ways, attributes it to PG Soft, and exposes the exact same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -31559,11 +31658,11 @@
       "name": "麻將胡了2",
       "provider": "pg-soft",
       "status": "available",
-      "url": "https://demojoy.com/en/games/pg-soft/mahjong-ways2/",
-      "accessType": "platform-game-page",
+      "url": "https://www.pgsoft.com/en/games/60/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/60/",
@@ -31581,8 +31680,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy page names Mahjong Ways 2, attributes it to PG Soft, and exposes the exact same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -35135,6 +35233,27 @@
       ]
     },
     {
+      "slug": "nugget-avatarux",
+      "name": "Nugget",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/nugget/",
+          "finalUrl": "https://avatarux.com/games/nugget/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2023/12/Nugget_background_landscape-722x540-v3-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2023/12/Nugget_background_landscape-722x540-v3-370x300.png",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
+    },
+    {
       "slug": "ocean-emperor-rsg",
       "name": "八爪天下海霸王",
       "provider": "rsg",
@@ -36641,6 +36760,27 @@
       ]
     },
     {
+      "slug": "piggy-pop-grand-affair-avatarux",
+      "name": "PiggyPop Grand Affair",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/piggy-pop-grand-affair/",
+          "finalUrl": "https://avatarux.com/games/piggy-pop-grand-affair/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/03/PiggyPOP-GA-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/03/PiggyPOP-GA-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
+    },
+    {
       "slug": "piggy-punch-rsg",
       "name": "金豬爆吉",
       "provider": "rsg",
@@ -37724,6 +37864,27 @@
       ],
       "sameGameEvidence": "RAW iGaming's exact Precious Monkeys page exposes Game Demo.",
       "browserReviewedAt": "2026-09-19"
+    },
+    {
+      "slug": "prince-of-purrwood-avatarux",
+      "name": "Prince of Purrwood",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/prince-of-purrwood/",
+          "finalUrl": "https://avatarux.com/games/prince-of-purrwood/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/03/Web-BG-722x540-Prince-of-Purrwood-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/03/Web-BG-722x540-Prince-of-Purrwood-370x300.png",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "progressive-gates",
@@ -39265,6 +39426,27 @@
           "notes": "Read-only browser check redirected to unrelated blushtales.com page; same-game playability not verified"
         }
       ]
+    },
+    {
+      "slug": "reel-warriors-avatarux",
+      "name": "Reel Warriors",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/reel-warriors/",
+          "finalUrl": "https://avatarux.com/games/reel-warriors/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/05/ReelWarriors-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/05/ReelWarriors-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "reign-of-rome-hacksaw",
@@ -42747,11 +42929,11 @@
       "name": "Spinions Game Day",
       "provider": "quickspin",
       "status": "available",
-      "url": "https://demojoy.com/en/games/quickspin/spinions-game-day/",
-      "accessType": "platform-game-page",
+      "url": "https://quickspin.com/slots/spinions-game-day/",
+      "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-11-29",
       "inspectedUrls": [
         {
           "requestedUrl": "https://quickspin.com/slots/spinions-game-day/",
@@ -42764,8 +42946,7 @@
           "httpStatus": 200
         }
       ],
-      "platformName": "DemoJoy",
-      "sameGameEvidence": "DemoJoy exact game page title identifies Spinions Game Day, attributes it to Quickspin, and exposes the same-game Start demo action.",
+      "sameGameEvidence": "Official provider page identifies the exact game.",
       "browserReviewedAt": "2026-09-19"
     },
     {
@@ -46827,6 +47008,27 @@
           "notes": "Read-only paid browser opened exact official iframe Demo; redirect returned HTTP 200 and visibly rendered matching The Ultimate 5 reels and spin control. No spin, bet, login or age submission."
         }
       ]
+    },
+    {
+      "slug": "the-vault-chase-avatarux",
+      "name": "The Vault Chase",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/the-vault-chase/",
+          "finalUrl": "https://avatarux.com/games/the-vault-chase/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/05/TheVaultChase-Web-Background-AvatarUX-1600x900px-2-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/05/TheVaultChase-Web-Background-AvatarUX-1600x900px-2-370x300.jpg",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "the-wall-gaming1",

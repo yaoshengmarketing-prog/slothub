@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 500
 maxWinLabelOriginal: "MAX WIN: 500x"
 paylines: "Official field label Paylines; value 15 paylines"
-bonusFeatures: ["Publish Time: 2021.05"]
+bonusFeatures: []
+releasePeriod: "2021-05"
 gameId: "102"
 image: { src: /assets/games/roma-x-jili.png, alt: JILI 官方 ROMA X 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/BpFXjfHC5tyw1VgLnaD0ndSQR5HCTPL1t7g7Mpjj.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Moleionaire
+displayNameZhHant: 百萬富鼠
 originalName: Moleionaire
-aliases: []
+aliases: ["Moleionaire"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

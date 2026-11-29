@@ -1,7 +1,8 @@
 ---
 name: Fortune of Aztec
+displayNameZhHant: 阿茲特克之寶
 originalName: Fortune of Aztec
-aliases: []
+aliases: ["Fortune of Aztec"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

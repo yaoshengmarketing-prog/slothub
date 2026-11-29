@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 888
 maxWinLabelOriginal: "MAX WIN: 888x"
 paylines: "Official field label Paylines; value 1 payline"
-bonusFeatures: ["Publish Time: 2019.05"]
+bonusFeatures: []
+releasePeriod: "2019-05"
 gameId: "21"
 image: { src: /assets/games/fa-fa-fa-jili.png, alt: JILI 官方 FA FA FA 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/YVH4ILoaSoPVtFWrDHWR5M4xecy4SrL8m1OyNY6q.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

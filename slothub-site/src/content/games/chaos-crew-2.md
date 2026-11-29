@@ -1,7 +1,8 @@
 ---
 name: Chaos Crew 2
+displayNameZhHant: 混亂小組2
 originalName: Chaos Crew 2
-aliases: [Chaos Crew II]
+aliases: ["Chaos Crew II","Chaos Crew 2"]
 seriesId: chaos-crew
 seriesNameZhHant: Chaos Crew Series
 relatedGames: [chaos-crew]

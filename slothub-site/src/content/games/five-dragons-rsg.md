@@ -1,5 +1,6 @@
 ---
 name: 五龍爭霸
+displayNameZhHant: 五龍爭霸
 aliases: []
 relatedGames: []
 provider: rsg

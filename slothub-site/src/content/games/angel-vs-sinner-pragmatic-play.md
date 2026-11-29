@@ -1,7 +1,8 @@
 ---
 name: Angel vs Sinner
+displayNameZhHant: 天使與罪人
 originalName: Angel vs Sinner
-aliases: []
+aliases: ["Angel vs Sinner"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

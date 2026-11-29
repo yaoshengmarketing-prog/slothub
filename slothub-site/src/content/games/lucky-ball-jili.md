@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 25 paylines"
-bonusFeatures: ["Publish Time: 2019.04"]
+bonusFeatures: []
+releasePeriod: "2019-04"
 gameId: "13"
 image: { src: /assets/games/lucky-ball-jili.png, alt: JILI 官方 Lucky Ball 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/HBKnNpHgmbeok9oQwOKmh3iG1xfE5ZYoyMrDN7b4.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Bloody Dawn
+displayNameZhHant: 血色黎明
 originalName: Bloody Dawn
-aliases: []
+aliases: ["Bloody Dawn"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Monster Superlanche
+displayNameZhHant: 怪獸超人
 originalName: Monster Superlanche
-aliases: []
+aliases: ["Monster Superlanche"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

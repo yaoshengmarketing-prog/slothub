@@ -1,7 +1,8 @@
 ---
 name: Bomb Bonanza
+displayNameZhHant: 轟炸富礦
 originalName: Bomb Bonanza
-aliases: [Bomb Bonanza™]
+aliases: ["Bomb Bonanza™","Bomb Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

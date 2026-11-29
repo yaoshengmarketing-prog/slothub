@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "88 Lines"
-bonusFeatures: ["Publish Time: 2025.11"]
+bonusFeatures: []
+releasePeriod: "2025-11"
 gameId: "495"
 image: { src: /assets/games/boxing-king-title-match.png, alt: JILI 官方 Boxing King Title Match 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/yIOSz8dzGeMva26CTpxTQ1FhUVNmdHZW4kl8sfVI.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

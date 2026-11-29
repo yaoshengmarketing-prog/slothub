@@ -1,5 +1,6 @@
 ---
 name: 泰山
+displayNameZhHant: 泰山
 aliases: []
 relatedGames: []
 provider: rsg

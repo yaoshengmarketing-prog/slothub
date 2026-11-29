@@ -1,5 +1,6 @@
 ---
 name: 霓虹圓
+displayNameZhHant: 霓虹圓
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,7 +1,8 @@
 ---
 name: Jackpot Blaze
+displayNameZhHant: 烈焰頭獎
 originalName: Jackpot Blaze
-aliases: []
+aliases: ["Jackpot Blaze"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

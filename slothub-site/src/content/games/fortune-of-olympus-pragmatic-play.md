@@ -1,7 +1,8 @@
 ---
 name: Fortune of Olympus
+displayNameZhHant: 奧林匹斯財富
 originalName: Fortune of Olympus
-aliases: []
+aliases: ["Fortune of Olympus"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Ice Mints
+displayNameZhHant: 冰薄荷
 originalName: Ice Mints
-aliases: []
+aliases: ["Ice Mints"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

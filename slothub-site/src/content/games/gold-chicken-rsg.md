@@ -1,5 +1,6 @@
 ---
 name: 金雞報喜
+displayNameZhHant: 金雞報喜
 aliases: []
 relatedGames: []
 provider: rsg

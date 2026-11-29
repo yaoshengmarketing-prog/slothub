@@ -1,7 +1,8 @@
 ---
 name: Big Bass Splash 1000
+displayNameZhHant: 大鱸魚濺水 1000
 originalName: Big Bass Splash 1000
-aliases: []
+aliases: ["Big Bass Splash 1000"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000X"
 paylines: "Official field label Paylines; value 32400 ways"
-bonusFeatures: ["Publish Time: 2025.02"]
+bonusFeatures: []
+releasePeriod: "2025-02"
 gameId: "517"
 image: { src: /assets/games/roma-x-deluxe.png, alt: JILI 官方 Roma X Deluxe 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/EbNM99zkfknQcpCD5FIlQfzAypKupsytcoSZLw2N.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000X"
 paylines: "Official field label Paylines; value 20 paylines"
-bonusFeatures: ["Publish Time: 2022.11"]
+bonusFeatures: []
+releasePeriod: "2022-11"
 gameId: "166"
 image: { src: /assets/games/wild-racer.png, alt: JILI 官方 WILD RACER 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ThtINulvbiX5AHfasAQNP5WNO7xIEpUuCobEWRyR.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2021.08"]
+bonusFeatures: []
+releasePeriod: "2021-08"
 gameId: "76"
 image: { src: /assets/games/party-night-jili.png, alt: JILI 官方 Party Night 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/HUOfU0QDJ01vsAGZM01hPtA4el1bmefvZCPadPrs.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

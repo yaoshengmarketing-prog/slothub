@@ -1,7 +1,8 @@
 ---
 name: Mermaid’s Treasure Trove
+displayNameZhHant: 海公主藏珍閣
 originalName: Mermaid’s Treasure Trove
-aliases: []
+aliases: ["Mermaid’s Treasure Trove"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

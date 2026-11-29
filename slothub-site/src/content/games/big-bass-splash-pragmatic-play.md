@@ -1,5 +1,7 @@
 ---
 name: Big Bass Splash
+displayNameZhHant: 大鱸魚濺水
+aliases: ["Big Bass Splash"]
 originalName: Big Bass Splash
 relatedGames: []
 provider: pragmatic-play

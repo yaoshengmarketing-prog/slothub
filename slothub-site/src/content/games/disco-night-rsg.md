@@ -1,5 +1,6 @@
 ---
 name: 迪斯可之夜
+displayNameZhHant: 迪斯可之夜
 aliases: []
 relatedGames: []
 provider: rsg

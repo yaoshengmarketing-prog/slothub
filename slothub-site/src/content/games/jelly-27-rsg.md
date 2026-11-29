@@ -1,5 +1,6 @@
 ---
 name: 果凍27
+displayNameZhHant: 果凍27
 aliases: []
 relatedGames: []
 provider: rsg

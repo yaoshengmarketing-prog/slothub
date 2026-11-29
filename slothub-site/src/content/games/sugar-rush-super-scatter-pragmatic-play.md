@@ -1,7 +1,8 @@
 ---
 name: Sugar Rush Super Scatter
+displayNameZhHant: 極速糖果超級閃耀
 originalName: Sugar Rush Super Scatter
-aliases: []
+aliases: ["Sugar Rush Super Scatter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

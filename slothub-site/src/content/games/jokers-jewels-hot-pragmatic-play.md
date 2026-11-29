@@ -1,7 +1,8 @@
 ---
 name: Joker’s Jewels Hot
+displayNameZhHant: 熱火小丑珠寶
 originalName: Joker’s Jewels Hot
-aliases: [Joker's Jewels Hot]
+aliases: ["Joker's Jewels Hot","Joker’s Jewels Hot"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

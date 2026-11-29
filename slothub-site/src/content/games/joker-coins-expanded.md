@@ -11,7 +11,8 @@ maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5,000x"
 winMechanism: ways-to-win
 winCount: 45
-bonusFeatures: ["3×5×3 layout", Center Collect Coin, Hold and Win, "Publish Time: 2026.7"]
+bonusFeatures: ["3×5×3 layout", Center Collect Coin, Hold and Win]
+releasePeriod: "2026-07"
 gameId: "636"
 image: { src: /assets/games/joker-coins-expanded.png, alt: JILI 官方 Joker Coins Expanded 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/j8dogvkUJtsBv6NIVZhqVPGqlaJRhgWOPtky01mP.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

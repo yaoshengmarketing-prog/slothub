@@ -1,7 +1,8 @@
 ---
 name: Snakes and Ladders Megadice
+displayNameZhHant: 蛇梯棋超骰子
 originalName: Snakes and Ladders Megadice
-aliases: [Snakes and Ladders Megadice™]
+aliases: ["Snakes and Ladders Megadice™","Snakes and Ladders Megadice"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

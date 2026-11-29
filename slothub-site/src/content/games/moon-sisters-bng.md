@@ -2,7 +2,7 @@
 name: "Moon Sisters Hold and Win"
 originalName: "Moon Sisters Hold and Win"
 displayNameZhHant: "月夜雙嬌－集鴻運"
-aliases: []
+aliases: ["月夜雙嬌 - 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Wild West Gold Megaways
+displayNameZhHant: 西部牛仔黃金地段 Megaways
 originalName: Wild West Gold® Megaways
-aliases: [Wild West Gold® Megaways]
+aliases: ["Wild West Gold® Megaways","Wild West Gold Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

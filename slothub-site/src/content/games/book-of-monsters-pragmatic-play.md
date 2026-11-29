@@ -1,7 +1,8 @@
 ---
 name: Book of Monsters
+displayNameZhHant: 怪獸之書
 originalName: Book of Monsters
-aliases: []
+aliases: ["Book of Monsters"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

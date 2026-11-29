@@ -1,5 +1,6 @@
 ---
 name: 皇冠5PK
+displayNameZhHant: 皇冠5PK
 originalName: Crown 5PK
 aliases: []
 relatedGames: []

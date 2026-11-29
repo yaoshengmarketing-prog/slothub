@@ -9,7 +9,8 @@ summary: JILI 官方將 The Pig House 列為 Slot、最高 10,000 倍；功能�
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000x"
-bonusFeatures: ["Publish Time: 2024.06"]
+bonusFeatures: []
+releasePeriod: "2024-06"
 gameId: "263"
 image: { src: /assets/games/the-pig-house.png, alt: JILI 官方 The Pig House 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/PG6prYy7tSW1EJq6nhSxHwzoGJCyaUD5upKRus0E.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

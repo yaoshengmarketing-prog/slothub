@@ -1,7 +1,8 @@
 ---
 name: 777 Rush
+displayNameZhHant: 777疾速
 originalName: 777 Rush
-aliases: []
+aliases: ["777 Rush"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

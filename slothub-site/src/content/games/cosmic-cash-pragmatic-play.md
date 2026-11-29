@@ -1,7 +1,8 @@
 ---
 name: Cosmic Cash
+displayNameZhHant: 宇宙現金
 originalName: Cosmic Cash
-aliases: [Cosmic Cash™]
+aliases: ["Cosmic Cash™","Cosmic Cash"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Heart of Rio
+displayNameZhHant: 裡約之心
 originalName: Heart of Rio
-aliases: [Heart of Rio™]
+aliases: ["Heart of Rio™","Heart of Rio"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

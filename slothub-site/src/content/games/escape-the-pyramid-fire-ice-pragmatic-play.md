@@ -1,7 +1,8 @@
 ---
 name: Escape the Pyramid – Fire & Ice
+displayNameZhHant: 逃脫金字塔 – 火與冰
 originalName: Escape the Pyramid – Fire & Ice
-aliases: [Escape the Pyramid - Fire & Ice]
+aliases: ["Escape the Pyramid - Fire & Ice","Escape the Pyramid – Fire & Ice"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

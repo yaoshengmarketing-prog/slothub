@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 4000
 maxWinLabelOriginal: "MAX WIN: 4,000x"
 paylines: "10 Lines"
-bonusFeatures: ["Publish Time: 2026.05"]
+bonusFeatures: []
+releasePeriod: "2026-05"
 gameId: "597"
 image: { src: /assets/games/supernova-jili.png, alt: JILI 官方 Supernova 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/7cFx5RfnAH6uVdT5pF6CnvtdBVd1BdR79mVvjESV.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

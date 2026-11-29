@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2025.02"]
+bonusFeatures: []
+releasePeriod: "2025-02"
 gameId: "485"
 image: { src: /assets/games/3-coin-wild-horse.png, alt: JILI 官方 3 Coin Wild Horse 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/dddgXPWt449jW3bSl7VD06wFujg69r0Dbw94TiVT.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

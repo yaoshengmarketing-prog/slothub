@@ -1,7 +1,8 @@
 ---
 name: Brick House Bonanza
+displayNameZhHant: 財富堆疊
 originalName: Brick House Bonanza
-aliases: []
+aliases: ["Brick House Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

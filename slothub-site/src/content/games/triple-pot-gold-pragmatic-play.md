@@ -1,7 +1,8 @@
 ---
 name: Triple Pot Gold
+displayNameZhHant: 三金壺
 originalName: Triple Pot Gold
-aliases: []
+aliases: ["Triple Pot Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

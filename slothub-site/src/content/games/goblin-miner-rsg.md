@@ -1,6 +1,7 @@
 ---
 name: 礦工哥布林
-aliases: [哥布林礦工]
+displayNameZhHant: 哥布林礦工
+aliases: ["哥布林礦工","礦工哥布林"]
 relatedGames: []
 provider: rsg
 primaryType: slots

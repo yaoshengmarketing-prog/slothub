@@ -1,7 +1,8 @@
 ---
 name: Bingo Mania
+displayNameZhHant: 賓果連珠
 originalName: Bingo Mania
-aliases: []
+aliases: ["Bingo Mania"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

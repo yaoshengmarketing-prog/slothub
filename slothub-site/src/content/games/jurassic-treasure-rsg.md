@@ -1,5 +1,6 @@
 ---
 name: 侏羅紀寶藏
+displayNameZhHant: 侏羅紀寶藏
 aliases: []
 relatedGames: []
 provider: rsg

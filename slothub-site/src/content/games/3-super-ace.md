@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 10,000x"
 paylines: "Official field label Paylines; value 1024 ways"
 winMechanism: ways-to-win
 winCount: 1024
-bonusFeatures: ["Publish Time: 2026.03"]
+bonusFeatures: []
+releasePeriod: "2026-03"
 gameId: "588"
 image: { src: /assets/games/3-super-ace.png, alt: JILI 官方 3 Super Ace 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/AZnnmxUTmAJ8RbhlvRdilnBgTuCYP1dTKOF8zOPI.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

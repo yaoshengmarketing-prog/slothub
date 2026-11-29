@@ -1,7 +1,8 @@
 ---
 name: Wolf Gold 4 Pack
+displayNameZhHant: 野狼黃金四塊
 originalName: Wolf Gold 4 Pack
-aliases: []
+aliases: ["Wolf Gold 4 Pack"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

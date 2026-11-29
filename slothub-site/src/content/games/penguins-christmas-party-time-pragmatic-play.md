@@ -1,7 +1,8 @@
 ---
 name: Penguins Christmas Party Time
+displayNameZhHant: 企鵝聖誕派對
 originalName: Penguins Christmas Party Time
-aliases: []
+aliases: ["Penguins Christmas Party Time"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

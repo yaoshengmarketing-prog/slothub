@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 32,400 ways"
-bonusFeatures: ["Publish Time: 2022.01"]
+bonusFeatures: []
+releasePeriod: "2022-01"
 gameId: "110"
 image: { src: /assets/games/ali-baba-jili.png, alt: JILI 官方 Ali Baba 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/trieiElNLzrCM5dBtXg1yteriX4r8kQxru2xrtOO.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

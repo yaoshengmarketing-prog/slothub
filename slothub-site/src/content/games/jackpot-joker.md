@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 5 Lines"
-bonusFeatures: ["Publish Time: 2024.03"]
+bonusFeatures: []
+releasePeriod: "2024-03"
 gameId: "301"
 image: { src: /assets/games/jackpot-joker.png, alt: JILI 官方 Jackpot Joker 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/kmTzTiVNTv9UDZFLw95QWGCO7kSFSCWLsuNKVqdl.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
 paylines: "Official field label Paylines; value 50 Lines"
-bonusFeatures: ["Publish Time: 2025.05"]
+bonusFeatures: []
+releasePeriod: "2025-05"
 gameId: "463"
 image: { src: /assets/games/3-lucky-lion.png, alt: JILI 官方 3 LUCKY LION 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/VW0qytjasKYoKsqhxyk01wwnhUa2O63orsB7yLvm.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

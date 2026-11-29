@@ -1,7 +1,8 @@
 ---
 name: Sanatorium Secrets
+displayNameZhHant: 療養院的秘密
 originalName: Sanatorium Secrets
-aliases: []
+aliases: ["Sanatorium Secrets"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

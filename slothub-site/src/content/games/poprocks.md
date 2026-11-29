@@ -1,7 +1,8 @@
 ---
 name: PopRocks
+displayNameZhHant: 搖滾Pop
 originalName: PopRocks™
-aliases: [PopRocks™]
+aliases: ["PopRocks™","PopRocks"]
 relatedGames: []
 provider: avatarux
 primaryType: slots

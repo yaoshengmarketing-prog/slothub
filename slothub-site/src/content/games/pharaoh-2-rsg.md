@@ -1,5 +1,6 @@
 ---
 name: 法老王 II
+displayNameZhHant: 法老王 II
 aliases: []
 relatedGames: []
 provider: rsg

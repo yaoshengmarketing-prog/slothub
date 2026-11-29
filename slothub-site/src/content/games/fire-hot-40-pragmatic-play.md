@@ -1,7 +1,8 @@
 ---
 name: Fire Hot 40
+displayNameZhHant: 熱火 40
 originalName: Fire Hot 40
-aliases: []
+aliases: ["Fire Hot 40"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

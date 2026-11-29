@@ -1,7 +1,8 @@
 ---
 name: Wheel O’Gold
+displayNameZhHant: 黃金之輪
 originalName: Wheel O’Gold
-aliases: []
+aliases: ["Wheel O’Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

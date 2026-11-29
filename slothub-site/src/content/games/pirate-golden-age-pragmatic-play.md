@@ -1,7 +1,8 @@
 ---
 name: Pirate Golden Age
+displayNameZhHant: 海盜黃金時代
 originalName: Pirate Golden Age
-aliases: []
+aliases: ["Pirate Golden Age"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

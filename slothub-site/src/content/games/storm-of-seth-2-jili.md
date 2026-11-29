@@ -8,7 +8,8 @@ subtypes: [video-slots]
 summary: JILI 官方將 Storm of Seth 2 列為 Slot，介紹 5×6 盤面、相同符號達八個時的得獎規則，以及四個以上 Scatter 進入 Free Game。
 volatilityOriginal: MED
 features: [free-spins, multiplier]
-bonusFeatures: ["5×6 board", "8 or more identical symbols", "4 or more Scatters trigger Free Game", "Bomb multiplier in Free Game", "Publish Time: 2026.6"]
+bonusFeatures: ["5×6 board", "8 or more identical symbols", "4 or more Scatters trigger Free Game", "Bomb multiplier in Free Game"]
+releasePeriod: "2026-06"
 gameId: "705"
 image: { src: /assets/games/storm-of-seth-2-jili.png, alt: JILI 官方 Storm of Seth 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/oISYbuJeEjv9DfttjGer2pJj31KzOZ9ISiRRlta5.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

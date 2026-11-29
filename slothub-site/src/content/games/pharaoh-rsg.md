@@ -1,5 +1,6 @@
 ---
 name: 法老王
+displayNameZhHant: 法老王
 aliases: []
 relatedGames: []
 provider: rsg

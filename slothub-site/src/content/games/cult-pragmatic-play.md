@@ -1,7 +1,8 @@
 ---
 name: CULT
+displayNameZhHant: 秘咒儀典
 originalName: CULT
-aliases: []
+aliases: ["CULT"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

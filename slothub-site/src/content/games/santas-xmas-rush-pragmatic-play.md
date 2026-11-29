@@ -1,7 +1,8 @@
 ---
 name: Santa’s Xmas Rush
+displayNameZhHant: 極速聖誕快樂
 originalName: Santa’s Xmas Rush
-aliases: [Santa's Xmas Rush]
+aliases: ["Santa's Xmas Rush","Santa’s Xmas Rush"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: Floating Dragon Wild Horses
+displayNameZhHant: Floating Dragon Wild Horses
 originalName: Floating Dragon Wild Horses
 aliases: []
 relatedGames: []

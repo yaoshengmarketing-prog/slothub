@@ -1,7 +1,8 @@
 ---
 name: The Great Stick-Up
+displayNameZhHant: 城市大盜
 originalName: The Great Stick-Up
-aliases: [The Great Stick-Up™]
+aliases: ["The Great Stick-Up™","The Great Stick-Up"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Tiny Toads
+displayNameZhHant: 小小蟾蜍
 originalName: Tiny Toads
-aliases: []
+aliases: ["Tiny Toads"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

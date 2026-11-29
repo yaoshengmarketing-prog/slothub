@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
 paylines: "3 LINES"
-bonusFeatures: ["Publish Time: 2025.12"]
+bonusFeatures: []
+releasePeriod: "2025-12"
 gameId: "541"
 image: { src: /assets/games/money-pot-deluxe.png, alt: JILI 官方 Money Pot DELUXE 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/QAR833S7SmGiTW07LQEvIbeQ2WSJuOEHDp1THJdE.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

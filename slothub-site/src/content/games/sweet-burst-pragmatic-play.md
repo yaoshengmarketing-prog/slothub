@@ -1,7 +1,8 @@
 ---
 name: Sweet Burst
+displayNameZhHant: 甜蜜大爆發
 originalName: Sweet Burst
-aliases: []
+aliases: ["Sweet Burst"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

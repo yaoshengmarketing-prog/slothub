@@ -2,7 +2,7 @@
 name: "3 Hot Chillies"
 originalName: "3 Hot Chillies"
 displayNameZhHant: "辣椒3重奏－集鴻運"
-aliases: []
+aliases: ["辣椒3重奏-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

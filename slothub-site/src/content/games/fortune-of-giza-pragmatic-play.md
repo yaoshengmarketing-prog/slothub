@@ -1,7 +1,8 @@
 ---
 name: Fortune of Giza
+displayNameZhHant: 埃及財富
 originalName: Fortune of Giza™
-aliases: [Fortune of Giza™]
+aliases: ["Fortune of Giza™","Fortune of Giza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

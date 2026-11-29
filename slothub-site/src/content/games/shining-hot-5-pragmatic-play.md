@@ -1,7 +1,8 @@
 ---
 name: Shining Hot 5
+displayNameZhHant: 閃亮 熱火 5
 originalName: Shining Hot 5
-aliases: [Shining Hot 5™]
+aliases: ["Shining Hot 5™","Shining Hot 5"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

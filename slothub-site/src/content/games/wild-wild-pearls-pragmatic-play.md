@@ -1,7 +1,8 @@
 ---
 name: Wild Wild Pearls
+displayNameZhHant: 狂暴珍珠
 originalName: Wild Wild Pearls
-aliases: []
+aliases: ["Wild Wild Pearls"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

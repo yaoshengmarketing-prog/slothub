@@ -1,7 +1,8 @@
 ---
 name: Cash Bonanza
+displayNameZhHant: 水果銀行
 originalName: Cash Bonanza
-aliases: [Cash Bonanza™]
+aliases: ["Cash Bonanza™","Cash Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Eye of Cleopatra
+displayNameZhHant: 埃及豔後之眼
 originalName: Eye of Cleopatra
-aliases: [Eye of Cleopatra™]
+aliases: ["Eye of Cleopatra™","Eye of Cleopatra"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

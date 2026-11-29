@@ -83,7 +83,7 @@ for (const { slug, data } of published) {
 
   if (slug === 'jump-high' && !data.reels && data.rows === undefined) {
     const operationHtml = html.slice(operation, specifications);
-    assert.ok(/<dt>盤面<\/dt>\s*<dd>尚未核實<\/dd>/.test(operationHtml), 'Jump High: missing grid must remain unknown');
+    assert.ok(/<dt>盤面<\/dt>\s*<dd>原廠未公布<\/dd>/.test(operationHtml), 'Jump High: missing grid must remain unknown');
   }
 }
 if (process.argv.includes('--built')) {

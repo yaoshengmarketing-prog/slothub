@@ -1,5 +1,6 @@
 ---
 name: 八爪天下海霸王
+displayNameZhHant: 八爪天下海霸王
 aliases: []
 relatedGames: []
 provider: rsg

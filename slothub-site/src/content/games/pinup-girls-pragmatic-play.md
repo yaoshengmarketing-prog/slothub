@@ -1,7 +1,8 @@
 ---
 name: Pinup Girls
+displayNameZhHant: 海報女郎
 originalName: Pinup Girls
-aliases: [Pin-up Girls]
+aliases: ["Pin-up Girls","Pinup Girls"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

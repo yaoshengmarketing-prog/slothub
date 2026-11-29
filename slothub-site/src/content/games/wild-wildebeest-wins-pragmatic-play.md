@@ -1,7 +1,8 @@
 ---
 name: Wild Wildebeest Wins
+displayNameZhHant: 狂野羚羊大勝
 originalName: Wild Wildebeest Wins
-aliases: []
+aliases: ["Wild Wildebeest Wins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

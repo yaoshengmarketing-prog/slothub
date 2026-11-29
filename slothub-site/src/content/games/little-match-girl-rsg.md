@@ -1,5 +1,6 @@
 ---
 name: 賣火柴的小女孩
+displayNameZhHant: 賣火柴的小女孩
 aliases: []
 relatedGames: []
 provider: rsg

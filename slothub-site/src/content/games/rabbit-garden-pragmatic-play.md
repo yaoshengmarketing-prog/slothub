@@ -1,7 +1,8 @@
 ---
 name: Rabbit Garden
+displayNameZhHant: 兔子樂園
 originalName: Rabbit Garden
-aliases: [Rabbit Garden™]
+aliases: ["Rabbit Garden™","Rabbit Garden"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

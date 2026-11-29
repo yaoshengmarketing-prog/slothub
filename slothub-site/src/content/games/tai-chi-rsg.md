@@ -1,5 +1,6 @@
 ---
 name: 太極
+displayNameZhHant: 太極
 aliases: []
 relatedGames: []
 provider: rsg

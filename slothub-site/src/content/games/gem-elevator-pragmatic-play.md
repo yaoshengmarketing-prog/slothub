@@ -1,7 +1,8 @@
 ---
 name: Gem Elevator
+displayNameZhHant: 寶石天梯
 originalName: Gem Elevator
-aliases: []
+aliases: ["Gem Elevator"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
