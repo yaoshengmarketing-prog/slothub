@@ -5,6 +5,8 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Dreams of Macau 是 6 軸、5 列，並在第 2 至 5 軸上方各增設轉軸的電子遊戲，列 RTP 96.73%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及黏附 Wild、免費旋轉及遞增倍數；未明列賠線或 Ways 數，本站保留缺值。"
+volatility: medium
+releaseDate: 2020-08-03
 rtp: 96.73
 volatilityOriginal: Medium
 volatilityNormalized: medium

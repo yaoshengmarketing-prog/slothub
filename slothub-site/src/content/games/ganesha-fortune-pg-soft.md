@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Ganesha Fortune 是 6 軸、5 列，並在第 2 至 5 軸上方各增設轉軸的電子遊戲，列 RTP 96.72%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及 Wild 轉換、免費旋轉與 Wild 倍數；未明列賠線或 Ways 數，本站保留缺值。"
+volatility: medium
 rtp: 96.72
 volatilityOriginal: Medium
 volatilityNormalized: medium

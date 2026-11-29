@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Funky Fortunez 是 4×4 圖案組合老虎機，RTP 96.74%、中等波動度，最高可贏 2,000 倍。Prize 圖案可達投注額 500 倍，並有 Platinum Prize 玩法；3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+volatility: medium
 rtp: 96.74
 volatilityOriginal: Medium
 volatilityNormalized: medium
