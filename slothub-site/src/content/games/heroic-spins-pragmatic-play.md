@@ -5,6 +5,9 @@ aliases: []
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96
+releaseDate: 2024-05-23
+maxWinMultiplier: 10000
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Heroic Spins 是公主與巨龍奇幻主題的五軸三列老虎機。Wild 可擴展整條轉軸並帶倍數，三個以上 Hero Scatter 啟動免費旋轉。
 features: [wild, scatter, free-spins, multiplier]
