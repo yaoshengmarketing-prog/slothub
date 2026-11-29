@@ -16,6 +16,7 @@ reels: 5x3
 rows: 3
 winCount: 20
 releaseDate: 2026-08-28
+rtp: 96.2
 image: { src: /assets/games/20-power-joker-avatarux.png, alt: "AvatarUX 官方 20 Power Joker 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/05/bg_portrait-370x300.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

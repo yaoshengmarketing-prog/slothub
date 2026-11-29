@@ -14,6 +14,7 @@ maxWinMultiplier: 1200
 maxWinLabelOriginal: "1,200x"
 winMechanism: paylines
 releaseDate: 2025-04-15
+rtp: 96
 image: { src: /assets/games/7-lucky-gods-avatarux.png, alt: "AvatarUX 官方 7 Lucky Gods 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2025/03/7LuckyGods-Thumbnail-AvatarUX-300x300px-1.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

@@ -6,6 +6,11 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明六個硬幣可啟動 Raid Spins 重轉，硬幣、鑽石與四葉草在回合中固定；四種免費旋轉模式依 FS 數量給不同起始格子倍數。"
+rtp: 96.32
+volatility: medium
+volatilityNormalized: medium
+maxWinMultiplier: 10000
+releaseDate: 2025-01-16
 features: [scatter, free-spins, respins, cash-collection, multiplier]
 bonusFeatures: ["Raid Spins：6 個硬幣啟動、3 條可補充生命", "Berserk：3 個 FS 啟動", "Valkyrie：4 個 FS 啟動", "Ragnarök：5 個 FS 啟動", "Journey to Valhalla：6 個 FS 啟動"]
 gameId: "1689"

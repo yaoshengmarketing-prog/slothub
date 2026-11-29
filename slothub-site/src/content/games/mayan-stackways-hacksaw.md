@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明 Stackways 在每軸堆疊最多 10 個符號，最高形成 100,000 種得獎路徑；Stack Spins 與 Mayan Gold 是兩種獎勵功能。"
+rtp: 96.23
 volatilityOriginal: "medium-high"
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10,000x"
