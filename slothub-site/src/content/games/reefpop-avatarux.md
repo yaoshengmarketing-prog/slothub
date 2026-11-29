@@ -6,7 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：海底魚群與甲殼生物的對抗主題，結合 PopWins 連勝消除。"
-rtpVariants: [96]
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high
