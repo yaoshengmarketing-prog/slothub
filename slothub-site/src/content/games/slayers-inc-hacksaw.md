@@ -23,6 +23,7 @@ sources:
   - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
   - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/1482.jpg", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+releaseDate: 2024-05-23
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
