@@ -18,4 +18,5 @@
 - 2026-11-29, manual round 28 Hacksaw: Ten exact catalog IDs, first-party single-game pages, mechanics and JPEGs were verified. Forest Fortune, Warrior Ways and Fruit Duel remain blocked because the catalog has Try it cards but no confirmed single-game page. Unpublished math fields were left missing.
 - 2026-11-29, manual round 27 AvatarUX: ten exact first-party game pages and catalog images supplied RTP variant sets, variance, win potential and release dates. TikiPop is the original game rather than TikiPop Spooky Temples; 20 Power Joker has an official URL ending in power-poker. Q03128 maps to existing PopRocks and was skipped.
 
+- 2026-11-29, manual round 29 Hacksaw batch 36: matched ten queue games to official single-game pages, game IDs, mechanics and first-party images; recorded each unpublished data field in provider-data.
 - 2026-11-29, manual round 29 AvatarUX batch 38: Ten first-party game pages, exact official slugs, mechanics and images verified. Official game pages supplied available win potential, variance and release dates; unpublished fields are recorded in provider-data/avatarux.json.

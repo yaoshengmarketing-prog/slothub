@@ -1,0 +1,23 @@
+---
+name: "Circle of Life"
+originalName: "Circle of Life"
+displayNameZhHant: "生命之環"
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方說明 Tree 符號參與得獎後會固定、向上擴展並觸發重轉；展滿整軸後，Circle of Life 轉出加算或相乘倍數。"
+features: [wild, scatter, free-spins, respins, multiplier]
+bonusFeatures: ["Tree of Life", "Circle of Life", "Origin：3 個 FS 啟動", "Eternal：4 個 FS 啟動", "Rebirth：5 個 FS 啟動"]
+gameId: "2019"
+image: { src: /assets/games/circle-of-life-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Circle of Life 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2019.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Circle of Life 單款頁", url: "https://www.hacksawgaming.com/games/circle-of-life", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Circle of Life 玩法", url: "https://www.hacksawgaming.com/games/circle-of-life", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/2019.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---

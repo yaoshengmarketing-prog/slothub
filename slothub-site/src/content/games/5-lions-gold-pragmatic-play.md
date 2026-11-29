@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 5 Lions Gold™ 的三個 Scatter 可觸發獎勵回合，玩家可在七種功能選項中選擇，組合最多 25 次免費旋轉與最高 40 倍 Wild 倍數。Golden Reels Jackpot 功能提供三種 Jackpot，官方頁列示最高 2,000 倍及 RTP 96.50%。
 rtp: 96.5
+maxWinMultiplier: 7342
+volatility: high
+volatilityNormalized: high
 features: [free-spins, wild, multiplier, jackpot]
 bonusFeatures: [Three scatters enable seven bonus choices with up to 25 Free Spins, Wilds carry 1x to 40x multipliers, Three to five golden reels can award a minor major or grand jackpot]
 gameId: "vs243lionsgold"

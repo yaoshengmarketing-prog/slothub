@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [classic-slots]
 summary: Pragmatic Play 官方 888 Gold™ 單款頁描述 3×3、5 條賠線的經典老虎機。8 符號為 Wild，可替代其他符號；完整 8 符號賠線的官方描述寫到最高 6,000，但未標示可換算為投注倍數的基準。官方頁列示 RTP 97.52%。
 rtp: 97.52
+maxWinMultiplier: 2000
+volatility: medium
+volatilityNormalized: medium
 winMechanism: paylines
 winCount: 5
 paylines: "5 lines"

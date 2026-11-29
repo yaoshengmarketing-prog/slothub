@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 777 Rush 是 3×3 老虎機，三個相同符號可得獎，Wild 7 可代替其他符號。Wild 7 的獎值依得獎線不同而變，三個 Wild 7 組合最高可達 1,200 倍。
 rtp: 96.5
+maxWinMultiplier: 2000
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2025-09-22
 features: [wild]
 bonusFeatures: [three matching symbols win on a three by three grid, Wild 7 substitutes for regular symbols, three Wild 7 symbols can pay up to 1200x depending on the payline]
 gameId: "vs5t8goldfp"

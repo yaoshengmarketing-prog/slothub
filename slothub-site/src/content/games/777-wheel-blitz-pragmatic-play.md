@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [classic-slots]
 summary: Pragmatic Play 官方 777 Wheel Blitz 是三軸經典老虎機；相鄰位置的三個相同符號可得獎。中央支付線出現三個相同的蛋白石、紅寶石、祖母綠或鑽石符號，會觸發對應的四級獎輪；獎輪可給予即時獎金，或升級至下一級，鑽石獎輪獎項最高 5,000 倍。
 rtp: 96.5
+maxWinMultiplier: 5020
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2026-08-10
 features: [other]
 bonusFeatures: [three-reel classic slot, three matching adjacent symbols, centre-payline gemstone wheel triggers, four wheel tiers, wheel upgrade, diamond wheel prizes up to 5,000x]
 gameId: "vs5wheel7s"

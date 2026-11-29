@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Chicken Drop 是 7×7 群集賠付遊戲。隨機落下的 Golden Egg 可將覆蓋符號轉為相同符號；免費旋轉期間每次消除後都會落下一顆 Golden Egg，官方 RTP 為 96.50%。
+rtp: 96.5
+maxWinMultiplier: 5000
 features: [cascading, free-spins]
 bonusFeatures: [Golden Egg symbol conversion]
 gameId: "vs20chickdrop"
@@ -20,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/07/Chicken_Drop_EN_339x180.png", checkedAt: 2026-11-09 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20chickdrop&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=EN&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-09, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-09
-updatedAt: 2026-11-09
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
