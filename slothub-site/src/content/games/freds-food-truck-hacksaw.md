@@ -1,0 +1,22 @@
+---
+name: "Freds Food Truck"
+originalName: "Freds Food Truck"
+displayNameZhHant: "弗雷德的行動餐車"
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方單款頁說明 Green Chilies 會增加當回合的 Global Multiplier；Big Menu 免費旋轉會保留逐次累積的倍數。"
+bonusFeatures: ["Global Multiplier","Small Menu","Big Menu"]
+gameId: "1229"
+image: { src: /assets/games/freds-food-truck-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Freds Food Truck 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1229.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Freds Food Truck 單款頁", url: "https://www.hacksawgaming.com/games/freds-food-truck", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Freds Food Truck 單款玩法", url: "https://www.hacksawgaming.com/games/freds-food-truck", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1229.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
