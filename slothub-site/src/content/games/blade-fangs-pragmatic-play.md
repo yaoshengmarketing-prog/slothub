@@ -22,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/12/Blade-Fangs_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

@@ -5,6 +5,8 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Egypt's Book of Mystery 是 6 軸、5 列，並在第 2 至 5 軸上方各增設轉軸的電子遊戲，列 RTP 96.74%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及 Wild、免費旋轉與遞增倍數；未明列賠線或 Ways 數，本站保留缺值。"
+volatility: high
+releaseDate: 2020-06-02
 rtp: 96.74
 volatilityOriginal: High
 volatilityNormalized: high

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Grimms' Bounty: Hansel & Gretel 是 3 軸、5 列老虎機，RTP 96.71%、高波動度，最高可贏 10,000 倍。3 個以上 Scatter 觸發 8 次免費旋轉；期間 4 個低價中獎圖案給 1 次額外重轉，4 個高價中獎圖案使倍數乘 2。官方未明列賠線或 Ways 數，本站保留缺值。"
+volatility: high
 rtp: 96.71
 volatilityOriginal: High
 volatilityNormalized: high
