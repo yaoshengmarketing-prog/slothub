@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Garuda Gems 是6 軸、4 列的電子遊戲，列 RTP 96.76%、Medium 波動度及最高可贏 20,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+volatility: medium
 rtp: 96.76
 volatilityOriginal: Medium
 volatilityNormalized: medium

@@ -5,6 +5,8 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Gemstones Gold 是 5×6 符號組合老虎機，RTP 96.71%、高波動度，最高可贏 7,500 倍。每次旋轉可透過得獎解鎖倍數圖案，使倍數最高提高至 500 倍；集齊 3 個 Scatter 可觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+volatility: high
+releaseDate: 2024-02-26
 rtp: 96.71
 volatilityOriginal: High
 volatilityNormalized: high
