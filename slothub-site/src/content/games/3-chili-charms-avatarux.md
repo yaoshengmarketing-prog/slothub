@@ -12,6 +12,7 @@ maxWinMultiplier: 15000
 maxWinLabelOriginal: "15,000x"
 winCount: 25
 releaseDate: 2026-08-07
+rtp: 96.2
 image: { src: /assets/games/3-chili-charms-avatarux.jpg, alt: "AvatarUX 官方 3 Chili Charms 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/05/bg_landscape_bonus-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

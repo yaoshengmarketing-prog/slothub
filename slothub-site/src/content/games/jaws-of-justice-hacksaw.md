@@ -9,6 +9,8 @@ summary: "Hacksaw Gaming 官方介紹 Laser Shark 啟動時會朝上方或斜上
 features: [wild, free-spins]
 bonusFeatures: ["Laser Sharks","Force Fields"]
 gameId: "1946"
+rtp: 96.2
+maxWinMultiplier: 10000
 image: { src: /assets/games/jaws-of-justice-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Jaws of Justice 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1946.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

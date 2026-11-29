@@ -9,6 +9,9 @@ summary: "Hacksaw Gaming 官方介紹 Cash 符號向上擴展為 Cash Stack；Os
 features: [scatter, free-spins, multiplier]
 bonusFeatures: ["Cash Stacks", "Bros Before Blows：3 個 FS 啟動 10 次免費旋轉", "Cash Me Outside：4 個 FS 啟動 10 次免費旋轉", "Reactor Riot：5 個 FS 啟動 10 次免費旋轉"]
 gameId: "1928"
+maxWinMultiplier: 10000
+volatility: low
+volatilityNormalized: low
 image: { src: /assets/games/bash-bros-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Bash Bros 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1928.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
