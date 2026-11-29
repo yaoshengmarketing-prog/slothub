@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Chilli Heat Megaways 列出最高 200,704 種得獎方式與 5,000 倍最高獎。六個以上 Money 符號啟動三次重轉，特殊符號可解鎖轉輪、擴展高度、收集或倍增金額；官方 RTP 為 96.50%。
+rtp: 96.5
+maxWinMultiplier: 5000
 features: [respins, multiplier]
 bonusFeatures: [Money symbol collection, Megaways]
 gameId: "vswayschilheat"
@@ -20,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/08/Chilli_Heat_Megaways_339x180.png", checkedAt: 2026-11-09 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayschilheat&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=EN&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-09, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-09
-updatedAt: 2026-11-09
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
