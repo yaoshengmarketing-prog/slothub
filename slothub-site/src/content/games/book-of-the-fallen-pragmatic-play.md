@@ -7,6 +7,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Book of the Fallen 採 3×5 盤面，以探險者 John Hunter 與古埃及古墓為主題。帶有阿努比斯之眼的書本同時是百搭與 Scatter 符號，出現三個可啟動 10 次免費旋轉。官方另介紹可選的 Super Spins Ante Bet 功能；單款頁列出 RTP 96.50%。
+maxWinMultiplier: 5000
+releaseDate: 2021-11-25
+volatility: high
+volatilityNormalized: high
 features: [wild, scatter, free-spins]
 bonusFeatures: [Wild and Scatter Book, Ten Free Spins, Super Spins Ante Bet]
 gameId: "vs10bookfallen"
