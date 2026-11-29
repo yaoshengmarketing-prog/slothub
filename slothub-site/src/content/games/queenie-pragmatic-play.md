@@ -9,6 +9,12 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Queenie 以《愛麗絲夢遊仙境》的紅心皇后與白兔等角色為主題，採 243 種連線方式。獎勵轉盤可帶來現金獎、倍數、免費旋轉或累積獎；官方列出的最高獎金為投注額的 4,200 倍，RTP 為 96.51%。
+rtp: 96.51
+maxWinMultiplier: 4200
+maxWinLabelOriginal: "maximum win amount is limited to 4200x bet"
+reels: "5"
+winCount: 243
+releaseDate: 2022-03-03
 features: [multiplier, free-spins, jackpot]
 bonusFeatures: [243 winning ways, Bonus wheel, Cash prizes, Multipliers, Free Spins, Jackpots, 4200x maximum win]
 gameId: "vs243queenie"
