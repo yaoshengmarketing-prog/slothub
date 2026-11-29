@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 7 Clovers of Fortune 採 Connect and Collect 功能，連接相鄰特殊符號可取得重轉、Wild、金錢收取或獎池等獎勵。三至五個金罐 Scatter 另可啟動十至二十次免費旋轉。
+maxWinMultiplier: 4454
+maxWinLabelOriginal: "maximum wins up to 4,454x"
 rtp: 96.47
 reels: "6"
 rtpVariants: [96.47]

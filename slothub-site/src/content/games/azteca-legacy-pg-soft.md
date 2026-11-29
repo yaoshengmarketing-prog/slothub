@@ -22,6 +22,7 @@ sources:
   - { label: "PG SOFT 官方 Azteca Legacy 單款頁（身份、RTP、最高倍數與玩法）", url: "https://www.pgsoft.com/en/games/205/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Azteca Legacy 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/14639d5b-adcc-4907-a7e4-381be955453f.png", checkedAt: 2026-10-31 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
+releaseDate: 2026-10-26
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

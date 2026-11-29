@@ -21,6 +21,7 @@ sources:
   - { label: "PG SOFT 官方 Bali Vacation 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/88/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Bali Vacation 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/8a6f54bc-5f8d-4d23-9737-53df9ee34cfc.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2021-02-22
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
