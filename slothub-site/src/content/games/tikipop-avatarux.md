@@ -14,6 +14,7 @@ maxWinMultiplier: 32000
 maxWinLabelOriginal: "32000X"
 winCount: 33614
 releaseDate: 2022-02-22
+rtp: 96
 image: { src: /assets/games/tikipop-avatarux.jpg, alt: "AvatarUX 官方 TikiPop 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2021/11/promo_background_landscape-1-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
