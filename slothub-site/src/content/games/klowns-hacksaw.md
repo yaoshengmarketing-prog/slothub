@@ -6,6 +6,9 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方單款頁介紹連鎖掉落與全散佈得獎；Needle Boxes 清除對應圖案，Klown Multipliers 則在得獎後影響總得獎。"
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2025-01-02
 bonusFeatures: ["Needle Boxes","Klown Multipliers"]
 gameId: "1438"
 maxWinMultiplier: 10000

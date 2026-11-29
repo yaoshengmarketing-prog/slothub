@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: Hacksaw Gaming 官方 Dawn of Kings 是 5 軸 3 列的 Book 題材作品。Book 同時具百搭與觸發功能，依落下數量可開啟不同層級的免費旋轉。
+rtp: 96.24
+maxWinMultiplier: 10000
 features: [wild, scatter, free-spins]
 bonusFeatures: ["Book of Dawn"]
 gameId: "1442"

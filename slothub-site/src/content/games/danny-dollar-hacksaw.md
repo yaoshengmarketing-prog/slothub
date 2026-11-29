@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方 Danny Dollar 是 5 軸 5 列的得獎線遊戲。Danny 符號可向上展開成百搭 Dollar-Reel，Nudge 符號會使展開軸下移，官方另介紹兩種獎勵遊戲。"
+maxWinMultiplier: 12500
 features: [wild, multiplier, free-spins]
 bonusFeatures: ["Dollar-Reels", "Nudge symbols"]
 gameId: "1685"

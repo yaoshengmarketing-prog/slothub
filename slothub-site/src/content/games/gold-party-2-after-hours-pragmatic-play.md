@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gold Party 2 – After Hours 的百搭符號可能附帶 2、3 或 5 倍乘數，多個百搭乘數同時參與得獎時彼此相乘。6 個以上金額符號觸發 8 次 Money Respin；獎勵在四個 3×5 區域進行，金額、超級獎池、乘數與額外旋轉等符號可提高最終獎勵。
+rtp: 96.5
+maxWinMultiplier: 10312
+volatility: high
+volatilityNormalized: high
+releaseDate: 2025-06-26
 features: [respins, multiplier, wild, cash-collection]
 bonusFeatures: [wild multipliers of two three or five times multiply when several contribute to a win, six or more money symbols trigger eight Money Respins, four three by five grids collect money super pot multiplier extra spin and bonus award symbols, filling a grid adds up to ten times multiplier, three matching bonus awards add their prize]
 gameId: "vs25goldpartya"
