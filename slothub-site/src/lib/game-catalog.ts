@@ -37,6 +37,7 @@ export type GameCatalogItem = {
   bonusFeatures: string[];
   bonusBuy?: boolean;
   releaseDate?: string;
+  releasePeriod?: string;
   lastVerifiedAt?: string;
   editorialFeatured: boolean;
   searchTerms: string[];
@@ -68,7 +69,7 @@ export function projectPublishedGames(
   return gameEntries
     .filter((game) => game.data.status === 'published')
     .map((game) => {
-      const name = game.data.displayNameZhHant ?? game.data.originalName ?? game.data.name;
+      const name = game.data.displayNameZhHant ?? (/\p{Script=Han}/u.test(game.data.name) ? game.data.name : game.data.originalName ?? game.data.name);
       const originalName = game.data.originalName ?? game.data.name;
       const normalizedVolatility = game.data.volatilityNormalized ?? game.data.volatility;
       const normalizedMechanismLabel = mechanismLabel(game.data);
@@ -115,9 +116,14 @@ export function projectPublishedGames(
         bonusFeatures: game.data.bonusFeatures,
         bonusBuy: game.data.bonusBuy,
         releaseDate: game.data.releaseDate?.toISOString().slice(0, 10),
+        releasePeriod: game.data.releasePeriod,
         lastVerifiedAt: game.data.lastVerifiedAt?.toISOString().slice(0, 10),
         editorialFeatured: game.data.editorialFeatured,
         searchTerms: uniqueTerms([
+          game.data.name,
+          game.data.displayNameZhHant,
+          game.data.originalName,
+          ...game.data.aliases,
           providerNames.get(game.data.provider) ?? game.data.provider,
           game.data.summary,
           ...mechanismTerms,

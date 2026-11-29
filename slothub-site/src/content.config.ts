@@ -27,7 +27,7 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
   officialUrl: z.string().url(), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source, updatedAt: z.coerce.date(),
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
-  name: z.string(), originalName: z.string().optional(), displayNameZhHant: z.string().optional(), aliases: z.array(z.string()).default([]),
+  name: z.string(), originalName: z.string().optional(), displayNameZhHant: z.string().optional(), aliases: z.array(z.string()).default([]), playSummary: z.string().optional(), freeGameTrigger: z.string().optional(),
   seriesId: z.string().optional(), seriesNameZhHant: z.string().optional(), installment: z.number().int().positive().optional(), relatedGames: z.array(z.string()).default([]),
   provider: z.string(), primaryType: z.enum(['slots','fishing-games','other']), subtypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
   // Compatibility fields remain available while v1 fields become the canonical structured layer.
@@ -36,7 +36,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   reels: z.string().optional(), rows: z.number().int().positive().optional(),
   winMechanism: winMechanism.optional(), winCount: z.number().int().positive().optional(),
   paylines: z.string().optional(), features: z.array(feature).default([]), bonusFeatures: z.array(z.string()).default([]), bonusBuy: z.boolean().optional(),
-  jackpotType: jackpotType.optional(), minBet: z.number().nonnegative().optional(), maxBet: z.number().positive().optional(), releaseDate: z.coerce.date().optional(), gameId: z.string().optional(),
+  jackpotType: jackpotType.optional(), minBet: z.number().nonnegative().optional(), maxBet: z.number().positive().optional(), releaseDate: z.coerce.date().optional(), releasePeriod: z.string().regex(/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/).optional(), gameId: z.string().optional(),
   mediaIds: z.array(z.string().min(1)).default([]),
   metricEvidenceIds: z.array(z.string().min(1)).default([]),
   sources: z.array(source).default([]), lastVerifiedAt: z.coerce.date().optional(), demo: gameDemo.optional(),

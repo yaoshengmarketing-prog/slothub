@@ -46,7 +46,8 @@ for (const { slug, data } of published) {
   ].filter((position) => position >= 0);
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b), `${slug}: shared reading order changed`);
   assert.equal((html.match(/class="game-quick-read"/g) ?? []).length, 1, `${slug}: quick read must render once`);
-  assert.equal((html.match(/<dt>(主要玩法|已收錄 RTP|統一波動度|最高倍數)<\/dt>/g) ?? []).length, 4, `${slug}: quick read must expose four fields`);
+  const quickReadHtml = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0] ?? '';
+  assert.equal((quickReadHtml.match(/<dt>(主要玩法|已收錄 RTP|統一波動度|最高倍數)<\/dt>/g) ?? []).length, 4, `${slug}: quick read must expose four fields`);
   assert.equal((html.match(/class="game-operation"/g) ?? []).length, 1, `${slug}: operation section must render once`);
   assert.equal((html.match(/class="game-data-section"/g) ?? []).length, 1, `${slug}: full data section must render once`);
   assert.ok(!html.includes('game-dna-pilot') && !html.includes('遊戲 DNA'), `${slug}: single-game DNA Pilot leaked`);
@@ -66,11 +67,11 @@ assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy m
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
 const bigBassHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
-for (const text of ['快速看懂', '這款怎麼運作', '完整資料與版本', '已收錄 RTP 數值', '查看 7 個已收錄數值', '接著探索', '資料來源與可信度']) {
+for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄 RTP 數值', '查看 7 個已收錄數值', '接著探索', '資料來源與可信度']) {
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
 assert.ok(mahjongHtml.includes('7 個已收錄數值'), 'Mahjong Ways: quick RTP count mismatch');
-for (const text of ['統一波動度</dt><dd class="is-unknown">尚未核實', '最高倍數</dt><dd class="is-unknown">尚未核實', 'Bonus Buy</dt><dd class="is-unknown">尚未核實']) {
+for (const text of ['統一波動度</dt><dd class="is-unknown">本站尚未取得', '最高倍數</dt><dd class="is-unknown">本站尚未取得', 'Bonus Buy</dt><dd class="is-unknown">本站尚未取得']) {
   assert.ok(bigBassHtml.includes(text), `Big Bass Bonanza: missing honest unknown state ${text}`);
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);

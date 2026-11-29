@@ -118,7 +118,7 @@ const sections: CompareSection[] = [
     rows: [
       { key: 'provider', label: 'Provider', render: (game) => game.providerName || COMPARE_MISSING },
       { key: 'series', label: 'Series', render: (game) => game.seriesNameZhHant ?? '未建立正式系列資料' },
-      { key: 'release', label: 'Release date', render: (game) => formatCompareDate(game.releaseDate) },
+      { key: 'release', label: '發行時間', render: (game) => game.releaseDate ? formatCompareDate(game.releaseDate) : game.releasePeriod ? game.releasePeriod.replace('-', ' 年 ') + (game.releasePeriod.includes('-') ? ' 月' : ' 年') : COMPARE_MISSING },
     ],
   },
   {

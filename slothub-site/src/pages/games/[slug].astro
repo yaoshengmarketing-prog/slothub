@@ -118,8 +118,9 @@ const quickStats = [
   },
 ] as { label: string; value?: string; badge?: string; isUnknown?: boolean; fullDataHref?: string; note: string; guidePlacement: GameDetailFieldPlacement }[];
 
-const unknown = '尚未核實';
+const unknown = '本站尚未取得';
 const demo = entry.data.demo;
+const officialDemo = demo?.status === 'available' && demo.url && demo.accessType !== 'platform-game-page';
 const isPlatformGamePage = demo?.accessType === 'platform-game-page';
 const demoAccessLabel = demo?.accessType === 'direct-demo'
   ? '官方 Demo 頁'
@@ -128,14 +129,14 @@ const demoAccessLabel = demo?.accessType === 'direct-demo'
     : demo?.accessType === 'platform-game-page'
       ? '外部平台同款遊戲頁'
       : undefined;
-const demoDisplay = demo?.status === 'available'
+const demoDisplay = officialDemo
   ? isPlatformGamePage ? '已核實同款平台頁' : '已核實官方入口'
   : demo?.status === 'login-required'
     ? '需登入廠商頁面'
     : demo?.status === 'access-restricted'
       ? '目前無法公開存取'
       : '尚未核實精確入口';
-const demoNote = demo?.status === 'available'
+const demoNote = officialDemo
   ? `${demoAccessLabel}；核對 ${formatDate(demo.checkedAt)}。`
   : demo
     ? `核對 ${formatDate(demo.checkedAt)}；找不到精確入口不代表遊戲沒有 Demo。`
@@ -152,7 +153,7 @@ const fullSpecs = [
   { label: 'Bonus Buy', value: presentation.full.bonusBuy === undefined ? undefined : presentation.full.bonusBuy ? '支援' : '不支援', note: presentation.full.bonusBuy === undefined ? '缺值不等於不支援。' : undefined },
   { label: 'Jackpot 類型', value: presentation.full.jackpotType ? jackpotTypeLabels[presentation.full.jackpotType] ?? presentation.full.jackpotType : undefined },
   { label: '投注範圍', value: betRange },
-  { label: '發行日期', value: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : undefined },
+  { label: '發行日期', value: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : presentation.full.releasePeriod ? presentation.full.releasePeriod.replace('-', ' 年 ') + (presentation.full.releasePeriod.includes('-') ? ' 月' : ' 年') : undefined },
   { label: 'Game ID', value: presentation.full.gameId },
   { label: '試玩／遊戲入口', value: demoDisplay, note: demoNote },
 ] as { label: string; value?: string; note?: string; guidePlacement?: GameDetailFieldPlacement }[];
@@ -178,6 +179,17 @@ const similarReasonLabel = (reason: { type: string; value: string | number }) =>
   : featureLabels[String(reason.value)] ?? String(reason.value);
 
 const sources = entry.data.sources.length ? entry.data.sources : [entry.data.source];
+const isProviderOfficialLink = (url: string) => {
+  if (!provider?.data.officialUrl) return false;
+  try {
+    const target = new URL(url);
+    const official = new URL(provider.data.officialUrl);
+    const host = official.hostname.replace(/^www\./, '');
+    if (host === 'stake.com') return target.origin === official.origin && target.pathname === official.pathname;
+    return target.hostname.replace(/^www\./, '') === host || target.hostname.endsWith(`.${host}`);
+  } catch { return false; }
+};
+const officialSources = sources.filter((source) => isProviderOfficialLink(source.url));
 const game = {
   slug: entry.id, name: displayName, originalName, displayNameZhHant: entry.data.displayNameZhHant,
   aliases: entry.data.aliases, seriesId: entry.data.seriesId, seriesNameZhHant: entry.data.seriesNameZhHant,
@@ -200,7 +212,7 @@ const schema = {
   datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
   dateModified: formatDate(entry.data.updatedAt),
 };
-const pageTitle = entry.data.seoTitle ?? `${displayName}｜遊戲資料｜Slot Hub`;
+const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}｜Slot Hub`;
 const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 ---
 <BaseLayout title={pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
@@ -213,9 +225,9 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         <figcaption>{primaryTypeLabels[entry.data.primaryType] ?? entry.data.primaryType}</figcaption>
       </figure>
       <div class="game-file-identity">
-        <p class="eyebrow">GAME FILE / {entry.id}</p>
+        <p class="eyebrow">遊戲資料</p>
         <h1 class={titleSizeClass}>{titlePrefix}{titleTail && <span class="game-title-tail">{titleTail}</span>}</h1>
-        {entry.data.displayNameZhHant && <p class="game-file-original">{originalName}</p>}
+        {entry.data.displayNameZhHant && originalName !== displayName && <p class="game-file-original">{originalName}</p>}
         <div class="game-file-meta">
           {provider && <>
             <a class="game-provider-hub-link" href={providerUrl(entry.data.provider)}>廠商資料：{provider.data.name}</a>
@@ -230,6 +242,17 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
           {entry.data.seriesNameZhHant && <span>{entry.data.seriesNameZhHant}{entry.data.installment ? ` · 第 ${entry.data.installment} 代` : ''}</span>}
           {entry.data.lastVerifiedAt && <span>最後核對 {formatDate(entry.data.lastVerifiedAt)}</span>}
         </div>
+        <section class="game-thirty-read" aria-labelledby="thirty-read-title">
+          <h2 id="thirty-read-title">30 秒看懂</h2>
+          <dl>
+            <div><dt>RTP</dt><dd>{presentation.quick.rtp.hasRecordedValues ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／') : '本站尚未取得'}</dd></div>
+            <div><dt>波動度</dt><dd>{normalizedVolatility ? volatilityLabels[normalizedVolatility] ?? normalizedVolatility : entry.data.volatilityOriginal ? `原廠標示：${entry.data.volatilityOriginal === 'MED' ? '中（MED）' : entry.data.volatilityOriginal}` : '本站尚未取得'}</dd></div>
+            <div><dt>最高倍數</dt><dd>{entry.data.maxWinMultiplier !== undefined ? formatMultiplier(entry.data.maxWinMultiplier) : entry.data.maxWinLabelOriginal ?? '本站尚未取得'}</dd></div>
+          </dl>
+          <p>{entry.data.playSummary ?? entry.data.summary}</p>
+          <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? '本站尚未取得免費遊戲規則。'}</p>
+          <p class="game-thirty-demo"><strong>官方入口：</strong>{officialDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : '本站尚未取得'}</p>
+        </section>
         <p class="game-file-summary">{entry.data.summary}</p>
         <div class="action-row">
           <AddCompareButton game={game} allSlugs={allGames.map((item) => item.id)} client:load />
@@ -239,15 +262,15 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </header>
 
     <section class="game-quick-read" aria-labelledby="quick-read-title">
-      <div class="game-quick-heading"><p class="eyebrow">AT A GLANCE</p><h2 id="quick-read-title">快速看懂</h2></div>
+      <div class="game-quick-heading"><p class="eyebrow">資料一覽</p><h2 id="quick-read-title">玩法與數值</h2></div>
       <dl>{quickStats.map((stat) => <div><dt>{stat.label}</dt><dd class={(stat.isUnknown ?? !stat.value) ? 'is-unknown' : undefined}>{stat.value ?? unknown}{stat.badge && <small>{stat.badge}</small>}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整 RTP 清單 →</a>}{!stat.isUnknown && stat.value && knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
     </section>
 
     <GameMedia items={mediaItems} />
 
-    {demo?.status === 'available' && demo.url && <section class="game-demo-access" aria-labelledby="game-access-title">
+    {officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
-        <p class="eyebrow">{isPlatformGamePage ? 'EXTERNAL GAME PAGE' : 'OFFICIAL DEMO'}</p>
+        <p class="eyebrow">官方入口</p>
         <h2 id="game-access-title">{isPlatformGamePage ? '同款遊戲平台頁' : '官方 Demo'}</h2>
         <p>{isPlatformGamePage
           ? `已核對 ${demo.platformName} 上的同款 ${displayName} 遊戲頁；此頁不是 ${provider?.data.name ?? entry.data.provider} 官網，將在新分頁開啟。`
@@ -274,7 +297,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </section>}
 
     <section class="game-operation" aria-labelledby="operation-title">
-      <div class="game-section-heading"><p class="eyebrow">HOW IT WORKS</p><div><h2 id="operation-title">這款怎麼運作</h2><p>先看一般得獎如何成立，再把盤面流程與各項功能分開閱讀。</p></div></div>
+      <div class="game-section-heading"><p class="eyebrow">玩法</p><div><h2 id="operation-title">這款怎麼運作</h2><p>先看一般得獎如何成立，再把盤面流程與各項功能分開閱讀。</p></div></div>
       <div class="game-operation-band">
         <section aria-labelledby="mechanism-title">
           <p class="eyebrow">主要賠付機制</p>
@@ -304,7 +327,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </section>
 
     <section class="game-data-section" aria-labelledby="full-data-title">
-      <div class="game-section-heading"><p class="eyebrow">STRUCTURED DATA</p><div><h2 id="full-data-title">完整資料與版本</h2><p>保留原廠文字、已收錄版本與缺值；缺值一律表示目前尚未核實。</p></div></div>
+      <div class="game-section-heading"><p class="eyebrow">詳細資料</p><div><h2 id="full-data-title">完整資料與版本</h2><p>數值與說明以頁面列出的來源為準。</p></div></div>
       <dl class="game-data-ledger">
         <div>
           <dt>已收錄 RTP 數值</dt>
@@ -322,7 +345,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </section>
 
     {(seriesGames.length > 0 || similarPlay.items.length > 0 || provider || similarExploreUrl) && <section class="game-next-explore" aria-labelledby="next-explore-title">
-      <div class="game-section-heading"><p class="eyebrow">NEXT</p><div><h2 id="next-explore-title">接著探索</h2><p>從已確認的系列、主要玩法、玩法相近或遊戲廠商繼續找。</p></div></div>
+      <div class="game-section-heading"><p class="eyebrow">接著看</p><div><h2 id="next-explore-title">接著探索</h2><p>從已確認的系列、主要玩法、玩法相近或遊戲廠商繼續找。</p></div></div>
 
       {seriesGames.length > 0 && <div class="game-explore-group"><h3>同系列遊戲</h3><div class="related-game-grid">
         {seriesGames.map((item) => item && <a href={gameUrl(item.id)}>{item.data.image && <img src={item.data.image.src} alt="" loading="lazy" />}<span><strong>{item.data.displayNameZhHant ?? item.data.originalName ?? item.data.name}</strong>{item.data.displayNameZhHant && <small>{item.data.originalName ?? item.data.name}</small>}</span>{item.data.installment && <b>第 {item.data.installment} 代</b>}</a>)}
@@ -348,7 +371,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </section>}
 
     {featureGuideDirect.length > 0 && <section class="game-guide-rail" aria-labelledby="game-guide-title">
-      <div><p class="eyebrow">RELATED GUIDES</p><h2 id="game-guide-title">看懂相關概念</h2><p>依這款遊戲已確認的資料與功能，前往對應教學。</p></div>
+      <div><p class="eyebrow">相關教學</p><h2 id="game-guide-title">看懂相關概念</h2><p>依這款遊戲已確認的資料與功能，前往對應教學。</p></div>
       <div class="game-guide-list">
         <nav aria-label="相關遊戲功能教學">{featureGuideDirect.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-direct"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav>
         {featureGuideOverflow.length > 0 && <details class="game-guide-overflow"><summary>查看更多相關教學（{featureGuideOverflow.length}）</summary><nav aria-label="更多相關遊戲功能教學">{featureGuideOverflow.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-overflow"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav></details>}
@@ -356,12 +379,12 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     </section>}
 
     {(sources.length > 0 || entry.data.lastVerifiedAt || entry.data.image) && <section class="game-sources" aria-labelledby="source-title">
-      <div><p class="eyebrow">SOURCES & TRUST</p><h2 id="source-title">資料來源與可信度</h2>{entry.data.lastVerifiedAt && <p>最後核對日期 <strong>{formatDate(entry.data.lastVerifiedAt)}</strong></p>}{dataMethodology && <a class="data-methodology-link" href={dataMethodology.url} data-methodology-entry="game-detail">了解 Slot Hub 如何整理資料 →</a>}</div>
+      <div><p class="eyebrow">資料來源</p><h2 id="source-title">資料來源與可信度</h2>{entry.data.lastVerifiedAt && <p>最後核對日期 <strong>{formatDate(entry.data.lastVerifiedAt)}</strong></p>}{dataMethodology && <a class="data-methodology-link" href={dataMethodology.url} data-methodology-entry="game-detail">資料說明 →</a>}</div>
       <ul>
         {metricEvidence.map((evidence) => <li><MetricEvidenceSummary evidence={evidence} record /></li>)}
-        {sources.map((source) => <li><a href={source.url} rel="nofollow">{source.label} ↗</a><small>核對 {formatDate(source.checkedAt)}</small></li>)}
-        {entry.data.image && <li><a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a><small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
-        {demo?.status === 'available' && demo.url && <li><a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? `${demo.platformName} 同款遊戲頁 ↗` : '官方 Demo／測試頁 ↗'}</a><small>核對 {formatDate(demo.checkedAt)}</small></li>}
+        {officialSources.map((source) => <li><a href={source.url} rel="nofollow">{source.label} ↗</a><small>核對 {formatDate(source.checkedAt)}</small></li>)}
+        {entry.data.image && isProviderOfficialLink(entry.data.image.sourceUrl) && <li><a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a><small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
+        {officialDemo && <li><a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">官方 Demo／測試頁 ↗</a><small>核對 {formatDate(demo.checkedAt)}</small></li>}
       </ul>
     </section>}
   </article>
