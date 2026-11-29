@@ -11,6 +11,7 @@ rtp: 96.5
 maxWinMultiplier: 5000
 volatility: high
 volatilityNormalized: high
+releaseDate: 2021-06-24
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Seven Free Spins options]
 gameId: "vswayslions"
