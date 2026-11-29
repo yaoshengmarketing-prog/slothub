@@ -12,6 +12,9 @@ rows: 3
 winMechanism: paylines
 winCount: 10
 paylines: 10 lines
+rtp: 96.5
+maxWinMultiplier: 27000
+releaseDate: 2019-10-10
 features: [wild, jackpot]
 bonusFeatures: [6+ Fire Strike symbols pay direct bonuses anywhere, 15 Wild Fire Strike symbols yield a jackpot up to 25000x bet]
 gameId: "vs10firestrike"
@@ -25,6 +28,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2019/09/Firestrike™_339x180-1.png", checkedAt: 2026-11-10 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10firestrike&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
