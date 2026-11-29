@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁確認 Lucky Mischief 是 5 軸、5 列電子遊戲，列 RTP 96.75%、High 波動度及最高可贏 5,000 倍。Summoning Wild 可在旋轉時增加 Wild，並在派獎前把相鄰符號轉成 Wild；免費旋轉功能的倍數最高 x100。官方未明列賠線或 Ways 數，本站保留缺值。
+releaseDate: 2026-09-14
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

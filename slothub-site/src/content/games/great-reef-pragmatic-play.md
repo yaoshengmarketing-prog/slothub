@@ -17,12 +17,12 @@ rtpVariants: [96.64]
 image: { src: /assets/games/great-reef-pragmatic-play.png, alt: Pragmatic Play 官方 Great Reef 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/33_Great-Reef_desktop-330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Great Reef 單款頁, url: "https://www.pragmaticplay.com/en/games/great-reef-slot/", checkedAt: 2026-11-12 }
+source: { label: Pragmatic Play 官方 Great Reef 單款頁, url: "https://www.pragmaticplay.com/en/games/great-reef-slot/", checkedAt: 2026-11-29 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/great-reef-slot/", checkedAt: 2026-11-12 }
-  - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-12 }
-  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/33_Great-Reef_desktop-330x140px-1.png", checkedAt: 2026-11-12 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/great-reef-slot/", checkedAt: 2026-11-29 }
+  - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-29 }
+  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/33_Great-Reef_desktop-330x140px-1.png", checkedAt: 2026-11-29 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25sea&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-12, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-12
-updatedAt: 2026-11-12
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
