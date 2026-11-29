@@ -9,8 +9,6 @@ subtypes: [video-slots]
 summary: Pragmatic Play 官方 African Elephant™ 採 5x4 盤面。轉輪上的特定位置可形成圖案，當次旋轉結束後轉為 Wild；三個 Scatter 可觸發十次免費旋轉，期間圖案機制更常啟動。
 rtp: 96.04
 maxWinMultiplier: 15000
-volatility: high
-volatilityNormalized: high
 releaseDate: 2023-04-10
 features: [free-spins, wild, scatter]
 bonusFeatures: [5x4 grid, Elephant Wild substitutes all symbols except Scatter, Pattern positions transform into Wilds after spin, Three Scatters trigger ten Free Spins, Pattern mechanic activates more frequently during Free Spins]
