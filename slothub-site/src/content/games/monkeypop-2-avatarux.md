@@ -5,7 +5,7 @@ displayNameZhHant: "猴子爆爆 2"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方介紹：續作結合消除連勝、格子倍率與免費旋轉機制。"
+summary: "AvatarUX 官方介紹：續作結合 PopWins 消除連勝、猴子祝福啟動的全局倍率與免費旋轉。"
 rtpVariants: [96, 94, 90]
 volatilityOriginal: "High"
 volatility: high
@@ -27,4 +27,4 @@ lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
 
-續作結合消除連勝、格子倍率與免費旋轉機制。
+續作結合 PopWins 消除連勝、猴子祝福啟動的全局倍率與免費旋轉；同一次旋轉中後續每次命中會讓全局倍率增加 1。

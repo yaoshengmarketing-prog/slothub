@@ -6,7 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：HipHopPop 以 PopWins 機制連續消除及擴展轉軸，搭配獎勵回合。"
-rtpVariants: [96, 94]
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Super High"
 volatility: very-high
 volatilityNormalized: very-high
