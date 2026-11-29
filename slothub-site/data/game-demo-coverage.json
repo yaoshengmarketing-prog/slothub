@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T15:11:31.436677+00:00",
+  "generatedAt": "2026-11-29T15:38:58.185Z",
   "checkedAt": "2026-11-29",
-  "gameCount": 1858,
+  "gameCount": 1868,
   "providerCount": 372,
-  "sourcePageCount": 4795,
+  "sourcePageCount": 4815,
   "counts": {
-    "access-restricted": 4,
+    "not-verified": 650,
     "available": 1214,
-    "not-verified": 640
+    "access-restricted": 4
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -6090,6 +6090,32 @@
       ]
     },
     {
+      "slug": "big-catch-xmas-avatarux",
+      "name": "聖誕大漁獲",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/11/BigCatch-X-Mass-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/11/BigCatch-X-Mass-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/big-catch-xmas/",
+          "finalUrl": "https://avatarux.com/games/big-catch-xmas/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "big-heist-bng",
       "name": "Big Heist",
       "provider": "bng",
@@ -8877,6 +8903,32 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayschilhtwo",
           "httpStatus": 200,
           "notes": "Exact embedded gameSymbol URL opened matching Demo loading view in Codex in-app browser"
+        }
+      ]
+    },
+    {
+      "slug": "captain-moregain-avatarux",
+      "name": "莫爾根船長",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/05/CaptainMoreGain-Web-Background-AvatarUX-1600x900px-2-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/05/CaptainMoreGain-Web-Background-AvatarUX-1600x900px-2-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/captain-moregain/",
+          "finalUrl": "https://avatarux.com/games/captain-moregain/",
+          "httpStatus": 200
         }
       ]
     },
@@ -28056,6 +28108,32 @@
       ]
     },
     {
+      "slug": "kitty-poppins-avatarux",
+      "name": "貓咪Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2023/04/722x540-Kittypopwins-bg-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2023/04/722x540-Kittypopwins-bg-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/kitty-poppins/",
+          "finalUrl": "https://avatarux.com/games/kitty-poppins/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "klowns-hacksaw",
       "name": "小丑",
       "provider": "hacksaw-gaming",
@@ -36859,6 +36937,32 @@
       ]
     },
     {
+      "slug": "pixiepop-avatarux",
+      "name": "精靈Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2023/05/PixiePop-bg-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2023/05/PixiePop-bg-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/pixiepop/",
+          "finalUrl": "https://avatarux.com/games/pixiepop/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "pizza-pizza-pizza-pragmatic-play",
       "name": "PIZZA! PIZZA? PIZZA!",
       "provider": "pragmatic-play",
@@ -37193,6 +37297,58 @@
       "url": "https://www.pragmaticplay.com/en/games/pot-of-fortune/",
       "accessType": "official-game-page",
       "presentation": "external"
+    },
+    {
+      "slug": "pots-of-power-dragons-blessing-avatarux",
+      "name": "能量魔罐：巨龍賜福",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/09/POTS_OF_POWER_DRAGONS_BLESSING_BG_PORTRAIT-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/09/POTS_OF_POWER_DRAGONS_BLESSING_BG_PORTRAIT-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/pots-of-power-dragons-blessing/",
+          "finalUrl": "https://avatarux.com/games/pots-of-power-dragons-blessing/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "pots-of-power-mummys-treasure-avatarux",
+      "name": "能量魔罐：木乃伊寶藏",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/08/bg_basegame_portrait-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/08/bg_basegame_portrait-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/pots-of-power-mummys-treasure/",
+          "finalUrl": "https://avatarux.com/games/pots-of-power-mummys-treasure/",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "pots-of-power-zeus-avatarux",
@@ -38818,6 +38974,32 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-27"
+    },
+    {
+      "slug": "reefpop-avatarux",
+      "name": "礁石 Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2023/01/FishyPop-background_landscape-722x540-v2-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2023/01/FishyPop-background_landscape-722x540-v2-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/reefpop/",
+          "finalUrl": "https://avatarux.com/games/reefpop/",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "reel-banks-pragmatic-play",
@@ -41103,6 +41285,32 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5sh",
           "httpStatus": 200,
           "notes": "Codex in-app browser followed exact official Shining Hot 5 Demo gameSymbol to a fully rendered reel grid with title, demo balance, stake and spin control. No spin or wager was initiated."
+        }
+      ]
+    },
+    {
+      "slug": "shippy-d-pop-avatarux",
+      "name": "船長流行派對",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/12/Shippy-D-POP-Background-01-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/12/Shippy-D-POP-Background-01-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/shippy-d-pop/",
+          "finalUrl": "https://avatarux.com/games/shippy-d-pop/",
+          "httpStatus": 200
         }
       ]
     },
@@ -47032,6 +47240,32 @@
       ]
     },
     {
+      "slug": "tikipop-spooky-temples-avatarux",
+      "name": "詭秘神廟之Tiki彈",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2024/09/TikiPop-ST-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2024/09/TikiPop-ST-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/tikipop-spooky-temples/",
+          "finalUrl": "https://avatarux.com/games/tikipop-spooky-temples/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "tikitopia-boosterbelt",
       "name": "TikiTopia BoosterBelt",
       "provider": "aloha-gaming",
@@ -50918,6 +51152,32 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25wildies",
           "httpStatus": 200,
           "notes": "Exact embedded gameSymbol URL opened matching Demo loading view in Codex in-app browser"
+        }
+      ]
+    },
+    {
+      "slug": "wildpops-avatarux",
+      "name": "百搭Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2021/10/wildpops_background-scaled-1-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2021/10/wildpops_background-scaled-1-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/wildpops/",
+          "finalUrl": "https://avatarux.com/games/wildpops/",
+          "httpStatus": 200
         }
       ]
     },
