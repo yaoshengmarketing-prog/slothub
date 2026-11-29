@@ -14,6 +14,7 @@ maxWinMultiplier: 20000
 maxWinLabelOriginal: "20,000x"
 winMechanism: ways-to-win
 releaseDate: 2022-09-29
+rtp: 96
 image: { src: /assets/games/zombie-apopalypse-avatarux.png, alt: "AvatarUX 官方 Zombie aPOPalypse 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2022/08/Zombie_Apopalypse_thumbmail_NC-300x300px.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
