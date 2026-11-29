@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Colossal Cash Zone 以 1970 年代風格呈現。中間轉軸可隨機出現 1×1、2×2 或 3×3 的大型符號；Cash Zone 符號在九個同款符號時可帶來最高 250 倍的倍數。Bonus 符號啟動免費旋轉，期間每轉可能出現最高 20 倍的隨機倍數；官方頁列出 RTP 96.50%。
+releaseDate: 2022-02-03
 rtp: 96.5
 maxWinMultiplier: 5000
 features: [multiplier, free-spins]

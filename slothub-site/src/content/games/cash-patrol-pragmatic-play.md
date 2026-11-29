@@ -8,6 +8,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Cash Patrol 是 5x3 轉輪的警匪主題遊戲，包含金錢收集、擴張 Wild、額外收集等功能。官方說明免費旋轉結束時還有最後一次逮捕機會，可帶來額外獎勵；官方列出的 RTP 為 96.50%。
+reels: 5x3
+rows: 3
+releaseDate: 2022-06-20
 rtp: 96.5
 maxWinMultiplier: 10500
 volatility: medium

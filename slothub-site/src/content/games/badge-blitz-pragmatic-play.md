@@ -8,6 +8,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Badge Blitz 是西部牛仔主題的 5×3 老虎機。六枚以上警長徽章可觸發 Hold & Spin，獎勵期間徽章變成金錢符號；三個以上 Scatter 可啟動免費旋轉。
+reels: 5x3
+rows: 3
 rtp: 96.5
 features: [wild, scatter, free-spins, hold-and-spin, respins, jackpot]
 bonusFeatures: [six badges trigger Hold and Spin with three starting spins, new badges and jackpot symbols reset the spin count, three Scatters trigger Free Spins with expanded Wilds]

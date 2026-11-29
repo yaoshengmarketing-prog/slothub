@@ -8,6 +8,14 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Irish Crown 是五軸、二十條賠線遊戲。三至九個皇冠可觸發 Big Money 即時獎勵；十個皇冠會啟動重轉獎勵。三個 Bonus 符號可帶來十次免費旋轉，更多 Scatter 可增加免費旋轉次數。
+rtp: 96.52
+maxWinMultiplier: 5000
+maxWinLabelOriginal: "wins of up to 5,000x"
+reels: 5x3
+rows: 3
+winMechanism: paylines
+winCount: 20
+releaseDate: 2025-01-09
 features: [scatter, free-spins, respins]
 bonusFeatures: [three to nine crowns award Big Money instant cash, ten crowns trigger Big Money Bonus respins, three Bonus symbols award ten Free Spins]
 gameId: "vs20irishcrown"

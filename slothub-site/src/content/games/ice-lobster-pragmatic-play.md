@@ -8,6 +8,13 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Ice Lobster 採五乘三盤面與二十條獎勵線，金魚 Wild 可替代 Scatter 與 Money 以外的符號。三至五個船錨 Scatter 符號分別啟動八、十二或十五次免費旋轉，免費旋轉期間 Scatter 位置會固定在盤面上。
+rtp: 96.06
+reels: 5x3
+rows: 3
+winMechanism: paylines
+winCount: 20
+volatilityOriginal: "high volatility"
+volatilityNormalized: high
 features: [wild, free-spins, multiplier]
 bonusFeatures: [golden fish Wild substitutes non Scatter and non Money symbols, three four or five anchor Scatter symbols award eight twelve or fifteen Free Spins, Scatter positions stay locked during Free Spins, Money symbols can carry values up to 1000x]
 gameId: "vs20stickypos"

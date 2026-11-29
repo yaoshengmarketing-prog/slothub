@@ -8,6 +8,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Eye of Spartacus 採 5×5 盤面，戰士百搭符號可能縱向擴展並隨機附帶 2 至 100 倍乘數。3 個金獅 Scatter 觸發 10 次免費旋轉；獎勵中每次擴展百搭出現可增加 1 次旋轉，並把畫面上的特定高價符號升級。
+reels: 5x5
+rows: 5
 rtp: 96.42
 maxWinMultiplier: 10000
 releaseDate: 2025-06-05

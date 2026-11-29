@@ -8,6 +8,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lucky Lightning 是 243 種得獎方式的遊戲，Lightning 符號可改變轉輪格局。前兩輪出現兩個 Wild 可啟動 Wild Respin and Collect；免費旋轉模式在 3×6 格局中最多提供五十次免費遊戲。官方 RTP 為 96.45%。
+rtp: 96.45
+winMechanism: ways-to-win
+winCount: 243
+releaseDate: 2021-06-17
 features: [wild, respins, free-spins]
 bonusFeatures: [Wild Respin and Collect, Growing Reels]
 gameId: "vswayslight"
