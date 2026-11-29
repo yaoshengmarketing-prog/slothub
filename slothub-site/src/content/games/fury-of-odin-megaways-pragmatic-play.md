@@ -10,7 +10,6 @@ winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Fury of Odin Megaways™ 採六軸可變高度盤面，最高 117649 種中獎方式；中獎後符號移除並補入新符號。Wild 可代替 Scatter 以外的符號，Fury 圖示可將下方位置變為 Wild，Mystery 符號可顯示相同符號。四個以上 Scatter 開啟免費旋轉，每次中獎使倍率增加 1x。官方列出的 RTP 為 95.97%，最高獎為 15000 倍。
 rtp: 95.97
 maxWinMultiplier: 15000
-volatilityNormalized: high
 features: [wild, scatter, cascading, free-spins, multiplier]
 bonusFeatures: [Six variable-height Megaways reels, Up to 117649 winning ways, Fury icon turns positions below into a Wild reel, Mystery symbols reveal matching symbols, Four or more Scatters trigger Free Spins, Each Free Spins win increases multiplier by 1x, 15000x maximum win]
 gameId: "vswaysfuryodin"
