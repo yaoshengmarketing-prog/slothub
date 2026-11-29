@@ -1,0 +1,33 @@
+---
+name: "Eye of the Panda"
+originalName: "Eye of the Panda"
+displayNameZhHant: "熊貓之眼"
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方介紹：5×5 遊戲的 Super Cascades 會在得獎後移除所有同種得獎符號；Wild Panda 參與同一支付線時倍率相乘。"
+rtpVariants: [96.26, 94.21, 92.25, 88.31]
+volatilityOriginal: "3 / 5"
+volatility: medium
+volatilityNormalized: medium
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "10,000x"
+reels: 5x5
+rows: 5
+winMechanism: paylines
+winCount: 27
+gameId: "1344"
+image: { src: /assets/games/eye-of-the-panda-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Eye of the Panda 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1344.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Eye of the Panda 單款頁", url: "https://www.hacksawgaming.com/games/eye-of-the-panda", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Eye of the Panda 玩法", url: "https://www.hacksawgaming.com/games/eye-of-the-panda", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1344.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
+
+5×5 遊戲的 Super Cascades 會在得獎後移除所有同種得獎符號；Wild Panda 參與同一支付線時倍率相乘。
