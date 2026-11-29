@@ -12,6 +12,7 @@ rows: 3
 winMechanism: paylines
 winCount: 25
 paylines: 25 lines
+rtp: 96.48
 features: [wild, free-spins]
 bonusFeatures: [Thor transforms royal symbols to Wild and Loki triggers mystery stacked symbols, Freyja adds random Wilds and Odin drops expanded Wilds, One blessing is guaranteed throughout Free Spins]
 gameId: "vs25asgard"
@@ -25,6 +26,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/05/thumb_Asgard_330x140-1.png", checkedAt: 2026-11-11 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25asgard&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-11, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-11
-updatedAt: 2026-11-11
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
