@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Great Rhino® Deluxe 的三個 Bonus 符號可觸發 10 次免費旋轉；基本遊戲出現兩組以上犀牛符號可啟動 Super Respin。官方頁列示 RTP 96.54%。官方頁與 Demo 的最高得獎倍數不同，因此本站暫不收錄該數值。
 rtp: 96.54
-maxWinMultiplier: 6242
-maxWinLabelOriginal: "6,242x maximum win"
 reels: 5x3
 rows: 3
 winMechanism: paylines

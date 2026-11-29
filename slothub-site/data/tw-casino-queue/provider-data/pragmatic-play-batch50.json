@@ -80,8 +80,6 @@
       "gameId": "vs20rhinoluxe",
       "fieldsAdded": [
         "rtp: 96.54",
-        "maxWinMultiplier: 6242",
-        "maxWinLabelOriginal: \"6,242x maximum win\"",
         "reels: 5x3",
         "rows: 3",
         "winMechanism: paylines",
@@ -94,19 +92,32 @@
         "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-rampaging-addition-to-great-rhino-series/"
       ],
       "missingFields": [
-        "volatilityOriginal"
+        "volatilityOriginal",
+        "maxWinMultiplier"
       ],
       "missingDataUrlsTried": [
         "https://www.pragmaticplay.com/en/games/great-rhino-deluxe-slot/",
-        "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-rampaging-addition-to-great-rhino-series/"
+        "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-rampaging-addition-to-great-rhino-series/",
+        "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20rhinoluxe&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD"
       ],
       "matchConfidence": "high",
       "matchNote": "Existing published page matched exact first-party single-game URL and gameSymbol ID; official Basic Game Info and description checked.",
       "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2020/07/GR_Deluxe™_EN_339x180_03.png",
       "demoUrl": "https://www.pragmaticplay.com/en/games/great-rhino-deluxe-slot/",
       "cautions": [
-        "Feature/jackpot values were not treated as whole-game max win."
-      ]
+        "Feature/jackpot values were not treated as whole-game max win.",
+        "Official page and news say 6,242x, but exact official Demo says 6,000x; whole-game max win withheld pending reconciliation."
+      ],
+      "officialMaxWinConflict": {
+        "gamePageAndNews": "6,242x",
+        "officialDemo": "6,000x",
+        "decision": "withheld",
+        "urls": [
+          "https://www.pragmaticplay.com/en/games/great-rhino-deluxe-slot/",
+          "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-rampaging-addition-to-great-rhino-series/",
+          "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20rhinoluxe&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD"
+        ]
+      }
     },
     {
       "queueIds": [
