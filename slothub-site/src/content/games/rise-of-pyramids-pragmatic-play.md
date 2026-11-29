@@ -1,7 +1,8 @@
 ---
 name: Rise of Pyramids
+displayNameZhHant: 金字塔崛起
 originalName: Rise of Pyramids
-aliases: []
+aliases: ["Rise of Pyramids"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Yum Yum PowerWays
+displayNameZhHant: 好吃 Powerways
 originalName: Yum Yum PowerWays
-aliases: [Yum Yum PowerWays®]
+aliases: ["Yum Yum PowerWays®","Yum Yum PowerWays"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

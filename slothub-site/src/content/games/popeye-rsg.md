@@ -1,5 +1,6 @@
 ---
 name: 大力水手
+displayNameZhHant: 大力水手
 aliases: []
 relatedGames: []
 provider: rsg

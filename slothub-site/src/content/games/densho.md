@@ -1,7 +1,8 @@
 ---
 name: Densho
+displayNameZhHant: 伝承
 originalName: Densho
-aliases: []
+aliases: ["Densho"]
 relatedGames: []
 provider: hacksaw-gaming
 primaryType: slots

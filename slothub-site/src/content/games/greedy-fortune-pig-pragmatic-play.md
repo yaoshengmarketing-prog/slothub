@@ -1,7 +1,8 @@
 ---
 name: Greedy Fortune Pig
+displayNameZhHant: 貪財豬
 originalName: Greedy Fortune Pig
-aliases: []
+aliases: ["Greedy Fortune Pig"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

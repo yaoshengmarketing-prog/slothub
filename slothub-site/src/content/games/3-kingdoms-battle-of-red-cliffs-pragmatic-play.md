@@ -1,7 +1,8 @@
 ---
 name: 3 Kingdoms – Battle of Red Cliffs™
+displayNameZhHant: 三國
 originalName: 3 Kingdoms – Battle of Red Cliffs™
-aliases: [3 Kingdoms - Battle of Red Cliffs, 3 Kingdoms Battle of Red Cliffs]
+aliases: ["3 Kingdoms - Battle of Red Cliffs","3 Kingdoms Battle of Red Cliffs","3 Kingdoms – Battle of Red Cliffs™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

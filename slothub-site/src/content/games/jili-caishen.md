@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 6750
 maxWinLabelOriginal: "MAX WIN: 6750X"
 paylines: "Official field label Paylines; value 9 paylines"
-bonusFeatures: ["Publish Time: 2022.08"]
+bonusFeatures: []
+releasePeriod: "2022-08"
 gameId: "144"
 image: { src: /assets/games/jili-caishen.png, alt: JILI 官方 JILI CAISHEN 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/vsHrw9PzR4gkPPNn2XcJojiqtdiD2nyiyD8GN60E.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

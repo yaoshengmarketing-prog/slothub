@@ -1,5 +1,6 @@
 ---
 name: 武媚娘
+displayNameZhHant: 武媚娘
 aliases: []
 relatedGames: []
 provider: rsg

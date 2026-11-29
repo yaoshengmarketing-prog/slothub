@@ -1,7 +1,8 @@
 ---
 name: Majestic Express – Gold Run
+displayNameZhHant: 金礦特快車
 originalName: Majestic Express – Gold Run
-aliases: [Majestic Express - Gold Run]
+aliases: ["Majestic Express - Gold Run","Majestic Express – Gold Run"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

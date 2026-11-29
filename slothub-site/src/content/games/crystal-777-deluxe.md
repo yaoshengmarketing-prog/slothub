@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1,000x"
 paylines: "9 Lines"
-bonusFeatures: ["Publish Time: 2025.09"]
+bonusFeatures: []
+releasePeriod: "2025-09"
 gameId: "447"
 image: { src: /assets/games/crystal-777-deluxe.png, alt: JILI 官方 Crystal 777 DELUXE 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/IEjbi6C1WnJBDEWBkNQ4MDXYAG62W1Ii4BPeTMdr.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

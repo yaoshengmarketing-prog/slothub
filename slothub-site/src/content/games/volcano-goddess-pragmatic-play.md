@@ -1,7 +1,8 @@
 ---
 name: Volcano Goddess
+displayNameZhHant: 火山女神
 originalName: Volcano Goddess
-aliases: []
+aliases: ["Volcano Goddess"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

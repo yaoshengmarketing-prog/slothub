@@ -1,7 +1,8 @@
 ---
 name: Crown of Fire
+displayNameZhHant: 王冠之火
 originalName: Crown of Fire
-aliases: []
+aliases: ["Crown of Fire"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

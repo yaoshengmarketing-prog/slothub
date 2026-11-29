@@ -1,7 +1,8 @@
 ---
 name: Big Bass Halloween 2
+displayNameZhHant: 瘋狂大鱸魚萬聖節2
 originalName: Big Bass Halloween 2
-aliases: [Big Bass Halloween II]
+aliases: ["Big Bass Halloween II","Big Bass Halloween 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

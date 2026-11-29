@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2019.12"]
+bonusFeatures: []
+releasePeriod: "2019-12"
 gameId: "17"
 image: { src: /assets/games/shanghai-beauty-jili.png, alt: JILI 官方 Shanghai Beauty 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/XJsWYaFhZtz4szT4NuPihSsPWts5Lw3aPuYdP2Un.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

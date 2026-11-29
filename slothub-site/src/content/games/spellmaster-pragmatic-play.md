@@ -1,7 +1,8 @@
 ---
 name: Spellmaster
+displayNameZhHant: 魔咒大師
 originalName: Spellmaster
-aliases: [Spell Master]
+aliases: ["Spell Master","Spellmaster"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

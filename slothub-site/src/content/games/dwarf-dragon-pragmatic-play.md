@@ -1,7 +1,8 @@
 ---
 name: Dwarf & Dragon
+displayNameZhHant: 矮人和龍
 originalName: Dwarf & Dragon
-aliases: []
+aliases: ["Dwarf & Dragon"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

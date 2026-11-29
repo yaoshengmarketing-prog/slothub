@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 3600 ways"
 winMechanism: ways-to-win
 winCount: 3600
-bonusFeatures: ["Publish Time: 2025.07"]
+bonusFeatures: []
+releasePeriod: "2025-07"
 gameId: "518"
 image: { src: /assets/games/circus-joker-4096.png, alt: JILI 官方 Circus Joker 4096 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/oJAgaXCtjUIuf1J9sYSQuJcu7FpIzmUuZwHL40Gc.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

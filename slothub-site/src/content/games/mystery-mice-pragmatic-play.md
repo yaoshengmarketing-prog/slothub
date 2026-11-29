@@ -1,7 +1,8 @@
 ---
 name: Mystery Mice
+displayNameZhHant: 神鼠
 originalName: Mystery Mice
-aliases: []
+aliases: ["Mystery Mice"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

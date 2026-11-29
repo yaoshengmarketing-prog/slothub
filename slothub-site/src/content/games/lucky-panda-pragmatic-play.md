@@ -1,7 +1,8 @@
 ---
 name: Lucky Panda
+displayNameZhHant: 熊貓福星
 originalName: Lucky Panda
-aliases: []
+aliases: ["Lucky Panda"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

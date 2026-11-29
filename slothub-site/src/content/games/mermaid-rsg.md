@@ -1,5 +1,6 @@
 ---
 name: 人魚傳說
+displayNameZhHant: 人魚傳說
 aliases: []
 relatedGames: []
 provider: rsg

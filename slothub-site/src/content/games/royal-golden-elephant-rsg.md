@@ -1,5 +1,6 @@
 ---
 name: 皇家金象
+displayNameZhHant: 皇家金象
 aliases: []
 relatedGames: []
 provider: rsg

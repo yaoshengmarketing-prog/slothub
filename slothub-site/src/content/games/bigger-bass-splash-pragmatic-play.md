@@ -1,7 +1,8 @@
 ---
 name: Bigger Bass Splash
+displayNameZhHant: 超瘋大鱸魚濺水
 originalName: Bigger Bass Splash
-aliases: []
+aliases: ["Bigger Bass Splash"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

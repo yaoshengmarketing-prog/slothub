@@ -1,7 +1,8 @@
 ---
 name: Witch Heart Megaways
+displayNameZhHant: 魔女之心Megaways
 originalName: Witch Heart Megaways
-aliases: []
+aliases: ["Witch Heart Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

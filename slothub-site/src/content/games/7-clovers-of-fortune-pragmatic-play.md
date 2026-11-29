@@ -1,7 +1,8 @@
 ---
 name: 7 Clovers of Fortune
+displayNameZhHant: 7幸運草
 originalName: 7 Clovers of Fortune
-aliases: []
+aliases: ["7 Clovers of Fortune"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

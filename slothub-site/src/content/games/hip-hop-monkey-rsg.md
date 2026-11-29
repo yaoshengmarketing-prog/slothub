@@ -1,5 +1,6 @@
 ---
 name: 嘻哈金剛
+displayNameZhHant: 嘻哈金剛
 aliases: []
 relatedGames: []
 provider: rsg

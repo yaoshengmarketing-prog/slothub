@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
 paylines: "Official field label Paylines; value Cluster Pays"
-bonusFeatures: ["Publish Time: 2025.05"]
+bonusFeatures: []
+releasePeriod: "2025-05"
 gameId: "461"
 image: { src: /assets/games/pirate-queen-2.png, alt: JILI 官方 Pirate Queen 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/kUhttyFF62N0mKDTzj6CDMCNTWOA5VcXnfTYEzEh.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,5 +1,6 @@
 ---
 name: 泰好運
+displayNameZhHant: 泰好運
 aliases: []
 relatedGames: []
 provider: rsg

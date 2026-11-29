@@ -1,7 +1,8 @@
 ---
 name: Fire Hot 5
+displayNameZhHant: 熱火 5
 originalName: Fire Hot 5
-aliases: []
+aliases: ["Fire Hot 5"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Castle of Fire
+displayNameZhHant: 烈火城堡
 originalName: Castle of Fire
-aliases: []
+aliases: ["Castle of Fire"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

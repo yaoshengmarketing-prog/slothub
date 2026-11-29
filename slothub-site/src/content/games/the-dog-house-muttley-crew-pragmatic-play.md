@@ -1,7 +1,8 @@
 ---
 name: The Dog House Muttley Crew
+displayNameZhHant: 汪汪之家 – 穆特利夥伴
 originalName: The Dog House – Muttley Crew
-aliases: [The Dog House - Muttley Crew]
+aliases: ["The Dog House - Muttley Crew","The Dog House Muttley Crew"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

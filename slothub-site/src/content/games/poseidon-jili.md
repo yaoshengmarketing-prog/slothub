@@ -11,7 +11,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
 paylines: "Official field label Paylines; value 8↑ Same"
-bonusFeatures: ["Publish Time: 2024.09"]
+bonusFeatures: []
+releasePeriod: "2024-09"
 gameId: "375"
 image: { src: /assets/games/poseidon-jili.png, alt: JILI 官方 Poseidon 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/jTmRGs1p07DbqHmo4wvw9A0CSGp6U6SPKLqX3Opi.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

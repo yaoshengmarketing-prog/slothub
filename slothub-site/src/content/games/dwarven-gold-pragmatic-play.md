@@ -1,5 +1,6 @@
 ---
 name: Dwarven Gold
+displayNameZhHant: Dwarven Gold
 originalName: Dwarven Gold
 aliases: []
 relatedGames: []

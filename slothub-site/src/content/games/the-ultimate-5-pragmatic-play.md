@@ -1,7 +1,8 @@
 ---
 name: The Ultimate 5
+displayNameZhHant: 終極之5
 originalName: The Ultimate 5
-aliases: []
+aliases: ["The Ultimate 5"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000x"
 paylines: "5 Lines"
-bonusFeatures: ["Publish Time: 2026.7"]
+bonusFeatures: []
+releasePeriod: "2026-07"
 gameId: "635"
 image: { src: /assets/games/jokers-fortune.png, alt: JILI 官方 Joker's Fortune 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/akdKEXvStHumbBUcEY0x4SNd32cRRsYGVXgyJdhB.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

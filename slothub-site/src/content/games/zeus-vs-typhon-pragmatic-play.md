@@ -1,7 +1,8 @@
 ---
 name: Zeus vs Typhon
+displayNameZhHant: 宙斯 vs 堤豐
 originalName: Zeus vs Typhon
-aliases: []
+aliases: ["Zeus vs Typhon"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

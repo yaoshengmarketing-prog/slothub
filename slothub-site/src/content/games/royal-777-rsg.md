@@ -1,5 +1,6 @@
 ---
 name: 皇家777
+displayNameZhHant: 皇家777
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,7 +1,8 @@
 ---
 name: Mystic Wishes
+displayNameZhHant: 奇異之願
 originalName: Mystic Wishes
-aliases: []
+aliases: ["Mystic Wishes"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

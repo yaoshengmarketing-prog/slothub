@@ -1,7 +1,8 @@
 ---
 name: Infective Wild™
+displayNameZhHant: 狂野感染
 originalName: Infective Wild™
-aliases: [Infective Wild]
+aliases: ["Infective Wild","Infective Wild™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

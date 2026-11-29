@@ -1,7 +1,8 @@
 ---
 name: Yeti Quest
+displayNameZhHant: 雪人探索
 originalName: Yeti Quest
-aliases: []
+aliases: ["Yeti Quest"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Captain Kraken Megaways
+displayNameZhHant: 克拉肯船長Megaways
 originalName: Captain Kraken Megaways
-aliases: []
+aliases: ["Captain Kraken Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

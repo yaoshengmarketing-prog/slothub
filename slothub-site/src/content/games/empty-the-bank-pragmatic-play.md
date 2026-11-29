@@ -1,7 +1,8 @@
 ---
 name: Empty the Bank
+displayNameZhHant: 盜空銀行
 originalName: Empty the Bank
-aliases: [Empty the Bank™]
+aliases: ["Empty the Bank™","Empty the Bank"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

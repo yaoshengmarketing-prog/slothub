@@ -1,7 +1,8 @@
 ---
 name: Running Sushi
+displayNameZhHant: 跑步壽司
 originalName: Running Sushi
-aliases: []
+aliases: ["Running Sushi"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

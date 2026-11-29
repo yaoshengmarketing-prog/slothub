@@ -1,7 +1,8 @@
 ---
 name: 5 Lions Reborn
+displayNameZhHant: 5金獅重生
 originalName: 5 Lions Reborn
-aliases: []
+aliases: ["5 Lions Reborn"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

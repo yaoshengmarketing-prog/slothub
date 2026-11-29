@@ -1,5 +1,7 @@
 ---
 name: Shadow of Dominion
+displayNameZhHant: 統治之影
+aliases: ["Shadow of Dominion"]
 provider: slotmill
 primaryType: slots
 subtypes: [cluster-pays, video-slots]

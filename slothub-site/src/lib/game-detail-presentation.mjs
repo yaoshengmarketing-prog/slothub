@@ -86,6 +86,7 @@ export function buildGameDetailPresentation(game) {
       minBet: game.minBet,
       maxBet: game.maxBet,
       releaseDate: game.releaseDate,
+      releasePeriod: game.releasePeriod,
       gameId: game.gameId,
     },
     trust: {

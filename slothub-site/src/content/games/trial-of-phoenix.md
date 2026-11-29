@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 729~15625 Ways"
-bonusFeatures: ["Publish Time: 2024.03"]
+bonusFeatures: []
+releasePeriod: "2024-03"
 gameId: "208"
 image: { src: /assets/games/trial-of-phoenix.png, alt: JILI 官方 Trial of Phoenix 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/N0ObtVvimsYAGsfVkhpnDiKjw9MyTd8rH4CpWuCj.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

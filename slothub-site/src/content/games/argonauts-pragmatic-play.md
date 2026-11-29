@@ -1,7 +1,8 @@
 ---
 name: Argonauts
+displayNameZhHant: 阿爾戈英雄
 originalName: Argonauts
-aliases: []
+aliases: ["Argonauts"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

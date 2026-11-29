@@ -2,7 +2,7 @@
 name: Starlight Princess 1000™
 originalName: Starlight Princess 1000™
 displayNameZhHant: 星光公主1000
-aliases: [Starlight Princess 1000, 星光公主 1000]
+aliases: ["Starlight Princess 1000","星光公主 1000"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

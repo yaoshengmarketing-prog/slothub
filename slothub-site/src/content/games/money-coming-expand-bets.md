@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
 paylines: "Official field label Paylines; value 1 Line"
-bonusFeatures: ["Publish Time: 2024.06"]
+bonusFeatures: []
+releasePeriod: "2024-06"
 gameId: "302"
 image: { src: /assets/games/money-coming-expand-bets.png, alt: JILI 官方 Money Coming Expand Bets 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/n5LnxPCAJruglnvlflGwWv90X7ONRucIu6kBgNrh.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

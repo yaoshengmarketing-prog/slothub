@@ -1,5 +1,6 @@
 ---
 name: 賞金獵人
+displayNameZhHant: 賞金獵人
 aliases: []
 relatedGames: []
 provider: rsg

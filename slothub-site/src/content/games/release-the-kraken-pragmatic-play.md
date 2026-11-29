@@ -1,7 +1,8 @@
 ---
 name: Release the Kraken®
+displayNameZhHant: 解放海怪
 originalName: Release the Kraken®
-aliases: [Release the Kraken]
+aliases: ["Release the Kraken","Release the Kraken®"]
 relatedGames: [release-the-kraken-2-pragmatic-play, release-the-kraken-megaways-pragmatic-play]
 provider: pragmatic-play
 primaryType: slots

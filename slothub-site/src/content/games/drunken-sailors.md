@@ -1,7 +1,8 @@
 ---
 name: Drunken Sailors
+displayNameZhHant: 酒醉水手
 originalName: Drunken Sailors
-aliases: [醉酒水手]
+aliases: ["醉酒水手","Drunken Sailors"]
 relatedGames: []
 provider: slotmill
 primaryType: slots

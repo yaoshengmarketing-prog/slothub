@@ -1,7 +1,8 @@
 ---
 name: Snow Party
+displayNameZhHant: 冰雪狂歡派對
 originalName: Snow Party
-aliases: []
+aliases: ["Snow Party"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

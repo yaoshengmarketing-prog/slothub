@@ -1,7 +1,8 @@
 ---
 name: Fire Strike 2
+displayNameZhHant: 紅火暴擊2
 originalName: Fire Strike 2
-aliases: [Fire Strike 2™]
+aliases: ["Fire Strike 2™","Fire Strike 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

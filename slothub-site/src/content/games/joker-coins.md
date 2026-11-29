@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
 paylines: "5 Lines"
-bonusFeatures: ["Publish Time: 2025.11"]
+bonusFeatures: []
+releasePeriod: "2025-11"
 gameId: "529"
 image: { src: /assets/games/joker-coins.png, alt: JILI 官方 Joker Coins 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/z8tZ5HVyHaEsK5C4whbvjBhwLkKN42St0BD8a1zh.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

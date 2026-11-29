@@ -1,7 +1,8 @@
 ---
 name: Voodoo Magic™
+displayNameZhHant: 惡毒魔法
 originalName: Voodoo Magic™
-aliases: [Voodoo Magic]
+aliases: ["Voodoo Magic","Voodoo Magic™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

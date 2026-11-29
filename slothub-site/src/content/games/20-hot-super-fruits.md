@@ -1,7 +1,8 @@
 ---
 name: 20 Hot Super Fruits
+displayNameZhHant: 20個超級熱力水果
 originalName: 20 Hot Super Fruits
-aliases: []
+aliases: ["20 Hot Super Fruits"]
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]

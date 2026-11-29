@@ -1,7 +1,8 @@
 ---
 name: Emotiwins
+displayNameZhHant: 勝利表情
 originalName: Emotiwins
-aliases: []
+aliases: ["Emotiwins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

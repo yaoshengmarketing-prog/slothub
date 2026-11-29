@@ -1,7 +1,8 @@
 ---
 name: Spirit of Adventure
+displayNameZhHant: 尋寶冒險精神
 originalName: Spirit of Adventure
-aliases: [Spirit of Adventure™]
+aliases: ["Spirit of Adventure™","Spirit of Adventure"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

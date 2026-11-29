@@ -1,7 +1,8 @@
 ---
 name: Big Bass Day at the Races
+displayNameZhHant: 瘋狂大鱸魚競賽
 originalName: Big Bass Day at the Races
-aliases: []
+aliases: ["Big Bass Day at the Races"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

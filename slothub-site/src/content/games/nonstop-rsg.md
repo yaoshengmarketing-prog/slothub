@@ -1,5 +1,6 @@
 ---
 name: 永不停止
+displayNameZhHant: 永不停止
 aliases: []
 relatedGames: []
 provider: rsg

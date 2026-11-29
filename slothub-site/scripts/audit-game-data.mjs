@@ -15,7 +15,7 @@ const records = files.map((file) => {
 const fields = [
   'rtpVariants', 'volatilityOriginal', 'volatilityNormalized', 'maxWinMultiplier',
   'reels', 'rows', 'winMechanism', 'winCount', 'features', 'bonusBuy',
-  'jackpotType', 'minBet', 'maxBet', 'releaseDate', 'gameId', 'sources', 'lastVerifiedAt',
+  'jackpotType', 'minBet', 'maxBet', 'releaseDate', 'releasePeriod', 'playSummary', 'freeGameTrigger', 'gameId', 'sources', 'lastVerifiedAt',
 ];
 const normalizedVolatilities = new Set(['low', 'medium', 'medium-high', 'high', 'very-high']);
 const winMechanisms = new Set(['paylines', 'ways-to-win', 'megaways', 'cluster-pays', 'pay-anywhere', 'other']);

@@ -1,7 +1,8 @@
 ---
 name: Hundreds and Thousands
+displayNameZhHant: 繽紛萬千
 originalName: Hundreds and Thousands
-aliases: []
+aliases: ["Hundreds and Thousands"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

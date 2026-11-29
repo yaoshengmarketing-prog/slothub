@@ -1,7 +1,8 @@
 ---
 name: Sleeping Dragon
+displayNameZhHant: 沉睡之龍
 originalName: Sleeping Dragon
-aliases: []
+aliases: ["Sleeping Dragon"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

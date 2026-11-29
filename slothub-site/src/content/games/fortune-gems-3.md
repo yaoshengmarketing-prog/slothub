@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10125
 maxWinLabelOriginal: "MAX WIN: 10125x"
 paylines: "Official field label Paylines; value 5 Lines"
-bonusFeatures: ["Publish Time: 2024.04"]
+bonusFeatures: []
+releasePeriod: "2024-04"
 gameId: "300"
 image: { src: /assets/games/fortune-gems-3.png, alt: JILI 官方 Fortune Gems 3 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/8lYBJBMzSLs2Rb6DTsHe4h8jmBfVeeUElsE8qbWa.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

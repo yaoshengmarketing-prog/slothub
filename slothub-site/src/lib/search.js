@@ -1,9 +1,13 @@
 const punctuation = /[\p{P}\p{S}\s]+/gu;
+// Lobby spelling variants share a search key; the displayed names remain untouched.
+const variantGroups = ['錘鎚槌锤', '台臺', '裡裏里'];
+const variantKey = new Map(variantGroups.flatMap((group) => [...group].map((character) => [character, [...group][0]])));
 
 export function normalizeSearch(value) {
   return String(value ?? '')
     .normalize('NFKC')
     .toLocaleLowerCase('zh-Hant-TW')
+    .replace(/[錘鎚槌锤台臺裡裏里]/gu, (character) => variantKey.get(character) ?? character)
     .replace(/[\p{P}\p{S}]+/gu, ' ')
     .split(/\s+/)
     .filter((token) => token && token !== 'of')
@@ -46,9 +50,12 @@ function scoreItem(item, query) {
 export function rankSearch(items, rawQuery, limit = 8) {
   const query = normalizeSearch(rawQuery);
   if (!query) return [];
-  return items
+  const scored = items
     .map((item, index) => ({ item, index, score: scoreItem(item, query) }))
-    .filter(({ score }) => Number.isFinite(score))
+    .filter(({ score }) => Number.isFinite(score));
+  const hasNameMatch = /\p{Script=Han}/u.test(query) && scored.some(({ score }) => score <= 3);
+  return scored
+    .filter(({ score }) => !hasNameMatch || score <= 3)
     .sort((a, b) => a.score - b.score || normalizeSearch(a.item.title).length - normalizeSearch(b.item.title).length || a.index - b.index)
     .slice(0, limit)
     .map(({ item }) => item);

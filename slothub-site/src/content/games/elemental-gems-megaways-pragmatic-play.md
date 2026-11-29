@@ -1,7 +1,8 @@
 ---
 name: Elemental Gems Megaways
+displayNameZhHant: 五行寶石 Megaways
 originalName: Elemental Gems Megaways
-aliases: [Elemental Gems Megaways™]
+aliases: ["Elemental Gems Megaways™","Elemental Gems Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

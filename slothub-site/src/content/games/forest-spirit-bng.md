@@ -2,7 +2,7 @@
 name: "Forest Spirit"
 originalName: "Forest Spirit"
 displayNameZhHant: "德魯伊之森－集鴻運"
-aliases: []
+aliases: ["德魯伊之森-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 40 paylines"
-bonusFeatures: ["Publish Time: 2022.12"]
+bonusFeatures: []
+releasePeriod: "2022-12"
 gameId: "145"
 image: { src: /assets/games/neko-fortune.png, alt: JILI 官方 Neko Fortune 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/VZRGHowsPgKVO4Wx1Cg1zaK6UBmN1MVjMHzBuHTA.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

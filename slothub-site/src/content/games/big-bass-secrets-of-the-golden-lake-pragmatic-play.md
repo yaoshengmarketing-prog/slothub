@@ -1,7 +1,8 @@
 ---
 name: Big Bass Secrets of the Golden Lake
+displayNameZhHant: 瘋狂大鱸魚黃金湖的秘密
 originalName: Big Bass Secrets of the Golden Lake
-aliases: []
+aliases: ["Big Bass Secrets of the Golden Lake"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

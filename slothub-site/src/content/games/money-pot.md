@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3,000 X"
 paylines: "Official field label Paylines; value 3 LINES"
-bonusFeatures: ["Publish Time: 2024.10"]
+bonusFeatures: []
+releasePeriod: "2024-10"
 gameId: "379"
 image: { src: /assets/games/money-pot.png, alt: JILI 官方 Money Pot 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/8EMbE7YHdIcdRIeV01hkHMOM13767NMs4EXrAfqN.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

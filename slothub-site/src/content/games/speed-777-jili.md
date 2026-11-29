@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 5"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "27"
 image: { src: /assets/games/speed-777-jili.png, alt: JILI 官方 Speed 777 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/NCZbvwZLfx57PHKRckx5dIaHNmMGcYOcYFNXvYYT.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

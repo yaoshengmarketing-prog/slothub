@@ -1,5 +1,6 @@
 ---
 name: 金豬爆吉
+displayNameZhHant: 金豬爆吉
 aliases: []
 relatedGames: []
 provider: rsg

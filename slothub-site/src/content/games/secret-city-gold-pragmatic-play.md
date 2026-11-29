@@ -1,7 +1,8 @@
 ---
 name: Secret City Gold
+displayNameZhHant: 神秘黃金之城
 originalName: Secret City Gold
-aliases: []
+aliases: ["Secret City Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

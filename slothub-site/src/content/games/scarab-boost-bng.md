@@ -2,7 +2,7 @@
 name: "Scarab Boost"
 originalName: "Scarab Boost"
 displayNameZhHant: "聖甲降臨－集鴻運"
-aliases: ["圣甲降临-集鸿运"]
+aliases: ["圣甲降临-集鸿运","聖甲降臨-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

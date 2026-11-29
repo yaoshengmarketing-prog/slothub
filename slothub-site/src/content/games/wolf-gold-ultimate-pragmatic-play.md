@@ -1,7 +1,8 @@
 ---
 name: Wolf Gold Ultimate
+displayNameZhHant: 野狼黃金終極
 originalName: Wolf Gold Ultimate
-aliases: []
+aliases: ["Wolf Gold Ultimate"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: Super Serge
+displayNameZhHant: Super Serge
 originalName: Super Serge
 aliases: []
 relatedGames: []

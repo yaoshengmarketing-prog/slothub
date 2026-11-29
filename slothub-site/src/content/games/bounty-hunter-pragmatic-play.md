@@ -1,7 +1,8 @@
 ---
 name: Bounty Hunter
+displayNameZhHant: 黑金獵手
 originalName: Bounty Hunter
-aliases: []
+aliases: ["Bounty Hunter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

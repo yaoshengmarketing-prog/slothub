@@ -1,7 +1,8 @@
 ---
 name: Fury of Anubis
+displayNameZhHant: 冥神阿努比斯之怒
 originalName: Fury of Anubis
-aliases: []
+aliases: ["Fury of Anubis"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Tic Tac Take
+displayNameZhHant: 井字遊戲
 originalName: Tic Tac Take
-aliases: []
+aliases: ["Tic Tac Take"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

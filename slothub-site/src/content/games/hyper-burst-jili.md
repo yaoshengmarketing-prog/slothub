@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000X"
 paylines: "Official field label Paylines; value 10"
-bonusFeatures: ["Publish Time: 2019.04"]
+bonusFeatures: []
+releasePeriod: "2019-04"
 gameId: "14"
 image: { src: /assets/games/hyper-burst-jili.png, alt: JILI 官方 HYPER BURST 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

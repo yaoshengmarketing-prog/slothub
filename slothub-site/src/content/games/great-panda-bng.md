@@ -2,7 +2,7 @@
 name: "Great Panda"
 originalName: "Great Panda"
 displayNameZhHant: "福胖達－集鴻運"
-aliases: []
+aliases: ["福胖達 - 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

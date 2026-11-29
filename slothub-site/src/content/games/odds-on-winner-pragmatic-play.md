@@ -1,7 +1,8 @@
 ---
 name: Odds On Winner
+displayNameZhHant: 領跑者加油
 originalName: Odds On Winner
-aliases: []
+aliases: ["Odds On Winner"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

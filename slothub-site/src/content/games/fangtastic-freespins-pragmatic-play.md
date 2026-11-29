@@ -1,7 +1,8 @@
 ---
 name: Fangtastic Freespins
+displayNameZhHant: 超勁爆免費旋轉
 originalName: Fangtastic Freespins
-aliases: []
+aliases: ["Fangtastic Freespins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

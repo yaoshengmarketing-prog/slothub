@@ -2,7 +2,7 @@
 name: "Storm of Seth 2: Awakening"
 originalName: "Storm of Seth 2: Awakening"
 displayNameZhHant: 戰神賽特2－覺醒之力
-aliases: [戰神賽特2, 戰神賽特 2, 覺醒之力, Storm Seth 2, 戰神賽特二代]
+aliases: ["戰神賽特2","戰神賽特 2","覺醒之力","Storm Seth 2","戰神賽特二代","戰神賽特2 覺醒之力","戰神賽特2覺醒之力 Storm of Seth Awakening"]
 seriesId: storm-of-seth
 seriesNameZhHant: 戰神賽特系列
 installment: 2

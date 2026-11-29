@@ -1,7 +1,8 @@
 ---
 name: Lucky Mouse
+displayNameZhHant: 福氣鼠
 originalName: Lucky Mouse
-aliases: []
+aliases: ["Lucky Mouse"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

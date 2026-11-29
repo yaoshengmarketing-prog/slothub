@@ -1,7 +1,8 @@
 ---
 name: Great Rhino®
+displayNameZhHant: 龐大犀牛
 originalName: Great Rhino®
-aliases: [Great Rhino]
+aliases: ["Great Rhino","Great Rhino®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

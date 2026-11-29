@@ -1,5 +1,6 @@
 ---
 name: 瘋狂博士
+displayNameZhHant: 瘋狂博士
 aliases: []
 relatedGames: []
 provider: rsg

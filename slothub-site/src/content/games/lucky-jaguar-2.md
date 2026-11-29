@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "5 LINES"
-bonusFeatures: ["Publish Time: 2026.02"]
+bonusFeatures: []
+releasePeriod: "2026-02"
 gameId: "536"
 image: { src: /assets/games/lucky-jaguar-2.png, alt: JILI 官方 Lucky Jaguar 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/qlgPbeHXbqeBcrxscJDJotSUX796QwlphgsLYPG5.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

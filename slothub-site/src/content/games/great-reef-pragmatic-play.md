@@ -1,7 +1,8 @@
 ---
 name: Great Reef
+displayNameZhHant: 大堡礁
 originalName: Great Reef
-aliases: []
+aliases: ["Great Reef"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

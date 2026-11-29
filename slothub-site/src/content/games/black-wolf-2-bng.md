@@ -2,7 +2,7 @@
 name: "Black Wolf 2"
 originalName: "Black Wolf 2"
 displayNameZhHant: "黑狼2－集鴻運"
-aliases: []
+aliases: ["⿊狼2-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

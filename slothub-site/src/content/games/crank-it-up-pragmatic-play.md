@@ -1,7 +1,8 @@
 ---
 name: Crank It Up
+displayNameZhHant: 全面啟動
 originalName: Crank It Up
-aliases: []
+aliases: ["Crank It Up"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

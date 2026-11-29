@@ -9,7 +9,8 @@ summary: JILI 官方將 Arena Fighter 列為 Slot，標示最高 10,000 倍，�
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
-bonusFeatures: ["Publish Time: 2024.02"]
+bonusFeatures: []
+releasePeriod: "2024-02"
 gameId: "228"
 image: { src: /assets/games/arena-fighter.png, alt: JILI 官方 Arena Fighter 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/c5VgTbR3axH1Xv9noEJdJygBF8yn8dL2pGZ2f76w.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

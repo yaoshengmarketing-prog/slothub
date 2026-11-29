@@ -1,5 +1,6 @@
 ---
 name: 聚寶財神
+displayNameZhHant: 聚寶財神
 aliases: []
 relatedGames: []
 provider: rsg

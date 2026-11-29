@@ -1,7 +1,8 @@
 ---
 name: Cowboy Coins™
+displayNameZhHant: 牛仔金幣
 originalName: Cowboy Coins™
-aliases: [Cowboy Coins]
+aliases: ["Cowboy Coins","Cowboy Coins™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

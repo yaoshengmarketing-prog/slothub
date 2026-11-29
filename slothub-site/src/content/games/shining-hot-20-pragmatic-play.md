@@ -1,7 +1,8 @@
 ---
 name: Shining Hot 20
+displayNameZhHant: 閃亮 熱火 20
 originalName: Shining Hot 20
-aliases: [Shining Hot 20™]
+aliases: ["Shining Hot 20™","Shining Hot 20"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

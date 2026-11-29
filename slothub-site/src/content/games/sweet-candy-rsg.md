@@ -1,5 +1,6 @@
 ---
 name: 甜蜜糖果
+displayNameZhHant: 甜蜜糖果
 aliases: []
 relatedGames: []
 provider: rsg

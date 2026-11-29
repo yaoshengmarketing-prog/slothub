@@ -1,7 +1,8 @@
 ---
 name: Wolf Gold
+displayNameZhHant: 野狼黃金
 originalName: Wolf Gold®
-aliases: []
+aliases: ["Wolf Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

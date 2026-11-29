@@ -1,7 +1,8 @@
 ---
 name: Gems Bonanza®
+displayNameZhHant: 富礦寶石
 originalName: Gems Bonanza®
-aliases: [Gems Bonanza]
+aliases: ["Gems Bonanza","Gems Bonanza®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

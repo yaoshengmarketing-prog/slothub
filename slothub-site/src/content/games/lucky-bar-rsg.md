@@ -1,5 +1,6 @@
 ---
 name: 幸運拉霸
+displayNameZhHant: 幸運拉霸
 aliases: []
 relatedGames: []
 provider: rsg

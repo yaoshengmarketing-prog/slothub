@@ -1,7 +1,8 @@
 ---
 name: Ripe Rewards
+displayNameZhHant: 甜蜜獎賞
 originalName: Ripe Rewards
-aliases: []
+aliases: ["Ripe Rewards"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

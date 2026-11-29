@@ -1,7 +1,8 @@
 ---
 name: Big Bass Raceday Repeat
+displayNameZhHant: 瘋狂大鱸魚大獎賽
 originalName: Big Bass Raceday Repeat
-aliases: []
+aliases: ["Big Bass Raceday Repeat"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Club Tropicana – Happy Hour
+displayNameZhHant: 熱帶俱樂部 - 歡樂時光
 originalName: Club Tropicana – Happy Hour
-aliases: [Club Tropicana - Happy Hour]
+aliases: ["Club Tropicana - Happy Hour","Club Tropicana – Happy Hour"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

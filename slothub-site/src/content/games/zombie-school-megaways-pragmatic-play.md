@@ -1,7 +1,8 @@
 ---
 name: Zombie School Megaways
+displayNameZhHant: 殭屍學園 Megaways
 originalName: Zombie School Megaways
-aliases: []
+aliases: ["Zombie School Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

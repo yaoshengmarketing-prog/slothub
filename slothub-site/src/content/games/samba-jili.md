@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2022.09"]
+bonusFeatures: []
+releasePeriod: "2022-09"
 gameId: "136"
 image: { src: /assets/games/samba-jili.png, alt: JILI 官方 SAMBA 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/uqju8fzqNHgGOzBMfGAk86UwV3iSRhh2dJ9Ig434.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

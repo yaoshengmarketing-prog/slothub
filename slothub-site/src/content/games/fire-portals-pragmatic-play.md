@@ -1,7 +1,8 @@
 ---
 name: Fire Portals
+displayNameZhHant: 火焰之界
 originalName: Fire Portals
-aliases: []
+aliases: ["Fire Portals"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

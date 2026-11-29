@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2021.11"]
+bonusFeatures: []
+releasePeriod: "2021-11"
 gameId: "106"
 image: { src: /assets/games/twin-wins-jili.png, alt: JILI 官方 TWIN WINS 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/fLafPjEM19jK7sdCoMJsXtzuRp4wDrvwg56vpGKn.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

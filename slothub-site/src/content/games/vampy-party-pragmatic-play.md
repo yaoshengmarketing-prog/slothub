@@ -1,7 +1,8 @@
 ---
 name: Vampy Party
+displayNameZhHant: 吸血鬼派對
 originalName: Vampy Party
-aliases: []
+aliases: ["Vampy Party"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

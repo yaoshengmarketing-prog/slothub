@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3333
 maxWinLabelOriginal: "MAX WIN: 3333x"
 paylines: "Official field label Paylines; value 1"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "35"
 image: { src: /assets/games/crazy-777-jili.png, alt: JILI 官方 Crazy 777 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/W0rhf4hboBqVZVD8TMfV7TYULMgRZlVkIUXw1Fqp.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

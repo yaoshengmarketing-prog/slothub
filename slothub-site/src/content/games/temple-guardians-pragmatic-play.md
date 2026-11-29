@@ -1,7 +1,8 @@
 ---
 name: Temple Guardians
+displayNameZhHant: 聖殿守護者
 originalName: Temple Guardians
-aliases: []
+aliases: ["Temple Guardians"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

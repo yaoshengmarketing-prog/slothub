@@ -2,7 +2,7 @@
 name: "Boom! Boom! Gold!（BNG）"
 originalName: "Boom! Boom! Gold!"
 displayNameZhHant: "爆金礦坑（BNG）"
-aliases: []
+aliases: ["爆金礦坑"]
 relatedGames: [boom-boom-gold-llama-games]
 provider: bng
 primaryType: slots

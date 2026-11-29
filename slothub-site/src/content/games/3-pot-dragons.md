@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000 X"
 paylines: "Official field label Paylines; value 50 LINES"
-bonusFeatures: ["Publish Time: 2024.09"]
+bonusFeatures: []
+releasePeriod: "2024-09"
 gameId: "372"
 image: { src: /assets/games/3-pot-dragons.png, alt: JILI 官方 3 Pot Dragons 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/AlOin9FJnhnVOrybAK0dMAaKiSew4PNOLhQQ8qAR.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Chilli Heat®
+displayNameZhHant: 火辣辣
 originalName: Chilli Heat®
-aliases: [Chilli Heat]
+aliases: ["Chilli Heat","Chilli Heat®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

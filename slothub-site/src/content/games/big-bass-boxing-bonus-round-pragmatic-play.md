@@ -1,7 +1,8 @@
 ---
 name: Big Bass Boxing Bonus Round
+displayNameZhHant: 瘋大鱸魚拳擊大賽
 originalName: Big Bass Boxing Bonus Round
-aliases: []
+aliases: ["Big Bass Boxing Bonus Round"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

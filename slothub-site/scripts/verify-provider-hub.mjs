@@ -124,7 +124,13 @@ for (const item of index) {
     const expectedRtp = !rtp.hasRecordedValues ? '尚未收錄 RTP 數值'
       : rtp.valueCount <= 2 ? `已收錄 RTP｜${rtp.values.map(formatRecordedRtp).join('／')}`
       : `已收錄 ${rtp.valueCount} 個 RTP 數值`;
-    assert.ok(rowText.includes(expectedRtp.replace(/\s+/g, '')), `${game.slug}: Provider row recorded RTP output mismatch`);
+    if (item.providerSlug === 'jili-games') {
+      const volatility = game.volatilityOriginal ? `原廠波動：${game.volatilityOriginal}` : '波動標示未取得';
+      assert.ok(rowText.includes(volatility.replace(/\s+/g, '')), `${game.slug}: JILI row official volatility missing`);
+      assert.ok(!rowText.includes('尚未收錄RTP數值'), `${game.slug}: JILI row repeats missing RTP`);
+    } else {
+      assert.ok(rowText.includes(expectedRtp.replace(/\s+/g, '')), `${game.slug}: Provider row recorded RTP output mismatch`);
+    }
     assert.ok(!rowText.includes('RTP尚未核實'), `${game.slug}: old primary-only missing label remains`);
   }
   if (item.showStatistics) {

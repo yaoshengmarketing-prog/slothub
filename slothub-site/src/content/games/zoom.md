@@ -1,7 +1,8 @@
 ---
 name: Zoom
+displayNameZhHant: 水果幻燈片
 originalName: Zoom
-aliases: []
+aliases: ["Zoom"]
 relatedGames: []
 provider: thunderkick
 primaryType: slots

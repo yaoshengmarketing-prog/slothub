@@ -1,5 +1,7 @@
 ---
 name: Cash Crew
+displayNameZhHant: 現金船員
+aliases: ["Cash Crew"]
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]

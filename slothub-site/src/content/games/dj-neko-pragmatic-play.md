@@ -1,7 +1,8 @@
 ---
 name: DJ Neko
+displayNameZhHant: 貓魅DJ
 originalName: DJ Neko
-aliases: []
+aliases: ["DJ Neko"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

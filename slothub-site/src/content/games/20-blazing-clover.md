@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "20 LINES"
-bonusFeatures: ["Publish Time: 2026.02"]
+bonusFeatures: []
+releasePeriod: "2026-02"
 gameId: "581"
 image: { src: /assets/games/20-blazing-clover.png, alt: JILI 官方 20 Blazing Clover 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ILOT8Jr71P8vJMnxUNsKqTupCXHl1vGETfytoTOG.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

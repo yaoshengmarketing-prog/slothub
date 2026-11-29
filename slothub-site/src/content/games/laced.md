@@ -1,7 +1,8 @@
 ---
 name: Laced
+displayNameZhHant: 摻入
 originalName: Laced
-aliases: []
+aliases: ["Laced"]
 relatedGames: []
 provider: shady-lady
 primaryType: slots

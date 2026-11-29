@@ -1,7 +1,8 @@
 ---
 name: Strawberry Cocktail
+displayNameZhHant: 莓果雞尾酒
 originalName: Strawberry Cocktail
-aliases: []
+aliases: ["Strawberry Cocktail"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Alien Invaders
+displayNameZhHant: 外星侵略者
 originalName: Alien Invaders
-aliases: []
+aliases: ["Alien Invaders"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

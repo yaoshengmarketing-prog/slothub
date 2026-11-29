@@ -1,5 +1,6 @@
 ---
 name: 嗨起來
+displayNameZhHant: 嗨起來
 aliases: []
 relatedGames: []
 provider: rsg

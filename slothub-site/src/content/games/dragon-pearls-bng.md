@@ -2,7 +2,7 @@
 name: "Dragon Pearls Hold and Win"
 originalName: "Dragon Pearls Hold and Win"
 displayNameZhHant: "神龍吐珠－集鴻運"
-aliases: []
+aliases: ["神龍吐珠-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

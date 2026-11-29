@@ -1,5 +1,6 @@
 ---
 name: HUSA
+displayNameZhHant: HUSA
 aliases: []
 relatedGames: []
 provider: rsg

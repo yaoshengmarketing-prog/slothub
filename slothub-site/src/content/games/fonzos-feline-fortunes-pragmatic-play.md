@@ -1,7 +1,8 @@
 ---
 name: Fonzo’s Feline Fortunes
+displayNameZhHant: 貓的豐盛財富
 originalName: Fonzo’s Feline Fortunes
-aliases: [Fonzo's Feline Fortunes]
+aliases: ["Fonzo's Feline Fortunes","Fonzo’s Feline Fortunes"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

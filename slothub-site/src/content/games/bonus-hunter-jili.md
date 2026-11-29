@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000X"
 paylines: "Official field label Paylines; value 1,024 ways"
-bonusFeatures: ["Publish Time: 2022.09"]
+bonusFeatures: []
+releasePeriod: "2022-09"
 gameId: "142"
 image: { src: /assets/games/bonus-hunter-jili.png, alt: JILI 官方 Bonus Hunter 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/sGwnH7w0dmV98sYjXkGjH20zhziGYkiWqD3pvICz.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

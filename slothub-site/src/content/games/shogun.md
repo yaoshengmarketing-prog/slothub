@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000 X"
 paylines: "Official field label Paylines; value Cluster pays"
-bonusFeatures: ["Publish Time: 2024.10"]
+bonusFeatures: []
+releasePeriod: "2024-10"
 gameId: "376"
 image: { src: /assets/games/shogun.png, alt: JILI 官方 Shōgun 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/wc6WegbGQijsncVGnIJdWkKaHsm48JJyOwOa5eQz.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

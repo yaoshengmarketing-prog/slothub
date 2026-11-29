@@ -1,7 +1,8 @@
 ---
 name: Finger Lick’n Free Spins
+displayNameZhHant: 允指回味之Freespins
 originalName: Finger Lick’n Free Spins
-aliases: [Finger Lick'n Free Spins]
+aliases: ["Finger Lick'n Free Spins","Finger Lick’n Free Spins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

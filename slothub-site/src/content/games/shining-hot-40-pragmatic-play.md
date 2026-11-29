@@ -1,7 +1,8 @@
 ---
 name: Shining Hot 40
+displayNameZhHant: 閃亮 熱火 40
 originalName: Shining Hot 40
-aliases: [Shining Hot 40™]
+aliases: ["Shining Hot 40™","Shining Hot 40"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

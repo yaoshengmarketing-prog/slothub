@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2021.01"]
+bonusFeatures: []
+releasePeriod: "2021-01"
 gameId: "16"
 image: { src: /assets/games/jungle-king-jili.png, alt: JILI 官方 Jungle King 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/znfDyGil7KHqljcKEyK5eaUAeA0l0A0DWSMeT2Ma.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 20000
 maxWinLabelOriginal: "MAX WIN: 20,000x"
 paylines: "10 Lines"
-bonusFeatures: ["Wild and Cash symbol collection", Capture Compensation Boom, "Free Game Wild multipliers up to 10x", "Publish Time: 2026.05"]
+bonusFeatures: ["Wild and Cash symbol collection", Capture Compensation Boom, "Free Game Wild multipliers up to 10x"]
+releasePeriod: "2026-05"
 gameId: "594"
 image: { src: /assets/games/fortune-hook-boom.png, alt: JILI 官方 Fortune Hook Boom 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/LeA639k4ctqlnk6c8kgayT5iS4N6HXWriJyQQRPD.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

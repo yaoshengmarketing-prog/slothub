@@ -1,7 +1,8 @@
 ---
 name: Wisdom of Athena 1000
+displayNameZhHant: 雅典娜的智慧 1000
 originalName: Wisdom of Athena 1000
-aliases: []
+aliases: ["Wisdom of Athena 1000"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

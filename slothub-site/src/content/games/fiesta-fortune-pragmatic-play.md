@@ -1,7 +1,8 @@
 ---
 name: Fiesta Fortune
+displayNameZhHant: 富貴嘉年華
 originalName: Fiesta Fortune
-aliases: []
+aliases: ["Fiesta Fortune"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

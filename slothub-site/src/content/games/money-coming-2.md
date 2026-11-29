@@ -13,7 +13,8 @@ maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "1 Line"
 winMechanism: paylines
 winCount: 1
-bonusFeatures: ["Publish Time: 2025.07"]
+bonusFeatures: []
+releasePeriod: "2025-07"
 gameId: "543"
 image: { src: /assets/games/money-coming-2.png, alt: JILI 官方 Money Coming 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/RyuxXRCA63Mf5dz5a6eFPiFPfOTvrfr6pSAqwjO4.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

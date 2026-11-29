@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 25 Lines"
-bonusFeatures: ["Publish Time: 2019"]
+bonusFeatures: []
+releasePeriod: "2019"
 gameId: "5"
 image: { src: /assets/games/hot-chilli-jili.png, alt: JILI 官方 Hot Chilli 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/XTnBcYssqDBiw7SfzGUBYMWICxyo5nRbnEZ7Xq25.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false
