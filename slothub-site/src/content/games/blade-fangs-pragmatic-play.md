@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots, bonus-buy]
 summary: Pragmatic Play 官方 Blade & Fangs 以兩組五軸三列盤面進行。兩種特殊倍率圖示在同次旋轉出現時，盤面合併為五軸六列並啟動帶倍率的重轉；三個以上 Scatter 可啟動免費旋轉，獎勵回合保持合併盤面並累積倍率。
 rtp: 96.05
-volatility: high
-volatilityNormalized: high
 releaseDate: 2024-01-04
 maxWinMultiplier: 5000
 features: [respins, free-spins, multiplier, bonus-buy]
