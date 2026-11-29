@@ -20,6 +20,7 @@ sources:
   - { label: "PG SOFT 官方 Buffalo Win 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/102/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Buffalo Win 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/4fac121e-72ee-461d-aa43-7a1b1e656e64.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2021-10-06
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
