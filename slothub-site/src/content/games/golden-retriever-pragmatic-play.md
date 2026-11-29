@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Golden Retriever 中，3 至 5 個 Scatter 可觸發 10 至 20 次免費旋轉，或進入以 1、5、10 倍起始倍數開始的 Hold & Spin。免費旋轉中 Wild 收集狗碗金錢符號；每第 4 個 Wild 可再觸發 10 次旋轉與新增功能。Hold & Spin 從 3 次重轉開始，金幣可重置次數，填滿盤面可提升後續倍數。
+rtp: 96.52
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2026-08-20
 features: [wild, scatter, free-spins, hold-and-spin, respins, multiplier]
 bonusFeatures: [3-5 Scatter, 10-20 Free Spins, Wild collects money symbols, each fourth Wild retriggers ten spins, Hold and Spin with three initial respins, 1x-10x starting multiplier, full-grid retrigger up to 25x]
 gameId: "vs10goldenret"

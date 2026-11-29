@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gold Rush™ 單款頁以 3×5、25 lines 描述盤面與賠線。礦工的 Wild 炸藥可在轉輪上堆疊；Progressive Free Spins 期間收集金塊可推進礦坑層級，並帶來更多高價值礦工符號。官方頁列示 RTP 96.50%。
+rtp: 96.5
+releaseDate: 2018-01-11
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

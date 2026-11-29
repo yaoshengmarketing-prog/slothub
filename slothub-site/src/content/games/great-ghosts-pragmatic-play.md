@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Great Ghosts! 的藍、粉、綠 Scatter 可隨機觸發 Ghost Respin，並帶入最多三種加成。獎勵先給 3 次重轉，固定的黃色 Money 符號可帶最高 1,250 倍；每落下一個 Money 符號，重轉次數重設為 3。收集 8、12、16、20 個符號時，可逐步解鎖最多 4 列額外格位。
+rtp: 96.5
+maxWinMultiplier: 40000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2026-04-23
 features: [scatter, respins]
 bonusFeatures: [blue pink green Scatter modifiers, three initial Ghost Respins, sticky Money symbols up to 1250x, every Money landing resets Respins to three, thresholds at 8 12 16 20 unlock up to four rows, additional modifier rewards up to 5750x]
 gameId: "vs50grghsts"
