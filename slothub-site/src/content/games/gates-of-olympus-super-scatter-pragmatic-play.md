@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Gates of Olympus Super Scatter 是奧林匹斯之門系列的獨立版本。盤面任意位置出現 8 至 30 個相同符號可得獎，倍數符號可在一般遊戲或連消時提高獎金。四個以上 Scatter 會啟動 15 次免費旋轉；啟動時若同時出現 Super Scatter，可依數量給予 100 至 50,000 倍的獎金。
 maxWinMultiplier: 50000
+maxWinLabelOriginal: "maximum win of 50,000x"
 releaseDate: 2025-04-28
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [eight to thirty matching symbols pay anywhere, multiplier symbols can award up to five hundred times and add together, four or more scatters trigger fifteen free spins, one to four Super Scatters on trigger award one hundred to fifty thousand times]

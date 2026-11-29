@@ -8,6 +8,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Joker’s Jewels Cash 在 5×3 盤面以相同圖案組合給獎，基本遊戲最高可得 1,000 倍。任意位置出現 3 至 5 個 Bonus 符號會啟動保證得獎的獎金遊戲：點開 18 枚金幣，直到揭出三個相同獎項符號，依該獎項給獎，最高 5,000 倍。
+rtp: 96.51
+reels: 5x3
+rows: 3
 features: [jackpot]
 bonusFeatures: [five by three base game, three to five Bonus symbols trigger guaranteed jackpot feature, eighteen coins reveal one of six jackpot symbols, three matching jackpot symbols award the respective prize, maximum jackpot prize five thousand times]
 gameId: "vs5jokerjc"
