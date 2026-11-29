@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：PopWins 連鎖得獎與擴展轉軸；月亮符號可提升倍數並觸發免費旋轉。"
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high

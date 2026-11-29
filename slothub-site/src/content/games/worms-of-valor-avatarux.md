@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：Popscades 消除後擴展轉軸高度；ZapReel 由右至左提供符號、現金獎、MultiPop 或解鎖轉軸。"
+rtpVariants: [96, 94, 90.5, 86]
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high

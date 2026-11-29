@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：MultiPop 倍數隨遊戲成長；Starred 符號可在獎勵回合增加免費旋轉。"
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Medium"
 volatility: medium
 volatilityNormalized: medium

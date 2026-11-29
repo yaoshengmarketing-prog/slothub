@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：高價符號升級、倍數增加及版面區域解鎖。"
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Medium"
 volatility: medium
 volatilityNormalized: medium

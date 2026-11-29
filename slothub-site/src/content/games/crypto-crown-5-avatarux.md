@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：直向擴展的 Wild、Diamond Scatter 與多級 Jackpot。"
+rtpVariants: [96.14, 94.19, 90.79]
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high

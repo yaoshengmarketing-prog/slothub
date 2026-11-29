@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：6×4、4,096 種得獎組合；移動機制、擴展重轉與礦坑主題功能。"
+rtpVariants: [95.97, 93.92, 90.34]
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high

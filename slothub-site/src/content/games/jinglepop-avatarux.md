@@ -6,6 +6,7 @@ provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
 summary: "AvatarUX 官方介紹：Big 與 Mega 符號、額外免費旋轉和倍數；官方另列多種 Buy Bonus 選項。"
+rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Super High"
 volatility: very-high
 volatilityNormalized: very-high
