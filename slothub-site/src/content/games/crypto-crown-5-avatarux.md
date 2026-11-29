@@ -13,7 +13,8 @@ volatilityNormalized: high
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "5,000x"
 releaseDate: 2026-05-28
-winMechanism: pay-anywhere
+winMechanism: paylines
+winCount: 5
 image: { src: /assets/games/crypto-crown-5-avatarux.png, alt: "AvatarUX 官方 Crypto Crown 5 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/03/Web-BG-722x540-Crypto-Crown-5-1.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
