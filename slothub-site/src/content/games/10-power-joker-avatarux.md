@@ -14,6 +14,7 @@ maxWinMultiplier: 5000
 maxWinLabelOriginal: "5,000x"
 winCount: 10
 releaseDate: 2026-09-11
+rtp: 96
 image: { src: /assets/games/10-power-joker-avatarux.jpg, alt: "AvatarUX 官方 10 Power Joker 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/08/bg_portrait-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

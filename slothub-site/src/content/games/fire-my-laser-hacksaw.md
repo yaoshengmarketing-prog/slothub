@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明炸彈和雷射擊毀盤面上的付費符號後依賠付表計獎，移除符號後產生掉落；護盾須被擊中指定次數才會解鎖倍數或免費旋轉。"
+maxWinMultiplier: 15000
 features: [free-spins, cascading, multiplier]
 bonusFeatures: ["Bombs Away", "Deploy Shields", "Alien Attack：擊破 Alien Mind 護盾啟動 8 次免費旋轉", "Extermination：擊破 Power Core 護盾啟動 12 次免費旋轉"]
 gameId: "1640"

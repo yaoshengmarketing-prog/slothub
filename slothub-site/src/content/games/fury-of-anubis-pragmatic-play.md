@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Fury of Anubis 在 5×6 盤面任意位置出現至少 8 個相同符號即可得獎並觸發 Tumble。基本遊戲的得獎倍數每次連續 Tumble 會翻倍，最高 1,024 倍。3 至 6 個 Scatter 觸發 10 次免費旋轉，獎勵起始倍數為 8 至 64 倍，開始前可選擇是否冒險爭取翻倍。
+rtp: 96.52
+maxWinMultiplier: 10000
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2026-06-25
 winMechanism: pay-anywhere
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [5x6 grid, 8-12+ pay-anywhere, Tumble doubles multiplier up to 1,024x, 3-6 Scatter, ten Free Spins, 8x-64x starting bonus multiplier, optional gamble to double starting multiplier]

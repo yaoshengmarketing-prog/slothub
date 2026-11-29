@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Vault 符號會轉成轉盤，抽出倍數或即時最高獎；倍數累積到 Piggy Bank，所有轉盤完成後再派發獎金。"
+volatility: medium
+volatilityNormalized: medium
 rtp: 96.22
 rtpVariants: [96.22, 94.23, 92.11, 86.28]
 volatilityOriginal: "3/5"
