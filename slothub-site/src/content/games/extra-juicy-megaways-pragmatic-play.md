@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: megaways
 summary: Pragmatic Play 官方 Extra Juicy Megaways 以水果符號及 Megaways 機制延伸原作，加入奇異果與倍數 Scatter。免費旋轉回合有可爭取額外旋轉的選項；官方將其描述為高波動遊戲，最高獎金為投注額的 5,000 倍，RTP 為 96.42%。
+rtp: 96.42
+maxWinMultiplier: 5000
+releaseDate: 2022-02-24
 features: [multiplier, free-spins]
 bonusFeatures: [Megaways, Multiplier Scatter, Free Spins with additional spin gamble, 5000x maximum win]
 gameId: "vswaysxjuicy"
@@ -21,6 +24,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/01/Extra-Juicy-Megaways_339x180.png", checkedAt: 2026-11-08 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
