@@ -5,7 +5,7 @@ displayNameZhHant: "墨西哥餐廳"
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: "Pragmatic Play 官方介紹這款 5 軸 4 列遊戲以墨西哥慶典為主題；三個以上的皮納塔符號可觸發免費遊戲，辣椒 Wild 協助組合獎項。"
+summary: "Pragmatic Play 官方介紹這款 5 軸 4 列遊戲以墨西哥慶典為主題，辣椒 Wild 可協助組合獎項。"
 reels: 5x4
 rows: 4
 gameId: "vs40bigjuan"
