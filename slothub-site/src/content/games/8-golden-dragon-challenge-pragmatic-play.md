@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 8 Golden Dragon Challenge™ 採三軸五列、十條賠付線。三個 Scatter 可啟動獎勵回合，由八個小型遊戲盤面決定再旋轉機會；龍符號填滿整軸時可觸發信封獎勵。
+rtp: 96.02
 winMechanism: paylines
 paylines: "10"
 features: [scatter, multiplier]
@@ -15,12 +16,12 @@ gameId: "vs10gdchalleng"
 image: { src: /assets/games/8-golden-dragon-challenge-pragmatic-play.png, alt: Pragmatic Play 官方 8 Golden Dragon Challenge™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/09/8-Golden-Dragon-Challenge_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 8 Golden Dragon Challenge™ 單款頁, url: "https://www.pragmaticplay.com/en/games/8-golden-dragon-challenge/", checkedAt: 2026-11-05 }
+source: { label: Pragmatic Play 官方 8 Golden Dragon Challenge™ 單款頁, url: "https://www.pragmaticplay.com/en/games/8-golden-dragon-challenge/", checkedAt: 2026-11-29 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/8-golden-dragon-challenge/", checkedAt: 2026-11-05 }
+  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/8-golden-dragon-challenge/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/09/8-Golden-Dragon-Challenge_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
