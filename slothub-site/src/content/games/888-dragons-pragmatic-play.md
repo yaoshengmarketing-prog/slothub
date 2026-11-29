@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 888 Dragons™ 單款頁描述 3×3、1 條賠線的龍題材老虎機；官方頁列示 RTP 96.84%。
 rtp: 96.84
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2017-06-27
 winMechanism: paylines
 winCount: 1
 paylines: "1 line"
