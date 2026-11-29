@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：Prayer Hand 在得獎時啟動 Wheel of Sin，輪盤的加法與乘法值依順序結合，再作用於 Total Win Bar；3、4、5 個 FS 各啟動不同獎勵。"
+maxWinMultiplier: 13333
+releaseDate: 2025-05-22
 gameId: "1736"
 image: { src: /assets/games/pray-for-three-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Pray for Three 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1736.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false

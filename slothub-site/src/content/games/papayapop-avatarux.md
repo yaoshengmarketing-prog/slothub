@@ -14,6 +14,7 @@ maxWinMultiplier: 12000
 maxWinLabelOriginal: "12,000x"
 winCount: 118098
 releaseDate: 2021-09-06
+rtp: 96
 image: { src: /assets/games/papayapop-avatarux.jpg, alt: "AvatarUX 官方 PapayaPop 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2021/11/PapayaPop_background_landscape-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

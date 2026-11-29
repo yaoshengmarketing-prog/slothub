@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：6 軸 5 行的群集得獎遊戲；得獎後 Super Cascades 移除盤上同種得獎符號，Hand of Zeus 可啟動 Divine Squares。"
+volatility: medium
+volatilityNormalized: medium
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10,000x"
 reels: 6x5
