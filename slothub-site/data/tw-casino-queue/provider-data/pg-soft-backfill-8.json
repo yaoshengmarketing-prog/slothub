@@ -1,0 +1,51 @@
+{
+  "provider": "PG SOFT",
+  "harvestedAt": "2026-11-29",
+  "catalogSources": ["https://www.pgsoft.com/en/games/"],
+  "games": [],
+  "backfillEvidence": [
+    {
+      "slug": "incan-wonders-pg-soft",
+      "fieldsFilled": {"releaseDate": "2025-02-17"},
+      "fieldSources": {"releaseDate": {"type": "two-independent-databases", "urls": ["https://slotcatalog.com/en/slots/incan-wonders", "https://great.com/slots/incan-wonders/"]}}
+    },
+    {
+      "slug": "inferno-mayhem-pg-soft",
+      "fieldsFilled": {"releaseDate": "2026-03-02"},
+      "fieldSources": {"releaseDate": {"type": "two-independent-databases", "urls": ["https://eiislots.com/en/game/pg-soft/inferno-mayhem", "https://fruityslots.com/slots/reviews/inferno-mayhem/"]}}
+    },
+    {
+      "slug": "jack-frost-s-winter-pg-soft",
+      "fieldsFilled": {"releaseDate": "2020-12-14"},
+      "fieldSources": {"releaseDate": {"type": "two-independent-databases", "urls": ["https://slotcatalog.com/en/slots/Jack-Frosts-Winter", "https://www.gamblerspick.com/games/jack-frosts-winter-slot-by-pg-soft-r17767.php"]}}
+    },
+    {
+      "slug": "heist-stakes-pg-soft",
+      "fieldsFilled": {"releaseDate": "2021-06-24"},
+      "fieldSources": {
+        "releaseDate": {
+          "type": "two-independent-databases",
+          "urls": [
+            "https://slotcatalog.com/en/slots/Heist-Stakes",
+            "https://www.nightrush.com/en/games/slots/heist-stakes/"
+          ]
+        }
+      },
+      "conflictNote": "SlotEyes lists 2021-06-08; two independent catalogs agree on 2021-06-24. PG SOFT news page describes the game but does not expose a dated launch statement."
+    },
+    {
+      "slug": "hip-hop-panda-pg-soft",
+      "fieldsFilled": {"releaseDate": "2019-01-05"},
+      "fieldSources": {
+        "releaseDate": {
+          "type": "two-independent-databases",
+          "urls": [
+            "https://slotcatalog.com/en/slots/Hip-Hop-Panda",
+            "https://fruityslots.com/slots/reviews/hip-hop-panda/"
+          ]
+        }
+      },
+      "conflictNote": "SlotEyes lists 2018-11-15; two independent catalogs agree on 2019-01-05. PG SOFT news describes the game without a confirmed launch date."
+    }
+  ]
+}

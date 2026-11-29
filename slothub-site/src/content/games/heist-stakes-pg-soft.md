@@ -9,6 +9,7 @@ rtp: 96.72
 volatilityOriginal: Medium
 volatilityNormalized: medium
 maxWinMultiplier: 30000
+releaseDate: 2021-06-24
 maxWinLabelOriginal: "Maximum Win: x30000"
 reels: "5 reels"
 gameId: "105"

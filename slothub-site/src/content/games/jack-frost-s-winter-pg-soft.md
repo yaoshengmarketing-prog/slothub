@@ -9,6 +9,7 @@ rtp: 96.70
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 100000
+releaseDate: 2020-12-14
 maxWinLabelOriginal: "Maximum Win: x100000"
 reels: "3 or more reels × 4 rows (Infinity Reels)"
 gameId: "97"
