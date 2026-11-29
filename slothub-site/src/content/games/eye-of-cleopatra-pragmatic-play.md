@@ -18,11 +18,11 @@ rtpVariants: [96.50]
 image: { src: /assets/games/eye-of-cleopatra-pragmatic-play.png, alt: Pragmatic Play 官方 Eye of Cleopatra 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/04/Eye-of-Cleo_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Eye of Cleopatra 單款頁, url: "https://www.pragmaticplay.com/en/games/eye-of-cleopatra/", checkedAt: 2026-11-08 }
+source: { label: Pragmatic Play 官方 Eye of Cleopatra 單款頁, url: "https://www.pragmaticplay.com/en/games/eye-of-cleopatra/", checkedAt: 2026-11-29 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/eye-of-cleopatra/", checkedAt: 2026-11-08 }
-  - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
-  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/04/Eye-of-Cleo_339x180.png", checkedAt: 2026-11-08 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/eye-of-cleopatra/", checkedAt: 2026-11-29 }
+  - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-29 }
+  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/04/Eye-of-Cleo_339x180.png", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
