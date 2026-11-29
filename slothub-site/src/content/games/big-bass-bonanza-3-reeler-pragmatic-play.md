@@ -1,7 +1,8 @@
 ---
 name: Big Bass Bonanza 3 Reeler
+displayNameZhHant: 瘋狂大鱸魚3軸輪
 originalName: Big Bass Bonanza 3 Reeler
-aliases: []
+aliases: ["Big Bass Bonanza 3 Reeler"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

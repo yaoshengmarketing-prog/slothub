@@ -1,5 +1,6 @@
 ---
 name: 暴怒棕熊
+displayNameZhHant: 暴怒棕熊
 aliases: []
 relatedGames: []
 provider: rsg

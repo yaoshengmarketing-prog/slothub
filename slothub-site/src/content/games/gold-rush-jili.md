@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2022.06"]
+bonusFeatures: []
+releasePeriod: "2022-06"
 gameId: "137"
 image: { src: /assets/games/gold-rush-jili.png, alt: JILI 官方 Gold Rush 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/SutNHWQCT0brUMPFoGtHWyhxDaV4faH5UJNQK2nF.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

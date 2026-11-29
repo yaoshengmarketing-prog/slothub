@@ -1,7 +1,8 @@
 ---
 name: Himalayan Wild
+displayNameZhHant: 喜馬拉雅瘋狂
 originalName: Himalayan Wild
-aliases: []
+aliases: ["Himalayan Wild"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

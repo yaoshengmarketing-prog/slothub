@@ -1,7 +1,8 @@
 ---
 name: Sweet Rush Bonanza
+displayNameZhHant: 甜心糖果大富翁
 originalName: Sweet Rush Bonanza
-aliases: []
+aliases: ["Sweet Rush Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

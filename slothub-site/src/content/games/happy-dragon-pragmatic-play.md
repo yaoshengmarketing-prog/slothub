@@ -1,7 +1,8 @@
 ---
 name: Happy Dragon
+displayNameZhHant: 喜龍送財
 originalName: Happy Dragon
-aliases: []
+aliases: ["Happy Dragon"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

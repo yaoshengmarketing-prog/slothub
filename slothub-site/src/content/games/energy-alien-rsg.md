@@ -1,5 +1,6 @@
 ---
 name: 能量外星人
+displayNameZhHant: 能量外星人
 aliases: []
 relatedGames: []
 provider: rsg

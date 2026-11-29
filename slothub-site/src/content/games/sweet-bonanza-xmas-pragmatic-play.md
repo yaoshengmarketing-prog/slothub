@@ -1,7 +1,8 @@
 ---
 name: Sweet Bonanza® Xmas
+displayNameZhHant: 甜心盛宴聖誕
 originalName: Sweet Bonanza® Xmas
-aliases: [Sweet Bonanza Xmas™]
+aliases: ["Sweet Bonanza Xmas™","Sweet Bonanza® Xmas"]
 seriesId: sweet-bonanza
 relatedGames: [sweet-bonanza, sweet-bonanza-1000]
 provider: pragmatic-play

@@ -1,7 +1,8 @@
 ---
 name: Down the Rails
+displayNameZhHant: 倫敦地鐵
 originalName: Down the Rails
-aliases: [Down The Rails]
+aliases: ["Down The Rails","Down the Rails"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

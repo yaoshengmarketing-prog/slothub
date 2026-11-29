@@ -1,7 +1,8 @@
 ---
 name: Aztec Powernudge
+displayNameZhHant: 阿茲特克 Powernudge
 originalName: Aztec Powernudge
-aliases: []
+aliases: ["Aztec Powernudge"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

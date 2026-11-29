@@ -1,5 +1,6 @@
 ---
 name: 迦羅寶石4
+displayNameZhHant: 迦羅寶石4
 aliases: []
 relatedGames: []
 provider: rsg

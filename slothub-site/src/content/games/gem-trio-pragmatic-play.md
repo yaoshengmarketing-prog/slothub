@@ -1,7 +1,8 @@
 ---
 name: Gem Trio
+displayNameZhHant: 寶石三重奏
 originalName: Gem Trio
-aliases: []
+aliases: ["Gem Trio"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

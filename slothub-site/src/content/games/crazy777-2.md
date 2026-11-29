@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 1 Line"
-bonusFeatures: ["Publish Time: 2025.08"]
+bonusFeatures: []
+releasePeriod: "2025-08"
 gameId: "504"
 image: { src: /assets/games/crazy777-2.png, alt: JILI 官方 Crazy777 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/c9iAMapnIeQZItgqCBpbOn9RSXfKcAFxn41ksOGM.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

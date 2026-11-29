@@ -1,7 +1,8 @@
 ---
 name: Gears of Horus
+displayNameZhHant: 荷魯斯的齒輪
 originalName: Gears of Horus
-aliases: []
+aliases: ["Gears of Horus"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

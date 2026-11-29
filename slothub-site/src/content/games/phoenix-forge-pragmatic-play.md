@@ -1,7 +1,8 @@
 ---
 name: Phoenix Forge
+displayNameZhHant: 霹靂鳳凰
 originalName: Phoenix Forge
-aliases: [Phoenix Forge™]
+aliases: ["Phoenix Forge™","Phoenix Forge"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

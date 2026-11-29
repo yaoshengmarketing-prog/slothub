@@ -1,7 +1,8 @@
 ---
 name: Striking Hot 5
+displayNameZhHant: 火熱閃爍5
 originalName: Striking Hot 5
-aliases: []
+aliases: ["Striking Hot 5"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

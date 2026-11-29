@@ -2,6 +2,7 @@
 name: "20 Power Joker"
 originalName: "20 Power Joker"
 displayNameZhHant: "20 強力小丑"
+aliases: ["20 強力小醜"]
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]

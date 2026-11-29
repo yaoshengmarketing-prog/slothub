@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 500
 maxWinLabelOriginal: "MAX WIN: 500x"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2022.08"]
+bonusFeatures: []
+releasePeriod: "2022-08"
 gameId: "135"
 image: { src: /assets/games/mayan-empire-jili.png, alt: JILI 官方 Mayan Empire 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/GRydicVLIcV1EliCXdwpTFUPStmb2tdOBusaYm9R.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 2500
 maxWinLabelOriginal: "MAX WIN: 2500x"
 paylines: "Official field label Paylines; value 5 Lines"
-bonusFeatures: ["Publish Time: 2024.05"]
+bonusFeatures: []
+releasePeriod: "2024-05"
 gameId: "299"
 image: { src: /assets/games/witches-night.png, alt: JILI 官方 Witches Night 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/7W3DzuNROyR14GfECkd3QL20qwTU1RtCQteZr74J.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

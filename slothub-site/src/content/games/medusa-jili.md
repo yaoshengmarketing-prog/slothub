@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2022.03"]
+bonusFeatures: []
+releasePeriod: "2022-03"
 gameId: "101"
 image: { src: /assets/games/medusa-jili.png, alt: JILI 官方 MEDUSA 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/HklsQTpCPg3yxbpCUnzrk6tlhmAF4XJ2uYs6G1Ns.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

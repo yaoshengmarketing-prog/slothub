@@ -9,7 +9,8 @@ summary: JILI 官方將 3 Lucky Baozhu 列為 Slot；功能文字寫 243 Ways，
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
-bonusFeatures: ["Publish Time: 2026.01"]
+bonusFeatures: []
+releasePeriod: "2026-01"
 gameId: "563"
 image: { src: /assets/games/3-lucky-baozhu.png, alt: JILI 官方 3 Lucky Baozhu 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ZZYbbkedD61liUrwvcbNLG2nB4qWtZswos5LSr6x.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

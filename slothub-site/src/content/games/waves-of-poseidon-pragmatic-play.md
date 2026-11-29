@@ -1,7 +1,8 @@
 ---
 name: Waves of Poseidon
+displayNameZhHant: 波塞冬之浪
 originalName: Waves of Poseidon
-aliases: []
+aliases: ["Waves of Poseidon"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

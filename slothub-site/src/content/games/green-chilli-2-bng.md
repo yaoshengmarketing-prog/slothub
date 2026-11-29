@@ -2,7 +2,7 @@
 name: "Green Chilli 2"
 originalName: "Green Chilli 2"
 displayNameZhHant: "小辣嬌2－集鴻運"
-aliases: []
+aliases: ["小辣嬌2-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

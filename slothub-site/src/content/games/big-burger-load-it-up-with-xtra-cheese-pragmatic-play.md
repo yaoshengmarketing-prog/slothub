@@ -1,7 +1,8 @@
 ---
 name: Big Burger Load it up with Xtra cheese
+displayNameZhHant: 漢堡大麥克
 originalName: Big Burger Load it up with Xtra cheese
-aliases: []
+aliases: ["Big Burger Load it up with Xtra cheese"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

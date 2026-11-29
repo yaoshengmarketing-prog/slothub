@@ -1,5 +1,6 @@
 ---
 name: 幸運水果
+displayNameZhHant: 幸運水果
 aliases: []
 relatedGames: []
 provider: rsg

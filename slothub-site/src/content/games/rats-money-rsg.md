@@ -1,5 +1,6 @@
 ---
 name: 鼠來寶
+displayNameZhHant: 鼠來寶
 aliases: []
 relatedGames: []
 provider: rsg

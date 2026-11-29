@@ -2,7 +2,7 @@
 name: Wanted Dead or a Wild
 originalName: Wanted Dead or a Wild
 displayNameZhHant: 亡命狂野
-aliases: [Wanted Dead Or a Wild, 亡命之徒]
+aliases: ["Wanted Dead Or a Wild","亡命之徒","致命懸賞"]
 relatedGames: []
 provider: hacksaw-gaming
 primaryType: slots

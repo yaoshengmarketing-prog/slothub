@@ -1,7 +1,8 @@
 ---
 name: Ride The Lightning
+displayNameZhHant: 馳騁閃電
 originalName: Ride The Lightning
-aliases: []
+aliases: ["Ride The Lightning"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

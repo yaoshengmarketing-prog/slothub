@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1500
 maxWinLabelOriginal: "MAX WIN: 1500x"
 paylines: "Official field label Paylines; value 5 lines"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "303"
 image: { src: /assets/games/fortune-monkey.png, alt: JILI 官方 Fortune Monkey 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/1c09luDhnuarYPWmhNZGFLbKvMkksQblvHe5ekrM.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

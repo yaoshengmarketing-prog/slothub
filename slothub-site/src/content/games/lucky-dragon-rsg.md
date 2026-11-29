@@ -1,5 +1,6 @@
 ---
 name: 行運一條龍
+displayNameZhHant: 行運一條龍
 aliases: []
 relatedGames: []
 provider: rsg

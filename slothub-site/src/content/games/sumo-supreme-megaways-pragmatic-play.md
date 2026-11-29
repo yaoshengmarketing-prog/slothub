@@ -1,7 +1,8 @@
 ---
 name: Sumo Supreme Megaways
+displayNameZhHant: 相撲力士 Megaways
 originalName: Sumo Supreme Megaways™
-aliases: [Sumo Supreme Megaways™]
+aliases: ["Sumo Supreme Megaways™","Sumo Supreme Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

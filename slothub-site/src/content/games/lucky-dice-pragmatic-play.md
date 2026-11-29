@@ -1,7 +1,8 @@
 ---
 name: Lucky Dice
+displayNameZhHant: 幸運骰子
 originalName: Lucky Dice
-aliases: []
+aliases: ["Lucky Dice"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

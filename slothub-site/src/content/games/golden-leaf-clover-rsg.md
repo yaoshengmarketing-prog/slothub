@@ -1,5 +1,6 @@
 ---
 name: 金色幸運草
+displayNameZhHant: 金色幸運草
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,7 +1,8 @@
 ---
 name: Lucky Fortune Tree
+displayNameZhHant: 幸運財富樹
 originalName: Lucky Fortune Tree
-aliases: []
+aliases: ["Lucky Fortune Tree"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

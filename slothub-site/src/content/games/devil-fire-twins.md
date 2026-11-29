@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 15000
 maxWinLabelOriginal: "MAX WIN: 15,000x"
 paylines: "40 Lines"
-bonusFeatures: ["Publish Time: 2026.06"]
+bonusFeatures: []
+releasePeriod: "2026-06"
 gameId: "593"
 image: { src: /assets/games/devil-fire-twins.png, alt: JILI 官方 Devil Fire Twins 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/VgBAv6nudRNulU17ox89BXyWna2CfmqPFXV26sKC.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

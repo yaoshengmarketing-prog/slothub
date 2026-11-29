@@ -2,7 +2,7 @@
 name: "Pearl Diver 2: Treasure Chest"
 originalName: "Pearl Diver 2: Treasure Chest"
 displayNameZhHant: "採珠潛水員2：藏寶箱"
-aliases: []
+aliases: ["採珠潛水員2: 藏寶箱"]
 relatedGames: []
 provider: bng
 primaryType: slots

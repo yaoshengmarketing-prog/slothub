@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
 paylines: "Official field label Paylines; value 5 LINES"
-bonusFeatures: ["Publish Time: 2024.11"]
+bonusFeatures: []
+releasePeriod: "2024-11"
 gameId: "374"
 image: { src: /assets/games/lucky-doggy.png, alt: JILI 官方 Lucky Doggy 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/uJ0wmIp2SqbVHkZadZ9k3SkVZOIJMSVGNC1Ek5tD.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

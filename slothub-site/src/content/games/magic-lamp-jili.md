@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 15625 ways"
-bonusFeatures: ["Publish Time: 2021.09"]
+bonusFeatures: []
+releasePeriod: "2021-09"
 gameId: "108"
 image: { src: /assets/games/magic-lamp-jili.png, alt: JILI 官方 Magic Lamp 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/nLgQLeo2bdl3ZV33xKuWCq36m5IADrGXWjpnECcr.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

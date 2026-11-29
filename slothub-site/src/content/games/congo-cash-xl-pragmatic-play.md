@@ -1,7 +1,8 @@
 ---
 name: Congo Cash XL
+displayNameZhHant: 剛果財富 XL
 originalName: Congo Cash XL
-aliases: []
+aliases: ["Congo Cash XL"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

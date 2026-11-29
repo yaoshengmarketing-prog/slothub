@@ -1,7 +1,8 @@
 ---
 name: Goblin Heist PowerNudge
+displayNameZhHant: 地精時代
 originalName: Goblin Heist PowerNudge™
-aliases: [Goblin Heist PowerNudge™]
+aliases: ["Goblin Heist PowerNudge™","Goblin Heist PowerNudge"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Jackpot Hunter
+displayNameZhHant: 獎金獵人
 originalName: Jackpot Hunter
-aliases: []
+aliases: ["Jackpot Hunter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

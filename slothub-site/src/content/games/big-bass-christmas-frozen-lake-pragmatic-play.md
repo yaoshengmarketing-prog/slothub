@@ -1,7 +1,8 @@
 ---
 name: Big Bass Christmas – Frozen Lake
+displayNameZhHant: 瘋狂大鱸魚聖誕-冰封湖泊
 originalName: Big Bass Christmas – Frozen Lake
-aliases: []
+aliases: ["Big Bass Christmas – Frozen Lake"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 20 lines"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "193"
 image: { src: /assets/games/devil-fire-jili.png, alt: JILI 官方 Devil Fire 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/DxIOnb8tRRFzDYCRnNfDB96W1c5hW05FcJnYcQe3.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

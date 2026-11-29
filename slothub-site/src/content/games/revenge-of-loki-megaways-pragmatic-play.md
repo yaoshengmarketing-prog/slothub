@@ -1,7 +1,8 @@
 ---
 name: Revenge of Loki Megaways
+displayNameZhHant: 洛基復仇Megaways
 originalName: Revenge of Loki Megaways
-aliases: [Revenge of Loki Megaways™]
+aliases: ["Revenge of Loki Megaways™","Revenge of Loki Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

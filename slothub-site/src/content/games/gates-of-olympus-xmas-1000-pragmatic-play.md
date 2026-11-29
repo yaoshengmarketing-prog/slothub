@@ -1,7 +1,8 @@
 ---
 name: Gates of Olympus Xmas 1000
+displayNameZhHant: 奧林匹斯之門聖誕 1000
 originalName: Gates of Olympus Xmas 1000
-aliases: []
+aliases: ["Gates of Olympus Xmas 1000"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

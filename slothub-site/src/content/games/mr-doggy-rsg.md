@@ -1,5 +1,6 @@
 ---
 name: 家犬先生
+displayNameZhHant: 家犬先生
 aliases: []
 relatedGames: []
 provider: rsg

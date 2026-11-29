@@ -2,7 +2,7 @@
 name: "Wolf Night Hold and Win"
 originalName: "Wolf Night Hold and Win"
 displayNameZhHant: "月夜狼嚎－集鴻運"
-aliases: ["月夜狼嚎-集鸿运"]
+aliases: ["月夜狼嚎-集鸿运","月夜狼嚎-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

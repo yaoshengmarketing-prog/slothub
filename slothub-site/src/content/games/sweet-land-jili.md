@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000x"
 paylines: "Official field label Paylines; value Cluster Pay"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "198"
 image: { src: /assets/games/sweet-land-jili.png, alt: JILI 官方 Sweet land 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/6gjWT5M7ESdWCYcF1mF8zRxlffhin11stP3oZi2q.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Hot to Burn® Extreme
+displayNameZhHant: 極度熱火燃燒
 originalName: Hot to Burn® Extreme
-aliases: [Hot to Burn Extreme]
+aliases: ["Hot to Burn Extreme","Hot to Burn® Extreme"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

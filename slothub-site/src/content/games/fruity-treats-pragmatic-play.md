@@ -1,7 +1,8 @@
 ---
 name: Fruity Treats
+displayNameZhHant: 水果饗宴
 originalName: Fruity Treats
-aliases: []
+aliases: ["Fruity Treats"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

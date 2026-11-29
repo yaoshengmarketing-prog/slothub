@@ -9,7 +9,8 @@ summary: JILI 官方將 Aztec Priestess 列為 Slot，標示最高 3,000 倍，�
 volatilityOriginal: MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000x"
-bonusFeatures: ["Publish Time: 2024.01"]
+bonusFeatures: []
+releasePeriod: "2024-01"
 gameId: "209"
 image: { src: /assets/games/aztec-priestess.png, alt: JILI 官方 Aztec Priestess 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/a7vxY4coDk5pFrwsZZ2kY8NsM1Bnb1rNK8kLXWBo.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

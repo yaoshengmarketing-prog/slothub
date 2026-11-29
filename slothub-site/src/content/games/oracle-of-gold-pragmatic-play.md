@@ -1,7 +1,8 @@
 ---
 name: Oracle of Gold
+displayNameZhHant: 黃金神諭
 originalName: Oracle of Gold
-aliases: []
+aliases: ["Oracle of Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

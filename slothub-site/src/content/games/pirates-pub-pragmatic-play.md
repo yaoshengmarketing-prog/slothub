@@ -1,7 +1,8 @@
 ---
 name: Pirates Pub™
+displayNameZhHant: 海盜酒吧
 originalName: Pirates Pub™
-aliases: [Pirates Pub]
+aliases: ["Pirates Pub","Pirates Pub™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

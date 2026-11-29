@@ -1,7 +1,8 @@
 ---
 name: Dragon King Hot Pots
+displayNameZhHant: 龍王火鍋
 originalName: Dragon King Hot Pots
-aliases: []
+aliases: ["Dragon King Hot Pots"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

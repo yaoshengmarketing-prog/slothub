@@ -9,7 +9,8 @@ summary: JILI 官方將 Golden Temple 列為 Slot，標示最高 5,000 倍，並
 volatilityOriginal: MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
-bonusFeatures: ["Publish Time: 2023.11"]
+bonusFeatures: []
+releasePeriod: "2023-11"
 gameId: "191"
 image: { src: /assets/games/golden-temple-jili.png, alt: JILI 官方 Golden Temple 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/n2tKMxUHewOCMFJ1LjhNud2idKX227AUr8GoQVbM.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Joker’s Jewels Cash
+displayNameZhHant: 小丑珠寶現金
 originalName: Joker’s Jewels Cash
-aliases: []
+aliases: ["Joker’s Jewels Cash"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

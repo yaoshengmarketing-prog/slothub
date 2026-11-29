@@ -1,7 +1,8 @@
 ---
 name: Gates of Valhalla
+displayNameZhHant: 瓦爾哈拉之門
 originalName: Gates of Valhalla
-aliases: [Gates of Valhalla™]
+aliases: ["Gates of Valhalla™","Gates of Valhalla"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

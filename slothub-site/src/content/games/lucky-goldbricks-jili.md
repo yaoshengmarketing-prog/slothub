@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1250
 maxWinLabelOriginal: "MAX WIN: 1250X"
 paylines: "Official field label Paylines; value 30 paylines"
-bonusFeatures: ["Publish Time: 2020.04"]
+bonusFeatures: []
+releasePeriod: "2020-04"
 gameId: "48"
 image: { src: /assets/games/lucky-goldbricks-jili.png, alt: JILI 官方 Lucky Goldbricks 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/wb6WqSCuNMSdhjDBksI5jFNlUPDuJiOsT5nO0UCB.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2019"]
+bonusFeatures: []
+releasePeriod: "2019"
 gameId: "9"
 image: { src: /assets/games/war-of-dragons.png, alt: JILI 官方 War Of Dragons 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/RWd5PJsYAUFdvkQnJVrQYUbrNd4WQ1G8u0P8oCZV.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

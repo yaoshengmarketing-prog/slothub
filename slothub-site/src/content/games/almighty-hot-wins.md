@@ -1,7 +1,8 @@
 ---
 name: Almighty Hot Wins
+displayNameZhHant: 全能熱勝
 originalName: Almighty Hot Wins
-aliases: []
+aliases: ["Almighty Hot Wins"]
 relatedGames: []
 provider: fugaso
 primaryType: slots

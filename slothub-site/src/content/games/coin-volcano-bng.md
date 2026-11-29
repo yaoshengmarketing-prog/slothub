@@ -2,7 +2,7 @@
 name: "Coin Volcano"
 originalName: "Coin Volcano"
 displayNameZhHant: "金爆火山－集鴻運"
-aliases: []
+aliases: ["金爆火山-集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

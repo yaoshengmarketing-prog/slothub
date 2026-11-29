@@ -1,7 +1,8 @@
 ---
 name: Sweet Craze
+displayNameZhHant: 甜夢樂園
 originalName: Sweet Craze
-aliases: []
+aliases: ["Sweet Craze"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

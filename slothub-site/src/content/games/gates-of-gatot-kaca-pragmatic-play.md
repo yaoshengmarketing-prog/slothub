@@ -2,6 +2,7 @@
 name: "Gates of Gatot Kaca"
 originalName: "Gates of Gatot Kaca"
 displayNameZhHant: "印尼傳奇迦多鐸卡"
+aliases: ["印尼傳奇加多鐸卡"]
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]

@@ -1,7 +1,8 @@
 ---
 name: Great Ghosts!
+displayNameZhHant: 鬼怪大狂歡！
 originalName: Great Ghosts!
-aliases: []
+aliases: ["Great Ghosts!"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

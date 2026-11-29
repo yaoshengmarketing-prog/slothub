@@ -1,5 +1,6 @@
 ---
 name: 七起來
+displayNameZhHant: 七起來
 aliases: []
 relatedGames: []
 provider: rsg

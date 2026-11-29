@@ -1,7 +1,8 @@
 ---
 name: Wild Depths
+displayNameZhHant: 深海動物
 originalName: Wild Depths
-aliases: [Wild Depths™]
+aliases: ["Wild Depths™","Wild Depths"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

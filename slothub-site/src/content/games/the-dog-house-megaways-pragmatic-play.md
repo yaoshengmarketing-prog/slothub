@@ -2,7 +2,7 @@
 name: The Dog House Megaways™
 originalName: The Dog House Megaways™
 displayNameZhHant: 汪汪之家 Megaways
-aliases: [The Dog House Megaways]
+aliases: ["The Dog House Megaways","汪汪之家Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

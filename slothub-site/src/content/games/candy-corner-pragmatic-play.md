@@ -1,7 +1,8 @@
 ---
 name: Candy Corner
+displayNameZhHant: 糖果堆
 originalName: Candy Corner
-aliases: []
+aliases: ["Candy Corner"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

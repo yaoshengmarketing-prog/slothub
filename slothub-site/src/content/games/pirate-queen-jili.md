@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000X"
 paylines: "Official field label Paylines; value 40 paylines"
-bonusFeatures: ["Publish Time: 2023.02"]
+bonusFeatures: []
+releasePeriod: "2023-02"
 gameId: "164"
 image: { src: /assets/games/pirate-queen-jili.png, alt: JILI 官方 Pirate Queen 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/4ubG7KPOLQdHN5xdrX4gI8gWrY9ysIGlxZ5LcpmW.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

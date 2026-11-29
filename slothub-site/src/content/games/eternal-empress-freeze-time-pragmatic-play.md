@@ -1,7 +1,8 @@
 ---
 name: Eternal Empress – Freeze Time
+displayNameZhHant: 永恆女皇 – 急凍時刻
 originalName: Eternal Empress – Freeze Time
-aliases: [Eternal Empress - Freeze Time]
+aliases: ["Eternal Empress - Freeze Time","Eternal Empress – Freeze Time"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

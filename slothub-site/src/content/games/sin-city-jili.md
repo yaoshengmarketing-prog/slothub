@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 4500
 maxWinLabelOriginal: "MAX WIN: 4500x"
 paylines: "Official field label Paylines; value 40 Lines"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "171"
 image: { src: /assets/games/sin-city-jili.png, alt: JILI 官方 Sin City 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ucjaOJZCks4bkX8lXguqnCz90DSwMtCYyW2hnubj.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

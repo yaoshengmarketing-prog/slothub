@@ -1,7 +1,8 @@
 ---
 name: Big Bass Floats My Boat
+displayNameZhHant: 瘋狂大鱸魚搖搖船
 originalName: Big Bass Floats My Boat
-aliases: []
+aliases: ["Big Bass Floats My Boat"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

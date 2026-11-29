@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 8 Lines"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "33"
 image: { src: /assets/games/fortune-pig-jili.png, alt: JILI 官方 Fortune Pig 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/qcHiZHhXxf3sS8tjqBIQmleM0dZP6Zd8aRoTTiRm.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

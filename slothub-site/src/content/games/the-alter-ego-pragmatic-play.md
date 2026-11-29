@@ -1,7 +1,8 @@
 ---
 name: The Alter Ego
+displayNameZhHant: 雙面特務
 originalName: The Alter Ego
-aliases: []
+aliases: ["The Alter Ego"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

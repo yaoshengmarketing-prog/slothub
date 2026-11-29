@@ -1,7 +1,8 @@
 ---
 name: Blade & Fangs
+displayNameZhHant: 刀光 & 獠牙
 originalName: Blade & Fangs
-aliases: []
+aliases: ["Blade & Fangs"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

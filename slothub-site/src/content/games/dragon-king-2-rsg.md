@@ -1,5 +1,6 @@
 ---
 name: 龍王2
+displayNameZhHant: 龍王2
 aliases: []
 relatedGames: []
 provider: rsg

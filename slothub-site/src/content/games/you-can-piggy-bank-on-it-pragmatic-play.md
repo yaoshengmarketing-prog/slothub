@@ -1,7 +1,8 @@
 ---
 name: You Can Piggy Bank On It
+displayNameZhHant: 豬仔錢罐保你賺
 originalName: You Can Piggy Bank On It
-aliases: []
+aliases: ["You Can Piggy Bank On It"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

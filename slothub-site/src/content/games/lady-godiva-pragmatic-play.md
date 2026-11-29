@@ -1,7 +1,8 @@
 ---
 name: Lady Godiva™
+displayNameZhHant: 女神戈帝梵
 originalName: Lady Godiva™
-aliases: [Lady Godiva]
+aliases: ["Lady Godiva","Lady Godiva™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

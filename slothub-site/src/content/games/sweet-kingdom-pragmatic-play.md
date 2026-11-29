@@ -1,7 +1,8 @@
 ---
 name: Sweet Kingdom
+displayNameZhHant: 甜心王國
 originalName: Sweet Kingdom
-aliases: []
+aliases: ["Sweet Kingdom"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

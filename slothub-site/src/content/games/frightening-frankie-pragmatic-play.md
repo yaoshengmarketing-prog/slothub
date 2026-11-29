@@ -1,7 +1,8 @@
 ---
 name: Frightening Frankie
+displayNameZhHant: 驚魂弗蘭基
 originalName: Frightening Frankie
-aliases: []
+aliases: ["Frightening Frankie"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

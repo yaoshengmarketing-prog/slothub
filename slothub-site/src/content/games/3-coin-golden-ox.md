@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 1200x"
 paylines: "Official field label Paylines; value 243 ways"
 winMechanism: ways-to-win
 winCount: 243
-bonusFeatures: ["Publish Time: 2026.01"]
+bonusFeatures: []
+releasePeriod: "2026-01"
 gameId: "547"
 image: { src: /assets/games/3-coin-golden-ox.png, alt: JILI 官方 3 Coin Golden OX 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/GyCeVFS12djE4KgunOH14Q2gn3eoaH4G2VVsHYAL.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1111
 maxWinLabelOriginal: "MAX WIN: 1111X"
 paylines: "Official field label Paylines; value 1 payline"
-bonusFeatures: ["Publish Time: 2021.04"]
+bonusFeatures: []
+releasePeriod: "2021-04"
 gameId: "91"
 image: { src: /assets/games/lucky-coming-jili.png, alt: JILI 官方 Lucky Coming 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/84zKPNK3RzuNY5tJh9E2jwIV5kzpxZBv4QoRfx9E.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

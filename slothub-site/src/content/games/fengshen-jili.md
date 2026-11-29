@@ -9,7 +9,8 @@ summary: JILI 官方將 Fengshen 列為 Slot，標示最高 2,000 倍；官方 P
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "38"
 image: { src: /assets/games/fengshen-jili.png, alt: JILI 官方 Fengshen 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/2zyjnzyHpfxBBLLSJpK79perLIQQklZHLBJ4tGf1.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

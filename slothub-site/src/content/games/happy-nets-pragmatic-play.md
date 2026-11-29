@@ -1,7 +1,8 @@
 ---
 name: Happy Nets
+displayNameZhHant: 歡樂漁網
 originalName: Happy Nets
-aliases: []
+aliases: ["Happy Nets"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

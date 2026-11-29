@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000x"
 paylines: "Official field label Paylines; value Cluster pays"
-bonusFeatures: ["Publish Time: 2025.01"]
+bonusFeatures: []
+releasePeriod: "2025-01"
 gameId: "307"
 image: { src: /assets/games/treasure-quest.png, alt: JILI 官方 Treasure Quest 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/5yJUdBrK3HtrgBS6iybXH30IswxQZ9kmCrcTVjH5.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

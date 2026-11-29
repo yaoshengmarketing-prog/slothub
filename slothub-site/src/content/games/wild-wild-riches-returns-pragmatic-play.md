@@ -1,7 +1,8 @@
 ---
 name: Wild Wild Riches Returns
+displayNameZhHant: 愛爾蘭人寶藏歸來
 originalName: Wild Wild Riches Returns
-aliases: []
+aliases: ["Wild Wild Riches Returns"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

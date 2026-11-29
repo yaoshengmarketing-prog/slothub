@@ -1,7 +1,8 @@
 ---
 name: Trees of Treasure
+displayNameZhHant: 招財樹
 originalName: Trees of Treasure
-aliases: []
+aliases: ["Trees of Treasure"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: 野蠻遊戲
+displayNameZhHant: 野蠻遊戲
 aliases: []
 relatedGames: []
 provider: rsg

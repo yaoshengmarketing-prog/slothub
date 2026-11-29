@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000 X"
 paylines: "Official field label Paylines; value 30 LINES"
-bonusFeatures: ["Publish Time: 2024.10"]
+bonusFeatures: []
+releasePeriod: "2024-10"
 gameId: "324"
 image: { src: /assets/games/nightfall-hunting.png, alt: JILI 官方 Nightfall Hunting 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ug2KEhhrtQZPOvfBYJsIEuoL5twJ6y9sPWpumCld.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Hot to Burn – 7 Deadly Free Spins
+displayNameZhHant: 熱火燃燒 - 大力七旋轉
 originalName: Hot to Burn – 7 Deadly Free Spins
-aliases: [Hot to Burn 7 Deadly Free Spins]
+aliases: ["Hot to Burn 7 Deadly Free Spins","Hot to Burn – 7 Deadly Free Spins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

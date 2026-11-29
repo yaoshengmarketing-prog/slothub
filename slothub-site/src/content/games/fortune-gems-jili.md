@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 375
 maxWinLabelOriginal: "MAX WIN: 375x"
 paylines: "Official field label Paylines; value 5 Lines"
-bonusFeatures: ["Publish Time: 2023.12"]
+bonusFeatures: []
+releasePeriod: "2023-12"
 gameId: "109"
 image: { src: /assets/games/fortune-gems-jili.png, alt: JILI 官方 Fortune Gems 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/7hnsYn70DF8p9aAUBr9tPoqMjSDbBxzvNhXdrgle.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -1,5 +1,6 @@
 ---
 name: 諸神之戰：雷神VS戰神
+displayNameZhHant: 諸神之戰：雷神VS戰神
 aliases: []
 relatedGames: []
 provider: rsg

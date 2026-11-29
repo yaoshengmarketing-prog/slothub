@@ -1,7 +1,8 @@
 ---
 name: Diamond Strike®
+displayNameZhHant: 鑽石罷工
 originalName: Diamond Strike®
-aliases: [Diamond Strike]
+aliases: ["Diamond Strike","Diamond Strike®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

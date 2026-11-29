@@ -1,7 +1,8 @@
 ---
 name: Aztec Blaze
+displayNameZhHant: 阿茲特克火焰
 originalName: Aztec Blaze
-aliases: []
+aliases: ["Aztec Blaze"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

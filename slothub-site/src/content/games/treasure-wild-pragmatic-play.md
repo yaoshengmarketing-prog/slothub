@@ -1,7 +1,8 @@
 ---
 name: Treasure Wild
+displayNameZhHant: 瘋狂寶藏
 originalName: Treasure Wild
-aliases: [Treasure Wild™]
+aliases: ["Treasure Wild™","Treasure Wild"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

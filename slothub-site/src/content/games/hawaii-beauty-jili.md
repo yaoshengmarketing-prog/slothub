@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1250
 maxWinLabelOriginal: "MAX WIN: 1250X"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2019.07"]
+bonusFeatures: []
+releasePeriod: "2019-07"
 gameId: "26"
 image: { src: /assets/games/hawaii-beauty-jili.png, alt: JILI 官方 Hawaii Beauty 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/lN6Ybit2SdaRj0O2hO2CBS7erbd1z751Qp4oBijo.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -14,7 +14,8 @@ paylines: "Official field label Paylines; value 32400 ways"
 winMechanism: ways-to-win
 winCount: 32400
 features: [wild, free-spins, cascading]
-bonusFeatures: ["Publish Time: 2025.06"]
+bonusFeatures: []
+releasePeriod: "2025-06"
 gameId: "424"
 image: { src: /assets/games/golden-empire-2.png, alt: JILI 官方 Golden Empire 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/nxOZYzkS972gbncaANdOQ7A3LBcWMrOSm0mKherh.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

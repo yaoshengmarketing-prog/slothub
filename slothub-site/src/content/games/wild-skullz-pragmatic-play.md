@@ -1,7 +1,8 @@
 ---
 name: Wild Skullz
+displayNameZhHant: 狂野骷髏
 originalName: Wild Skullz
-aliases: []
+aliases: ["Wild Skullz"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -9,7 +9,8 @@ summary: JILI 官方將 Cricket King 18 列為 Slot，標示最高 2,000 倍，�
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
-bonusFeatures: ["Publish Time: 2023.08"]
+bonusFeatures: []
+releasePeriod: "2023-08"
 gameId: "225"
 image: { src: /assets/games/cricket-king-18.png, alt: JILI 官方 Cricket King 18 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/Yc0iRAnTEZQ1z1zRIKTGNdRrHRX7IwlekGes8kAs.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

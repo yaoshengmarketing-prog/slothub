@@ -1,5 +1,6 @@
 ---
 name: 有請財神
+displayNameZhHant: 有請財神
 aliases: [有请财神]
 relatedGames: []
 provider: rsg

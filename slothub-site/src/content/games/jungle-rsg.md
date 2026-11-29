@@ -1,5 +1,6 @@
 ---
 name: 動物叢林
+displayNameZhHant: 動物叢林
 aliases: []
 relatedGames: []
 provider: rsg

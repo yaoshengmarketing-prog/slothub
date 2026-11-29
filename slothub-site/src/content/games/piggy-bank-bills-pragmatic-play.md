@@ -1,7 +1,8 @@
 ---
 name: Piggy Bank Bills
+displayNameZhHant: 百萬$小豬
 originalName: Piggy Bank Bills
-aliases: [Piggy Bank Bills™]
+aliases: ["Piggy Bank Bills™","Piggy Bank Bills"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

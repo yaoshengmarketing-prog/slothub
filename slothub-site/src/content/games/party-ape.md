@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 25000
 maxWinLabelOriginal: "MAX WIN: 25000x"
 paylines: "Official field value: 256-32400 Megaways"
-bonusFeatures: ["Publish Time: 2026.02"]
+bonusFeatures: []
+releasePeriod: "2026-02"
 gameId: "586"
 image: { src: /assets/games/party-ape.png, alt: JILI 官方 Party Ape 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/IyWfgZqzEDGLz7HftdrP5Pfty1TbJF1QMgbSPlGr.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

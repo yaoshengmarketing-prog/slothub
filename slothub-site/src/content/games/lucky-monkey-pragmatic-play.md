@@ -1,7 +1,8 @@
 ---
 name: Lucky Monkey
+displayNameZhHant: 靈猴招福
 originalName: Lucky Monkey
-aliases: []
+aliases: ["Lucky Monkey"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

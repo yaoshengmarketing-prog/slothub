@@ -1,7 +1,8 @@
 ---
 name: Barn Festival
+displayNameZhHant: 農場嘉年華
 originalName: Barn Festival
-aliases: [Barn Festival™]
+aliases: ["Barn Festival™","Barn Festival"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

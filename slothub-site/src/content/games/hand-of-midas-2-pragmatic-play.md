@@ -1,7 +1,8 @@
 ---
 name: Hand of Midas 2
+displayNameZhHant: 邁達斯之手 2
 originalName: Hand of Midas 2
-aliases: []
+aliases: ["Hand of Midas 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

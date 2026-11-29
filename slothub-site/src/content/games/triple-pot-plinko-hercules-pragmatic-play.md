@@ -1,7 +1,8 @@
 ---
 name: Triple Pot Plinko – Hercules
+displayNameZhHant: 三珠壺大力士
 originalName: Triple Pot Plinko – Hercules
-aliases: ["Triple Pot Plinko - Hercules"]
+aliases: ["Triple Pot Plinko - Hercules","Triple Pot Plinko – Hercules"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Mysterious™
+displayNameZhHant: 神秘之城
 originalName: Mysterious™
-aliases: [Mysterious]
+aliases: ["Mysterious","Mysterious™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

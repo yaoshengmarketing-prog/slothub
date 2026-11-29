@@ -1,7 +1,8 @@
 ---
 name: Clover Gold
+displayNameZhHant: 黃金三葉草
 originalName: Clover Gold
-aliases: [Clover Gold™]
+aliases: ["Clover Gold™","Clover Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

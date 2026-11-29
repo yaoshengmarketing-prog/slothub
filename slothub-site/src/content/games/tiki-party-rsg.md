@@ -1,5 +1,6 @@
 ---
 name: 提金派對
+displayNameZhHant: 提金派對
 aliases: []
 relatedGames: []
 provider: rsg

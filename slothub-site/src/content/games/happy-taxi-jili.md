@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1500
 maxWinLabelOriginal: "MAX WIN: 1500x"
 paylines: "Official field label Paylines; value 9 paylines"
-bonusFeatures: ["Publish Time: 2022.06"]
+bonusFeatures: []
+releasePeriod: "2022-06"
 gameId: "116"
 image: { src: /assets/games/happy-taxi-jili.png, alt: JILI 官方 Happy Taxi 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/d3jhadDsYzjki9GA6izGTr7fCV1XKU66NYo3OGk8.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

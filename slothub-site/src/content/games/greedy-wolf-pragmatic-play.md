@@ -1,7 +1,8 @@
 ---
 name: Greedy Wolf
+displayNameZhHant: 野狼與小豬
 originalName: Greedy Wolf
-aliases: [Greedy Wolf™]
+aliases: ["Greedy Wolf™","Greedy Wolf"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

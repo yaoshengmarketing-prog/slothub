@@ -1,7 +1,8 @@
 ---
 name: Loki’s Riches
+displayNameZhHant: 洛基財富
 originalName: Loki’s Riches
-aliases: [Loki's Riches]
+aliases: ["Loki's Riches","Loki’s Riches"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,7 @@
 ---
 name: Tropical Tiki
+displayNameZhHant: 熱帶提基
+aliases: ["Tropical Tiki"]
 originalName: Tropical Tiki
 relatedGames: []
 provider: pragmatic-play

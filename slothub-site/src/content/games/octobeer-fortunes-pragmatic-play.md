@@ -1,7 +1,8 @@
 ---
 name: Octobeer Fortunes
+displayNameZhHant: 十月啤酒嘉年華
 originalName: Octobeer Fortunes
-aliases: []
+aliases: ["Octobeer Fortunes"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

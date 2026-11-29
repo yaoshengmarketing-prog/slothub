@@ -1,7 +1,8 @@
 ---
 name: Hammerstorm
+displayNameZhHant: 錘擊風暴
 originalName: Hammerstorm
-aliases: []
+aliases: ["Hammerstorm"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -2,7 +2,7 @@
 name: Sweet Bonanza 1000
 originalName: Sweet Bonanza 1000
 displayNameZhHant: 甜入心扉 1000
-aliases: [甜入心扉1000]
+aliases: ["甜入心扉1000"]
 seriesId: sweet-bonanza
 seriesNameZhHant: 甜入心扉系列
 relatedGames: [sweet-bonanza]

@@ -1,5 +1,6 @@
 ---
 name: 非洲
+displayNameZhHant: 非洲
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,7 +1,8 @@
 ---
 name: Super X
+displayNameZhHant: 超級X
 originalName: Super X
-aliases: [Super X™]
+aliases: ["Super X™","Super X"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

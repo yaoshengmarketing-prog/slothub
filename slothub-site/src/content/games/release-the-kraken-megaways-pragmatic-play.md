@@ -1,7 +1,8 @@
 ---
 name: Release the Kraken Megaways
+displayNameZhHant: 解放大海怪 Megaways
 originalName: Release the Kraken Megaways™
-aliases: [Release the Kraken Megaways™]
+aliases: ["Release the Kraken Megaways™","Release the Kraken Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Blazing Wilds Megaways
+displayNameZhHant: 熾熱狂野 Megaways
 originalName: Blazing Wilds Megaways
-aliases: []
+aliases: ["Blazing Wilds Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

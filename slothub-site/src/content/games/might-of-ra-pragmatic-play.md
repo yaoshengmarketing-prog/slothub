@@ -1,7 +1,8 @@
 ---
 name: Might of Ra
+displayNameZhHant: 埃及神祇
 originalName: Might of Ra
-aliases: []
+aliases: ["Might of Ra"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

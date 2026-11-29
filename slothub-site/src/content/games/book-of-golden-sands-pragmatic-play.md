@@ -1,7 +1,8 @@
 ---
 name: Book of Golden Sands
+displayNameZhHant: 埃及金沙之書
 originalName: Book of Golden Sands
-aliases: []
+aliases: ["Book of Golden Sands"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,7 @@
 ---
 name: Wildhalla
+displayNameZhHant: 野哈拉
+aliases: ["Wildhalla"]
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]

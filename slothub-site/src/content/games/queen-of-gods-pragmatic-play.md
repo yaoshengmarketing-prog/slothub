@@ -1,7 +1,8 @@
 ---
 name: Queen of Gods
+displayNameZhHant: 豔後之神
 originalName: Queen of Gods
-aliases: [Queen of Gods™]
+aliases: ["Queen of Gods™","Queen of Gods"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

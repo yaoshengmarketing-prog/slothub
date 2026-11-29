@@ -1,5 +1,6 @@
 ---
 name: 狗來富
+displayNameZhHant: 狗來富
 aliases: []
 relatedGames: []
 provider: rsg

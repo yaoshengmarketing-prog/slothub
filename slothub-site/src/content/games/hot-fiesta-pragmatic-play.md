@@ -1,7 +1,8 @@
 ---
 name: Hot Fiesta
+displayNameZhHant: 狂熱嘉年華
 originalName: Hot Fiesta
-aliases: [Hot Fiesta™]
+aliases: ["Hot Fiesta™","Hot Fiesta"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Savannah Legend
+displayNameZhHant: 薩凡納傳奇
 originalName: Savannah Legend
-aliases: []
+aliases: ["Savannah Legend"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Aztec Treasure Hunt
+displayNameZhHant: 阿茲特克秘寶狩獵
 originalName: Aztec Treasure Hunt
-aliases: []
+aliases: ["Aztec Treasure Hunt"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

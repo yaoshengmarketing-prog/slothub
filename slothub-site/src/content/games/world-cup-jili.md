@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000X"
 paylines: "Official field label Paylines; value 20 paylines"
-bonusFeatures: ["Publish Time: 2022.11"]
+bonusFeatures: []
+releasePeriod: "2022-11"
 gameId: "146"
 image: { src: /assets/games/world-cup-jili.png, alt: JILI 官方 World Cup 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/RubvW163jBzIJIj7Ls8DseMYyS39cNnlbcwLqefX.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Idol Pop Fever
+displayNameZhHant: 偶像音浪狂熱
 originalName: Idol Pop Fever
-aliases: []
+aliases: ["Idol Pop Fever"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

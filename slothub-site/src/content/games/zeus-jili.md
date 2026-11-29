@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 4096~38416WAYS"
-bonusFeatures: ["Publish Time: 2024.03"]
+bonusFeatures: []
+releasePeriod: "2024-03"
 gameId: "252"
 image: { src: /assets/games/zeus-jili.png, alt: JILI 官方 Zeus 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ev52lnWrF6soryGTnt5qafnuPOdHzhDjXoPlTPqf.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

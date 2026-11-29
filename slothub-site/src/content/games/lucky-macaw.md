@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5,000x"
 paylines: "Official field value: 1"
-bonusFeatures: ["Publish Time: 2026.05"]
+bonusFeatures: []
+releasePeriod: "2026-05"
 gameId: "598"
 image: { src: /assets/games/lucky-macaw.png, alt: JILI 官方 Lucky Macaw 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/QsrKAyCJO1FgHn7DZQLTOOTIJbhnMVMwChPJhhQN.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

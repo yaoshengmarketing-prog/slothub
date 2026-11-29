@@ -1,7 +1,8 @@
 ---
 name: Lucky Tiger Gold
+displayNameZhHant: 福虎生財送黃金
 originalName: Lucky Tiger Gold
-aliases: []
+aliases: ["Lucky Tiger Gold"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

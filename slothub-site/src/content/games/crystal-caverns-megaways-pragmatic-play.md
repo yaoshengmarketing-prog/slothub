@@ -1,7 +1,8 @@
 ---
 name: Crystal Caverns Megaways
+displayNameZhHant: 水晶洞穴Megaways
 originalName: Crystal Caverns Megaways
-aliases: [Crystal Caverns Megaways™]
+aliases: ["Crystal Caverns Megaways™","Crystal Caverns Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

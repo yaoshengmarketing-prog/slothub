@@ -1,5 +1,6 @@
 ---
 name: 跳跳獅
+displayNameZhHant: 跳跳獅
 aliases: []
 relatedGames: []
 provider: rsg

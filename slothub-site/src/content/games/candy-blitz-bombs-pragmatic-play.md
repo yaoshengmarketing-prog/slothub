@@ -1,7 +1,8 @@
 ---
 name: Candy Blitz Bombs
+displayNameZhHant: 閃電糖果轟炸
 originalName: Candy Blitz Bombs
-aliases: []
+aliases: ["Candy Blitz Bombs"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

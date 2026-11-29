@@ -1,5 +1,6 @@
 ---
 name: 忍者
+displayNameZhHant: 忍者
 aliases: []
 relatedGames: []
 provider: rsg

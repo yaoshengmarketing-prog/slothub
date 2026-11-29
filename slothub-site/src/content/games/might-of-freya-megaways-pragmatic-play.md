@@ -1,7 +1,8 @@
 ---
 name: Might of Freya Megaways™
+displayNameZhHant: 女神弗蕾雅Megaways
 originalName: Might of Freya Megaways™
-aliases: [Might of Freya Megaways]
+aliases: ["Might of Freya Megaways","Might of Freya Megaways™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

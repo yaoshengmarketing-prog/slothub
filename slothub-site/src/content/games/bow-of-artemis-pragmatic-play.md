@@ -1,7 +1,8 @@
 ---
 name: Bow of Artemis
+displayNameZhHant: 狩獵女神之弓
 originalName: Bow of Artemis
-aliases: []
+aliases: ["Bow of Artemis"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

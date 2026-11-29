@@ -2,7 +2,7 @@
 name: "Sun of Egypt 3 Hold and Win"
 originalName: "Sun of Egypt 3 Hold and Win"
 displayNameZhHant: "太陽神殿3－集鴻運"
-aliases: []
+aliases: ["太陽神殿3 - 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

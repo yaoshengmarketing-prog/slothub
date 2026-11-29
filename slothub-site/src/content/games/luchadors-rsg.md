@@ -1,5 +1,6 @@
 ---
 name: 黃金摔角手
+displayNameZhHant: 黃金摔角手
 aliases: []
 relatedGames: []
 provider: rsg

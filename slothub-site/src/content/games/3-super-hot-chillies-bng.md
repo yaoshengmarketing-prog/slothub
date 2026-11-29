@@ -2,7 +2,7 @@
 name: "3 Super Hot Chillies: Hold and Win"
 originalName: "3 Super Hot Chillies: Hold and Win"
 displayNameZhHant: "特級辣椒3重奏－集鴻運"
-aliases: []
+aliases: ["特級辣椒3重奏:集鴻運"]
 relatedGames: [3-hot-chillies-bng]
 provider: bng
 primaryType: slots

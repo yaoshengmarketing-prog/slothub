@@ -1,5 +1,6 @@
 ---
 name: Jade Legends
+displayNameZhHant: Jade Legends
 originalName: Jade Legends
 aliases: []
 relatedGames: []

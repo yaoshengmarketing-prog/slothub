@@ -1,7 +1,8 @@
 ---
 name: Genie’s Gem Bonanza
+displayNameZhHant: 神燈寶石狂歡
 originalName: Genie’s Gem Bonanza
-aliases: []
+aliases: ["Genie’s Gem Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

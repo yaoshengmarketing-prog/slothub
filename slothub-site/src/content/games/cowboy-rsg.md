@@ -1,5 +1,6 @@
 ---
 name: 西部牛仔
+displayNameZhHant: 西部牛仔
 aliases: []
 relatedGames: []
 provider: rsg

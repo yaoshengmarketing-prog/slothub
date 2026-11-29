@@ -1,5 +1,6 @@
 ---
 name: 女忍者
+displayNameZhHant: 女忍者
 aliases: []
 relatedGames: []
 provider: rsg

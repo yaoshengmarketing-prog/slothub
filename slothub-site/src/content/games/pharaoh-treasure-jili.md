@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
 paylines: "Official field label Paylines; value 117,649 ways"
-bonusFeatures: ["Publish Time: 2021.05"]
+bonusFeatures: []
+releasePeriod: "2021-05"
 gameId: "85"
 image: { src: /assets/games/pharaoh-treasure-jili.png, alt: JILI 官方 Pharaoh Treasure 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/rwR2jADCmzvGxtGvgHkV1Dd9VC4ibn85Wa4vbrNq.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

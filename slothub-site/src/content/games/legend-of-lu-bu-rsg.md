@@ -1,5 +1,6 @@
 ---
 name: 戰神呂布
+displayNameZhHant: 戰神呂布
 aliases: []
 relatedGames: []
 provider: rsg

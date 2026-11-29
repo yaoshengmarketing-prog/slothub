@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 3 paylines"
-bonusFeatures: ["Publish Time: 2020.01"]
+bonusFeatures: []
+releasePeriod: "2020-01"
 gameId: "44"
 image: { src: /assets/games/diamond-party-jili.png, alt: JILI 官方 DIAMOND PARTY 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/4LhhXd5mh6XpDVvEUiZ8CQT2oGBdxn9xWEHjs7iz.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

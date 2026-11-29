@@ -1,7 +1,8 @@
 ---
 name: Santa’s Wonderland
+displayNameZhHant: 聖誕仙境
 originalName: Santa’s Wonderland
-aliases: [Santa's Wonderland, Santa’s Wonderland™]
+aliases: ["Santa's Wonderland","Santa’s Wonderland™","Santa’s Wonderland"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

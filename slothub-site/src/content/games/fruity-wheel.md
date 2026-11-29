@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000X"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2024.12"]
+bonusFeatures: []
+releasePeriod: "2024-12"
 gameId: "422"
 image: { src: /assets/games/fruity-wheel.png, alt: JILI 官方 Fruity Wheel 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/02gSg1dMQ165QkWrNyJaclTRB0LJdkJ5siwtRlEf.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

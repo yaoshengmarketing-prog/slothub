@@ -9,7 +9,8 @@ summary: JILI 官方將 King Arthur 列為 Slot，標示最高 10,000 倍，並�
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
-bonusFeatures: ["Publish Time: 2024.01"]
+bonusFeatures: []
+releasePeriod: "2024-01"
 gameId: "214"
 image: { src: /assets/games/king-arthur-jili.png, alt: JILI 官方 King Arthur 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/U04cnvDwpBW97Okxz7KvZf7eOdlrB4i4gB3iLOce.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

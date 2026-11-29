@@ -1,7 +1,8 @@
 ---
 name: Big Bass Vegas Double Down Deluxe
+displayNameZhHant: 至尊雙贏瘋大鱸魚
 originalName: Big Bass Vegas Double Down Deluxe
-aliases: []
+aliases: ["Big Bass Vegas Double Down Deluxe"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Pig Farm
+displayNameZhHant: 財豬農場
 originalName: Pig Farm
-aliases: []
+aliases: ["Pig Farm"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

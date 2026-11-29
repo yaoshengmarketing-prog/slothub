@@ -1,7 +1,8 @@
 ---
 name: Haunted Crypt
+displayNameZhHant: 鬼影地穴
 originalName: Haunted Crypt
-aliases: []
+aliases: ["Haunted Crypt"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

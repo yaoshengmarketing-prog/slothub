@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "10 LINES"
-bonusFeatures: ["Publish Time: 2025.12"]
+bonusFeatures: []
+releasePeriod: "2025-12"
 gameId: "526"
 image: { src: /assets/games/10-sparkling-crown.png, alt: JILI 官方 10 Sparkling Crown 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/Zsj2cUPi9FTco1O4iYHwzMoKuibwDoKbcvs4msny.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false
