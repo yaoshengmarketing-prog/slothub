@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Geisha’s Revenge 是 5 軸老虎機，第 1 軸有 5 列，第 2 至 5 軸各有 6 列；RTP 96.78%、高波動度，最高可贏 5,000 倍。第 1 軸出現中獎圖案可啟動或提高左側倍數視窗，3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+releaseDate: 2024-12-23
 volatility: high
 rtp: 96.78
 volatilityOriginal: High
