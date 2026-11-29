@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Happy Dragon 以 3 個相同符號計獎，Wild 只在第 2 軸出現並擴張填滿該軸。盤面下方的兩個倍數軸在基本遊戲分別可達 5 倍與 10 倍，得獎時若兩者同時出現會合併。基本遊戲的 Wild 可隨機觸發 5 次免費旋轉，期間第 2 軸固定為擴張 Wild，第二倍數軸另可能出現 100 倍。
+rtp: 96.5
 features: [wild, multiplier, free-spins]
 bonusFeatures: [official 3x4x3 layout, three matching symbols, expanding Wild on reel two, two base multiplier reels up to 5x and 10x, Wild may trigger five Free Spins, feature expanding Wild guaranteed, second multiplier reel may show 100x]
 gameId: "vs10dmreels"
