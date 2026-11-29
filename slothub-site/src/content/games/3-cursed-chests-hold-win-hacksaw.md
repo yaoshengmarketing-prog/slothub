@@ -1,0 +1,23 @@
+---
+name: "3 Cursed Chests: Hold & Win"
+originalName: "3 Cursed Chests: Hold & Win"
+displayNameZhHant: 3個詛咒寶箱：鎖定贏利
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方 3 Cursed Chests: Hold & Win 的綠、紅、藍壺符號會為對應寶箱充能。綠色寶箱可觸發百搭重轉，紅色寶箱可開啟 Cursed Coins 的 Hold & Win 獎勵。"
+features: [scatter]
+bonusFeatures: ["Hold & Win"]
+gameId: "2296"
+image: { src: /assets/games/3-cursed-chests-hold-win-hacksaw.jpg, alt: "Hacksaw Gaming 官方 3 Cursed Chests: Hold & Win 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2296.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 3 Cursed Chests: Hold & Win 單款頁", url: "https://www.hacksawgaming.com/games/3-cursed-chests%3A-hold-%26-win", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 3 Cursed Chests: Hold & Win 單款玩法", url: "https://www.hacksawgaming.com/games/3-cursed-chests%3A-hold-%26-win", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/2296.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
