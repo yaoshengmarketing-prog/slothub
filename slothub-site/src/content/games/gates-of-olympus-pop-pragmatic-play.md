@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方目錄中由 Pragmatic Play POP 標示的 Slot。3×5 盤面任意位置出現至少 5 個相同符號得獎並觸發 Tumble；最高 1,000 倍的倍數符號會在連續 Tumble 中留在盤面，結束後合計作用於得獎。至少 3 個 Scatter／Super Scatter 觸發初始 15 次免費旋轉，獎勵中倍數可累積。
+rtp: 96.54
+releaseDate: 2026-08-31
 winMechanism: pay-anywhere
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [5-9+ pay-anywhere, Tumble, "multiplier symbols up to 1,000x", three-plus Scatter or Super Scatter, 15 initial Free Spins, "instant jackpot prizes up to 25,000x"]
