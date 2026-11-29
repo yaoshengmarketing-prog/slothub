@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Guardians of Ice & Fire 是六軸不規則盤面電子遊戲，基本遊戲為 576 Ways，免費旋轉增加中央轉軸後為 2,304 Ways。官方列 RTP 96.70%、Medium 波動度及最高可贏 50,000 倍，並說明免費旋轉與最高 10 倍獎勵。"
+volatility: medium
 rtp: 96.70
 volatilityOriginal: Medium
 volatilityNormalized: medium
