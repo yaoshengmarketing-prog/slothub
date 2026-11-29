@@ -10,6 +10,7 @@ volatility: medium
 volatilityOriginal: Medium
 volatilityNormalized: medium
 maxWinMultiplier: 100000
+releaseDate: 2022-01-28
 maxWinLabelOriginal: "Maximum Win: x100000"
 reels: "6 reels × 5 rows"
 gameId: "117"

@@ -10,6 +10,7 @@ volatility: high
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 35000
+releaseDate: 2023-03-28
 maxWinLabelOriginal: "Maximum Win: x35000"
 reels: "6 reels × 5 rows, with extra reel below reels 2–5"
 bonusFeatures: ["4 個 Scatter 觸發 10 次免費旋轉", "免費旋轉起始倍數 3 倍", "倍數轉軸得獎圖案使倍數增加 3"]
