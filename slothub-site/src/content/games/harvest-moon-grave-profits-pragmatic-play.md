@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Harvest Moon – Grave Profits 中，銀色 Wild 可讓盤面另外 1 至 6 個符號變 Wild；金色 Wild 同樣擴展，所產生的 Wild 可帶最高 1,000 倍倍數。3 個 Scatter 觸發以 3 次重轉開始的獎勵；銀、金、鑽石三種 Collect 符號收集金錢數值並保留到獎勵結束。
+releaseDate: 2026-08-13
+rtp: 96.5
 features: [wild, multiplier, scatter, respins, cash-collection]
 bonusFeatures: [silver Wild adds 1-6 Wilds, gold Wild multiplier up to 1,000x, three Scatter, three initial respins, silver gold and diamond Collect symbols, sticky money symbols]
 gameId: "vs15grprofits"

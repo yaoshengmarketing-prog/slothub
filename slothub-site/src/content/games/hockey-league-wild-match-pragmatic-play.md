@@ -5,6 +5,7 @@ aliases: [Hockey League Wild Match]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.52
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hockey League Wild Match™ 單款頁描述 3×5、9 條賠線。符號可由左至右或由右至左支付，The Gloves Are Off 功能可讓 Wild 填滿整個轉輪；免費旋轉期間的獎項有 3 倍乘數。官方頁列示 RTP 96.52%。
 winMechanism: paylines

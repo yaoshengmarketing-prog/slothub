@@ -4,6 +4,8 @@ originalName: "Pray for Three"
 displayNameZhHant: "為三祈禱"
 provider: hacksaw-gaming
 primaryType: slots
+volatility: high
+volatilityNormalized: high
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：Prayer Hand 在得獎時啟動 Wheel of Sin，輪盤的加法與乘法值依順序結合，再作用於 Total Win Bar；3、4、5 個 FS 各啟動不同獎勵。"
 maxWinMultiplier: 13333
