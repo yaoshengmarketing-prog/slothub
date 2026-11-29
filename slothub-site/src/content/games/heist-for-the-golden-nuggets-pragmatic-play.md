@@ -5,6 +5,8 @@ aliases: [Heist for the Golden Nuggets]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+releaseDate: 2023-06-22
+rtp: 96
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Heist for the Golden Nuggets™ 採 5x3 盤面，Golden Nugget 可隨機觸發即時現金獎勵。免費旋轉期間會指定一種 Most Wanted 符號，每次出現即可得獎，落下的金塊也會自動收集。
 features: [free-spins, cash-collection]

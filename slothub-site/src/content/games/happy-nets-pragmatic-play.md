@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Happy Nets 在 5×4 盤面上每次旋轉隨機放置方形或長方形漁網，網內落下最高 300 倍的金額符號即可得獎。3 至 5 個 Bonus 符號觸發 10 至 25 次免費旋轉；獎勵局的漁網必定大於 1×1。
+rtp: 96.5
 features: [free-spins]
 bonusFeatures: [a random net covers part of the grid on every spin and awards money symbols inside, money symbols can reach 300x, three to five Bonus symbols trigger ten to twenty-five Free Spins, bonus nets are always larger than one by one]
 gameId: "vs20fishptrn"

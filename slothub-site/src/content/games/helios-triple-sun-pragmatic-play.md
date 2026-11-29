@@ -5,6 +5,8 @@ aliases: [Helios Triple Sun]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+releaseDate: 2026-09-14
+rtp: 96.46
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Slot。Tumble 盤面上的三色 Scatter 由上方三個獎池收集，可能隨機觸發初始 8 次免費旋轉。每種顏色可在獎勵期間啟動不同變化，包括隨機倍數、中央四軸增加符號位置，或每次 Tumble 得獎增加 1 倍的累積倍數；最多三種變化可同時啟動。
 features: [cascading, scatter, free-spins, multiplier]

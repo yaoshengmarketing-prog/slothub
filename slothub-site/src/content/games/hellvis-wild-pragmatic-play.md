@@ -5,6 +5,8 @@ aliases: [Hellvis Wild]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+releaseDate: 2023-07-03
+rtp: 96.01
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hellvis Wild™ 採 5x3 盤面與 243 種得獎方式。金色 Wild 會逐次下移並增加倍率；獎勵回合會保留各軸累積的倍率。
 features: [wild, respins, multiplier]
