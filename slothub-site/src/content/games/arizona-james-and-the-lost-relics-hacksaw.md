@@ -1,0 +1,23 @@
+---
+name: Arizona James and The Lost Relics
+originalName: Arizona James and The Lost Relics
+displayNameZhHant: 亞利桑那詹姆斯與失落的聖物
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: Hacksaw Gaming 官方單款頁介紹 Pistol Reveals：百搭符號參與得獎後可化成手槍轉輪；Reload 符號補充射擊次數。
+features: [wild, multiplier]
+bonusFeatures: ["Pistol Reveals", "Reload Symbols"]
+gameId: "2492"
+image: { src: /assets/games/arizona-james-and-the-lost-relics-hacksaw.jpg, alt: Hacksaw Gaming 官方 Arizona James and The Lost Relics 遊戲圖, sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2492.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: Hacksaw Gaming 官方 Arizona James and The Lost Relics 單款頁, url: "https://www.hacksawgaming.com/games/arizona-james-and-the-lost-relics", checkedAt: 2026-11-29 }
+sources:
+  - { label: Hacksaw Gaming 官方 Arizona James and The Lost Relics 單款玩法, url: "https://www.hacksawgaming.com/games/arizona-james-and-the-lost-relics", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/2492.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
