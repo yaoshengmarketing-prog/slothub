@@ -9,8 +9,6 @@ subtypes: [video-slots]
 winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Book of Golden Sands 採 6x3 轉輪與 729 種獲獎方式，以埃及主題符號、帶倍數的 Wild 和兼具 Wild、Scatter 功能的書本符號為特色。三個以上書本符號會開啟免費旋轉，隨機選定的特殊符號可擴展至整軸；同一軸再次擴展會增加計入獲獎方式的符號數量。官方列出的最高獎項為 10,000 倍，RTP 為 96.46%。
 maxWinMultiplier: 10000
-volatility: high
-volatilityNormalized: high
 features: [wild, scatter, free-spins]
 bonusFeatures: [6x3 reels, 729 ways, Multiplier Wilds, Book acts as Wild and Scatter, Three Book symbols trigger Free Spins, Expanding special symbol adds ways on repeat expansions, Maximum win 10000x]
 gameId: "vswaysbook"

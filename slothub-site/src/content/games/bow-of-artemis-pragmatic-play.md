@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bow of Artemis 是希臘神話與狩獵主題的八乘八格老虎機。五個以上相同圖示形成群集，消除圖示及特殊格位可帶來修飾效果；收集圖示會提升 Gold Fever 倍數。
 maxWinMultiplier: 10000
-volatility: high
-volatilityNormalized: high
 releaseDate: 2024-07-29
 features: [wild, cascading, multiplier]
 bonusFeatures: [marked spots apply Wild and board modifiers during tumbles, Gold Fever counts collected symbols, level multipliers can increase up to 10x]
