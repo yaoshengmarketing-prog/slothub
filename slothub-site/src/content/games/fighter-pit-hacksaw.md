@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Fist 符號可向上展開為整軸百搭圖案；選擇畫面外的角色不影響遊戲結果。"
+releaseDate: 2025-04-17
 bonusFeatures: ["Wild Fist Reels","Showdown","Ultimate Showdown"]
 gameId: "1715"
 maxWinMultiplier: 10000

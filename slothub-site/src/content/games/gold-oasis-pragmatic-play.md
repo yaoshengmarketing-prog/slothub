@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gold Oasis™ 採三乘五盤面，得獎組合可由任意位置開始，須跨至少三軸。基本遊戲可能出現符號決鬥，讓其中一種符號取代其他符號；三個金色鎖孔 Scatter 可啟動免費旋轉。
+rtp: 96.06
+maxWinMultiplier: 7260
+releaseDate: 2023-09-21
 features: [free-spins, scatter]
 bonusFeatures: [3x5 grid with winning combinations starting anywhere across at least three reels, random symbol duel can replace up to ten symbols, three golden keyhole Scatters trigger Free Spins, bonus symbol duels can award extra spins]
 gameId: "vswaysincwnd"

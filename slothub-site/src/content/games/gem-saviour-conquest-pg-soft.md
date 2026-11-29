@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Gem Saviour Conquest 是6 軸、6 列的電子遊戲，列 RTP 96.92%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及免費旋轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+releaseDate: 2020-02-25
 volatility: high
 rtp: 96.92
 volatilityOriginal: High

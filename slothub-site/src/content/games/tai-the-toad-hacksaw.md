@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：Prosperity Pot 會把盤上的 Toad 符號統一揭示為百搭或金幣；3 個 FS 進入 Toad Bonus，4 個 FS 進入 Golden Toad Bonus。"
+releaseDate: 2024-07-04
 volatility: medium
 volatilityNormalized: medium
 maxWinMultiplier: 7500

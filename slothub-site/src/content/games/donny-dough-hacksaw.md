@@ -6,6 +6,11 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: Hacksaw Gaming 官方單款頁介紹 LOOTLINES 機制：Multi-Dough 符號可帶有加值或相乘倍數，參與連線得獎。
+rtp: 96.23
+maxWinMultiplier: 10000
+volatility: medium
+volatilityNormalized: medium
+releaseDate: 2024-08-14
 features: [multiplier]
 bonusFeatures: ["LootLines", "Multi-Dough"]
 gameId: "1530"

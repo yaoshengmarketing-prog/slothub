@@ -7,6 +7,11 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Gorilla Mayhem 採 5x4 轉輪與 1,024 種獲勝方式，結合 Wild 倍數與叢林動物主題。寶石可觸發獎勵；漸進式免費旋轉會依找到的大猩猩數量提供更多獎勵，而且官方說明該獎勵可再次觸發。官方列出的 RTP 為 96.50%。
+rtp: 96.5
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2022-07-28
 features: [wild, multiplier, free-spins]
 bonusFeatures: [5x4 reels, 1024 ways to win, Wild multipliers, Progressive retriggerable Free Spins]
 gameId: "vs1024gmayhem"
