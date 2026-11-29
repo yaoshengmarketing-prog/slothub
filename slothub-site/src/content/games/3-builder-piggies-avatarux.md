@@ -11,6 +11,7 @@ volatilityOriginal: "High / Super High"
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10,000x"
 releaseDate: 2026-04-29
+rtp: 95.74
 image: { src: /assets/games/3-builder-piggies-avatarux.png, alt: "AvatarUX 官方 3 Builder Piggies 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/03/3-Builder-Piggies-150X150.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
