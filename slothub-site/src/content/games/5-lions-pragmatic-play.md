@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 5 Lions™ 是 5 軸 3 列的老虎機。基礎遊戲中，含金獅 Wild 的得獎可獲隨機倍數，最高 40 倍；三至五個 Scatter 可啟動最多 25 次免費旋轉，免費旋轉會在盤面上方增加一列。官方頁列示 RTP 96.50%。
+rtp: 96.5
 reels: 5x3
 rows: 3
 features: [wild, scatter, free-spins, multiplier]
@@ -16,12 +17,12 @@ rtpVariants: [96.50]
 image: { src: /assets/games/5-lions-pragmatic-play.png, alt: Pragmatic Play 官方 5 Lions™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2018/05/thumbs_5_lions_330x140px.png", retrievedAt: 2026-11-11 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 5 Lions™ 單款頁, url: "https://www.pragmaticplay.com/en/games/5-lions-slot/", checkedAt: 2026-11-11 }
+source: { label: Pragmatic Play 官方 5 Lions™ 單款頁, url: "https://www.pragmaticplay.com/en/games/5-lions-slot/", checkedAt: 2026-11-29 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/5-lions-slot/", checkedAt: 2026-11-11 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/5-lions-slot/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/05/thumbs_5_lions_330x140px.png", checkedAt: 2026-11-11 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243lions&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-11, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-11
-updatedAt: 2026-11-11
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
