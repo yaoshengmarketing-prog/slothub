@@ -1,0 +1,29 @@
+---
+name: "Animals Strike"
+originalName: "Animals Strike"
+displayNameZhHant: "動物攻擊"
+provider: avatarux
+primaryType: slots
+subtypes: [video-slots]
+summary: "AvatarUX 官方介紹：高價符號升級、倍數增加及版面區域解鎖。"
+volatilityOriginal: "Medium"
+volatility: medium
+volatilityNormalized: medium
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "10,000x"
+releaseDate: 2024-12-11
+winMechanism: ways-to-win
+image: { src: /assets/games/animals-strike-avatarux.jpg, alt: "AvatarUX 官方 Animals Strike 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2024/09/AnimalsStrike-Web-Background-AvatarUX-1600x900px--722x540.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "AvatarUX 官方 Animals Strike 單款頁", url: "https://avatarux.com/games/animals-strike/", checkedAt: 2026-11-29 }
+sources:
+  - { label: "AvatarUX 官方 Animals Strike 玩法與數據", url: "https://avatarux.com/games/animals-strike/", checkedAt: 2026-11-29 }
+  - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
+  - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2024/09/AnimalsStrike-Web-Background-AvatarUX-1600x900px--722x540.jpg", checkedAt: 2026-11-29 }
+demo: { status: available, url: "https://avatarux.com/games/animals-strike/", accessType: official-game-page, presentation: external, checkedAt: 2026-11-29, iframeStatus: blocked }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
+
+高價符號升級、倍數增加及版面區域解鎖。
