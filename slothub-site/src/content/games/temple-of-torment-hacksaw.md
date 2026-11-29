@@ -1,0 +1,27 @@
+---
+name: "Temple of Torment"
+originalName: "Temple of Torment"
+displayNameZhHant: "折磨神殿"
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方介紹 Wild Golden Scarabs 與兩種神祇獎勵回合，遊戲採 14 條得獎線。"
+bonusFeatures: ["Wild Golden Scarabs","Anguish of Anubis","Reign of Ra"]
+gameId: "1237"
+rtpVariants: [96.2,94.09,92.19,88.24]
+volatilityOriginal: "3 / 5"
+maxWinMultiplier: 10000
+winMechanism: paylines
+winCount: 14
+image: { src: /assets/games/temple-of-torment-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Temple of Torment 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1237.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Temple of Torment 單款頁", url: "https://www.hacksawgaming.com/games/temple-of-torment", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Temple of Torment 單款玩法", url: "https://www.hacksawgaming.com/games/temple-of-torment", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1237.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
