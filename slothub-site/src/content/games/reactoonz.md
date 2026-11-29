@@ -11,8 +11,9 @@ subtypes: [video-slots, cluster-pays]
 summary: Play’n GO 的 7×7 Cluster Pays 作品；五個相同符號是最低群集門檻，不是賠線或 Ways 數量，品牌化功能以原廠名稱保存。
 rtp: 96.51
 rtpVariants: [96.51, 94.51, 91.49, 87.5, 84.51]
-volatility: high
-volatilityNormalized: high
+volatility: very-high
+volatilityNormalized: very-high
+volatilityOriginal: "9/10 (official rules)"
 reels: 7x7
 rows: 7
 winMechanism: cluster-pays
