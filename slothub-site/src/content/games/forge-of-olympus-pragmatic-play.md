@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Forge of Olympus™ 採 6x5 盤面，任意位置至少八個相同符號可得獎並觸發連續消除。盤面可出現 2x 至 100x 倍率；獎勵回合共有四個進度層級，逐步提高保證出現的倍率。
+rtp: 96.25
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2023-08-17
 features: [cascading, multiplier]
 bonusFeatures: [6x5 pays-anywhere grid with eight-or-more matching symbols, cascading wins, multiplier symbols from x2 to x100, four bonus progression levels guaranteeing higher multipliers]
 gameId: "vs20forge"

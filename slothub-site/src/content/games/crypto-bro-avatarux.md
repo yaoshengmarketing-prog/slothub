@@ -14,6 +14,7 @@ maxWinMultiplier: 20000
 maxWinLabelOriginal: "20,000x"
 winMechanism: ways-to-win
 releaseDate: 2026-01-27
+rtp: 96
 image: { src: /assets/games/crypto-bro-avatarux.png, alt: "AvatarUX 官方 Crypto Bro 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2025/10/CryptoBro-Thumbnail-AvatarUX-300x300px-1.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

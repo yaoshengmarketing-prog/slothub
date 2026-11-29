@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Burning Wild 落下時會灼燒同軸上方符號，將低獎符號變成百搭符號、高獎符號變成帶倍數的百搭符號。"
+volatility: high
+volatilityNormalized: high
 rtp: 96.19
 rtpVariants: [96.19, 94.28, 92.27, 86.22]
 volatilityOriginal: "4/5"

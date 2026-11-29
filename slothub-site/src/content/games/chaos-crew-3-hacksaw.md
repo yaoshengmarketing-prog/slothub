@@ -6,6 +6,11 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：Cranky Cat 是百搭倍率符號；橫列拼出 CHAOS 會啟動 Epic Drop，3、4、5 個 FS 各對應不同獎勵回合。"
+rtp: 96.18
+volatility: high
+volatilityNormalized: high
+maxWinMultiplier: 30000
+releaseDate: 2025-09-25
 gameId: "1867"
 image: { src: /assets/games/chaos-crew-3-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Chaos Crew 3 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1867.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false

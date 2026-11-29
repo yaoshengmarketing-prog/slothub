@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方原作 Fruit Party 採 7×7 叢集賠付與 Tumble；3 個以上 Golden Fruit Scatter 觸發免費旋轉。得獎組合中的符號可帶倍數，組合最高 256 倍是該次得獎的倍數，不當成整局最高獎倍。
+rtp: 96.5
+maxWinMultiplier: 5000
+volatility: high
 volatilityOriginal: high volatility
 volatilityNormalized: high
 reels: "7"
