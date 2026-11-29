@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Great Rhino® Megaways 採 Megaways 與連消轉輪，提供超過 200,000 種得獎方式。四至六個 Scatter 可開啟免費旋轉選項，對應 15 至 23 次旋轉與不同起始倍率；獎勵中每次連消得獎會提高倍率。官方頁列示 RTP 96.50% 與最高 20,000 倍。
+rtp: 96.58
+releaseDate: 2020-04-30
 winMechanism: ways-to-win
 features: [scatter, cascading, free-spins, multiplier]
 bonusFeatures: [Over 200000 winning ways, Four to six Scatters trigger a choice of 15 to 23 Free Spins and 1x 5x or 10x starting multiplier, Each tumble win in Free Spins raises the win multiplier by 1x, Three or more Scatters during Free Spins add five spins without limit]
