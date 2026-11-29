@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 5×3 Slot。盾牌金額符號可提供最高 40 倍即時獎金，輪盤符號可開啟獎勵輪盤，可能給予金額、最高 1,000 倍倍數，或進入 6 次一般免費旋轉與 6 至 12 次 Super 免費旋轉。兩種免費旋轉中，金額符號可隨機追加 3 次旋轉，輪盤倍數會作用於符合條件的得獎。
+rtp: 96.5
+maxWinMultiplier: 10000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2026-09-21
 features: [cash-collection, multiplier, free-spins]
 bonusFeatures: [shield money symbols up to 40x, bonus wheel, wheel multiplier up to 1,000x, six standard Free Spins, 6-12 Super Free Spins, three-spin retrigger]
 gameId: "vs10freya"

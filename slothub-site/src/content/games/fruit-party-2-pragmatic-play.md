@@ -7,6 +7,11 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fruit Party 2 在得獎群集後可能留下帶 2 倍倍數的 Wild，後續消除可使倍數倍增至 256 倍。三至七個 Scatter 可啟動十至二十五次免費旋轉；官方 RTP 為 96.53%。
+rtp: 96.53
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2021-08-05
 features: [cascading, wild, scatter, multiplier, free-spins]
 bonusFeatures: [Progressive Wild multipliers]
 gameId: "vs20fparty2"
