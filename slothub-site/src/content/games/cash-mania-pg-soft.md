@@ -22,6 +22,7 @@ sources:
   - { label: "PG SOFT 官方 Cash Mania 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/151/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Cash Mania 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/ba4c7860-3a80-4425-82ea-d0c7775aec93.png", checkedAt: 2026-10-31 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
+releaseDate: 2024-03-11
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

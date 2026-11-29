@@ -12,6 +12,7 @@ rows: 6
 winMechanism: ways-to-win
 winCount: 7776
 paylines: up to 7776 ways
+rtp: 96.53
 features: [cascading, free-spins]
 bonusFeatures: [Mystery symbols in consecutive tumbles, Replacing symbols, Giant reels, Random features on each Free Spin]
 gameId: "vs7776aztec"
@@ -25,6 +26,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2020/02/Aztec-Bonanza™_EN_03_339x180_01-1.png", checkedAt: 2026-11-10 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs7776aztec&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
