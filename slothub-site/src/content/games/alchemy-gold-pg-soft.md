@@ -21,6 +21,7 @@ sources:
   - { label: "PG SOFT 官方 Alchemy Gold 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/125/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Alchemy Gold 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/47d6ea60-2ee5-4a32-a50b-c80f04178d67.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2022-10-05
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

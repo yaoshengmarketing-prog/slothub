@@ -23,6 +23,7 @@ sources:
   - { label: "PG SOFT 官方 Captain’s Bounty 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Captain’s Bounty 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/d21582d6-3caf-4201-9896-c23a3d6560e0.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2019-07-25
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

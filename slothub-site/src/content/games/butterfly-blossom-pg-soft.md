@@ -21,6 +21,7 @@ sources:
   - { label: "PG SOFT 官方 Butterfly Blossom 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/113/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Butterfly Blossom 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/cc9e1cff-f7b7-4c42-885c-042909529531.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
+releaseDate: 2022-03-14
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

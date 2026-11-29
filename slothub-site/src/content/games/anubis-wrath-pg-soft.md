@@ -22,6 +22,7 @@ sources:
   - { label: "PG SOFT 官方 Anubis Wrath 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/155/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Anubis Wrath 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/65c195f6-a3d3-4523-9017-b754fa019d0e.png", checkedAt: 2026-10-31 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
+releaseDate: 2024-05-13
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
