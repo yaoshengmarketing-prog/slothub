@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Cowboys Gold™ 為 3×5、10 條賠付線的老虎機。Renegade Symbol 會收集畫面上的金額；至少三個 Bonus Symbol 可啟動最多 25 次免費旋轉，最高 5 倍倍數。官方 RTP 為 96.50%。
+volatility: medium
+volatilityNormalized: medium
 features: [cash-collection, multiplier, free-spins]
 bonusFeatures: [Renegade Symbol collects all money values on screen, at least three Bonus Symbols trigger Free Spins, up to twenty five Free Spins with up to 5x multiplier]
 gameId: "vs10cowgold"
@@ -20,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2020/10/Cow-Boys-GoldOao_EN_339x180.png", checkedAt: 2026-11-10 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10cowgold&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

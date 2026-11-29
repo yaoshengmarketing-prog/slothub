@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fat Panda™ 使用 5x3 盤面；三個以上 Scatter 可啟動免費旋轉。盤面上方的特殊轉輪可提供 Wild 擴展等效果，獎勵回合還可能增加免費旋轉與黏性 Wild。
+rtp: 96.07
+maxWinMultiplier: 20000
+releaseDate: 2023-06-15
 features: [free-spins, wild, scatter]
 bonusFeatures: [5x3 grid, Three or more Scatters trigger Free Spins, Special top reel can award expanding Wilds, Bonus can award extra Free Spins and sticky Wilds]
 gameId: "vs20beefed"
@@ -20,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-06 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Fat_Panda_339x180.png", checkedAt: 2026-11-06 }
 demo: { status: not-verified, checkedAt: 2026-11-06, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-06
-updatedAt: 2026-11-06
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

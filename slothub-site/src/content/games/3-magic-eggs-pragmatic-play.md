@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 3 Magic Eggs 是 5×3 維京人與龍主題老虎機。綠、紅、藍色蛋會由對應的龍收集，可能觸發 Chest Respins 的 Collect、Jackpot 或 Multiplier 功能。獎勵局初始有 3 次重轉，每個啟用功能增加一列；金蛋金錢符號可固定在盤面並將重轉次數重設為 3。
 rtp: 96.51
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2026-02-05
 features: [multiplier, jackpot, respins]
 bonusFeatures: [5x3 layout, green red and blue eggs trigger Chest Respins modifiers, three initial respins, each active modifier adds a row, golden egg money symbols up to 50x remain sticky and reset respins, green collect row, red fixed jackpots, blue multipliers up to 5x]
 gameId: "vs25wolfgmm"

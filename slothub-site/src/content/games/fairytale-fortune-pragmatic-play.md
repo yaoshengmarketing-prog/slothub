@@ -10,6 +10,8 @@ summary: Pragmatic Play 官方 Fairytale Fortune™ 單款頁以 3×5、15 lines
 winMechanism: paylines
 winCount: 15
 paylines: "15 lines"
+rtp: 96.52
+releaseDate: 2018-03-29
 features: [wild, free-spins]
 bonusFeatures: [Bonus feature offers one of four different games, Wheel of Fortune, Progressive Free Spins with stacked Wilds, Super Wilds Free Spin, Raining Wilds Free Spins, Bonus game wins may be gambled up to 5x]
 gameId: "vs15fairytale"
@@ -23,6 +25,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/03/thumb-Fairytale-Fortune_330x140px-1.png", checkedAt: 2026-11-11 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15fairytale&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-11, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-11
-updatedAt: 2026-11-11
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

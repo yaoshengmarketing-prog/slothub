@@ -8,6 +8,10 @@ primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: Pragmatic Play 官方 5 Frozen Charms Megaways™ 採六軸變動盤面，得獎圖示消除後可掉落新圖示形成連鎖。Wild 可帶最高四十倍倍率；三個以上 Scatter 可啟動免費旋轉，進入獎勵前可在不同旋轉次數與 Wild 倍率選項間選擇。
 rtp: 96.5
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2023-11-27
 features: [wild, cascading, free-spins, multiplier]
 bonusFeatures: [six changing Megaways reels, winning symbols tumble away, Wilds can carry multipliers up to forty times, three or more Scatters unlock Free Spins, bonus choices trade spin count against Wild multiplier strength]
 gameId: "vswayscharms"

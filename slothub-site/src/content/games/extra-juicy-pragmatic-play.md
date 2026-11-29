@@ -12,6 +12,9 @@ rows: 3
 winMechanism: paylines
 winCount: 10
 paylines: 10 lines
+rtp: 96.52
+maxWinMultiplier: 60000
+releaseDate: 2019-03-28
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [Diamonds on reels one three and five trigger 12 Free Spins, Win multiplier increases 1x per spin, Three more Scatter retrigger up to four times, Feature multiplier up to 60x]
 gameId: "vs10fruity2"
@@ -25,6 +28,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2019/01/thumb_Extra-Juicy™_330x140px-1-1.png", checkedAt: 2026-11-10 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10fruity2&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

@@ -8,7 +8,7 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Brick House Bonanza 在六個以上 Scatter 出現時啟動免費旋轉，Scatter 落點會標記稻草方格；再次落在同一格可依序升級成木頭和磚塊，最後揭示對應獎值。三個以上 Wheel Bonus 符號則可啟動其他功能或隨機 Jackpot。
 maxWinMultiplier: 10000
-releaseDate: 2025-01-23
+rtp: 96.5
 features: [scatter, free-spins, jackpot]
 bonusFeatures: [six or more Scatters start Free Spins and mark positions, repeat Scatters upgrade marked squares from straw to wood to brick, three or more Wheel Bonus symbols trigger separate features or jackpot]
 gameId: "vswaysbrickhos"
@@ -21,6 +21,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Brick House Bonanza 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/Brick-House-Bonanza_339x180-1.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/brick-house-bonanza/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---

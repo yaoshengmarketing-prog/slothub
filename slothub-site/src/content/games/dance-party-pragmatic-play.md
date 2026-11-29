@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dance Party™ 為舞廳主題老虎機，單款頁列示 243 種得獎方式。漸增倍率免費旋轉回合的得獎倍率最高可達 30 倍；官方頁列 RTP 96.50%。官方 Demo 進入畫面另標示整體最高 36,450 倍。
+rtp: 96.5
 winMechanism: ways-to-win
 winCount: 243
 features: [free-spins, multiplier]
@@ -24,6 +25,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2020/03/Dance-Party™_EN_339x180_01-2.png", checkedAt: 2026-11-10 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243dancingpar&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
