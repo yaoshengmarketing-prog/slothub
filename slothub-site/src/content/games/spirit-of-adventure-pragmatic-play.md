@@ -8,6 +8,13 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Spirit of Adventure 採 5x3 轉輪與 10 條支付線，以森林冒險與面具、聖杯、盾牌為主題。遊戲設有即時現金獎、倍數及獎勵回合；官方列出的最高獎金為投注額的 5,100 倍，RTP 為 96.60%。
+rtp: 96.6
+maxWinMultiplier: 5100
+maxWinLabelOriginal: "5,100x max win"
+reels: 5x3
+rows: 3
+winCount: 10
+releaseDate: 2022-04-25
 features: [multiplier]
 bonusFeatures: [5x3 reels, 10 paylines, Instant cash prizes, Bonus round, 5100x maximum win]
 gameId: "vs10spiritadv"
