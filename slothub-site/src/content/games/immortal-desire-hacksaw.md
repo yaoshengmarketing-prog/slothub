@@ -1,0 +1,23 @@
+---
+name: "Immortal Desire"
+originalName: "Immortal Desire"
+displayNameZhHant: 不朽之慾
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方 Immortal Desire 是 5 軸 4 列的吸血鬼題材遊戲。Blood Reel 會提高吸血鬼符號的得獎效果，並設有 Blood Moon 與 Dark Awakening 兩種獎勵。"
+features: [wild, multiplier, free-spins]
+bonusFeatures: ["Blood Reel", "Blood Moon", "Dark Awakening"]
+gameId: "1364"
+image: { src: /assets/games/immortal-desire-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Immortal Desire 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1364.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Immortal Desire 單款頁", url: "https://www.hacksawgaming.com/games/immortal-desire", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Immortal Desire 單款玩法", url: "https://www.hacksawgaming.com/games/immortal-desire", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/1364.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---

@@ -1,0 +1,23 @@
+---
+name: "Invictus"
+originalName: "Invictus"
+displayNameZhHant: 不可戰勝
+provider: hacksaw-gaming
+primaryType: slots
+subtypes: [video-slots]
+summary: "Hacksaw Gaming 官方 Invictus 的 Pantheon Multipliers 會依得獎列套用倍數。高價符號或百搭符號得獎可觸發 Olympian Respins，官方單款頁另介紹三種獎勵遊戲。"
+features: [wild, multiplier, respins]
+bonusFeatures: ["Pantheon Multipliers", "Olympian Respins"]
+gameId: "1791"
+image: { src: /assets/games/invictus-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Invictus 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1791.jpg", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Hacksaw Gaming 官方 Invictus 單款頁", url: "https://www.hacksawgaming.com/games/invictus", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Hacksaw Gaming 官方 Invictus 單款玩法", url: "https://www.hacksawgaming.com/games/invictus", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/1791.jpg", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
