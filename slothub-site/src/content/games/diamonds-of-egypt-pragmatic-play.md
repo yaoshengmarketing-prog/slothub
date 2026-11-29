@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Diamonds Of Egypt™ 採 5x3 盤面；三個 Scatter 可觸發八次免費旋轉，期間可能出現黏性 Wild。落下 Wild 時可能啟動獎池選擇回合，於十二個壺中找出三個相同符號以揭示獎池級別。
+maxWinMultiplier: 2500
+releaseDate: 2023-05-08
 features: [free-spins, wild, scatter]
 bonusFeatures: [5x3 grid, Three Scatters trigger eight Free Spins, Sticky Wilds may appear during Free Spins, Wild may trigger a jackpot pick bonus, Reveal three matching pots for Mini Minor Major or Grand jackpot]
 gameId: "vswayseternity"
@@ -20,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-06 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/04/Diamond_Of_Egypt.png", checkedAt: 2026-11-06 }
 demo: { status: available, checkedAt: 2026-11-06, iframeStatus: not-tested, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayseternity", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-11-06
-updatedAt: 2026-11-06
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
