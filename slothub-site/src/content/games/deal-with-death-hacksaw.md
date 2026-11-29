@@ -9,6 +9,9 @@ summary: "Hacksaw Gaming 官方說明 Joker 會啟動 Poker Mode，把盤面轉�
 features: [scatter, free-spins, multiplier]
 bonusFeatures: ["Poker Mode", "Deal With It：3 個 FS 啟動 10 次免費旋轉", "Dealbreaker：4 個 FS 啟動 10 次免費旋轉", "Fool’s Gold：5 個 FS 啟動 10 次免費旋轉"]
 gameId: "2000"
+rtp: 96.25
+maxWinMultiplier: 20000
+releaseDate: 2026-01-22
 image: { src: /assets/games/deal-with-death-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Deal With Death 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2000.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

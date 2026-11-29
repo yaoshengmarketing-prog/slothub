@@ -9,6 +9,10 @@ summary: Hacksaw Gaming 官方單款頁介紹鑽石百搭符號觸發 Dandy Resp
 features: [wild, multiplier]
 bonusFeatures: ["Dandy Respins", "Diamond Symbols"]
 gameId: "2334"
+rtp: 96.33
+maxWinMultiplier: 5000
+volatility: medium
+volatilityNormalized: medium
 image: { src: /assets/games/dandy-diamonds-hacksaw.jpg, alt: Hacksaw Gaming 官方 Dandy Diamonds 遊戲圖, sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2334.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

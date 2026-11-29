@@ -9,6 +9,10 @@ summary: "Hacksaw Gaming 官方 Booze Bash 以左右兩半符號配對得獎。�
 features: [multiplier]
 bonusFeatures: ["Match-2-Win", "Multiplier Pairs"]
 gameId: "1783"
+maxWinMultiplier: 12500
+volatility: high
+volatilityNormalized: high
+releaseDate: 2025-06-12
 image: { src: /assets/games/booze-bash-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Booze Bash 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1783.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
