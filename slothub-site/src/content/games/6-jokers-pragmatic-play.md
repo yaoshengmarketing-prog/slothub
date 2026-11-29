@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 6 Jokers 是復古水果與 7 符號主題的六軸五列老虎機。上方額外轉軸會出現 Joker Wild，連續消除時 Joker 留在場上並增加，填滿後可出現倍數炸彈。
 rtp: 96.55
+reels: "6"
+rows: 5
+rtpVariants: [96.55]
 maxWinMultiplier: 5000
 volatility: high
 volatilityNormalized: high
