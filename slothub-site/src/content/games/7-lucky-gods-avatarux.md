@@ -1,0 +1,30 @@
+---
+name: "7 Lucky Gods"
+originalName: "7 Lucky Gods"
+displayNameZhHant: "七福神傳說"
+provider: avatarux
+primaryType: slots
+subtypes: [video-slots]
+summary: "AvatarUX 官方介紹：Walking Wilds 出現在第一或第二行，得獎後向下移一格，直到離開第三行；Wild Spree 可在單次旋轉帶入多個 Walking Wilds。"
+rtpVariants: [96, 94, 90.5]
+volatilityOriginal: "Low"
+volatility: low
+volatilityNormalized: low
+maxWinMultiplier: 1200
+maxWinLabelOriginal: "1,200x"
+winMechanism: paylines
+releaseDate: 2025-04-15
+image: { src: /assets/games/7-lucky-gods-avatarux.png, alt: "AvatarUX 官方 7 Lucky Gods 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2025/03/7LuckyGods-Thumbnail-AvatarUX-300x300px-1.png", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "AvatarUX 官方 7 Lucky Gods 單款頁", url: "https://avatarux.com/games/7-lucky-gods/", checkedAt: 2026-11-29 }
+sources:
+  - { label: "AvatarUX 官方 7 Lucky Gods 玩法與數據", url: "https://avatarux.com/games/7-lucky-gods/", checkedAt: 2026-11-29 }
+  - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
+  - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2025/03/7LuckyGods-Thumbnail-AvatarUX-300x300px-1.png", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
+
+Walking Wilds 出現在第一或第二行，得獎後向下移一格，直到離開第三行；Wild Spree 可在單次旋轉帶入多個 Walking Wilds。
