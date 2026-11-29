@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, bonus-buy]
 summary: Pragmatic Play 官方 Fire Stampede™ 採五乘五盤面及側邊特殊獎勵位置。Connect & Collect 圖示由左向右相連至特殊位置時，可取得該位置的現金、重轉、Wild 或免費旋轉獎勵。三個以上 Scatter 可啟動免費旋轉，遊戲另有三種 Jackpot。
+rtp: 96
+maxWinMultiplier: 4275
+releaseDate: 2023-12-11
 features: [wild, respins, free-spins, jackpot, bonus-buy]
 bonusFeatures: [5x5 grid with special positions on reel three and an extra sixth reel, adjacent Connect and Collect symbols can reach a special position to award its prize, prizes include respins cash Wilds and Free Spins, three or more Scatters trigger Free Spins, minor major and grand jackpots]
 gameId: "vswaysstampede"
@@ -19,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/12/Fire-Stampede_339x180-1.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
