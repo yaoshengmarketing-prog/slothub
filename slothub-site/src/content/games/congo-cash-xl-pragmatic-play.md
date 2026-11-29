@@ -8,6 +8,7 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Congo Cash XL 是六軸叢林主題老虎機。第二至第五軸上方的寶石板每次轉動後可能落下寶石，帶來現金獎或免費旋轉；蝴蝶與 Congo Cash 或 XL 符號可領取對應獎值。
 rtp: 96.41
+maxWinMultiplier: 4400
 features: [wild, free-spins, jackpot, cash-collection]
 bonusFeatures: [jewel board values range from 4x to 200x, butterfly and Congo Cash symbols collect the matching jewel value or Free Spins, butterfly and XL symbols may collect multiple top-row jewels]
 gameId: "vswayscongcash"
