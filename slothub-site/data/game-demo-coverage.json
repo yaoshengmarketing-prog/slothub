@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T03:14:38.782Z",
+  "generatedAt": "2026-11-29T03:42:51.682Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1704,
+  "gameCount": 1709,
   "providerCount": 372,
-  "sourcePageCount": 3453,
+  "sourcePageCount": 3468,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 506
+    "not-verified": 511
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48448,7 +48448,11 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
+        {
+          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page."
+        }
       ]
     },
     {
@@ -48460,7 +48464,136 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The official Chinese and English return rates conflict and are omitted. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
+        {
+          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page."
+        }
+      ]
+    },
+    {
+      "slug": "dawn-of-kings-hacksaw",
+      "name": "國王的黎明",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1442.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1442.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/dawn-of-kings",
+          "finalUrl": "https://www.hacksawgaming.com/games/dawn-of-kings",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "divine-drop-hacksaw",
+      "name": "神聖掉落",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1490.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1490.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/divine-drop",
+          "finalUrl": "https://www.hacksawgaming.com/games/divine-drop",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "octo-attack-hacksaw",
+      "name": "章魚攻擊",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1584.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1584.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/octo-attack",
+          "finalUrl": "https://www.hacksawgaming.com/games/octo-attack",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "slayers-inc-hacksaw",
+      "name": "刺客公司",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1482.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1482.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/slayers-inc",
+          "finalUrl": "https://www.hacksawgaming.com/games/slayers-inc",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "spinman-hacksaw",
+      "name": "旋風俠",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1752.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1752.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/spinman",
+          "finalUrl": "https://www.hacksawgaming.com/games/spinman",
+          "httpStatus": 200
+        }
       ]
     },
     {
