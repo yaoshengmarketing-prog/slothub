@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 3 Genie Wishes™ 單款頁描述 4×5、50 條賠線。精靈符號可堆疊於所有轉輪並替代其他符號；魔法神燈可帶來 Raining Wilds 免費旋轉、Sticky Wilds 免費旋轉或直接獎勵。官方頁列示 RTP 96.53%。
 rtp: 96.53
-volatility: medium
-volatilityNormalized: medium
 winMechanism: paylines
 winCount: 50
 paylines: "50 lines"

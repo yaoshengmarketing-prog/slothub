@@ -8,7 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Ancient Egypt™ 單款頁以 3×5、10 lines 描述盤面與賠線。Bonus Game 可提供免費旋轉，期間特殊擴展符號可在任意位置支付，或直接提供最高 500 倍投注額的獎勵；該數值不是官方列出的整局最高倍數。官方頁列示 RTP 96.13%。
 rtp: 96.13
-releaseDate: 2018-01-24
 winMechanism: paylines
 winCount: 10
 paylines: "10 lines"

@@ -9,8 +9,6 @@ subtypes: [video-slots]
 summary: Pragmatic Play 官方 3 Dancing Monkeys™ 採 5x3 盤面。三種寶石各自啟動不同機制；免費旋轉回合提供十次旋轉及至少兩種修正效果，可擴成 5x5 盤面、增加 Wild 或提高乘數。
 rtp: 96
 maxWinMultiplier: 12077
-volatility: high
-volatilityNormalized: high
 releaseDate: 2023-04-17
 features: [free-spins, wild]
 bonusFeatures: [5x3 base grid, Three colored gems trigger distinct modifiers, Ten Free Spins with at least two modifiers, Modifier may expand grid to 5x5, Modifier may add Wilds or win multiplier, Additional gems may award extra spins]

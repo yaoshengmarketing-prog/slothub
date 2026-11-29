@@ -8,8 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 8 Dragons™ 單款頁描述 3×5、20 條賠線。龍符號以兩個為一組堆疊，命中時可令該次獎勵乘以 2 倍；免費旋轉期間，堆疊龍符號可依所選項目帶來最高 30 倍的隨機乘數。官方頁列示 RTP 96.37%。
 rtp: 96.37
-volatility: medium
-volatilityNormalized: medium
 releaseDate: 2017-06-01
 winMechanism: paylines
 winCount: 20
