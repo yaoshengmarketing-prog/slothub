@@ -8,7 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 7 Monkeys 單款頁描述五轉輪、七條賠線的老虎機，猴子符號可以堆疊。免費旋轉最多 150 次，並有 3 倍乘數。官方頁列示 RTP 92.71%。
 rtp: 92.71
-releaseDate: 2015-06-11
 winMechanism: paylines
 winCount: 7
 paylines: "7 lines"
