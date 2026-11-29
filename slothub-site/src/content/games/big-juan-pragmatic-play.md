@@ -1,0 +1,24 @@
+---
+name: "Big Juan"
+originalName: "Big Juan"
+displayNameZhHant: "墨西哥餐廳"
+provider: pragmatic-play
+primaryType: slots
+subtypes: [video-slots]
+summary: "Pragmatic Play 官方介紹這款 5 軸 4 列遊戲以墨西哥慶典為主題；三個以上的皮納塔符號可觸發免費遊戲，辣椒 Wild 協助組合獎項。"
+reels: 5x4
+rows: 4
+gameId: "vs40bigjuan"
+rtpVariants: [96.70]
+image: { src: /assets/games/big-juan-pragmatic-play.png, alt: "Pragmatic Play 官方 Big Juan 遊戲圖", sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/Big-Juan_339x180.png", retrievedAt: 2026-11-29 }
+editorialFeatured: false
+status: published
+source: { label: "Pragmatic Play 官方 Big Juan 單款頁", url: "https://www.pragmaticplay.com/en/games/big-juan/", checkedAt: 2026-11-29 }
+sources:
+  - { label: "Pragmatic Play 官方 Big Juan 單款玩法", url: "https://www.pragmaticplay.com/en/games/big-juan/", checkedAt: 2026-11-29 }
+  - { label: "Pragmatic Play 官方中文名稱", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/big-juan/", checkedAt: 2026-11-29 }
+  - { label: "Pragmatic Play 官方遊戲圖", url: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/Big-Juan_339x180.png", checkedAt: 2026-11-29 }
+demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
+---
