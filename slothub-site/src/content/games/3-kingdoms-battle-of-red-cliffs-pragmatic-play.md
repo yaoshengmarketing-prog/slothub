@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 3 Kingdoms – Battle of Red Cliffs™ 單款頁描述 3×5、25 條賠線。曹操、劉備及孫權符號可堆疊；三人同時出現可累積 Spoils of War 單人 Jackpot 的進度。免費旋轉期間可選擇戰局，將將領轉成 Wild。官方頁列示 RTP 96.50%。
 rtp: 96.5
+maxWinMultiplier: 200
+volatility: medium
+volatilityNormalized: medium
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

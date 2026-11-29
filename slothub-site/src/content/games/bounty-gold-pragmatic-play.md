@@ -7,6 +7,10 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bounty Gold 是西部主題的 3×5 遊戲。綠色與金色百搭符號可協助組成得獎線；Money Respin 中的金錢符號有預設數值，回合結束時依官方說明結算金錢符號與可能的頭獎。官方單款頁列出 RTP 96.50%。
+maxWinMultiplier: 5000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2021-11-11
 features: [wild, respins, jackpot]
 bonusFeatures: [Money Respin, Money symbols]
 gameId: "vs25btygold"
