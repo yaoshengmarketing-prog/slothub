@@ -8,6 +8,9 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: pay-anywhere
 summary: Pragmatic Play 官方 Barn Festival 結合連續下落與任意位置給獎。三個金錢符號可解鎖累加倍數，四個可進入免費旋轉；該回合有三次重轉機會以擴增轉輪並收集獎金。官方列出的最高獎金為投注額的 20,000 倍，RTP 為 96.45%。
+rtp: 96.45
+maxWinMultiplier: 20000
+maxWinLabelOriginal: "20,000x max win"
 features: [cascading, multiplier, free-spins, respins]
 bonusFeatures: [Tumbling reels, Pays anywhere, Three money symbols unlock multiplier, Four money symbols unlock free spins, Three respins in feature, 20000x maximum win]
 gameId: "vs20farmfest"
@@ -21,6 +24,6 @@ sources:
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Barn-Festival_339x180.png", checkedAt: 2026-11-08 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+lastVerifiedAt: 2026-11-29
+updatedAt: 2026-11-29
 ---
