@@ -10,6 +10,7 @@ volatility: high
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 2105
+releaseDate: 2025-06-23
 maxWinLabelOriginal: "Maximum Win: x2105"
 reels: "5 reels × 4 rows"
 bonusFeatures: ["相連 Ways 與黏著圖案重轉", "隨機觸發 Mystery Respin", "功能期間滿 30 個指定圖案可擴至 7 列"]

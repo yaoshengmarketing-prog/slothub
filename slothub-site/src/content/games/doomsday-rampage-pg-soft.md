@@ -10,6 +10,7 @@ volatility: medium
 volatilityOriginal: Medium
 volatilityNormalized: medium
 maxWinMultiplier: 5000
+releaseDate: 2025-04-14
 maxWinLabelOriginal: "Maximum Win: x5000"
 reels: "5 reels × 1 row"
 bonusFeatures: ["中獎時 3 個以上 Power Clamp 啟動倍數轉盤", "紅色轉盤可提供最高 100 倍的倍數機會"]
