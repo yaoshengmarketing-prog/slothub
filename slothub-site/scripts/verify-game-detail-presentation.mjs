@@ -71,7 +71,7 @@ for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
 assert.ok(mahjongHtml.includes('7 個已收錄數值'), 'Mahjong Ways: quick RTP count mismatch');
-for (const text of ['統一波動度</dt><dd class="is-unknown">本站尚未取得', '最高倍數</dt><dd class="is-unknown">本站尚未取得', 'Bonus Buy</dt><dd class="is-unknown">本站尚未取得']) {
+for (const text of ['統一波動度</dt><dd class="is-unknown">原廠未公布', '最高倍數</dt><dd class="is-unknown">原廠未公布', 'Bonus Buy</dt><dd class="is-unknown">原廠未公布']) {
   assert.ok(bigBassHtml.includes(text), `Big Bass Bonanza: missing honest unknown state ${text}`);
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);

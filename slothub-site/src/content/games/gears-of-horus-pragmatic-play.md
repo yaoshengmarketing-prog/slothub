@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gears of Horus 從六乘六盤面開始，八個以上相鄰符號可形成得獎組合。連續消除得獎可擴大盤面，最多到八乘八；四個以上 Scatter 啟動八次免費旋轉，獎勵回合擴盤時可出現最高三倍的得獎倍數。
+rtp: 96.09
 features: [free-spins, wild, multiplier]
 bonusFeatures: [eight or more adjacent symbols form a win, tumble wins expand the grid from 6x6 up to 8x8 after four consecutive wins, four or more Scatters trigger eight Free Spins, bonus grid expansions can reveal win multipliers up to x3, random Wilds can land in base or bonus play]
 gameId: "vs20clustext"

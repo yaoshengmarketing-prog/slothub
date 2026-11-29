@@ -31,7 +31,7 @@ for (const slug of gridSlugs) {
   const raw = await readFile(new URL(`../src/content/games/${slug}.md`, import.meta.url), 'utf8');
   const game = parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1]);
   const hasGrid = Boolean(game.reels || game.rows);
-  const expected = hasGrid ? compareGridLabel(game.reels, game.rows) : '本站尚未取得';
+  const expected = hasGrid ? compareGridLabel(game.reels, game.rows) : '原廠未公布';
   const html = await load(slug);
   const summary = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0];
   const mechanism = summary?.match(/<dt>主要玩法<\/dt>[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1];

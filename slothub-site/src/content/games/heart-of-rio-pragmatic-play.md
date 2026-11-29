@@ -6,6 +6,8 @@ aliases: ["Heart of Rio™","Heart of Rio"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+releaseDate: 2021-06-11
+rtp: 96.5
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Heart of Rio 是二十五條賠付線的遊戲。重轉中五種 Collect 符號可擴展或放大盤面上的 Money 符號；免費旋轉期間出現的 Money 與 Collect 符號會在額外重轉中以大型 Money 符號返回。官方 RTP 為 96.50%。
 features: [respins, free-spins, multiplier]

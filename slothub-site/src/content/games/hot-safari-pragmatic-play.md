@@ -5,6 +5,7 @@ aliases: [Hot Safari]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.17
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hot Safari™ 單款頁描述 3×5、25 條賠線。獅子出現在中排時會延伸填滿該轉輪；第六轉輪可提供乘數或 Super Wild，後者可啟動充滿 Wild 的重轉。Scatter 可帶來 10 次免費旋轉，期間也可能觸發 Super Wild。官方頁列示 RTP 96.17%。
 winMechanism: paylines

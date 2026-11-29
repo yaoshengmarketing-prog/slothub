@@ -8,6 +8,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Greedy Fortune Pig 的金錢符號最高可達 100 倍，同時出現 Wild 時會收取獎值。Wild 擴展整軸並啟動重轉，每次向左移動一軸，獎金倍數便增加一倍。三個 Bonus 符號啟動隨機五至八次免費旋轉；移動 Wild 累積的倍數會套用於整段免費旋轉。
+maxWinMultiplier: 8888
+rtp: 96.5
 features: [wild, respins, free-spins, multiplier, cash-collection]
 bonusFeatures: [Wilds expand and collect money symbols while starting a respin, moving Wilds add one to the win multiplier for each leftward move, three Bonus symbols trigger five to eight Free Spins]
 gameId: "vs10fortnpig"

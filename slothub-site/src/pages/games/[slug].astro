@@ -118,7 +118,7 @@ const quickStats = [
   },
 ] as { label: string; value?: string; badge?: string; isUnknown?: boolean; fullDataHref?: string; note: string; guidePlacement: GameDetailFieldPlacement }[];
 
-const unknown = '本站尚未取得';
+const unknown = '原廠未公布';
 const demo = entry.data.demo;
 const availableDemo = demo?.status === 'available' && !!demo.url;
 const officialDemo = availableDemo && demo.accessType !== 'platform-game-page';
@@ -246,13 +246,13 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         <section class="game-thirty-read" aria-labelledby="thirty-read-title">
           <h2 id="thirty-read-title">30 秒看懂</h2>
           <dl>
-            <div><dt>RTP</dt><dd>{presentation.quick.rtp.hasRecordedValues ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／') : '本站尚未取得'}</dd></div>
-            <div><dt>波動度</dt><dd>{normalizedVolatility ? volatilityLabels[normalizedVolatility] ?? normalizedVolatility : entry.data.volatilityOriginal ? `原廠標示：${entry.data.volatilityOriginal === 'MED' ? '中（MED）' : entry.data.volatilityOriginal}` : '本站尚未取得'}</dd></div>
-            <div><dt>最高倍數</dt><dd>{entry.data.maxWinMultiplier !== undefined ? formatMultiplier(entry.data.maxWinMultiplier) : entry.data.maxWinLabelOriginal ?? '本站尚未取得'}</dd></div>
+            <div><dt>RTP</dt><dd>{presentation.quick.rtp.hasRecordedValues ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／') : unknown}</dd></div>
+            <div><dt>波動度</dt><dd>{normalizedVolatility ? volatilityLabels[normalizedVolatility] ?? normalizedVolatility : entry.data.volatilityOriginal ? `原廠標示：${entry.data.volatilityOriginal === 'MED' ? '中（MED）' : entry.data.volatilityOriginal}` : unknown}</dd></div>
+            <div><dt>最高倍數</dt><dd>{entry.data.maxWinMultiplier !== undefined ? formatMultiplier(entry.data.maxWinMultiplier) : entry.data.maxWinLabelOriginal ?? unknown}</dd></div>
           </dl>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
-          <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? '本站尚未取得免費遊戲規則。'}</p>
-          <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : '本站尚未取得'}</p>
+          <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? '原廠未公布免費遊戲規則。'}</p>
+          <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : unknown}</p>
         </section>
         <p class="game-file-summary">{entry.data.summary}</p>
         <div class="action-row">

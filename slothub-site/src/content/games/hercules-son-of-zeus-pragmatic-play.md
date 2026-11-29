@@ -6,6 +6,7 @@ aliases: ["Hercules Son of Zeus","Hercules Son of Zeus™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 95.19
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hercules Son of Zeus™ 單款頁描述 4×5、50 條賠線。Hercules 符號可堆疊於所有轉輪，兩個起即可支付；三個 Zeus 符號觸發免費旋轉，期間每次旋轉前在第 2 至 4 轉輪加入 Wild，每個 Scatter 再增加一次免費旋轉。官方頁列示 RTP 95.19%。
 winMechanism: paylines

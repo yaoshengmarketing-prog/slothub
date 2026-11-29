@@ -6,6 +6,9 @@ aliases: ["Hot to Burn Extreme","Hot to Burn® Extreme"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.65
+releaseDate: 2022-08-18
+maxWinMultiplier: 5000
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Hot to Burn® Extreme 採 5x3 轉輪與 40 條支付線，最高獎金為投注額的 5,000 倍。任意位置出現 3、4 或 5 個 Scatter，分別可獲得 10、15 或 20 次免費旋轉，免費旋轉期間還能再次觸發。官方列出的 RTP 為 96.65%。

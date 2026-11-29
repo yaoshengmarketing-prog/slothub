@@ -4,6 +4,8 @@ originalName: "FRKN Bananas"
 displayNameZhHant: "瘋香蕉"
 provider: hacksaw-gaming
 primaryType: slots
+volatility: high
+volatilityNormalized: high
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方說明香蕉 Wild 只在形成得獎時向左或向上擴散；擴散後保留原倍數，兩個香蕉重疊時倍數相加。"
 releaseDate: 2025-02-13

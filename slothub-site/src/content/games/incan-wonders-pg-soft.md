@@ -9,6 +9,7 @@ rtp: 96.74
 volatilityOriginal: Low
 volatilityNormalized: low
 maxWinMultiplier: 4500
+releaseDate: 2025-02-17
 maxWinLabelOriginal: "Maximum Win: x4500"
 reels: "3 reels × 3 rows"
 bonusFeatures: ["兩軸相同圖案可獲得重轉直到中獎", "全畫面中獎觸發最高 90 倍倍數功能"]

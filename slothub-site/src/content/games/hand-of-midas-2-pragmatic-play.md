@@ -8,6 +8,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hand of Midas 2 是希臘神話主題的五軸三列老虎機。Wild 可帶最高十倍倍數，至少三個金手 Scatter 啟動免費旋轉；獎勵中的 Wild 會留在場上。
+releaseDate: 2024-06-27
+maxWinMultiplier: 8000
+rtp: 96.07
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [Wild multipliers are collected and applied to wins, three golden hand Scatters trigger Free Spins, sticky Wilds and persistent multipliers operate during Free Spins]
 gameId: "vs20midas2"

@@ -9,6 +9,10 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Greedy Wolf 採 5x4 轉輪與 20 條支付線，官方稱為中等波動度，最高獎金為投注額的 3,000 倍。遊戲有堆疊的 Greedy Wolf Wild 與三隻小豬 Wild，並有大野狼吹動轉輪上 Wild 的功能；六個或更多 Scatter 會啟動稻草屋主題獎勵。官方列出的 RTP 為 96.48%。
+releaseDate: 2022-08-04
+volatility: medium
+volatilityNormalized: medium
+rtp: 96.48
 features: [wild]
 bonusFeatures: [5x4 reels, 20 paylines, Medium volatility, Two wild types, Six or more scatters trigger bonus, 3000x maximum win]
 gameId: "vs20wolfie"

@@ -8,6 +8,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gem Fire Fortune 以五個以上相同寶石的群集形成得獎組合；基本遊戲的組合可能隨機附帶 2、5、10 或 100 倍乘數。3 個以上 Scatter 觸發 10 次免費旋轉，獎勵期間再出現 3 個以上可增加 5 次；此時每個得獎組合都附帶 5、10 或 100 倍乘數。
+rtp: 96.5
+maxWinMultiplier: 15000
+releaseDate: 2025-06-30
 features: [free-spins, multiplier]
 bonusFeatures: [five or more matching gems form clusters, base wins can carry two five ten or hundred times multipliers, three or more scatters award ten free spins, three or more scatters during bonus add five spins, every bonus win carries five ten or hundred times multiplier]
 gameId: "vs20gemfirefor"

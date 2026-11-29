@@ -6,6 +6,8 @@ aliases: ["Hot to Burn 7 Deadly Free Spins","Hot to Burn – 7 Deadly Free Spins
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.54
+maxWinMultiplier: 4000
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hot to Burn – 7 Deadly Free Spins 是以櫻桃、7 與 BAR 符號為主的五軸三列老虎機。連續七次重轉可啟動帶 2 倍倍數的免費旋轉，三個 Scatter 也可觸發七次免費旋轉。
 features: [scatter, free-spins, multiplier, respins]

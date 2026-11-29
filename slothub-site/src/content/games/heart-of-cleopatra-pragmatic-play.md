@@ -6,6 +6,7 @@ aliases: ["Heart of Cleopatra"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.48
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Heart of Cleopatra 採七乘七盤面，五個以上相連符號形成群集獎勵。Cleopatra Wild 可在中獎群集留下 Money Spots，隨後連續消除會使其倍數增加；三至七個 Bonus 符號啟動免費旋轉。
 rtpVariants: [96.48]

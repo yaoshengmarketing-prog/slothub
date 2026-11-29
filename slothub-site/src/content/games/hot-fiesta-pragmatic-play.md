@@ -6,6 +6,9 @@ aliases: ["Hot Fiesta™","Hot Fiesta"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.56
+releaseDate: 2021-04-22
+maxWinMultiplier: 5000
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hot Fiesta 是 3×5、二十五條賠付線的遊戲；免費旋轉中，Wild 皮納塔符號可帶有二、三或五倍倍數。官方 RTP 為 96.56%。
 features: [wild, multiplier, free-spins]

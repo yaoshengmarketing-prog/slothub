@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Greek Gods™ 是 5 軸 3 列、243 種得獎方式的希臘神話老虎機。官方頁描述 Zeus 的 Scatter 閃電可在轉輪上帶來隨機獎勵，並設有免費旋轉回合；官方頁列示 RTP 96.50%，官方 Demo 進入畫面標示最高 1,000 倍。
+rtp: 96.5
 reels: 5x3
 rows: 3
 winMechanism: ways-to-win

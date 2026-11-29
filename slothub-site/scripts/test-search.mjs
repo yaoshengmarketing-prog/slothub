@@ -28,6 +28,7 @@ for (const [query, expectedOrder] of cases) {
 
 const chineseGames = [
   { slug: 'dragon-legend-rsg', title: '魔龍傳奇', secondaryTitle: 'Dragon Legend', providerName: 'RSG', aliases: ['魔龙传奇'] },
+  { slug: 'dragon-legend-pg-soft', title: 'Dragon Legend', providerName: 'PG SOFT' },
   { slug: 'thunder-hammer-rsg', title: '雷神之錘', providerName: 'RSG', aliases: ['雷神之鎚'] },
   { slug: 'mjolnir-jdb', title: 'Mjolnir', providerName: 'JDB Gaming', aliases: ['雷神之錘', '雷神之锤'] },
   { slug: 'hand-of-anubis', title: '阿努比斯之手', secondaryTitle: 'Hand of Anubis', providerName: 'Hacksaw Gaming' },
