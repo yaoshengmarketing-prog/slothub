@@ -9,7 +9,6 @@ rtp: 95.75
 volatilityOriginal: Medium
 volatilityNormalized: medium
 maxWinMultiplier: 600
-releaseDate: 2019-01-05
 maxWinLabelOriginal: "Maximum Win: x600"
 reels: "3 reels × 3 rows"
 gameId: "33"

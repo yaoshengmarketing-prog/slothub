@@ -9,7 +9,6 @@ rtp: 96.76
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 25000
-releaseDate: 2026-03-02
 maxWinLabelOriginal: "Maximum Win: x25000"
 reels: "5×5 symbols combination"
 bonusFeatures: ["Wild 倍數最高 x500", "每個 Wild 給一次重轉", "Super Feature Buy 保證 x2 至 x500 Wild 倍數"]
