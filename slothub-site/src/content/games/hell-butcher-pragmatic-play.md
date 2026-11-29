@@ -5,6 +5,7 @@ aliases: []
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.55
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Hell Butcher 在 6×6 盤面以至少 5 個相同符號成群得獎並觸發 Tumble。Wild 可從盤面下方的倍數表抽取倍數；連續 Tumble 中新加入的倍數最高可達 512 倍。3 至 6 個 Scatter 觸發 12 至 30 次免費旋轉，特殊 Scatter 組合可啟動不同的獎勵修飾。
 winMechanism: cluster-pays

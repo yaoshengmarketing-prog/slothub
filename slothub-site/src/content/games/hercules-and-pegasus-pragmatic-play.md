@@ -5,6 +5,7 @@ aliases: [Hercules and Pegasus]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
+rtp: 96.5
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hercules and Pegasus™ 是 5 軸 3 列、20 條賠線的希臘神話老虎機。官方頁描述隨機 Wild 與堆疊符號，以及得獎逐步增加的免費旋轉功能；官方頁列示 RTP 96.50%。
 reels: 5x3
