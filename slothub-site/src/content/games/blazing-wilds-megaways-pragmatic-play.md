@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: Pragmatic Play 官方 Blazing Wilds Megaways 採六軸變動盤面。得獎圖示消除後會掉落新圖示形成連鎖；基本遊戲 Wild 可代替其他一般圖示。四個以上 Scatter 可啟動獎勵回合，獎勵中的 Wild 會將上方圖示變為 Wild，並附加隨機倍率。
+maxWinMultiplier: 10000
+releaseDate: 2024-01-18
 features: [wild, cascading, free-spins, multiplier]
 bonusFeatures: [six changing Megaways reels, winning symbols disappear and cascade, Wilds substitute for regular symbols, four or more Scatters trigger bonus rounds, bonus Wilds turn symbols above them into Wilds and grant random multipliers]
 gameId: "vswaysfirewmw"
