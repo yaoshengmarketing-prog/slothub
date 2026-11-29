@@ -1,7 +1,8 @@
 ---
 name: Plushie Wins
+displayNameZhHant: 毛怪贏翻天
 originalName: Plushie Wins
-aliases: []
+aliases: ["Plushie Wins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

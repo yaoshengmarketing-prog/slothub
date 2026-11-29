@@ -1,5 +1,6 @@
 ---
 name: 福娃捕魚
+displayNameZhHant: 福娃捕魚
 aliases: []
 relatedGames: []
 provider: rsg

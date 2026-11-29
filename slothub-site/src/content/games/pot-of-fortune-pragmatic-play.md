@@ -1,7 +1,8 @@
 ---
 name: Pot of Fortune
+displayNameZhHant: 幸運之壺
 originalName: Pot of Fortune
-aliases: []
+aliases: ["Pot of Fortune"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

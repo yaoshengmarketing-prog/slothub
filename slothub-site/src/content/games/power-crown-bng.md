@@ -2,7 +2,7 @@
 name: "Power Crown: Hold and Win"
 originalName: "Power Crown: Hold and Win"
 displayNameZhHant: "至尊皇冠：集鴻運"
-aliases: ["至尊皇冠: 集鸿运"]
+aliases: ["至尊皇冠: 集鸿运","至尊皇冠: 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

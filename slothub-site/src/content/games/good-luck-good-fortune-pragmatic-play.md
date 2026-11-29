@@ -1,7 +1,8 @@
 ---
 name: Good Luck & Good Fortune
+displayNameZhHant: 鴻運當頭
 originalName: Good Luck & Good Fortune
-aliases: []
+aliases: ["Good Luck & Good Fortune"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Dragon Gold 88
+displayNameZhHant: 金龍88
 originalName: Dragon Gold 88
-aliases: []
+aliases: ["Dragon Gold 88"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

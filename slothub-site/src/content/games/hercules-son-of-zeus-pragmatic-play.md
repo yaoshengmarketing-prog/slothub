@@ -1,7 +1,8 @@
 ---
 name: Hercules Son of Zeus™
+displayNameZhHant: 宙斯之子赫拉克勒斯
 originalName: Hercules Son of Zeus™
-aliases: [Hercules Son of Zeus]
+aliases: ["Hercules Son of Zeus","Hercules Son of Zeus™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

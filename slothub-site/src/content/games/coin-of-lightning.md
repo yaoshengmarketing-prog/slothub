@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3,000x"
 paylines: "Official field value: 2"
-bonusFeatures: ["Publish Time: 2026.03"]
+bonusFeatures: []
+releasePeriod: "2026-03"
 gameId: "623"
 image: { src: /assets/games/coin-of-lightning.png, alt: JILI 官方 Coin of Lightning 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/nbTa2FpETKqE4zL8e0m7HT0nB9wnnteU7s6WbNu8.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

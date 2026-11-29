@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000X"
 paylines: "Official field label Paylines; value 5 Lines"
-bonusFeatures: ["Publish Time: 2025.03"]
+bonusFeatures: []
+releasePeriod: "2025-03"
 gameId: "523"
 image: { src: /assets/games/fortune-coins.png, alt: JILI 官方 Fortune Coins 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/D3h7E0lfqlRgy0lmjPhZoHfp7DMH1HIo3poT00Ar.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -12,7 +12,8 @@ maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label: Paylines; value: 1 line; description says prizes do not require connecting lines"
 features: []
-bonusFeatures: [Special Wheel, Lucky Wheel, "Publish Time: 2023.12"]
+bonusFeatures: [Special Wheel, Lucky Wheel]
+releasePeriod: "2023-12"
 image: { src: /assets/games/money-coming.jpg, alt: Money Coming 官方橫式作品背景, sourceUrl: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/BL2NJhyef9SbO0vKiz4BGrwME2Udfy8pzNGwP3pX.jpeg, retrievedAt: 2026-09-03 }
 editorialFeatured: false
 status: published

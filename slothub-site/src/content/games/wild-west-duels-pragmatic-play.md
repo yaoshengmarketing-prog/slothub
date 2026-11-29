@@ -1,7 +1,8 @@
 ---
 name: Wild West Duels
+displayNameZhHant: 西部牛仔對決
 originalName: Wild West Duels
-aliases: []
+aliases: ["Wild West Duels"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

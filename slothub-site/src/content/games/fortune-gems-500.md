@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 12500
 maxWinLabelOriginal: "MAX WIN: 12,500x"
 paylines: "5 Lines"
-bonusFeatures: ["Publish Time: 2026.7"]
+bonusFeatures: []
+releasePeriod: "2026-07"
 gameId: "540"
 image: { src: /assets/games/fortune-gems-500.png, alt: JILI 官方 Fortune Gems 500 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/vDdc1NoWmC9WT87fcNRTVONBp6FV8ArK8njYAn8n.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

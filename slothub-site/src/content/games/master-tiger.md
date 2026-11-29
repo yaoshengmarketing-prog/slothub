@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 1500
 maxWinLabelOriginal: "MAX WIN: 1500X"
 paylines: "Official field label Paylines; value 243 ways"
-bonusFeatures: ["Publish Time: 2023.02"]
+bonusFeatures: []
+releasePeriod: "2023-02"
 gameId: "176"
 image: { src: /assets/games/master-tiger.png, alt: JILI 官方 Master Tiger 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/bA9mCgRqYkpPLeHd43FJSJPUdwl3ggHgIHeiS0ob.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

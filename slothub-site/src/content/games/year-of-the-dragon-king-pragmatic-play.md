@@ -1,7 +1,8 @@
 ---
 name: Year of the Dragon King
+displayNameZhHant: 龍王年
 originalName: Year of the Dragon King
-aliases: []
+aliases: ["Year of the Dragon King"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

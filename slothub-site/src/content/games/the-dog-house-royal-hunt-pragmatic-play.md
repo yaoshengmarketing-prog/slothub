@@ -1,7 +1,8 @@
 ---
 name: The Dog House – Royal Hunt
+displayNameZhHant: 汪汪之家 – 皇家狩獵
 originalName: The Dog House – Royal Hunt
-aliases: [The Dog House Royal Hunt]
+aliases: ["The Dog House Royal Hunt","The Dog House – Royal Hunt"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

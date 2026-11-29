@@ -1,7 +1,8 @@
 ---
 name: Lucky Dog
+displayNameZhHant: 旺福狗
 originalName: Lucky Dog
-aliases: []
+aliases: ["Lucky Dog"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

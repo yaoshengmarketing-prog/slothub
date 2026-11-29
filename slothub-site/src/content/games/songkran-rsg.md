@@ -1,5 +1,6 @@
 ---
 name: 潑水節
+displayNameZhHant: 潑水節
 aliases: []
 relatedGames: []
 provider: rsg

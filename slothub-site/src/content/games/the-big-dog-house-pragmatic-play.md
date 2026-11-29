@@ -1,7 +1,8 @@
 ---
 name: The Big Dog House
+displayNameZhHant: 汪汪之家大獎
 originalName: The Big Dog House
-aliases: []
+aliases: ["The Big Dog House"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

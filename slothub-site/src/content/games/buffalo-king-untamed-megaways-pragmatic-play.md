@@ -1,7 +1,8 @@
 ---
 name: Buffalo King Untamed Megaways
+displayNameZhHant: 王者野牛奔放Megaways
 originalName: Buffalo King Untamed Megaways
-aliases: [Buffalo King Untamed Megaways™]
+aliases: ["Buffalo King Untamed Megaways™","Buffalo King Untamed Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

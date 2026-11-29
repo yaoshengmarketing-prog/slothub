@@ -1,7 +1,8 @@
 ---
 name: Extra Juicy Megaways
+displayNameZhHant: 額外多汁Megaways
 originalName: Extra Juicy Megaways
-aliases: [Extra Juicy Megaways™]
+aliases: ["Extra Juicy Megaways™","Extra Juicy Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: 慾望城市
+displayNameZhHant: 慾望城市
 aliases: []
 relatedGames: []
 provider: rsg

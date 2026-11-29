@@ -1,5 +1,6 @@
 ---
 name: Dead or Alive 2
+displayNameZhHant: Dead or Alive 2
 originalName: Dead or Alive 2
 seriesId: dead-or-alive
 seriesNameZhHant: Dead or Alive 系列

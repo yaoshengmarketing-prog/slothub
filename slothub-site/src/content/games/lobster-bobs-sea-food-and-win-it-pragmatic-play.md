@@ -1,7 +1,8 @@
 ---
 name: Lobster Bob’s Sea Food and Win It
+displayNameZhHant: 鮑伯龍蝦海鮮大餐
 originalName: Lobster Bob’s Sea Food and Win It
-aliases: []
+aliases: ["Lobster Bob’s Sea Food and Win It"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

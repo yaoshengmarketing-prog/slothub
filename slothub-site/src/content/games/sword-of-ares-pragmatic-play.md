@@ -1,7 +1,8 @@
 ---
 name: Sword of Ares™
+displayNameZhHant: 希臘戰神之劍
 originalName: Sword of Ares™
-aliases: [Sword of Ares]
+aliases: ["Sword of Ares","Sword of Ares™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Caishen’s Cash Pots
+displayNameZhHant: 財神聚寶盆
 originalName: Caishen’s Cash Pots
-aliases: ["Caishen's Cash Pots"]
+aliases: ["Caishen's Cash Pots","Caishen’s Cash Pots"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

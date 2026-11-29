@@ -1,7 +1,8 @@
 ---
 name: Santa
+displayNameZhHant: 聖誕老公公
 originalName: Santa
-aliases: []
+aliases: ["Santa"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

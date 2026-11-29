@@ -1,6 +1,7 @@
 ---
 name: 雷神之錘 II 雷霆風暴
-aliases: [雷神之鎚 II 雷霆風暴]
+displayNameZhHant: 雷神之錘 II：雷霆風暴
+aliases: ["雷神之鎚 II 雷霆風暴","雷神之錘 II 雷霆風暴"]
 relatedGames: [thunder-hammer-rsg]
 provider: rsg
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Chilli Heat Megaways
+displayNameZhHant: 超級辣椒 Megaways
 originalName: Chilli Heat Megaways
-aliases: [Chilli Heat® Megaways, Chilli Heat Megaways™]
+aliases: ["Chilli Heat® Megaways","Chilli Heat Megaways™","Chilli Heat Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

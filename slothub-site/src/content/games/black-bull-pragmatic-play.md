@@ -1,7 +1,8 @@
 ---
 name: Black Bull
+displayNameZhHant: 黑公牛
 originalName: Black Bull
-aliases: [Black Bull™]
+aliases: ["Black Bull™","Black Bull"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: 墨西哥辣椒
+displayNameZhHant: 墨西哥辣椒
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,5 +1,6 @@
 ---
 name: 巫師商店
+displayNameZhHant: 巫師商店
 aliases: []
 relatedGames: []
 provider: rsg

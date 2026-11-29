@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 888
 maxWinLabelOriginal: "MAX WIN: 888x"
 paylines: "Official field label Paylines; value 1 Line"
-bonusFeatures: ["Publish Time: 2025.01"]
+bonusFeatures: []
+releasePeriod: "2025-01"
 gameId: "392"
 image: { src: /assets/games/coin-tree.png, alt: JILI 官方 Coin Tree 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/uQJDzIsXCixIJh4qJvz7G61a684mQWInstzeGhJs.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Cash Patrol
+displayNameZhHant: 巡邏現警
 originalName: Cash Patrol
-aliases: [Cash Patrol™]
+aliases: ["Cash Patrol™","Cash Patrol"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

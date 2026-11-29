@@ -1,7 +1,8 @@
 ---
 name: Blitz Super Wheel
+displayNameZhHant: 疾風超輪盤
 originalName: Blitz Super Wheel
-aliases: []
+aliases: ["Blitz Super Wheel"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

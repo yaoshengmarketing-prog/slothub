@@ -1,5 +1,6 @@
 ---
 name: 72變
+displayNameZhHant: 72變
 aliases: []
 relatedGames: []
 provider: rsg

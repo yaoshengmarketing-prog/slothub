@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1688
 maxWinLabelOriginal: "MAX WIN: 1688x"
 paylines: "Official field label Paylines; value 1Line *2"
-bonusFeatures: ["Publish Time: 2019"]
+bonusFeatures: []
+releasePeriod: "2019"
 gameId: "40"
 image: { src: /assets/games/crazy-fafafa-jili.png, alt: JILI 官方 Crazy FaFaFa 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/xMq0C95WRtknLJC8ISOjiLD3p79oeaw2dcUqjZcD.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

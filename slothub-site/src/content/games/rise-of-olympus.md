@@ -1,5 +1,6 @@
 ---
 name: Rise of Olympus
+displayNameZhHant: Rise of Olympus
 originalName: Rise of Olympus
 aliases: []
 seriesId: rise-of-olympus

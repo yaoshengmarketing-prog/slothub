@@ -1,7 +1,8 @@
 ---
 name: Big Bass Return to the Races
+displayNameZhHant: 瘋狂大鱸魚重返競賽
 originalName: Big Bass Return to the Races
-aliases: []
+aliases: ["Big Bass Return to the Races"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

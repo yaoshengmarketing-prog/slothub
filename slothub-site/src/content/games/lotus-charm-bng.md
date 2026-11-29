@@ -2,7 +2,7 @@
 name: "Lotus Charm"
 originalName: "Lotus Charm"
 displayNameZhHant: "蓮花奇緣－超百搭集鴻運"
-aliases: ["莲花奇缘-超百搭集鸿运"]
+aliases: ["莲花奇缘-超百搭集鸿运","蓮花奇緣-超百搭集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

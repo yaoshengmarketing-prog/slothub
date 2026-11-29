@@ -1,5 +1,6 @@
 ---
 name: 小熊王國
+displayNameZhHant: 小熊王國
 aliases: []
 relatedGames: []
 provider: rsg

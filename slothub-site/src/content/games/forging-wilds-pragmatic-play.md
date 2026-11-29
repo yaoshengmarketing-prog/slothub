@@ -1,7 +1,8 @@
 ---
 name: Forging Wilds
+displayNameZhHant: 狂野鍛造
 originalName: Forging Wilds
-aliases: []
+aliases: ["Forging Wilds"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

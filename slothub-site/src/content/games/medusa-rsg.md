@@ -1,5 +1,6 @@
 ---
 name: 美杜莎
+displayNameZhHant: 美杜莎
 aliases: []
 relatedGames: []
 provider: rsg

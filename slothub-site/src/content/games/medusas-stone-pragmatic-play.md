@@ -1,7 +1,8 @@
 ---
 name: Medusa’s Stone
+displayNameZhHant: 美杜莎之石
 originalName: Medusa’s Stone
-aliases: [Medusa's Stone]
+aliases: ["Medusa's Stone","Medusa’s Stone"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

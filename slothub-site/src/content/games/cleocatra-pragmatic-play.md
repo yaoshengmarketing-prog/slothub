@@ -1,7 +1,8 @@
 ---
 name: Cleocatra
+displayNameZhHant: 埃及神貓
 originalName: Cleocatra®
-aliases: [Cleocatra®]
+aliases: ["Cleocatra®","Cleocatra"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

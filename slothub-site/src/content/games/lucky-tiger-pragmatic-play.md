@@ -1,7 +1,8 @@
 ---
 name: Lucky Tiger
+displayNameZhHant: 福虎生財
 originalName: Lucky Tiger
-aliases: []
+aliases: ["Lucky Tiger"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

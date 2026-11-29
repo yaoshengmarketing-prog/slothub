@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 2000x"
 paylines: "Official field label Paylines; value 243 Ways"
 winMechanism: ways-to-win
 winCount: 243
-bonusFeatures: ["Publish Time: 2026.02"]
+bonusFeatures: []
+releasePeriod: "2026-02"
 gameId: "622"
 image: { src: /assets/games/3-coin-wild-tiger.png, alt: JILI 官方 3 Coin Wild Tiger 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/3ci8nRTUKUjvHjSQSmrzcz07p0VWnmxUiZCPPPP5.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

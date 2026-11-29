@@ -1,5 +1,6 @@
 ---
 name: 麻將發了2
+displayNameZhHant: 麻將發了2
 aliases: [麻將发了2]
 relatedGames: [rich-mahjong-rsg]
 provider: rsg

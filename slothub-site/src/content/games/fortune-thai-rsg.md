@@ -1,5 +1,6 @@
 ---
 name: 泰有錢
+displayNameZhHant: 泰有錢
 aliases: []
 relatedGames: []
 provider: rsg

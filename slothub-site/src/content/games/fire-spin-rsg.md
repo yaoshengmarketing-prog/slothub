@@ -1,5 +1,6 @@
 ---
 name: 烈焰轉輪
+displayNameZhHant: 烈焰轉輪
 aliases: []
 relatedGames: []
 provider: rsg

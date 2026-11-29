@@ -1,7 +1,8 @@
 ---
 name: Santa’s Slay
+displayNameZhHant: 聖誕節酷夜
 originalName: Santa’s Slay
-aliases: []
+aliases: ["Santa’s Slay"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Money Stacks
+displayNameZhHant: 金銀閃電
 originalName: Money Stacks
-aliases: []
+aliases: ["Money Stacks"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

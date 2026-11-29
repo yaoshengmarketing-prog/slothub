@@ -1,7 +1,8 @@
 ---
 name: Code of Cairo
+displayNameZhHant: 開羅法典
 originalName: Code of Cairo
-aliases: []
+aliases: ["Code of Cairo"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

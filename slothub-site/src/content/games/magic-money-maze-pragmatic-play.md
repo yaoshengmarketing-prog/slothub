@@ -1,5 +1,7 @@
 ---
 name: Magic Money Maze
+displayNameZhHant: 魔幻錢迷宮
+aliases: ["Magic Money Maze"]
 originalName: Magic Money Maze
 relatedGames: []
 provider: pragmatic-play

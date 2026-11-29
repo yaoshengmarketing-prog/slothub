@@ -1,7 +1,8 @@
 ---
 name: Mystic Chief
+displayNameZhHant: 神秘的酋長
 originalName: Mystic Chief
-aliases: [Mystic Chief™]
+aliases: ["Mystic Chief™","Mystic Chief"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

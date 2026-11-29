@@ -1,7 +1,8 @@
 ---
 name: Great Rhino® Deluxe
+displayNameZhHant: 巨大犀牛 加強版
 originalName: Great Rhino® Deluxe
-aliases: [Great Rhino Deluxe]
+aliases: ["Great Rhino Deluxe","Great Rhino® Deluxe"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Wild Wild Joker
+displayNameZhHant: 超狂野小丑
 originalName: Wild Wild Joker
-aliases: []
+aliases: ["Wild Wild Joker"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

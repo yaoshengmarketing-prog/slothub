@@ -12,7 +12,8 @@ maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 15625 Ways"
 winMechanism: ways-to-win
 winCount: 15625
-bonusFeatures: ["Publish Time: 2025.10"]
+bonusFeatures: []
+releasePeriod: "2025-10"
 gameId: "408"
 image: { src: /assets/games/safari-king.png, alt: JILI 官方 Safari King 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/P1a0x4NLM6suBk1hohzKLQwisFkZTxqsOa9pwavg.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

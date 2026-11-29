@@ -1,7 +1,8 @@
 ---
 name: Fire Archer
+displayNameZhHant: 熱火弓箭手
 originalName: Fire Archer
-aliases: []
+aliases: ["Fire Archer"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

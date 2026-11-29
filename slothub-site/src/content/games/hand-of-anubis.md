@@ -1,5 +1,7 @@
 ---
 name: Hand of Anubis
+displayNameZhHant: 阿努比斯之手
+aliases: ["Hand of Anubis"]
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]

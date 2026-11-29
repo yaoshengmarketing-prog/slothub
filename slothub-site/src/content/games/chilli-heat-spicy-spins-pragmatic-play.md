@@ -1,7 +1,8 @@
 ---
 name: Chilli Heat Spicy Spins
+displayNameZhHant: 火辣辣旋轉
 originalName: Chilli Heat Spicy Spins
-aliases: []
+aliases: ["Chilli Heat Spicy Spins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

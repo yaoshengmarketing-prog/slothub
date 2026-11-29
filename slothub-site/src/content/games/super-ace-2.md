@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 paylines: "Official field label Paylines; value 1024 ways"
-bonusFeatures: ["Publish Time: 2025.07"]
+bonusFeatures: []
+releasePeriod: "2025-07"
 gameId: "542"
 image: { src: /assets/games/super-ace-2.png, alt: JILI 官方 Super Ace 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/DU7xMjvpostzaHVtIQglaMuXGlmIZo10WH4lYk0h.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

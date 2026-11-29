@@ -1,7 +1,8 @@
 ---
 name: The Dog House – Dog or Alive
+displayNameZhHant: 汪汪之家 狗狗神氣
 originalName: The Dog House – Dog or Alive
-aliases: []
+aliases: ["The Dog House – Dog or Alive"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

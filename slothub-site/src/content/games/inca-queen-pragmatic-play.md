@@ -1,7 +1,8 @@
 ---
 name: Inca Queen
+displayNameZhHant: 印加女王傳說
 originalName: Inca Queen
-aliases: []
+aliases: ["Inca Queen"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

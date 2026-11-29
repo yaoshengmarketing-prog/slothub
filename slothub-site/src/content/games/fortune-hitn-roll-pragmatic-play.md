@@ -1,7 +1,8 @@
 ---
 name: Fortune Hit’n Roll
+displayNameZhHant: 財富打帶跑
 originalName: Fortune Hit’n Roll
-aliases: [Fortune Hit'n Roll]
+aliases: ["Fortune Hit'n Roll","Fortune Hit’n Roll"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,5 +1,6 @@
 ---
 name: 超級王牌2
+displayNameZhHant: 超級王牌2
 aliases: []
 relatedGames: []
 provider: rsg

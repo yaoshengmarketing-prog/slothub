@@ -1,7 +1,8 @@
 ---
 name: Spectrum
+displayNameZhHant: 光譜
 originalName: Spectrum
-aliases: []
+aliases: ["Spectrum"]
 provider: wazdan
 primaryType: slots
 subtypes: [video-slots]

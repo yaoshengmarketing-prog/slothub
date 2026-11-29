@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 50000
 maxWinLabelOriginal: "MAX WIN: 50,000X"
 paylines: "Official field label Paylines; value 15,625 Ways"
-bonusFeatures: ["Publish Time: 2024.08"]
+bonusFeatures: []
+releasePeriod: "2024-08"
 gameId: "240"
 image: { src: /assets/games/party-star.png, alt: JILI 官方 Party Star 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/R0wDaqTuWxy26HqM5sybzmBJJdqdBCsUgk7ROMXC.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

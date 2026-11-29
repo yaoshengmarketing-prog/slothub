@@ -1,7 +1,8 @@
 ---
 name: Wild West Gold Blazing Bounty
+displayNameZhHant: 西部牛仔熾熱賞金
 originalName: Wild West Gold Blazing Bounty
-aliases: []
+aliases: ["Wild West Gold Blazing Bounty"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

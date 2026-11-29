@@ -1,7 +1,8 @@
 ---
 name: Mahjong Wins Triple Pot
+displayNameZhHant: 麻將大勝三寶壺
 originalName: Mahjong Wins Triple Pot
-aliases: []
+aliases: ["Mahjong Wins Triple Pot"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

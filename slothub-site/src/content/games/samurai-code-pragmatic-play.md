@@ -1,7 +1,8 @@
 ---
 name: Samurai Code
+displayNameZhHant: 武士密碼
 originalName: Samurai Code
-aliases: []
+aliases: ["Samurai Code"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

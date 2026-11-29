@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000x"
 paylines: "3 LINES"
-bonusFeatures: ["Publish Time: 2025.12"]
+bonusFeatures: []
+releasePeriod: "2025-12"
 gameId: "545"
 image: { src: /assets/games/clover-coins-3x3.png, alt: JILI 官方 Clover Coins 3x3 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/N2Fzx37m85VvS8nQEMb5fmxeKdF87lkJpBdmVlMK.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

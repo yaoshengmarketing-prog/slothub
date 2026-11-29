@@ -1,7 +1,8 @@
 ---
 name: Mustang Gold Megaways
+displayNameZhHant: 黃金野馬 Megaways
 originalName: Mustang Gold Megaways™
-aliases: [Mustang Gold Megaways™]
+aliases: ["Mustang Gold Megaways™","Mustang Gold Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

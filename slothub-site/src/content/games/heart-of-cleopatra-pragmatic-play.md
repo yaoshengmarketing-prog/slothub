@@ -1,7 +1,8 @@
 ---
 name: Heart of Cleopatra
+displayNameZhHant: 埃及豔後之心
 originalName: Heart of Cleopatra
-aliases: []
+aliases: ["Heart of Cleopatra"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

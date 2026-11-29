@@ -1,7 +1,8 @@
 ---
 name: Fire Stampede 2
+displayNameZhHant: 熱火暴走 2 狂野連擊
 originalName: Fire Stampede 2
-aliases: []
+aliases: ["Fire Stampede 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

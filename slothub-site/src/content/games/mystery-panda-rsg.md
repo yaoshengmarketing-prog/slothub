@@ -1,5 +1,6 @@
 ---
 name: 秘林熊貓
+displayNameZhHant: 秘林熊貓
 aliases: []
 relatedGames: []
 provider: rsg

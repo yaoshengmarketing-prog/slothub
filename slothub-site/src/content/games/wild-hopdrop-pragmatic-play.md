@@ -1,7 +1,8 @@
 ---
 name: Wild Hop&Drop
+displayNameZhHant: 狂野蹦跳青蛙
 originalName: Wild Hop&Drop
-aliases: [Wild Hop & Drop, Wild Hop and Drop]
+aliases: ["Wild Hop & Drop","Wild Hop and Drop","Wild Hop&Drop"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

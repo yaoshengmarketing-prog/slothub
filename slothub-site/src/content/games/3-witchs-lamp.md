@@ -9,7 +9,8 @@ summary: "JILI 官方將 3 Witch's Lamp 列為 Slot；功能說明寫 50 Lines�
 volatilityOriginal: MED
 maxWinMultiplier: 1200
 maxWinLabelOriginal: "MAX WIN: 1200x"
-bonusFeatures: ["Publish Time: 2026.01"]
+bonusFeatures: []
+releasePeriod: "2026-01"
 gameId: "505"
 image: { src: /assets/games/3-witchs-lamp.png, alt: JILI 官方 3 Witch's Lamp 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/8ROhkJW0srjid5CPVbyHmKNdjpH1qY3q4kXRapb4.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

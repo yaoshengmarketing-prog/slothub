@@ -1,7 +1,8 @@
 ---
 name: Dynamite Diggin Doug
+displayNameZhHant: 勁爆礦工德哥
 originalName: Dynamite Diggin Doug
-aliases: []
+aliases: ["Dynamite Diggin Doug"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Gates of Olympus Super Scatter
+displayNameZhHant: 奧林匹斯之門超神力
 originalName: Gates of Olympus Super Scatter
-aliases: []
+aliases: ["Gates of Olympus Super Scatter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

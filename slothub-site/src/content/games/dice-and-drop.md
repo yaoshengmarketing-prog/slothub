@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5,000x"
 paylines: "10 Lines"
-bonusFeatures: ["Publish Time: 2026.6"]
+bonusFeatures: []
+releasePeriod: "2026-06"
 gameId: "595"
 image: { src: /assets/games/dice-and-drop.png, alt: JILI 官方 Dice & Drop 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/05OG5QXbYzzrxVdEuNxqjnYe4r9RxQlyVXaWos7S.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

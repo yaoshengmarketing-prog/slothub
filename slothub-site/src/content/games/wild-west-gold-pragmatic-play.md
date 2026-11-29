@@ -1,7 +1,8 @@
 ---
 name: Wild West Gold®
+displayNameZhHant: 西部牛仔黃金地段
 originalName: Wild West Gold®
-aliases: [Wild West Gold]
+aliases: ["Wild West Gold","Wild West Gold®"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Mining Rush
+displayNameZhHant: 採礦熱
 originalName: Mining Rush
-aliases: []
+aliases: ["Mining Rush"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

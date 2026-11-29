@@ -1,5 +1,7 @@
 ---
 name: Ragnarök Gold
+displayNameZhHant: 仙境傳說 黃金版
+aliases: ["Ragnarök Gold"]
 provider: slotmill
 primaryType: slots
 subtypes: [cluster-pays, video-slots]

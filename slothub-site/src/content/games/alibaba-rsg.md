@@ -1,5 +1,6 @@
 ---
 name: 阿里巴巴
+displayNameZhHant: 阿里巴巴
 aliases: []
 relatedGames: []
 provider: rsg

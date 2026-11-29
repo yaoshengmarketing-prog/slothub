@@ -1,7 +1,8 @@
 ---
 name: Vegas Gold
+displayNameZhHant: 黃金拉斯維加斯
 originalName: Vegas Gold
-aliases: [拉斯維加斯金]
+aliases: ["拉斯維加斯金","Vegas Gold"]
 relatedGames: []
 provider: slotmill
 primaryType: slots

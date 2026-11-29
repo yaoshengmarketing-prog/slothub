@@ -17,8 +17,28 @@ const cases = [
 ];
 
 assert.equal(normalizeSearch('Ｓｔｏｒｍ－ｏｆ　Ｓｅｔｈ'), 'stormseth');
+assert.equal(normalizeSearch('雷神之槌'), normalizeSearch('雷神之錘'));
+assert.equal(normalizeSearch('雷神之鎚'), normalizeSearch('雷神之錘'));
+assert.equal(normalizeSearch('臺灣裡'), normalizeSearch('台灣裏'));
 for (const [query, expectedOrder] of cases) {
   const actual = rankSearch(games, query).map((game) => game.slug);
   assert.deepEqual(actual.slice(0, expectedOrder.length), expectedOrder, `${query}: ${actual.join(', ')}`);
   console.log(`✓ ${query} → ${actual.join(' > ')}`);
+}
+
+const chineseGames = [
+  { slug: 'dragon-legend-rsg', title: '魔龍傳奇', secondaryTitle: 'Dragon Legend', providerName: 'RSG', aliases: ['魔龙传奇'] },
+  { slug: 'dragon-legend-pg-soft', title: 'Dragon Legend', providerName: 'PG SOFT' },
+  { slug: 'thunder-hammer-rsg', title: '雷神之錘', providerName: 'RSG', aliases: ['雷神之鎚'] },
+  { slug: 'mjolnir-jdb', title: 'Mjolnir', providerName: 'JDB Gaming', aliases: ['雷神之錘', '雷神之锤'] },
+  { slug: 'hand-of-anubis', title: '阿努比斯之手', secondaryTitle: 'Hand of Anubis', providerName: 'Hacksaw Gaming' },
+];
+for (const [query, expected] of [
+  ['魔龍傳奇', ['dragon-legend-rsg']],
+  ['雷神之錘', ['thunder-hammer-rsg', 'mjolnir-jdb']],
+  ['雷神之鎚', ['thunder-hammer-rsg', 'mjolnir-jdb']],
+  ['雷神之槌', ['thunder-hammer-rsg', 'mjolnir-jdb']],
+  ['阿努比斯之手', ['hand-of-anubis']],
+]) {
+  assert.deepEqual(rankSearch(chineseGames, query).map((game) => game.slug), expected, query);
 }

@@ -1,7 +1,8 @@
 ---
 name: Shining Hot 100
+displayNameZhHant: 閃亮 熱火 100
 originalName: Shining Hot 100
-aliases: [Shining Hot 100™]
+aliases: ["Shining Hot 100™","Shining Hot 100"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

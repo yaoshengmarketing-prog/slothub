@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1,000x"
 paylines: "20 Lines"
-bonusFeatures: [Expanding Wilds, "Publish Time: 2026.6"]
+bonusFeatures: [Expanding Wilds]
+releasePeriod: "2026-06"
 gameId: "621"
 image: { src: /assets/games/crown-of-fortune-jili.png, alt: JILI 官方 Crown of Fortune 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/desp1kTSmyKK8CgvTNxN2jyYMoxuYz0rYjSbWv6x.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

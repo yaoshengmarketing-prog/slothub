@@ -1,7 +1,8 @@
 ---
 name: Mammoth Gold Megaways
+displayNameZhHant: 猛獁黃金 Megaways
 originalName: Mammoth Gold Megaways
-aliases: []
+aliases: ["Mammoth Gold Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

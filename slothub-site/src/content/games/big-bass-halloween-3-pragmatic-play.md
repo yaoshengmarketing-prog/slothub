@@ -1,7 +1,8 @@
 ---
 name: Big Bass Halloween 3
+displayNameZhHant: 瘋狂大鱸魚萬聖節3
 originalName: Big Bass Halloween 3
-aliases: []
+aliases: ["Big Bass Halloween 3"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

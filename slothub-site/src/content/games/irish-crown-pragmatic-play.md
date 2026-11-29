@@ -1,7 +1,8 @@
 ---
 name: Irish Crown
+displayNameZhHant: 愛爾蘭王冠
 originalName: Irish Crown
-aliases: []
+aliases: ["Irish Crown"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

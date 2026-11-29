@@ -1,7 +1,8 @@
 ---
 name: Jumbo Safari
+displayNameZhHant: 從林大探險
 originalName: Jumbo Safari
-aliases: []
+aliases: ["Jumbo Safari"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

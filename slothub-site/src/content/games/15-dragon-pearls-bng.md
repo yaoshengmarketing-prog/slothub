@@ -2,7 +2,7 @@
 name: "15 Dragon Pearls Hold and Win"
 originalName: "15 Dragon Pearls Hold and Win"
 displayNameZhHant: "15龍珠－集鴻運"
-aliases: []
+aliases: ["15龍珠 - 集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots

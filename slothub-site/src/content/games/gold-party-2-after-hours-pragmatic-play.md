@@ -1,7 +1,8 @@
 ---
 name: Gold Party 2 – After Hours
+displayNameZhHant: 黃金派對2之狂歡
 originalName: Gold Party 2 – After Hours
-aliases: [Gold Party 2 - After Hours]
+aliases: ["Gold Party 2 - After Hours","Gold Party 2 – After Hours"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

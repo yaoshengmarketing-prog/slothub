@@ -1,7 +1,8 @@
 ---
 name: 7 Monkeys
+displayNameZhHant: 7隻猴子
 originalName: 7 Monkeys
-aliases: []
+aliases: ["7 Monkeys"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

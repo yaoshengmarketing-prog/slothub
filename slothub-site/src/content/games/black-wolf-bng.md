@@ -2,7 +2,7 @@
 name: "Black Wolf Hold and Win"
 originalName: "Black Wolf Hold and Win"
 displayNameZhHant: "黑狼－集鴻運"
-aliases: []
+aliases: ["黑狼-集鴻運"]
 relatedGames: [black-wolf-2-bng]
 provider: bng
 primaryType: slots

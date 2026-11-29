@@ -1,7 +1,8 @@
 ---
 name: Lava Balls
+displayNameZhHant: 烈焰熔岩
 originalName: Lava Balls
-aliases: []
+aliases: ["Lava Balls"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

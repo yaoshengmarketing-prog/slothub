@@ -1,5 +1,7 @@
 ---
 name: Gorilla Mayhem
+displayNameZhHant: 暴怒猩猩
+aliases: ["Gorilla Mayhem"]
 originalName: Gorilla Mayhem
 relatedGames: []
 provider: pragmatic-play

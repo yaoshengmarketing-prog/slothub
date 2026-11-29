@@ -1,7 +1,8 @@
 ---
 name: Cash Surge
+displayNameZhHant: 現金暴增
 originalName: Cash Surge
-aliases: []
+aliases: ["Cash Surge"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

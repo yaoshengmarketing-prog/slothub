@@ -1,7 +1,8 @@
 ---
 name: Starlight Princess Super Scatter
+displayNameZhHant: 星光公主超級閃耀
 originalName: Starlight Princess Super Scatter
-aliases: []
+aliases: ["Starlight Princess Super Scatter"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

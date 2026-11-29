@@ -1,7 +1,8 @@
 ---
 name: Release the Bison
+displayNameZhHant: 釋放野牛
 originalName: Release the Bison
-aliases: []
+aliases: ["Release the Bison"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

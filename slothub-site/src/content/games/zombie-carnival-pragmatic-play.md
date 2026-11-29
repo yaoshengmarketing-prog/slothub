@@ -1,7 +1,8 @@
 ---
 name: Zombie Carnival
+displayNameZhHant: 喪屍嘉年華
 originalName: Zombie Carnival
-aliases: [Zombie Carnival™]
+aliases: ["Zombie Carnival™","Zombie Carnival"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

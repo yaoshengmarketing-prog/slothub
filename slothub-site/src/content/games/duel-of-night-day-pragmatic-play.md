@@ -1,7 +1,8 @@
 ---
 name: Duel of Night & Day
+displayNameZhHant: 晝夜大對決
 originalName: Duel of Night & Day
-aliases: []
+aliases: ["Duel of Night & Day"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

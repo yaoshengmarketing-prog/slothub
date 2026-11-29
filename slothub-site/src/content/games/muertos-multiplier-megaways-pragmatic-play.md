@@ -1,7 +1,8 @@
 ---
 name: Muertos Multiplier Megaways
+displayNameZhHant: 墨西哥亡靈節 Megaways
 originalName: Muertos Multiplier Megaways
-aliases: []
+aliases: ["Muertos Multiplier Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Starlight Wins
+displayNameZhHant: 星光閃耀
 originalName: Starlight Wins
-aliases: []
+aliases: ["Starlight Wins"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

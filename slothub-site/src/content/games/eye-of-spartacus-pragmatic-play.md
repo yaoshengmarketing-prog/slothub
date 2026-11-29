@@ -1,7 +1,8 @@
 ---
 name: Eye of Spartacus
+displayNameZhHant: 戰士之眼
 originalName: Eye of Spartacus
-aliases: []
+aliases: ["Eye of Spartacus"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

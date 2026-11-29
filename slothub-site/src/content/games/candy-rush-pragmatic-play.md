@@ -1,7 +1,8 @@
 ---
 name: Candy Rush
+displayNameZhHant: 糖果連連爆
 originalName: Candy Rush
-aliases: []
+aliases: ["Candy Rush"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

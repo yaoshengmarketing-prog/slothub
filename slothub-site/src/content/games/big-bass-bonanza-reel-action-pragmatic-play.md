@@ -1,7 +1,8 @@
 ---
 name: Big Bass Bonanza – Reel Action
+displayNameZhHant: 瘋鱸魚 – 即刻出動
 originalName: Big Bass Bonanza – Reel Action
-aliases: [Big Bass Bonanza Reel Action]
+aliases: ["Big Bass Bonanza Reel Action","Big Bass Bonanza – Reel Action"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

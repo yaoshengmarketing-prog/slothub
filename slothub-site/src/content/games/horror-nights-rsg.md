@@ -1,5 +1,6 @@
 ---
 name: 農場夜驚魂
+displayNameZhHant: 農場夜驚魂
 aliases: []
 relatedGames: []
 provider: rsg

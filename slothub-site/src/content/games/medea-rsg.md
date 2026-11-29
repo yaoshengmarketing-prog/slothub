@@ -1,5 +1,6 @@
 ---
 name: 美狄亞
+displayNameZhHant: 美狄亞
 aliases: []
 relatedGames: []
 provider: rsg

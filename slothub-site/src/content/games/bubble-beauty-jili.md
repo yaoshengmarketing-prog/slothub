@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 50 paylines"
-bonusFeatures: ["Publish Time: 2019.12"]
+bonusFeatures: []
+releasePeriod: "2019-12"
 gameId: "30"
 image: { src: /assets/games/bubble-beauty-jili.png, alt: JILI 官方 Bubble Beauty 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/MEcJ9fYtLH1Bcyrh4fwV2YGvKQSitsJW2571BZTJ.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

@@ -1,7 +1,8 @@
 ---
 name: Resurrecting Riches
+displayNameZhHant: 暴富快活
 originalName: Resurrecting Riches
-aliases: []
+aliases: ["Resurrecting Riches"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

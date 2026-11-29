@@ -1,7 +1,8 @@
 ---
 name: Day of Dead
+displayNameZhHant: 亡靈節
 originalName: Day of Dead
-aliases: [Day of Dead™]
+aliases: ["Day of Dead™","Day of Dead"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

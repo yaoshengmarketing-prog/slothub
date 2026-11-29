@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1500
 maxWinLabelOriginal: "MAX WIN: 1500x"
 paylines: "Official field label Paylines; value 46,656 ways"
-bonusFeatures: ["Publish Time: 2022.03"]
+bonusFeatures: []
+releasePeriod: "2022-03"
 gameId: "134"
 image: { src: /assets/games/mega-ace-jili.png, alt: JILI 官方 Mega Ace 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/KhQJkNq2D5g7XaZQcgmHokHLENlr5nHenQqghQIp.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false

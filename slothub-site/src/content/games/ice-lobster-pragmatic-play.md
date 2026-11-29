@@ -1,7 +1,8 @@
 ---
 name: Ice Lobster
+displayNameZhHant: 急凍龍蝦
 originalName: Ice Lobster
-aliases: []
+aliases: ["Ice Lobster"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

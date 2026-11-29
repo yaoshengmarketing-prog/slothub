@@ -1,7 +1,8 @@
 ---
 name: Bee Keeper
+displayNameZhHant: 蜂王蜜語
 originalName: Bee Keeper
-aliases: []
+aliases: ["Bee Keeper"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

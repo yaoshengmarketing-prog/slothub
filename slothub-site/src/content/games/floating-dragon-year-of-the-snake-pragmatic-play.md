@@ -1,7 +1,8 @@
 ---
 name: Floating Dragon – Year of the Snake
+displayNameZhHant: 魚躍龍門 – 喜迎蛇年
 originalName: Floating Dragon – Year of the Snake
-aliases: [Floating Dragon - Year of the Snake]
+aliases: ["Floating Dragon - Year of the Snake","Floating Dragon – Year of the Snake"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

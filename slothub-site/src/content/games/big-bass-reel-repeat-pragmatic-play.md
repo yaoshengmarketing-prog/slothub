@@ -1,7 +1,8 @@
 ---
 name: Big Bass Reel Repeat
+displayNameZhHant: 瘋大鱸魚再出動
 originalName: Big Bass Reel Repeat
-aliases: []
+aliases: ["Big Bass Reel Repeat"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

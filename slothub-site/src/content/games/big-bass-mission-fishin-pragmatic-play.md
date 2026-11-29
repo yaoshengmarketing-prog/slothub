@@ -1,7 +1,8 @@
 ---
 name: Big Bass Mission Fishin’
+displayNameZhHant: 瘋狂大鱸魚釣魚任務
 originalName: Big Bass Mission Fishin’
-aliases: [Big Bass Mission Fishin']
+aliases: ["Big Bass Mission Fishin'","Big Bass Mission Fishin’"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

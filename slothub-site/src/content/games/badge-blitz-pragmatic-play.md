@@ -1,7 +1,8 @@
 ---
 name: Badge Blitz
+displayNameZhHant: 徽章閃電
 originalName: Badge Blitz
-aliases: []
+aliases: ["Badge Blitz"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

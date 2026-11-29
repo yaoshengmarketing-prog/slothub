@@ -1,7 +1,8 @@
 ---
 name: Bigger Barn House Bonanza
+displayNameZhHant: 穀倉狂想曲
 originalName: Bigger Barn House Bonanza
-aliases: []
+aliases: ["Bigger Barn House Bonanza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

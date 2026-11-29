@@ -1,5 +1,6 @@
 ---
 name: 魔法石
+displayNameZhHant: 魔法石
 aliases: []
 relatedGames: []
 provider: rsg

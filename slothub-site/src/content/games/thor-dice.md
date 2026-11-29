@@ -9,7 +9,8 @@ summary: JILI 官方將 Thor Dice 列為 Slot，介紹四個 3×3 區域的排�
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 100
 maxWinLabelOriginal: "MAX WIN: 100x"
-bonusFeatures: ["Publish Time: 2026.7"]
+bonusFeatures: []
+releasePeriod: "2026-07"
 gameId: "515"
 image: { src: /assets/games/thor-dice.png, alt: JILI 官方 Thor Dice 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/6r6KtXxsXwbGKfnFU49grR1jzGeosZ01fg2iWqT4.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

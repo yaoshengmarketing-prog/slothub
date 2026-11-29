@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000X"
 paylines: "Official field label Paylines; value 1,024 ways"
-bonusFeatures: ["Publish Time: 2023.03"]
+bonusFeatures: []
+releasePeriod: "2023-03"
 gameId: "181"
 image: { src: /assets/games/wild-ace-jili.png, alt: JILI 官方 WILD ACE 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/aFNR1zyqjAF5D4xIPujkHRgNTgt4DdyGwvHN77sh.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

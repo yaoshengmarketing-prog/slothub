@@ -1,7 +1,8 @@
 ---
 name: Rise of Giza PowerNudge
+displayNameZhHant: 吉薩金字塔 PowerNudge
 originalName: Rise of Giza PowerNudge
-aliases: [Rise of Giza PowerNudge™]
+aliases: ["Rise of Giza PowerNudge™","Rise of Giza PowerNudge"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

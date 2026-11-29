@@ -1,5 +1,6 @@
 ---
 name: 龍行天下
+displayNameZhHant: 龍行天下
 aliases: []
 relatedGames: []
 provider: rsg

@@ -1,7 +1,8 @@
 ---
 name: Big Bass Trophy Catch
+displayNameZhHant: 大鱸魚王者獎盃賽
 originalName: Big Bass Trophy Catch
-aliases: []
+aliases: ["Big Bass Trophy Catch"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

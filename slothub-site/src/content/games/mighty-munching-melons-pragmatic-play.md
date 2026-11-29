@@ -1,7 +1,8 @@
 ---
 name: Mighty Munching Melons
+displayNameZhHant: 大啖甜瓜
 originalName: Mighty Munching Melons
-aliases: []
+aliases: ["Mighty Munching Melons"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

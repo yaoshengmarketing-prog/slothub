@@ -1,5 +1,6 @@
 ---
 name: 大過年3
+displayNameZhHant: 大過年3
 aliases: []
 relatedGames: []
 provider: rsg

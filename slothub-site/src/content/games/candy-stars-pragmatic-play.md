@@ -1,7 +1,8 @@
 ---
 name: Candy Stars
+displayNameZhHant: 糖果星星
 originalName: Candy Stars
-aliases: []
+aliases: ["Candy Stars"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Rocket Blast Megaways
+displayNameZhHant: 火箭彈爆破 Megaways
 originalName: Rocket Blast Megaways
-aliases: [Rocket Blast Megaways™]
+aliases: ["Rocket Blast Megaways™","Rocket Blast Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

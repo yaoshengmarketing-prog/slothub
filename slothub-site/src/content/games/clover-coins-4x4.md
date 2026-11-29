@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5,000x"
 paylines: "4 LINES"
-bonusFeatures: ["Publish Time: 2026.04"]
+bonusFeatures: []
+releasePeriod: "2026-04"
 gameId: "590"
 image: { src: /assets/games/clover-coins-4x4.png, alt: JILI 官方 Clover Coins 4x4 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/fn9kxcVaQxLqyWTBxNE6b2BsuROy5Ox6xIbrvTtu.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

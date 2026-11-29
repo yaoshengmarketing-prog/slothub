@@ -1,7 +1,8 @@
 ---
 name: Fruit Party 2
+displayNameZhHant: 水果派對 2
 originalName: Fruit Party 2
-aliases: [Fruit Party 2™]
+aliases: ["Fruit Party 2™","Fruit Party 2"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

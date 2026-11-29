@@ -1,7 +1,8 @@
 ---
 name: Kingdom of The Dead™
+displayNameZhHant: 亡者王國
 originalName: Kingdom of The Dead™
-aliases: [Kingdom of the Dead]
+aliases: ["Kingdom of the Dead","Kingdom of The Dead™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -10,7 +10,8 @@ volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
 paylines: "Official field label Paylines; value 25 paylines"
-bonusFeatures: ["Publish Time: 2021.10"]
+bonusFeatures: []
+releasePeriod: "2021-10"
 gameId: "115"
 image: { src: /assets/games/agent-ace.png, alt: JILI 官方 Agent Ace 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/4iJOHHJMtF4wC89eaUiMLpQrTZWh7Ox15lgZSBV8.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

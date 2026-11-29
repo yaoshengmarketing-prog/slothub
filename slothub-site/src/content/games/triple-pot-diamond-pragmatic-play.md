@@ -1,7 +1,8 @@
 ---
 name: Triple Pot Diamond
+displayNameZhHant: 三鑽壺
 originalName: Triple Pot Diamond
-aliases: []
+aliases: ["Triple Pot Diamond"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

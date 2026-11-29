@@ -1,7 +1,8 @@
 ---
 name: Devilicious
+displayNameZhHant: 超級惡魔
 originalName: Devilicious
-aliases: []
+aliases: ["Devilicious"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Dino Drop
+displayNameZhHant: 恐龍彩蛋
 originalName: Dino Drop
-aliases: []
+aliases: ["Dino Drop"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

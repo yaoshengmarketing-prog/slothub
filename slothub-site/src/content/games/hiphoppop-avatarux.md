@@ -2,6 +2,7 @@
 name: "HipHopPop™"
 originalName: "HipHopPop™"
 displayNameZhHant: "嘻哈Pop"
+aliases: ["流行黑色音樂"]
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]

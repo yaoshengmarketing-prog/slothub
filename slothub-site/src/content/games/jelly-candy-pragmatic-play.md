@@ -1,7 +1,8 @@
 ---
 name: Jelly Candy
+displayNameZhHant: 果凍糖
 originalName: Jelly Candy
-aliases: []
+aliases: ["Jelly Candy"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

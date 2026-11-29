@@ -1,7 +1,8 @@
 ---
 name: Pandemic Rising
+displayNameZhHant: 絕境重生
 originalName: Pandemic Rising
-aliases: []
+aliases: ["Pandemic Rising"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

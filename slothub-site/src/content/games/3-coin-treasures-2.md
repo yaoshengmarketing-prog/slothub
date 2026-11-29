@@ -10,7 +10,8 @@ volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10400
 maxWinLabelOriginal: "MAX WIN: 10400X"
 paylines: "Official field label Paylines; value 1024 ways"
-bonusFeatures: ["Publish Time: 2025.04"]
+bonusFeatures: []
+releasePeriod: "2025-04"
 gameId: "472"
 image: { src: /assets/games/3-coin-treasures-2.png, alt: JILI 官方 3 Coin Treasures 2 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/Lvmfi0enhPLg1qRfcfvBZp4SczGRp5F4MqH4eQLm.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

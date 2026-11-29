@@ -10,7 +10,8 @@ volatilityOriginal: MED
 maxWinMultiplier: 1600
 maxWinLabelOriginal: "MAX WIN: 1600x"
 paylines: "Official field label Paylines; value 5 paylines"
-bonusFeatures: ["Publish Time: 2023.03"]
+bonusFeatures: []
+releasePeriod: "2023-03"
 gameId: "183"
 image: { src: /assets/games/golden-joker-jili.png, alt: JILI 官方 GOLDEN JOKER 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/1uOksaG25bj68Cx1DHanQSjCuvSSWFxJ7pcYkQbA.png", retrievedAt: 2026-10-29 }
 editorialFeatured: false

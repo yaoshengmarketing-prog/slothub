@@ -1,7 +1,8 @@
 ---
 name: Knight Hot Spotz™
+displayNameZhHant: 騎士熱點
 originalName: Knight Hot Spotz™
-aliases: [Knight Hot Spotz]
+aliases: ["Knight Hot Spotz","Knight Hot Spotz™"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

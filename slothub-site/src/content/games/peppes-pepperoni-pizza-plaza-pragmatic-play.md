@@ -1,7 +1,8 @@
 ---
 name: Peppe’s Pepperoni Pizza Plaza
+displayNameZhHant: 義大利臘香腸比薩
 originalName: Peppe’s Pepperoni Pizza Plaza
-aliases: [Peppe's Pepperoni Pizza Plaza]
+aliases: ["Peppe's Pepperoni Pizza Plaza","Peppe’s Pepperoni Pizza Plaza"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

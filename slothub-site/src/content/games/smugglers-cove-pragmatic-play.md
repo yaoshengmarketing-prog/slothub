@@ -1,7 +1,8 @@
 ---
 name: Smugglers Cove
+displayNameZhHant: 走私者海灣
 originalName: Smugglers Cove
-aliases: [Smugglers Cove™]
+aliases: ["Smugglers Cove™","Smugglers Cove"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

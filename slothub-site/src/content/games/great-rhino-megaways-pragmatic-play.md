@@ -1,7 +1,8 @@
 ---
 name: Great Rhino® Megaways
+displayNameZhHant: 巨大犀牛 Megaways
 originalName: Great Rhino® Megaways
-aliases: [Great Rhino Megaways]
+aliases: ["Great Rhino Megaways","Great Rhino® Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

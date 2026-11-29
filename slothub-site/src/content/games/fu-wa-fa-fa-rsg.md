@@ -1,5 +1,6 @@
 ---
 name: 福娃發發
+displayNameZhHant: 福娃發發
 aliases: []
 relatedGames: []
 provider: rsg

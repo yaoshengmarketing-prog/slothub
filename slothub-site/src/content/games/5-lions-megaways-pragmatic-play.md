@@ -1,7 +1,8 @@
 ---
 name: 5 Lions Megaways
+displayNameZhHant: 5金獅 Megaways
 originalName: 5 Lions Megaways
-aliases: [5 Lions Megaways™]
+aliases: ["5 Lions Megaways™","5 Lions Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

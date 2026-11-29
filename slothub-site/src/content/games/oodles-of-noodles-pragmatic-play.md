@@ -1,7 +1,8 @@
 ---
 name: Oodles of Noodles
+displayNameZhHant: 面面相趣
 originalName: Oodles of Noodles
-aliases: []
+aliases: ["Oodles of Noodles"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
