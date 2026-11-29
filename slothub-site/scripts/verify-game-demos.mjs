@@ -98,9 +98,10 @@ for (const expected of [
 }
 if (/<iframe\b/i.test(detailTemplate)) throw new Error('Game detail must not embed third-party Demo content');
 if (!detailTemplate.includes("demo.accessType !== 'platform-game-page'") ||
-    !detailTemplate.includes('{officialDemo && <section class="game-demo-access"') ||
+    !detailTemplate.includes('{availableDemo && <section class="game-demo-access"') ||
+    !detailTemplate.includes("isPlatformGamePage ? '前往平台遊戲頁 ↗'") ||
     !detailTemplate.includes('{officialDemo && <li><a href={demo.url}')) {
-  throw new Error('Game detail must only render verified official game entries');
+  throw new Error('Game detail must render verified official and platform entries with distinct labels');
 }
 
 const counts = Object.fromEntries([...allowedStatuses].map((status) => [status, published.filter((game) => game.data.demo.status === status).length]));

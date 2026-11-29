@@ -120,7 +120,8 @@ const quickStats = [
 
 const unknown = '本站尚未取得';
 const demo = entry.data.demo;
-const officialDemo = demo?.status === 'available' && demo.url && demo.accessType !== 'platform-game-page';
+const availableDemo = demo?.status === 'available' && !!demo.url;
+const officialDemo = availableDemo && demo.accessType !== 'platform-game-page';
 const isPlatformGamePage = demo?.accessType === 'platform-game-page';
 const demoAccessLabel = demo?.accessType === 'direct-demo'
   ? '官方 Demo 頁'
@@ -129,14 +130,14 @@ const demoAccessLabel = demo?.accessType === 'direct-demo'
     : demo?.accessType === 'platform-game-page'
       ? '外部平台同款遊戲頁'
       : undefined;
-const demoDisplay = officialDemo
+const demoDisplay = availableDemo
   ? isPlatformGamePage ? '已核實同款平台頁' : '已核實官方入口'
   : demo?.status === 'login-required'
     ? '需登入廠商頁面'
     : demo?.status === 'access-restricted'
       ? '目前無法公開存取'
       : '尚未核實精確入口';
-const demoNote = officialDemo
+const demoNote = availableDemo
   ? `${demoAccessLabel}；核對 ${formatDate(demo.checkedAt)}。`
   : demo
     ? `核對 ${formatDate(demo.checkedAt)}；找不到精確入口不代表遊戲沒有 Demo。`
@@ -251,7 +252,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
           </dl>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
           <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? '本站尚未取得免費遊戲規則。'}</p>
-          <p class="game-thirty-demo"><strong>官方入口：</strong>{officialDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : '本站尚未取得'}</p>
+          <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : '本站尚未取得'}</p>
         </section>
         <p class="game-file-summary">{entry.data.summary}</p>
         <div class="action-row">
@@ -268,7 +269,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 
     <GameMedia items={mediaItems} />
 
-    {officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
+    {availableDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
         <p class="eyebrow">官方入口</p>
         <h2 id="game-access-title">{isPlatformGamePage ? '同款遊戲平台頁' : '官方 Demo'}</h2>
