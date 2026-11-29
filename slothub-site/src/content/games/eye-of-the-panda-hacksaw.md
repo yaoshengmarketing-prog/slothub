@@ -16,6 +16,7 @@ reels: 5x5
 rows: 5
 winMechanism: paylines
 winCount: 27
+bonusBuy: true
 gameId: "1344"
 image: { src: /assets/games/eye-of-the-panda-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Eye of the Panda 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1344.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
@@ -31,3 +32,5 @@ updatedAt: 2026-11-29
 ---
 
 5×5 遊戲的 Super Cascades 會在得獎後移除所有同種得獎符號；Wild Panda 參與同一支付線時倍率相乘。
+
+官方說明：在有提供 Bonus Buy 的地區，可用投注額 100 倍進入 Never Say No To Panda，或以 200 倍進入 Jumping Pandas；另有 3 倍與 50 倍的 FeatureSpins 選項。
