@@ -14,6 +14,7 @@ maxWinMultiplier: 10000
 maxWinLabelOriginal: "10,000x"
 winMechanism: ways-to-win
 releaseDate: 2024-08-28
+rtp: 96
 image: { src: /assets/games/beastly-burglars-avatarux.png, alt: "AvatarUX 官方 Beastly Burglars 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2024/07/BeastlyBurglars-THUMBNAIL-300x300px.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

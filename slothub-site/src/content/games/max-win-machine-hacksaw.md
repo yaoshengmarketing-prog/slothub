@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Lucky Seven 從左側起連成 1、2 或 3 個時會分別給予不同獎項；三個連成一線時達到官方標示的最高 10,000 倍。"
+volatility: very-high
+volatilityNormalized: very-high
 rtp: 96.22
 rtpVariants: [96.22, 94.28, 92.2]
 volatilityOriginal: "5/5"

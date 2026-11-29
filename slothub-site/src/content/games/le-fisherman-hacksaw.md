@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：得獎組合轉成 Golden Squares；Rainbow 啟動後可揭示金幣、四葉草與收集桶，3、4、5 個 FS 對應三種免費旋轉獎勵。"
+rtp: 96.33
+maxWinMultiplier: 15000
 gameId: "2057"
 image: { src: /assets/games/le-fisherman-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Le Fisherman 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/2057.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false

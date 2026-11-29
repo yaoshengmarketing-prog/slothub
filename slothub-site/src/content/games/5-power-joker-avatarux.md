@@ -17,6 +17,7 @@ rows: 3
 winMechanism: paylines
 winCount: 5
 releaseDate: 2026-10-09
+rtp: 96.14
 image: { src: /assets/games/5-power-joker-avatarux.png, alt: "AvatarUX 官方 5 Power Joker 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2026/09/Web-Logo-722x540-5-power-joker.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published

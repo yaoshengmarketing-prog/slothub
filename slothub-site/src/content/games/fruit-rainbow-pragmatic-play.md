@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fruit Rainbow™ 為 5×4、40 條賠線的水果主題老虎機，單款頁提到堆疊符號並列示 RTP 96.53%。官方 Demo 進入畫面另外標示最高 2,000 倍。
+rtp: 96.53
+releaseDate: 2020-04-02
 reels: 5x4
 rows: 4
 winMechanism: paylines
