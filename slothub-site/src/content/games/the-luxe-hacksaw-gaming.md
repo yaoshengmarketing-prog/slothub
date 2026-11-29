@@ -1,6 +1,5 @@
 ---
 name: The Luxe
-displayNameZhHant: 奢華
 aliases: []
 relatedGames: []
 provider: hacksaw-gaming

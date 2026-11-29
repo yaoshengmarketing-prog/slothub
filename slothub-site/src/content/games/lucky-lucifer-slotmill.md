@@ -1,7 +1,7 @@
 ---
 name: Lucky Lucifer
-displayNameZhHant: 幸運的路西法
-aliases: [幸運路西法]
+displayNameZhHant: "幸運的路西法"
+aliases: []
 relatedGames: []
 provider: slotmill
 primaryType: slots

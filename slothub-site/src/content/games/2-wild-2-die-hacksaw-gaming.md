@@ -1,6 +1,5 @@
 ---
 name: 2 Wild 2 Die
-displayNameZhHant: 生死百搭
 aliases: []
 relatedGames: []
 provider: hacksaw-gaming

@@ -1,12 +1,12 @@
 ---
 name: "Emberfall 40K"
-displayNameZhHant: "灰燼使者 40K"
-aliases: ["餘燼之境 40K"]
+displayNameZhHant: "灰燼使者40K"
+aliases: []
 relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
-summary: "Slotmill 官方開發者資料表列《Emberfall 40K》（灰燼使者 40K）為 6x6 老虎機，理論 RTP 96.09%／94.26%、Very High 波動及最高 40,000 倍。"
+summary: "Slotmill 官方開發者資料表列《Emberfall 40K》（灰燼使者40K）為 6x6 老虎機，理論 RTP 96.09%／94.26%、Very High 波動及最高 40,000 倍。"
 rtp: 96.09
 rtpVariants: [96.09, 94.26]
 volatilityOriginal: Very High

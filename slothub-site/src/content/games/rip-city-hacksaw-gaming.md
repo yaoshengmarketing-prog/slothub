@@ -1,6 +1,5 @@
 ---
 name: Rip City
-displayNameZhHant: 安息之城
 aliases: [R.I.P. City]
 relatedGames: []
 provider: hacksaw-gaming

@@ -1,12 +1,11 @@
 ---
 name: "Ragnarok"
-displayNameZhHant: "仙境傳說"
 aliases: []
 relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
-summary: "Slotmill 官方開發者資料表列《Ragnarok》（仙境傳說）為 5x5 老虎機，理論 RTP 96.12%／94.05%、High 波動及最高 10,000 倍。"
+summary: "Slotmill 官方開發者資料表列《Ragnarok》為 5x5 老虎機，理論 RTP 96.12%／94.05%、High 波動及最高 10,000 倍。"
 rtp: 96.12
 rtpVariants: [96.12, 94.05]
 volatilityOriginal: High

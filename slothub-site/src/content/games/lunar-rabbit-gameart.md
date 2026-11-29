@@ -1,6 +1,5 @@
 ---
 name: Lunar Rabbit
-displayNameZhHant: 月兔
 aliases: []
 relatedGames: []
 provider: gameart

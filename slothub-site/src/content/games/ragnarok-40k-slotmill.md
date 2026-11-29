@@ -1,7 +1,6 @@
 ---
 name: Ragnarok 40K
-displayNameZhHant: 仙境傳說 40K
-aliases: [仙境傳說40K]
+aliases: []
 relatedGames: [ragnarok-gold]
 provider: slotmill
 primaryType: slots

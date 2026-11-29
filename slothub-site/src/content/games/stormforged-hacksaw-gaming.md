@@ -1,6 +1,5 @@
 ---
 name: Stormforged
-displayNameZhHant: 雷鑄
 aliases: []
 relatedGames: []
 provider: hacksaw-gaming

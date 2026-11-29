@@ -1,7 +1,7 @@
 ---
 name: "Emberfall"
 displayNameZhHant: "灰燼使者"
-aliases: ["餘燼之境"]
+aliases: []
 relatedGames: []
 provider: slotmill
 primaryType: slots

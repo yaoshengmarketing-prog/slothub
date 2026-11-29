@@ -1,6 +1,5 @@
 ---
 name: Itero
-displayNameZhHant: 重複
 aliases: []
 relatedGames: []
 provider: hacksaw-gaming
