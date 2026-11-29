@@ -16,6 +16,8 @@ winCount: 1204
 features: [wild, free-spins]
 bonusFeatures: ["Slicer Mechanic","Razor-Sharp Bonus"]
 gameId: "1452"
+volatility: medium
+volatilityNormalized: medium
 image: { src: /assets/games/jelly-slice-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Jelly Slice 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1452.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
