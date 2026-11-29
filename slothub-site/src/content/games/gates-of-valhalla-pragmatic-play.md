@@ -7,6 +7,9 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gates of Valhalla 以北歐神話為主題。移動百搭符號會在每次消除後隨機移到轉軸上的新位置，並為參與的獎項帶來最高 5 倍的倍數。三個免費旋轉符號可啟動最多 10 次免費旋轉，期間倍數會累加並作用於消除獎項；官方頁列出 RTP 96.46%。
+rtp: 96.46
+maxWinMultiplier: 10000
+releaseDate: 2022-01-27
 features: [wild, multiplier, free-spins]
 bonusFeatures: [Roaming Wilds, Wild multipliers up to 5x, Free Spins, Increasing Free Spins multiplier]
 gameId: "vs10runes"
