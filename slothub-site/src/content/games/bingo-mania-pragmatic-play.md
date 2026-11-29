@@ -7,6 +7,8 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bingo Mania 在一般局出現至少 6 個火焰 Bingo 符號時，會轉成最高 1,000 倍硬幣並進入 5×5 Bingo Bonus，起始 3 次重轉。硬幣會固定，連成橫、直或對角線後合併獎值；形成 10 條線可得最高 5,000 倍。一般局 3 個 Scatter 另可觸發 6 次免費旋轉。
+rtp: 96.51
+releaseDate: 2025-10-20
 features: [respins, free-spins, wild]
 bonusFeatures: [six fiery Bingo symbols trigger three respins on a five by five grid, coins stick and combine when a line forms, ten lines award up to 5000x, three base-game scatters award six free spins]
 gameId: "vs30bingomania"
