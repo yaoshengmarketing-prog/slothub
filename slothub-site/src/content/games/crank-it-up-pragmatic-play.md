@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Crank It Up 是夜店音樂主題的五軸三列老虎機。三個以上金唱片 Scatter 可觸發十至二十次免費旋轉；獎勵中的 Wild 可累積格位倍數。
+rtp: 96
 maxWinMultiplier: 10000
 releaseDate: 2024-07-04
 features: [wild, scatter, free-spins, multiplier]
