@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T11:25:48.543Z",
+  "generatedAt": "2026-11-29T12:30:52.923737Z",
   "checkedAt": "2026-11-29",
-  "gameCount": 1807,
+  "gameCount": 1827,
   "providerCount": 372,
-  "sourcePageCount": 4693,
+  "sourcePageCount": 4733,
   "counts": {
-    "access-restricted": 4,
+    "not-verified": 619,
     "available": 1204,
-    "not-verified": 599
+    "access-restricted": 4
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -1116,6 +1116,32 @@
         {
           "requestedUrl": "https://avatarux.com/games/3-power-genies/",
           "finalUrl": "https://avatarux.com/games/3-power-genies/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "3-rockin-penguins-avatarux",
+      "name": "搖滾三企鵝",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2026/05/bg-base-portrait-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2026/05/bg-base-portrait-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/3-rockin-penguins/",
+          "finalUrl": "https://avatarux.com/games/3-rockin-penguins/",
           "httpStatus": 200
         }
       ]
@@ -3441,6 +3467,32 @@
       ],
       "sameGameEvidence": "Wicked Games' exact Astro page exposes this Play Demo target for the same 3x5 Cosmic Wild game.",
       "browserReviewedAt": "2026-09-19"
+    },
+    {
+      "slug": "astropop-avatarux",
+      "name": "星際泡泡",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/07/AstroPOP-Background-1600x800px-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/07/AstroPOP-Background-1600x800px-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/astropop/",
+          "finalUrl": "https://avatarux.com/games/astropop/",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "atlantis-crush",
@@ -9356,6 +9408,58 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscheetah&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
           "httpStatus": 200,
           "notes": "Exact official embedded gameSymbol URL, HTTP reachable only"
+        }
+      ]
+    },
+    {
+      "slug": "cherrypop-avatarux",
+      "name": "櫻桃Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2021/10/cherry_pop_background_01-1-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2021/10/cherry_pop_background_01-1-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/cherrypop/",
+          "finalUrl": "https://avatarux.com/games/cherrypop/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "cherrypop-burst-avatarux",
+      "name": "櫻桃pop爆發",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/07/CherryPopBurst-Web-Background-AvatarUX-1600x900px--370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/07/CherryPopBurst-Web-Background-AvatarUX-1600x900px--370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/cherrypop-burst/",
+          "finalUrl": "https://avatarux.com/games/cherrypop-burst/",
+          "httpStatus": 200
         }
       ]
     },
@@ -15483,6 +15587,31 @@
       ],
       "sameGameEvidence": "Blueprint Gaming's exact Eye of Horus page exposes Demo Preview.",
       "browserReviewedAt": "2026-09-19"
+    },
+    {
+      "slug": "eye-of-medusa-hacksaw",
+      "name": "美杜莎之眼",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1740.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1740.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/eye-of-medusa",
+          "finalUrl": "https://www.hacksawgaming.com/games/eye-of-medusa",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "eye-of-spartacus-pragmatic-play",
@@ -27350,6 +27479,32 @@
       "browserReviewedAt": "2026-10-30"
     },
     {
+      "slug": "king-of-samba-avatarux",
+      "name": "桑巴之王",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/01/KingOfSamba-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/01/KingOfSamba-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/king-of-samba/",
+          "finalUrl": "https://avatarux.com/games/king-of-samba/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "kingdom-of-the-dead-pragmatic-play",
       "name": "Kingdom of The Dead™",
       "provider": "pragmatic-play",
@@ -27621,6 +27776,32 @@
         },
         {
           "requestedUrl": "https://assets.slotslaunch.com/36072/koi-trio.jpg",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "kokeshipop-avatarux",
+      "name": "木芥子Pop",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2022/09/KokeshiPop_background_landscape-722x540-2-370x300.png",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2022/09/KokeshiPop_background_landscape-722x540-2-370x300.png",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/kokeshipop/",
+          "finalUrl": "https://avatarux.com/games/kokeshipop/",
           "httpStatus": 200
         }
       ]
@@ -28161,6 +28342,31 @@
         {
           "requestedUrl": "https://www.hacksawgaming.com/games/le-santa",
           "finalUrl": "https://www.hacksawgaming.com/games/le-santa",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "slug": "le-viking-hacksaw",
+      "name": "維京傳奇",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1689.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1689.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/le-viking",
+          "finalUrl": "https://www.hacksawgaming.com/games/le-viking",
           "httpStatus": 200
         }
       ]
@@ -28720,6 +28926,32 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20loksriches",
           "httpStatus": 200,
           "notes": "Direct official Demo returned HTML title Loki's Riches; playable reels not observed"
+        }
+      ]
+    },
+    {
+      "slug": "lollipop-avatarux",
+      "name": "棒棒糖",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2022/01/Lollipop_background_landscape-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2022/01/Lollipop_background_landscape-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/lollipop/",
+          "finalUrl": "https://avatarux.com/games/lollipop/",
+          "httpStatus": 200
         }
       ]
     },
@@ -36541,6 +36773,31 @@
       "browserReviewedAt": "2026-09-19"
     },
     {
+      "slug": "pray-for-six-hacksaw",
+      "name": "祈求六點",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2115.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2115.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/pray-for-six",
+          "finalUrl": "https://www.hacksawgaming.com/games/pray-for-six",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "pray-for-three-hacksaw",
       "name": "為三祈禱",
       "provider": "hacksaw-gaming",
@@ -37851,6 +38108,31 @@
       ]
     },
     {
+      "slug": "red-rascal-hacksaw",
+      "name": "紅色惡棍",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2274.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2274.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/red-rascal",
+          "finalUrl": "https://www.hacksawgaming.com/games/red-rascal",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "redbeards-ruby-fortune-map",
       "name": "Redbeard’s Ruby – Fortune Map",
       "provider": "reflex-gaming",
@@ -38022,6 +38304,31 @@
           "requestedUrl": "https://m.pg-redirect.com/2058347/index.html?language=en-US&bet_type=2",
           "httpStatus": null,
           "notes": "Read-only browser check redirected to unrelated blushtales.com page; same-game playability not verified"
+        }
+      ]
+    },
+    {
+      "slug": "reign-of-rome-hacksaw",
+      "name": "羅馬霸權",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1728.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1728.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/reign-of-rome",
+          "finalUrl": "https://www.hacksawgaming.com/games/reign-of-rome",
+          "httpStatus": 200
         }
       ]
     },
@@ -38426,6 +38733,31 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40stckwldlvl",
           "httpStatus": 200,
           "notes": "Exact official embedded Demo redirected to html5Game.do with matching title in Codex in-app browser; playable reels not observed"
+        }
+      ]
+    },
+    {
+      "slug": "rise-of-fortuna-hacksaw",
+      "name": "福爾圖娜的崛起",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2213.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2213.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/rise-of-fortuna",
+          "finalUrl": "https://www.hacksawgaming.com/games/rise-of-fortuna",
+          "httpStatus": 200
         }
       ]
     },
@@ -41298,6 +41630,32 @@
       ]
     },
     {
+      "slug": "sphinx-treasure-avatarux",
+      "name": "斯芬克斯秘寶",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/10/SphinxTreasure-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/10/SphinxTreasure-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/sphinx-treasure/",
+          "finalUrl": "https://avatarux.com/games/sphinx-treasure/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "spin-score-megaways-pragmatic-play",
       "name": "Spin & Score Megaways",
       "provider": "pragmatic-play",
@@ -41328,6 +41686,32 @@
           "requestedUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysfrywld",
           "httpStatus": 200,
           "notes": "Codex in-app browser on 2026-11-07 displayed Spin & Score Megaways playable six-reel game screen with balance, stake and spin controls; no wager or spin was made."
+        }
+      ]
+    },
+    {
+      "slug": "spinfection-avatarux",
+      "name": "旋轉感染",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/09/Spinfication-Web-Background-2-AvatarUX-1600x900px-1-1-370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/09/Spinfication-Web-Background-2-AvatarUX-1600x900px-1-1-370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/spinfection/",
+          "finalUrl": "https://avatarux.com/games/spinfection/",
+          "httpStatus": 200
         }
       ]
     },
@@ -41458,6 +41842,32 @@
         }
       ],
       "browserReviewedAt": "2026-10-14"
+    },
+    {
+      "slug": "spinxiety-avatarux",
+      "name": "旋轉焦慮",
+      "provider": "avatarux",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "Official game page and image verified HTTP 200; exact Demo entry not separately verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://avatarux.com/games/",
+          "finalUrl": "https://avatarux.com/games/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/wp-content/uploads/2025/06/Spinxiety-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "finalUrl": "https://avatarux.com/wp-content/uploads/2025/06/Spinxiety-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://avatarux.com/games/spinxiety/",
+          "finalUrl": "https://avatarux.com/games/spinxiety/",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "spirit-of-adventure-pragmatic-play",
@@ -43183,6 +43593,31 @@
         }
       ],
       "browserReviewedAt": "2026-10-14"
+    },
+    {
+      "slug": "supreme-zeus-hacksaw",
+      "name": "至高宙斯",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2458.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2458.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/supreme-zeus",
+          "finalUrl": "https://www.hacksawgaming.com/games/supreme-zeus",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "sweet-bonanza",
@@ -47283,6 +47718,31 @@
       "browserReviewedAt": "2026-09-19"
     },
     {
+      "slug": "ultimate-slot-of-america-hacksaw",
+      "name": "美國終極老虎機",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1760.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1760.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/ultimate-slot-of-america",
+          "finalUrl": "https://www.hacksawgaming.com/games/ultimate-slot-of-america",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "ultimate-striker-pg-soft",
       "name": "Ultimate Striker",
       "provider": "pg-soft",
@@ -49809,6 +50269,31 @@
       "browserReviewedAt": "2026-10-30"
     },
     {
+      "slug": "wings-of-horus-hacksaw",
+      "name": "荷魯斯之翼",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1612.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1612.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/wings-of-horus",
+          "finalUrl": "https://www.hacksawgaming.com/games/wings-of-horus",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
       "slug": "wings-of-iguazu-pg-soft",
       "name": "Wings of Iguazu",
       "provider": "pg-soft",
@@ -50594,6 +51079,31 @@
       "presentation": "external",
       "sameGameEvidence": "CQ9 official catalog identifies Xmas ID 141, RTP 97.50%, Medium volatility, overall 10000x maximum, elimination-style levels, specified icons triggering free games and 1-5x multiplier chance. US New York browser read-only guest Demo: HTTP 200 matching Xmas branding, portrait Start/Auto 1/Auto 2 and bet controls without login. No conventional reel geometry or Ways/Lines label confirmed. No spin, bet or login.",
       "browserReviewedAt": "2026-10-30"
+    },
+    {
+      "slug": "xmas-drop-hacksaw",
+      "name": "聖誕天降大獎",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1396.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1396.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/xmas-drop",
+          "finalUrl": "https://www.hacksawgaming.com/games/xmas-drop",
+          "httpStatus": 200
+        }
+      ]
     },
     {
       "slug": "yakuza-honor-pg-soft",
