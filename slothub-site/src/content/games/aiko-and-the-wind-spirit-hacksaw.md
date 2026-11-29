@@ -5,7 +5,7 @@ displayNameZhHant: "愛子與風之靈"
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming 官方介紹 Spirit 符號參與得獎時會擴展成整軸百搭符號；Zephyr Crest 可讓百搭符號左移並觸發重新旋轉。"
+summary: "Hacksaw Gaming 官方介紹 Spirit 符號參與得獎時會向上擴展，將符號上方的位置變成百搭符號；Zephyr Crest 可讓百搭符號左移並觸發重新旋轉。"
 bonusFeatures: ["Expanded Wild Spirits","Zephyr Crest Symbols","Spirited Spins"]
 gameId: "1756"
 image: { src: /assets/games/aiko-and-the-wind-spirit-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Aiko and the Wind Spirit 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1756.jpg", retrievedAt: 2026-11-29 }
