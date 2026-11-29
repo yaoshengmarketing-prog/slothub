@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-11-29T10:43:38.496Z",
   "checkedAt": "2026-11-29",
-  "gameCount": 1807,
+  "gameCount": 1809,
   "providerCount": 372,
-  "sourcePageCount": 4693,
+  "sourcePageCount": 4699,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 609
+    "not-verified": 611
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -21869,6 +21869,32 @@
           "notes": "Direct official Demo returned HTML title Gravity Bonanza; playable reels not observed"
         }
       ]
+    },
+    {
+      "slug": "great-game-rockies-hacksaw",
+      "name": "落磯山大獵場",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2303.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2303.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/great-game-rockies",
+          "finalUrl": "https://www.hacksawgaming.com/games/great-game-rockies",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "great-ghosts-pragmatic-play",
@@ -45737,6 +45763,32 @@
         }
       ],
       "browserReviewedAt": "2026-09-19"
+    },
+    {
+      "slug": "tiger-legends-hacksaw",
+      "name": "虎之傳奇",
+      "provider": "hacksaw-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games",
+          "finalUrl": "https://www.hacksawgaming.com/games",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1744.jpg",
+          "finalUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1744.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/tiger-legends",
+          "finalUrl": "https://www.hacksawgaming.com/games/tiger-legends",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official game page and image verified; exact Demo entry not separately verified."
     },
     {
       "slug": "tiki-party-rsg",
