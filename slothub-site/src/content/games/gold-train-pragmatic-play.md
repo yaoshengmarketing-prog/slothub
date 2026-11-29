@@ -7,7 +7,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gold Train™ 單款頁描述 3×3、3 條賠線。火車獎勵遊戲起始有 5 節車廂，每節可帶來隨機獎勵；收集 Upgrade 金色車票可每次再增加 5 節。官方頁列示 RTP 97.16%。
-rtp: 96.17
 releaseDate: 2017-06-29
 winMechanism: paylines
 winCount: 3

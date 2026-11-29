@@ -167,17 +167,9 @@
     {
       "slug": "gold-train-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.17,
         "releaseDate": "2017-06-29"
       },
       "fieldSources": {
-        "rtp": {
-          "type": "two-independent-databases",
-          "urls": [
-            "https://www.aboutslots.com/casino-slots/gold-train",
-            "https://eiislots.com/en/game/pragmatic/gold-train"
-          ]
-        },
         "releaseDate": {
           "type": "two-independent-databases",
           "urls": [
@@ -186,7 +178,7 @@
           ]
         }
       },
-      "conflictNote": "Max win conflicts (513x/600x); volatility has one source only."
+      "conflictNote": "The existing official game page and rtpVariants say 97.16%; the two databases say 96.17%. The field is withheld."
     },
     {
       "slug": "golden-retriever-pragmatic-play",
@@ -337,33 +329,16 @@
     },
     {
       "slug": "great-rhino-deluxe-pragmatic-play",
-      "fieldsFilled": {
-        "maxWinMultiplier": 6242
-      },
-      "fieldSources": {
-        "maxWinMultiplier": {
-          "type": "official",
-          "urls": [
-            "https://www.pragmaticplay.com/en/games/great-rhino-deluxe-slot/"
-          ]
-        }
-      },
-      "conflictNote": "RTP conflicts (96.54/96.50); volatility conflicts (medium/low). Release dates differ (2020-09-09/2020-07-30); a third independent catalog agrees with July 30, but provider news dated July 29 says released, so exact first-publication date is withheld."
+      "fieldsFilled": {},
+      "fieldSources": {},
+      "conflictNote": "The official game page says 6,242x but the official Demo says 6,000x; unresolved official conflict, field withheld."
     },
     {
       "slug": "great-rhino-megaways-pragmatic-play",
       "fieldsFilled": {
-        "rtp": 96.58,
         "releaseDate": "2020-04-30"
       },
       "fieldSources": {
-        "rtp": {
-          "type": "two-independent-databases",
-          "urls": [
-            "https://www.aboutslots.com/casino-slots/great-rhino-megaways",
-            "https://eiislots.com/en/game/pragmatic/great-rhino-megaways"
-          ]
-        },
         "releaseDate": {
           "type": "two-independent-databases",
           "urls": [
@@ -372,7 +347,7 @@
           ]
         }
       },
-      "conflictNote": "Volatility conflicts between two databases (high/low)."
+      "conflictNote": "The existing official game page and rtpVariants say 96.50%; the two databases say 96.58%. The field is withheld."
     },
     {
       "slug": "great-rhino-pragmatic-play",
