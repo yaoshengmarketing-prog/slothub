@@ -19,7 +19,7 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/heart-of-cleopatra/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 Heart of Cleopatra 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/04/Heart-of-Cleopatra_339x180.png", checkedAt: 2026-11-29 }
-demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

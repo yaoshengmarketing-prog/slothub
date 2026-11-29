@@ -19,7 +19,7 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/the-big-dawgs/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/12/The-Big-Dawgs_339x180.png", checkedAt: 2026-11-29 }
-demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---

@@ -22,7 +22,7 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/muertos-multiplier-megaways/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-29 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Muertos-Multiplier-Megaways_339x180.png", checkedAt: 2026-11-29 }
-demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
+demo: { status: not-verified, checkedAt: 2026-11-07, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
