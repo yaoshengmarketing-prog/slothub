@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Ganesha Gold 是5 軸、3 列的電子遊戲，列 RTP 96.08%、Medium 波動度及最高可贏 100,000 倍。官方說明指出 3、4、5 個 Scatter 分別給 12、15、20 次免費旋轉；收集 Wild 可提升贏分倍數，最高 20 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
+volatility: medium
 rtp: 96.08
 volatilityOriginal: Medium
 volatilityNormalized: medium

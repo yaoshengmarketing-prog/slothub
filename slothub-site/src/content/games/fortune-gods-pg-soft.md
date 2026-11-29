@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 summary: "PG SOFT 官方單款頁確認 Fortune Gods 是電子遊戲，列 RTP 95.04%、High 波動度及最高可贏 3,600 倍。官方長述明列 15 線，賠線可由左至右及由右至左計算，另有充滿 Wild 的重轉。"
+volatility: high
 rtp: 95.04
 volatilityOriginal: High
 volatilityNormalized: high
