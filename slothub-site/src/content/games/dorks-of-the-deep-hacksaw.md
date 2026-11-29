@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：寶箱符號在擴展後可參與得獎時變成整軸百搭；Deep Blue 獎勵中的寶箱則不論是否參與得獎都會擴展。"
+rtp: 96.2
 volatility: medium
 volatilityNormalized: medium
 maxWinMultiplier: 10000

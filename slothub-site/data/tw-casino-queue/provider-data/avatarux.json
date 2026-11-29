@@ -552,9 +552,11 @@
         "加密皇冠 40"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200. Official Key Features explicitly says matching symbols on consecutive reels win across 40 paylines; generic Payout type label says Pay Anywhere, but the detailed rule resolves base-game classification as paylines. Demo/paytable not accessible in browser host at this check.",
+      "matchNote": "Official single-game page and image verified. Generic Payout type says Pay Anywhere, while detailed Key Features describes 40 paylines. Full paytable/demo could not be accessed in this environment, so normalized winMechanism and winCount remain unset pending rule verification.",
       "missingFields": [
-        "rtp"
+        "rtp",
+        "winMechanism",
+        "winCount"
       ],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/crypto-crown-40/",
@@ -588,8 +590,11 @@
         "加密皇冠 5"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200. Official Key Features explicitly identifies the 3x3 base game as 5 paylines; generic Payout type label says Pay Anywhere, while the any-position statement applies specifically to Diamond Scatters. Detailed rule resolves base-game classification as paylines. Demo/paytable not accessible in browser host at this check.",
-      "missingFields": [],
+      "matchNote": "Official single-game page and image verified. Generic Payout type says Pay Anywhere, while detailed Key Features describes 5 paylines. Full paytable/demo could not be accessed in this environment, so normalized winMechanism and winCount remain unset pending rule verification.",
+      "missingFields": [
+        "winMechanism",
+        "winCount"
+      ],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/crypto-crown-5/",
         "https://avatarux.com/games/"
@@ -831,6 +836,41 @@
     },
     {
       "queueIds": [
+        "Q03154",
+        "Q03181"
+      ],
+      "officialName": "HipHopPop™",
+      "officialSlug": "hiphoppop",
+      "officialPageUrl": "https://avatarux.com/games/hiphoppop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/09/HoipHopPOP_background_landscape-722x540-1-722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "c26f70f52bbcd428ad346dc1c86b32849799766b2e3ef8936c166ec2c5a14cb2",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "Super High",
+      "maxWin": "50000x",
+      "releaseDate": "2022-11-25",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/hiphoppop/",
+      "demoUrl": "https://avatarux.com/games/hiphoppop/",
+      "zhNames": [
+        "嘻哈Pop",
+        "流行黑色音樂"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/hiphoppop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
         "Q03156"
       ],
       "officialName": "JuicyPop",
@@ -859,6 +899,301 @@
       "missingFields": [],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/juicypop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03157"
+      ],
+      "officialName": "WitchyPoppins™",
+      "officialSlug": "witchypoppins",
+      "officialPageUrl": "https://avatarux.com/games/witchypoppins/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2023/10/Witchy-Poppins_background_landscape-722x540-v2.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "6a0890f0dc00903305974f0b6bf7b1b4a4a5a4bf772433b7562deb72d812a9ba",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "Super High",
+      "maxWin": "20,000X",
+      "releaseDate": "2023-10-27",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/witchypoppins/",
+      "demoUrl": "https://avatarux.com/games/witchypoppins/",
+      "zhNames": [
+        "女巫POPpins"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/witchypoppins/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03158"
+      ],
+      "officialName": "3 Power Dragons",
+      "officialSlug": "3-power-dragons",
+      "officialPageUrl": "https://avatarux.com/games/3-power-dragons/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/12/1600x900-3-Power-Dragons-Web-AvatarUX-722x540.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "b0a82cab1811ce39b8797bce6292e93bf19b40f7963801d13301a91e920477b7",
+      "rtp": [
+        95.99,
+        94.05,
+        90.48
+      ],
+      "volatility": "High Medium",
+      "maxWin": "15,000x",
+      "releaseDate": "2026-02-03",
+      "winMechanism": "Lines",
+      "statSourceUrl": "https://avatarux.com/games/3-power-dragons/",
+      "demoUrl": "https://avatarux.com/games/3-power-dragons/",
+      "zhNames": [
+        "威力三龍"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/3-power-dragons/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03159"
+      ],
+      "officialName": "Cosmic Jokers",
+      "officialSlug": "cosmic-jokers",
+      "officialPageUrl": "https://avatarux.com/games/cosmic-jokers/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/05/CosmicJokers-Web-Background-AvatarUX-1600x900px-1-722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "8f1b37bb0ede0f491a6f74f81b1e4eedb14bb8f9c857f5b38263e2df29330ddd",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "Medium",
+      "maxWin": "10,000X",
+      "releaseDate": "2025-06-27",
+      "winMechanism": "Lines",
+      "statSourceUrl": "https://avatarux.com/games/cosmic-jokers/",
+      "demoUrl": "https://avatarux.com/games/cosmic-jokers/",
+      "zhNames": [
+        "宇宙小丑"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/cosmic-jokers/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03160"
+      ],
+      "officialName": "GemPops™",
+      "officialSlug": "gempops",
+      "officialPageUrl": "https://avatarux.com/games/gempops/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2023/10/GemPops_background_landscape-722x540-1.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "45e6af64f263e14b6401fcefc1bedc565afa8a5c6fc6f080b5fabd316de93111",
+      "rtp": [
+        96,
+        94,
+        86
+      ],
+      "volatility": "Super High",
+      "maxWin": "10,000X",
+      "releaseDate": "2023-11-20",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/gempops/",
+      "demoUrl": "https://avatarux.com/games/gempops/",
+      "zhNames": [
+        "寶石Pops"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/gempops/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03161"
+      ],
+      "officialName": "CritterPop™",
+      "officialSlug": "critter-pop",
+      "officialPageUrl": "https://avatarux.com/games/critter-pop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/07/CherryPOP_background_landscape-722x540-1-722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "93b65bcddb8fdf9c0267ffed7779ed9a3a15cc3293cf7fb2acf9f558362c3b6b",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": "20,000x",
+      "releaseDate": "2022-08-25",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/critter-pop/",
+      "demoUrl": "https://avatarux.com/games/critter-pop/",
+      "zhNames": [
+        "小動物Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/critter-pop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03162"
+      ],
+      "officialName": "PiggyPop™",
+      "officialSlug": "piggypop",
+      "officialPageUrl": "https://avatarux.com/games/piggypop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2021/11/PiggyPop_background_landscape_01-722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "d12e0e083bf3f4c73a30864fda784d8e11068ee84c91812bc02784b733ed69b9",
+      "rtp": [
+        95.5
+      ],
+      "volatility": "High",
+      "maxWin": "11,000x",
+      "releaseDate": "2021-11-29",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/piggypop/",
+      "demoUrl": "https://avatarux.com/games/piggypop/",
+      "zhNames": [
+        "小豬Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/piggypop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03163"
+      ],
+      "officialName": "Canyon Riches",
+      "officialSlug": "canyon-riches",
+      "officialPageUrl": "https://avatarux.com/games/canyon-riches/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/02/Canyon-Riches-Web-Background-AvatarUX-1600x900px--722x540.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "57a52c10261610667a885bca88a55cdfa547c4e7c573b8a63d6941797ba8aca3",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": "20,000X",
+      "releaseDate": "2025-04-02",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/canyon-riches/",
+      "demoUrl": "https://avatarux.com/games/canyon-riches/",
+      "zhNames": [
+        "峽谷財富"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/canyon-riches/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03165"
+      ],
+      "officialName": "RagingPop™",
+      "officialSlug": "raging-pop",
+      "officialPageUrl": "https://avatarux.com/games/raging-pop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/02/1600x900-4-722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "db48a500b359993c3c766bd28c8a2fc471a0ea67b53714c7f15f79f29fae6e61",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "Super High",
+      "maxWin": "20,000x",
+      "releaseDate": "2022-05-23",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/raging-pop/",
+      "demoUrl": "https://avatarux.com/games/raging-pop/",
+      "zhNames": [
+        "憤怒Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/raging-pop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03167"
+      ],
+      "officialName": "Vegas Fortune",
+      "officialSlug": "vegas-fortune",
+      "officialPageUrl": "https://avatarux.com/games/vegas-fortune/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/02/VegasFortune-Web-Background-AvatarUX-1600x900px--722x540.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "bad9441f7f52e438a9107971a497b315e29af6ad3928c7a5ef94aede7637ea44",
+      "rtp": [
+        96,
+        94,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": "x10000",
+      "releaseDate": "2025-04-29",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/vegas-fortune/",
+      "demoUrl": "https://avatarux.com/games/vegas-fortune/",
+      "zhNames": [
+        "拉斯維加斯財富"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, title and image HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/vegas-fortune/",
         "https://avatarux.com/games/"
       ]
     },
@@ -1187,6 +1522,321 @@
       "missingFields": [],
       "missingDataUrlsTried": [
         "https://avatarux.com/games/cherrypop-burst/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03178"
+      ],
+      "officialName": "CherryPop Deluxe",
+      "officialSlug": "cherrypop-deluxe",
+      "officialPageUrl": "https://avatarux.com/games/cherrypop-deluxe/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/04/CherryPOP_background_landscape-722x540-1-1-370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "79777f11c5e5b6fb0569e9d5851c0b01a0df02e456ae07d36ba571407f081dd8",
+      "rtp": [
+        96.0,
+        94.0,
+        90.5
+      ],
+      "volatility": "Super High",
+      "maxWin": "20,000x",
+      "releaseDate": "2022-06-01",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/cherrypop-deluxe/",
+      "demoUrl": null,
+      "zhNames": [
+        "櫻桃豪華Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/cherrypop-deluxe/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03179"
+      ],
+      "officialName": "Fruitillionaire",
+      "officialSlug": "fruitillionaire",
+      "officialPageUrl": "https://avatarux.com/games/fruitillionaire/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/07/Fruitillionaire-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "8db3c14efeca47e6085a4689cae05f938aeb91561e7c6b9ef55621032120020c",
+      "rtp": [
+        96.0,
+        94.0,
+        90.0
+      ],
+      "volatility": "High",
+      "maxWin": "10,000x",
+      "releaseDate": "2026-01-20",
+      "winMechanism": null,
+      "statSourceUrl": "https://avatarux.com/games/fruitillionaire/",
+      "demoUrl": null,
+      "zhNames": [
+        "水果億萬富翁"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, game page, introduction and image HTTP 200. Official Payout type says Pay Anywhere while Description specifies 25 dynamic paylines; normalized base-game mechanism left unset pending rules.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/fruitillionaire/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03180"
+      ],
+      "officialName": "HippoPop™",
+      "officialSlug": "hippopop",
+      "officialPageUrl": "https://avatarux.com/games/hippopop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/08/HippoPOP_background_landscape-722x540-1-370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "c4d842988b50f0496f64bd967fefe434be33ba99efec6dd5791c7c81fc37e154",
+      "rtp": [
+        96.0,
+        94.0
+      ],
+      "volatility": "Super High",
+      "maxWin": "20,000x",
+      "releaseDate": "2021-05-21",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/hippopop/",
+      "demoUrl": null,
+      "zhNames": [
+        "河馬Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/hippopop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03182"
+      ],
+      "officialName": "MonkeyPop™",
+      "officialSlug": "monkey-pop",
+      "officialPageUrl": "https://avatarux.com/games/monkey-pop/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2022/02/MonkeyLaundering_background_landscape-722x540-new-370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "e5bd83af8ff3daf8f2603d8fa75c2b821012026da6bd27422657e070a11231c7",
+      "rtp": [
+        96.0,
+        94.0,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": "20,000x",
+      "releaseDate": "2022-04-21",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/monkey-pop/",
+      "demoUrl": null,
+      "zhNames": [
+        "猴子Pop"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/monkey-pop/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03183"
+      ],
+      "officialName": "MonkeyPop 2",
+      "officialSlug": "monkeypop-2",
+      "officialPageUrl": "https://avatarux.com/games/monkeypop-2/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/10/MonkeyPOP2-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "34e54c91354873892457b9fe43f4d66cf54fb5af38d14eb7be44fa9f64284e62",
+      "rtp": [
+        96.0,
+        94.0,
+        90.0
+      ],
+      "volatility": "High",
+      "maxWin": "10,000x",
+      "releaseDate": "2025-12-05",
+      "winMechanism": "Ways",
+      "statSourceUrl": "https://avatarux.com/games/monkeypop-2/",
+      "demoUrl": null,
+      "zhNames": [
+        "猴子爆爆 2"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/monkeypop-2/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03184"
+      ],
+      "officialName": "Duck Hunt 500",
+      "officialSlug": "duck-hunt-500",
+      "officialPageUrl": "https://avatarux.com/games/duck-hunt-500/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2025/03/DuckHunt500-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "36670f55def314f6c2e85c9fe6ef8b1cf7dbc2ee24877c15385822b1a0326c9c",
+      "rtp": [
+        96.0,
+        94.0,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": "10,000X",
+      "releaseDate": "2025-05-23",
+      "winMechanism": "Lines",
+      "statSourceUrl": "https://avatarux.com/games/duck-hunt-500/",
+      "demoUrl": null,
+      "zhNames": [
+        "獵鴨行動500"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/duck-hunt-500/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03185"
+      ],
+      "officialName": "Sweet Gummy",
+      "officialSlug": "sweet-gummy",
+      "officialPageUrl": "https://avatarux.com/games/sweet-gummy/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2024/07/SweetGummy-Web-Background-AvatarUX-722x540px--370x300.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "2a6318161837d6deb7853f76e581928b3f9c603e98315d7abeb4e6b7ce8e8d1e",
+      "rtp": [
+        96.0,
+        94.0,
+        90.5
+      ],
+      "volatility": "Medium",
+      "maxWin": "10,000X",
+      "releaseDate": "2024-09-18",
+      "winMechanism": "Lines",
+      "statSourceUrl": "https://avatarux.com/games/sweet-gummy/",
+      "demoUrl": null,
+      "zhNames": [
+        "甜蜜軟糖"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/sweet-gummy/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03186"
+      ],
+      "officialName": "Big Catch Craze",
+      "officialSlug": "big-catch-craze",
+      "officialPageUrl": "https://avatarux.com/games/big-catch-craze/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2024/12/BigCatchCraze-Web-Background-AvatarUX-1600x900px--370x300.jpg",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/jpeg",
+      "officialImageSha256": "0fc7cc7c666f4a44819ddb0290736038f5ec0f37431ce7912c800f15c81978a8",
+      "rtp": [
+        96.0,
+        94.0,
+        90.5
+      ],
+      "volatility": "High",
+      "maxWin": null,
+      "releaseDate": "2025-02-20",
+      "winMechanism": "Lines",
+      "statSourceUrl": "https://avatarux.com/games/big-catch-craze/",
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂大捕撈"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [
+        "maxWin"
+      ],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/big-catch-craze/",
+        "https://avatarux.com/games/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03187"
+      ],
+      "officialName": "Unconfirmed candidate for Q03187",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂的海怪"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: exact official English title and single-game page not found in the current first-party catalog."
+    },
+    {
+      "queueIds": [
+        "Q03188"
+      ],
+      "officialName": "Crazy Mart Bonanza",
+      "officialSlug": "crazy-mart-bonanza",
+      "officialPageUrl": "https://avatarux.com/games/crazy-mart-bonanza/",
+      "officialImageUrl": "https://avatarux.com/wp-content/uploads/2026/02/Web-BG-1600x900-Crazy-Mart-Bonanza-1-370x300.png",
+      "officialImageHttpStatus": 200,
+      "officialImageMimeType": "image/png",
+      "officialImageSha256": "f0bc097a834afdf557b971113c61114c0d2afa3fd46d813e6a3653eb438b2ecc",
+      "rtp": [
+        96.16,
+        94.06,
+        90.94
+      ],
+      "volatility": "High Super High",
+      "maxWin": "10,000x",
+      "releaseDate": "2026-03-26",
+      "winMechanism": "Clusters",
+      "statSourceUrl": "https://avatarux.com/games/crazy-mart-bonanza/",
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂超市大放送"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact first-party catalog slug, single-game page, official game introduction and image verified HTTP 200.",
+      "missingFields": [],
+      "missingDataUrlsTried": [
+        "https://avatarux.com/games/crazy-mart-bonanza/",
         "https://avatarux.com/games/"
       ]
     }

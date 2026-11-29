@@ -6,6 +6,8 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹 Drop 符號會落至格盤底部並讓上方符號下移；空格隨後補入同一種新符號，形成新的得獎機會。"
+rtp: 96.21
+releaseDate: 2023-07-27
 bonusFeatures: ["Drop Symbol","Drop Spins Bonus","High Drop Bonus"]
 gameId: "1314"
 rtpVariants: [96.21,94.19,92.26,88.10]

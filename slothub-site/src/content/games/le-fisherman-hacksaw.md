@@ -6,6 +6,7 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：得獎組合轉成 Golden Squares；Rainbow 啟動後可揭示金幣、四葉草與收集桶，3、4、5 個 FS 對應三種免費旋轉獎勵。"
+releaseDate: 2026-02-05
 rtp: 96.33
 maxWinMultiplier: 15000
 gameId: "2057"
