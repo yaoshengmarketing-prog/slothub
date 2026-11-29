@@ -2859,7 +2859,7 @@
       "matchNote": "2026-11-29 BNG English and Asian Chinese single-game APIs HTTP 200 and same slug confirm the bilingual game identity. However, the English official description explicitly says this game is by Playson. BNG is the catalog publisher, so do not assign a BNG Game page or use its banner as developer-owned media until Playson first-party identity and image are checked."
     }
   ],
-  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.",
+  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
@@ -2898,6 +2898,28 @@
       "Q00131": "https://playson.com/game/solar-queen"
     },
     "existingPageRisk": "Q00040 fire-coins-bng was published under BNG in PR #43. This correction changes its provider, first-party source and release date to Playson while retaining the existing slug to avoid an unapproved redirect. The BNG catalog image remains explicitly attributed as a distributor-supplied image; Playson direct GET was HTTP 403 Cloudflare challenge and the built-in browser host was unavailable. No paid browser or IP switch used. Demo remains not-verified. Q00120 is the duplicate queue title."
+  },
+  "nextIdentityAudit": {
+    "checkedAt": "2026-11-29",
+    "queueIds": ["Q00124", "Q00125", "Q00126"],
+    "result": "Three consecutive new-page provider-unconfirmed blockers; switch from BNG under README C. The BNG exact-game API endpoints returned HTTP 200 application/json, but BNG catalog membership alone does not establish original studio identity. No page was published. Playson direct GET returned HTTP 403 Cloudflare challenge; indexed first-party pages supplied identity evidence. The 3 Oaks news URL returned HTTP 200 as a JavaScript app shell, while its indexed first-party text names Hawaii Riches. No paid browser or IP change.",
+    "games": {
+      "Q00124": {
+        "bngApi": "https://bng.games/api/games/3_luxor_pots",
+        "otherStudioPage": "https://playson.com/game/3-luxor-pots-hold-and-win",
+        "finding": "Playson first-party product and release pages claim 3 Luxor Pots: Hold and Win. BNG attribution is unresolved."
+      },
+      "Q00125": {
+        "bngApi": "https://bng.games/api/games/hawaii_riches",
+        "otherStudioPage": "https://3oaks.com/news/ukgc-game-certification",
+        "finding": "3 Oaks first-party news includes Hawaii Riches among its certified games. BNG API lists the same English title; original-studio attribution needs resolution."
+      },
+      "Q00126": {
+        "bngApi": "https://bng.games/api/games/pearl_ocean",
+        "otherStudioPage": "https://playson.com/article/reel-in-the-catch-of-the-day-with-playsons-pearl-ocean-hold-and-win",
+        "finding": "Playson first-party release claims Pearl Ocean: Hold and Win. The Chinese queue-name mapping and BNG attribution need first-party confirmation."
+      }
+    }
   },
   "postMergeIdentityAudit": {
     "checkedAt": "2026-11-29",
