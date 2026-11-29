@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-11-28T23:06:54.648Z",
   "checkedAt": "2026-10-15",
-  "gameCount": 1699,
+  "gameCount": 1701,
   "providerCount": 372,
-  "sourcePageCount": 3442,
+  "sourcePageCount": 3448,
   "counts": {
     "access-restricted": 4,
     "available": 1194,
-    "not-verified": 501
+    "not-verified": 503
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -48448,7 +48448,11 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
+        {
+          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/climb-stairs",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page."
+        }
       ]
     },
     {
@@ -48460,7 +48464,43 @@
       "checkedAt": "2026-11-29",
       "evidence": "ATG official Traditional Chinese exact game page identifies the title and features; official image returned HTTP 200 image/webp with matching visible title. The official Chinese and English return rates conflict and are omitted. The page's Demo text did not yield a visually verified direct game destination.",
       "inspectedUrls": [
-        { "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip", "httpStatus": 200, "notes": "Official exact Traditional Chinese game page." }
+        {
+          "requestedUrl": "https://atg-games.com/zh-tw/games/arcade/coinflip",
+          "httpStatus": 200,
+          "notes": "Official exact Traditional Chinese game page."
+        }
+      ]
+    },
+    {
+      "slug": "maya-sun-bng",
+      "name": "瑪雅太陽",
+      "provider": "bng",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://bng.games/game/maya_sun/",
+          "httpStatus": 200,
+          "notes": "Official exact game page and game API returned HTTP 200."
+        }
+      ]
+    },
+    {
+      "slug": "mammoth-peak-bng",
+      "name": "猛獁大進擊：集鴻運",
+      "provider": "bng",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-11-29",
+      "evidence": "First-party English and Chinese exact-game API and official artwork verified by HTTP 200 and image bytes. Built-in browser host unavailable; playable Demo not visually verified.",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://bng.games/game/mammoth_peak/",
+          "httpStatus": 200,
+          "notes": "Official exact game page and game API returned HTTP 200."
+        }
       ]
     }
   ]
