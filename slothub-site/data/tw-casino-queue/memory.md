@@ -1,3 +1,5 @@
+- 2026-11-29, backfill round 1 PG SOFT part 1: confirmed the first 15 published PG game pages against their exact official page HTML. Its serialized session-volatility code maps 1=Low, 2=Medium, 3=High, consistent with the provider's game-information PDFs and existing original/normalized labels. Added the absent volatility schema field; Azteca Legacy also received the official original and normalized labels. RTP in the same payload agreed with existing frontmatter for all 15.
+
 # Queue operation memory
 
 - 2026-11-29, manual round 24: Earlier Chinese prompts arrived garbled as `????` because of a PowerShell pipe encoding bug; read UTF-8 files directly and avoid piping Chinese prompts. An empty `https://3oaks.com/api/v1/games/?game_name=...` result is not evidence of absence because that endpoint returns empty for every query. Mammoth Peak belongs to Playson; Maya Sun belongs to 3 Oaks. Before any new BNG page, check Playson and 3 Oaks official game pages, catalog HTML, news, and game rules for attribution.
