@@ -13,6 +13,7 @@ volatilityNormalized: high
 maxWinMultiplier: 20000
 maxWinLabelOriginal: "20,000X"
 releaseDate: 2025-03-14
+rtp: 96
 image: { src: /assets/games/silicon-spinners-avatarux.jpg, alt: "AvatarUX 官方 Silicon Spinners 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2025/02/SiliconSpinners-Web-Background-AvatarUX-1600x900px-1-370x300.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
