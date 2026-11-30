@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Leprechaun Song™ 是 5 軸 3 列、20 條賠線的老虎機。官方頁列出隨機寶藏、Wild、巨大符號及免費旋轉等功能；Bonus Game 會給予一種隨機功能。官方頁列示 RTP 96.46%。
-freeGameTrigger: "免費旋轉選擇器回合從10次免費旋轉與2x乘數開始，可選蘑菇再取得次數、乘數或WILD；累積免費旋轉回合從15次及2x乘數開始，每集滿5點加5次並使乘數加1x，最高6x，之後集滿5點仍加5次。巨型符號功能另給3次免費旋轉。"
+freeGameTrigger: "免費旋轉選擇器回合從10次免費旋轉與2x乘數開始，可選蘑菇再取得次數、乘數或WILD；累積免費旋轉回合從15次及2x乘數開始，每集滿5點加5次並使乘數加1x，最高6x，之後集滿5點仍加5次。巨型符號功能另給3次免費旋轉。功能無法重新觸發。"
 reels: 5x3
 rows: 3
 winMechanism: paylines
