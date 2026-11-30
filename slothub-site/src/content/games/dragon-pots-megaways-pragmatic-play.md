@@ -13,6 +13,7 @@ gameId: "vswaysdragden"
 image: { src: /assets/games/dragon-pots-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Dragon Pots Megaways™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/04/Dragon-Pots-Megaways_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "當藍色SCATTER符號出現時，會被收集到屏幕上的WILD罐中。每次收集後，可能隨機觸發免費旋轉功能，同時激活WILD變換器。 當綠色SCATTER符號出現時，會被收集到屏幕上的MULTI罐中。每次收集後，可能隨機觸發免費旋轉功能，同時激活MULTI變換器。 當金色SCATTER符號出現時，會被收集到屏幕上的BONUS罐中。每次收集後，可能隨機觸發免費旋轉功能，同時激活BONUS變換器。 回合將從10次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Dragon Pots Megaways™ 單款頁, url: "https://www.pragmaticplay.com/en/games/dragon-pots-megaways/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/dragon-pots-megaways/", checkedAt: 2026-11-01 }

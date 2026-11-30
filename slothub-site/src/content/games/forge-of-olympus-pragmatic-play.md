@@ -18,6 +18,7 @@ gameId: "vs20forge"
 image: { src: /assets/games/forge-of-olympus-pragmatic-play.png, alt: Pragmatic Play 官方 Forge of Olympus™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/08/Forge-of-Olympus_339x180-1-1.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現4、5或6個SCATTER符號即可分別觸發10、15或20次免費旋轉。"
 source: { label: Pragmatic Play 官方 Forge of Olympus™ 單款頁, url: "https://www.pragmaticplay.com/en/games/forge-of-olympus/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/forge-of-olympus/", checkedAt: 2026-11-05 }

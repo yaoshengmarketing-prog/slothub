@@ -17,6 +17,7 @@ gameId: "vs20olympgcl"
 image: { src: /assets/games/fortune-of-olympus-pragmatic-play.png, alt: Pragmatic Play 官方 Fortune of Olympus 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/11/Fortune-of-Olympus_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現4、5、6或7個SCATTER符號可觸發免費旋轉回合並分別贏得15、20、25或30次免費旋轉。 回合期間出現4、5、6或7個SCATTER符號將重新觸發功能並分別獲得15、20、25或30次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Fortune of Olympus 單款頁, url: "https://www.pragmaticplay.com/en/games/fortune-of-olympus/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fortune-of-olympus/", checkedAt: 2026-11-02 }

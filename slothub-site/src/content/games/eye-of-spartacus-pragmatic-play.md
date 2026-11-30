@@ -19,6 +19,7 @@ gameId: "vs15eyeofspart"
 image: { src: /assets/games/eye-of-spartacus-pragmatic-play.png, alt: Pragmatic Play 官方 Eye of Spartacus 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/05/Eye-of-Spartacus_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。"
 source: { label: Pragmatic Play 官方 Eye of Spartacus 單款頁, url: "https://www.pragmaticplay.com/en/games/eye-of-spartacus/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/eye-of-spartacus/", checkedAt: 2026-11-02 }

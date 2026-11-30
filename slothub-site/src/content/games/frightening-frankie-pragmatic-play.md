@@ -17,6 +17,7 @@ gameId: "vs20frankie"
 image: { src: /assets/games/frightening-frankie-pragmatic-play.png, alt: Pragmatic Play 官方 Frightening Frankie 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/10/Frightening-Frankie_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發怪物軌跡免費旋轉功能並分別贏得10、15或20次免費旋轉。 回合期間每出現一個試管符號，該符號將被收集到記錄器中。集齊7個試管符號後將重新觸發回合， 獎勵10次額外免費旋轉，並為該回合的乘數隨機增加x1、x2、x5或x10。 回合初始會獎勵2至6次隨機次數的免費旋轉。回合期間每出現1個或更多閃電符號，都將重新觸發該功能， 並隨機獎勵2至6次額外免費旋轉。回合期間每出現一個閃電符號，軸條上就會移除更多最低賠付符號，最多可移除5個。 當軸條上的第5個最低賠付符號被移除後，本回合內將不再出現閃電符號。"
 source: { label: Pragmatic Play 官方 Frightening Frankie 單款頁, url: "https://www.pragmaticplay.com/en/games/frightening-frankie/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/frightening-frankie/", checkedAt: 2026-11-02 }

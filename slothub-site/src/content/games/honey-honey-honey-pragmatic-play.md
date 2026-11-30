@@ -23,6 +23,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/honey-honey-honey-pragmatic-play.png, alt: Pragmatic Play 官方 Honey Honey Honey™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2019/09/Honey-Honey-Honey™_339x180-1.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個BONUS符號將觸發免費旋轉功能。"
 source: { label: Pragmatic Play 官方 Honey Honey Honey™ 單款頁, url: "https://www.pragmaticplay.com/en/games/honey-honey-honey-slot/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/honey-honey-honey-slot/", checkedAt: 2026-11-10 }

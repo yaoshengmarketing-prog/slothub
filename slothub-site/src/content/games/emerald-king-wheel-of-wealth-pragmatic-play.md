@@ -16,6 +16,7 @@ gameId: "vs10dublin"
 image: { src: /assets/games/emerald-king-wheel-of-wealth-pragmatic-play.png, alt: Pragmatic Play 官方 Emerald King – Wheel of Wealth 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/02/Emerald-King-Wheel-of-Wealth_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個BONUS符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。"
 source: { label: Pragmatic Play 官方 Emerald King – Wheel of Wealth 單款頁, url: "https://www.pragmaticplay.com/en/games/emerald-king-wheel-of-wealth/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/emerald-king-wheel-of-wealth/", checkedAt: 2026-11-02 }

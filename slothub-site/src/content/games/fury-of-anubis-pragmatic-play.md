@@ -20,6 +20,7 @@ gameId: "vs20wraanu"
 image: { src: /assets/games/fury-of-anubis-pragmatic-play.png, alt: Pragmatic Play 官方 Fury of Anubis 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/05/Fury-of-Anubis_339x180.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4、5或6個SCATTER符號即可觸發免費旋轉功能， 同時贏得10次免費旋轉且其初始乘數分別為x8、x16、x32或x64。 回合期間出現3、4、5或6個SCATTER符號即可重新觸發功能，將免費旋轉次數重置為10次，並在剩餘回合中將起始乘數分別乘以x2、x4、x8或x16。"
 source: { label: Pragmatic Play 官方 Fury of Anubis 單款頁, url: "https://www.pragmaticplay.com/en/games/fury-of-anubis/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fury-of-anubis/", checkedAt: 2026-11-01 }

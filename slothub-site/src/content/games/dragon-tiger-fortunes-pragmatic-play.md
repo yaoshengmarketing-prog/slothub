@@ -13,6 +13,7 @@ gameId: "vswayshuffpbh"
 image: { src: /assets/games/dragon-tiger-fortunes-pragmatic-play.png, alt: Pragmatic Play 官方 Dragon Tiger Fortunes 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/01/Dragon-Tiger-Fortunes_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現6個或更多SCATTER符號可觸發免費旋轉回合。回合將從6次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Dragon Tiger Fortunes 單款頁, url: "https://www.pragmaticplay.com/en/games/dragon-tiger-fortunes/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/dragon-tiger-fortunes/", checkedAt: 2026-11-02 }

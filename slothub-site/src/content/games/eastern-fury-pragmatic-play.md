@@ -16,6 +16,7 @@ gameId: "vs15eastfury"
 image: { src: /assets/games/eastern-fury-pragmatic-play.png, alt: Pragmatic Play 官方 Eastern Fury 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/08/Eastern-Fury_339x180.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "獲得 3、4 或 5 個 SCATTER 符號即可觸發免費旋轉功能，並分別贏得 10、15 或 20 次免費旋轉。如果觸發組合中包含 1 個 SUPER SCATTER 符號，則該功能視為超級免費旋轉回合。 功能無法被重新觸發。"
 source: { label: Pragmatic Play 官方 Eastern Fury 單款頁, url: "https://www.pragmaticplay.com/en/games/eastern-fury/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/eastern-fury/", checkedAt: 2026-11-01 }

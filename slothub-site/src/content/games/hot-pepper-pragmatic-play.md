@@ -17,6 +17,7 @@ rtpVariants: [96.45]
 image: { src: /assets/games/hot-pepper-pragmatic-play.png, alt: Pragmatic Play 官方 Hot Pepper™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/11/HOT-PEPPER_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "在翻轉序列過程中出現3個BONUS符號可觸發免費旋轉功能。 在回合期間的翻轉序列中出現3個BONUS符號將重新觸發功能並獲得額外5次免費旋轉。"
 source: { label: Pragmatic Play 官方 Hot Pepper™ 單款頁, url: "https://www.pragmaticplay.com/en/games/hot-pepper/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/hot-pepper/", checkedAt: 2026-11-07 }

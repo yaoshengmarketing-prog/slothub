@@ -19,6 +19,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/gold-rush-pragmatic-play.png, alt: Pragmatic Play 官方 Gold Rush™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2017/12/thumbs-pt-site_Gold-Rush_330x140px-2.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "3個Scatter符號將觸發10次免費旋轉。"
 source: { label: Pragmatic Play 官方 Gold Rush™ 單款頁, url: "https://www.pragmaticplay.com/en/games/gold-rush-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/gold-rush-slot/", checkedAt: 2026-11-12 }

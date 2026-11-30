@@ -17,6 +17,7 @@ rtpVariants: [95.97]
 image: { src: /assets/games/fury-of-odin-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Fury of Odin Megaways™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/11/Fury-of-Odin_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號可構成ODIN，從而觸發免費旋轉功能。 4個SCATTER符號組成“ODIN”並獎勵10次免費旋轉。在同一次基本遊戲旋轉中， 第4個之後的任何SCATTER都會為後續回合獎勵+2次免費旋轉。"
 source: { label: Pragmatic Play 官方 Fury of Odin Megaways™ 單款頁, url: "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fury-of-odin-megaways/", checkedAt: 2026-11-07 }

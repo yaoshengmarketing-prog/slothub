@@ -17,6 +17,7 @@ gameId: "vs10fangfree"
 image: { src: /assets/games/fangtastic-freespins-pragmatic-play.png, alt: Pragmatic Play 官方 Fangtastic Freespins 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Fangtastic-Freespins_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。 每集齊6個WILD符號就會重新觸發功能，獎勵8次額外免費旋轉，同時獎勵血庫中當前的數值。 每次重新觸發都會讓乘數依次增大為2x和3x，它將應用於從觸發時產生的所有獎金。"
 source: { label: Pragmatic Play 官方 Fangtastic Freespins 單款頁, url: "https://www.pragmaticplay.com/en/games/fangtastic-freespins/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fangtastic-freespins/", checkedAt: 2026-11-02 }

@@ -17,6 +17,7 @@ gameId: "vs10fdwhorses"
 image: { src: /assets/games/floating-dragon-wild-horses-pragmatic-play.png, alt: Pragmatic Play 官方 Floating Dragon Wild Horses 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/01/Floating-Dragon-Wild-Horses_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得15、20或25次免費旋轉。 在相應記錄器中每集齊4個任意顏色的WILD符號即可重新觸發功能，獎勵10次額外免費旋轉，並且與該顏色WILD符 號一起收集的現金符號的乘數會在第二級時增大為2x，在第三級時增大為3x，在第四級時增大為10x。"
 source: { label: Pragmatic Play 官方 Floating Dragon Wild Horses 單款頁, url: "https://www.pragmaticplay.com/en/games/floating-dragon-wild-horses/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/floating-dragon-wild-horses/", checkedAt: 2026-11-02 }

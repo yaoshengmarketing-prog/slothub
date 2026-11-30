@@ -18,6 +18,7 @@ rtpVariants: [96.46]
 image: { src: /assets/games/gates-of-valhalla-pragmatic-play.png, alt: Pragmatic Play 官方 Gates of Valhalla 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/01/Gate_Of_Valhalla_EN_339x180.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多FREE SPINS符號即可觸發免費旋轉功能。 如果以5、4或3個FREE SPINS符號觸發了免費旋轉回合，您將分別以15、12和10次免費旋轉開始遊戲。"
 source: { label: Pragmatic Play 官方 Gates of Valhalla 單款頁, url: "https://www.pragmaticplay.com/en/games/gates-of-valhalla/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/gates-of-valhalla/", checkedAt: 2026-11-09 }

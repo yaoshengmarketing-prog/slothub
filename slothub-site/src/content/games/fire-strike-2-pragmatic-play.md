@@ -19,6 +19,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/fire-strike-2-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Strike 2 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/04/FIRE-STRIKE2_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉功能。 回合將從12次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Fire Strike 2 單款頁, url: "https://www.pragmaticplay.com/en/games/fire-strike-2/", checkedAt: 2026-11-08 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fire-strike-2/", checkedAt: 2026-11-08 }

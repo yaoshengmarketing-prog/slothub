@@ -16,6 +16,7 @@ gameId: "vswaysftropics"
 image: { src: /assets/games/frozen-tropics-pragmatic-play.png, alt: Pragmatic Play 官方 Frozen Tropics™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/08/6VECEM9X.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並獲得10次免費旋轉。 在功能期間出現3個或更多SCATTER符號可重新觸發回合並獲得10次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Frozen Tropics™ 單款頁, url: "https://www.pragmaticplay.com/en/games/frozen-tropics/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/frozen-tropics/", checkedAt: 2026-11-05 }

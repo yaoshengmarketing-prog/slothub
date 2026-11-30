@@ -19,6 +19,7 @@ gameId: "vswaysmgrmgw"
 image: { src: /assets/games/forever-split-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Forever Split Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/09/Forever-Split-Megaways_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "屏幕上任意位置出現 3 個或更多 SCATTER 符號，即可觸發免費旋轉功能，並贏得 10 次免費旋轉，第三次之後的每個 SCATTER 符號均可額外獲得 5 次免費旋轉。"
 source: { label: Pragmatic Play 官方 Forever Split Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/forever-split-megaways/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/forever-split-megaways/", checkedAt: 2026-11-01 }

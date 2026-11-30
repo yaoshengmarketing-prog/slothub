@@ -19,6 +19,7 @@ rtpVariants: [96.42]
 image: { src: /assets/games/extra-juicy-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Extra Juicy Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/01/Extra-Juicy-Megaways_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉功能。 4個SCATTER符號獎勵12次免費旋轉。 5個SCATTER符號獎勵16次免費旋轉。 6個SCATTER符號獎勵20次免費旋轉。 在基本遊戲中最多可能會出現42個SCATTER符號。 在出現第6個SCATTER之後，每出現一個符號即可額外獎勵4次免費旋轉。"
 source: { label: Pragmatic Play 官方 Extra Juicy Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/extra-juicy-megaways/", checkedAt: 2026-11-08 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/extra-juicy-megaways/", checkedAt: 2026-11-08 }

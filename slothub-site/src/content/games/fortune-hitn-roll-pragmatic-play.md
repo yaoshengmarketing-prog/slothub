@@ -19,6 +19,7 @@ gameId: "vs40wildrun"
 image: { src: /assets/games/fortune-hitn-roll-pragmatic-play.png, alt: Pragmatic Play 官方 Fortune Hit’n Roll 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Fortune-Hitn-Roll_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉回合並贏得9次免費旋轉。 功能無法重新觸發。"
 source: { label: Pragmatic Play 官方 Fortune Hit’n Roll 單款頁, url: "https://www.pragmaticplay.com/en/games/fortune-hitn-roll/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fortune-hitn-roll/", checkedAt: 2026-11-02 }

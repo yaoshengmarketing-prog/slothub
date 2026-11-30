@@ -14,6 +14,7 @@ gameId: "vs20jhunter"
 image: { src: /assets/games/jackpot-hunter-pragmatic-play.png, alt: Pragmatic Play 官方 Jackpot Hunter 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Jackpot-Hunter_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉回合並贏得12次免費旋轉。"
 source: { label: Pragmatic Play 官方 Jackpot Hunter 單款頁, url: "https://www.pragmaticplay.com/en/games/jackpot-hunter/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/jackpot-hunter/", checkedAt: 2026-11-02 }

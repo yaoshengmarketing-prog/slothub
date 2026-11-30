@@ -17,6 +17,7 @@ rtpVariants: [96.47]
 image: { src: /assets/games/dwarven-gold-deluxe-pragmatic-play.png, alt: Pragmatic Play 官方 Dwarven Gold Deluxe™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/thumbs-pt-site_Dwarven-Gold-Deluxe_330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "Scatter僅出現在卷軸2、3和4上。 3個scatter符號將觸發7次免費旋轉。"
 source: { label: Pragmatic Play 官方 Dwarven Gold Deluxe™ 單款頁, url: "https://www.pragmaticplay.com/en/games/dwarven-gold-deluxe-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/dwarven-gold-deluxe-slot/", checkedAt: 2026-11-12 }

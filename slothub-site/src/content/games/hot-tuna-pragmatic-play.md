@@ -14,6 +14,7 @@ gameId: "vs10hottuna"
 image: { src: /assets/games/hot-tuna-pragmatic-play.png, alt: Pragmatic Play 官方 Hot Tuna 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/01/Hot-Tuna_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。"
 source: { label: Pragmatic Play 官方 Hot Tuna 單款頁, url: "https://www.pragmaticplay.com/en/games/hot-tuna/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/hot-tuna/", checkedAt: 2026-11-02 }
