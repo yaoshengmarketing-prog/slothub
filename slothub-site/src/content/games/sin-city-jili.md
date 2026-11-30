@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Sin City 列為 Slot，標示 40 條線、最高 4,500 倍，並介紹 Scatter、免費轉輪及多種 Bonus。
+playSummary: 散佈符號的數量決定免費轉動與免費遊戲的啟動方式。
+freeGameTrigger: 出現 2 個 Scatter 會啟動免費轉動及獎勵遊戲；出現 3 個或以上則有機會進入免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 4500
 maxWinLabelOriginal: "MAX WIN: 4500x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Sin City Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/171?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ucjaOJZCks4bkX8lXguqnCz90DSwMtCYyW2hnubj.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/171?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

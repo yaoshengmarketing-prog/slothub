@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 ROMA X 列為 Slot，標示 15 條線、最高 500 倍，並介紹消除、免費遊戲與 Bonus Game。
+playSummary: 連續消除可累積免費遊戲券；連續消除越多，免費遊戲回合越多。
+freeGameTrigger: 透過連續消除累積免費遊戲券，進入免費遊戲；連續消除越多，可玩的回合越多。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 500
 maxWinLabelOriginal: "MAX WIN: 500x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 ROMA X Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/102?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/BpFXjfHC5tyw1VgLnaD0ndSQR5HCTPL1t7g7Mpjj.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/102?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將這款埃及題材作品列為 Slot，標示 88 Lines、最高 10,000 倍，並介紹 5×5 消除、Wild 倍數與免費遊戲。
+playSummary: 散佈符號數量決定免費遊戲次數；消除 Wild 符號可累積倍數。
+freeGameTrigger: 出現 3、4 或 5 個散佈符號，分別獲得 8、12 或 20 次免費遊戲。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Egypt's Glow Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/264?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/dDM1q1Fm2pWayR6pyYIz4NbPXnKI9vJceTkDSQXL.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/264?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

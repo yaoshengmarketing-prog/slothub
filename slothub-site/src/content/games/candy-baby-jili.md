@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Candy Baby 列為 Slot，標示最高 2,000 倍與消除玩法；Paylines 欄填 elimination，線數保留缺值。
+playSummary: 收集糖果可轉動幸運轉盤，轉盤可能帶來免費遊戲或 Candy Popper 玩法；免費遊戲獎勵從 2 倍起算。
+freeGameTrigger: 每次收集糖果都有機會啟動幸運轉盤，並進入免費遊戲；累積 10 顆糖果則會獲得幸運轉盤。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000X"
@@ -20,6 +22,6 @@ sources:
   - { label: JILI 官方 Candy Baby Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/23?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/1SFcC1hKDrkfKOHWYPd0TFIwBm6Z9CGo7q2ceCrg.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/23?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

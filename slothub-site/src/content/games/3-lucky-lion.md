@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 3 LUCKY LION 列為 Slot，標示最高 5,000 倍；功能文字寫 243 Ways，Paylines 欄位寫 50 Lines，保留差異。
+playSummary: 本作有多種免費遊戲效果，部分效果可能同時觸發。
+freeGameTrigger: 出現散佈符號時，有機會進入免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 3 LUCKY LION Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/463?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/VW0qytjasKYoKsqhxyk01wwnhUa2O63orsB7yLvm.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/463?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

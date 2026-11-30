@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Pirate Queen 2 列為 Slot，標示 Cluster Pays、最高 5,000 倍，並介紹 5×6 盤面、炸彈倍數和免費遊戲。
+playSummary: 免費遊戲中的倍數會持續累積，炸彈符號可增加倍數。
+freeGameTrigger: 出現 4 個或以上散佈符號時，進入免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Pirate Queen 2 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/461?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/kUhttyFF62N0mKDTzj6CDMCNTWOA5VcXnfTYEzEh.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/461?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

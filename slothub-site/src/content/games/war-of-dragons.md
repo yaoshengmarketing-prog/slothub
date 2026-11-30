@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 War Of Dragons 列為 Slot，標示 243 Ways、最高 2,000 倍，並介紹 Scatter 與免費遊戲。
+playSummary: 第 1 至第 3 軸同時出現散佈符號，可啟動「龍之領域」免費遊戲，原廠標示最高 30 倍獎勵。
+freeGameTrigger: 第 1 至第 3 軸同時各出現 1 個散佈符號時，啟動「龍之領域」免費遊戲。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 War Of Dragons Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/9?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/RWd5PJsYAUFdvkQnJVrQYUbrNd4WQ1G8u0P8oCZV.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/9?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

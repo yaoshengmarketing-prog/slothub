@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Zeus 列為 Slot，標示 4096 至 38416 Ways、最高 10,000 倍，並介紹 4×5 消除盤面、Mystery Symbol、Scatter 與免費遊戲擴盤。
+playSummary: 收集散佈符號可進入免費遊戲；免費遊戲中再收集可擴大盤面並增加回合，額外回合沒有上限。
+freeGameTrigger: 累積 3 個散佈符號時，進入免費遊戲；免費遊戲中持續收集散佈符號可增加回合。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Zeus Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/252?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/ev52lnWrF6soryGTnt5qafnuPOdHzhDjXoPlTPqf.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/252?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

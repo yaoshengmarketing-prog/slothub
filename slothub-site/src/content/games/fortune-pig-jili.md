@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Fortune Pig 列為 Slot，標示八條線、最高 1,000 倍，並介紹重轉、Jackpot 與盤面擴展。
+playSummary: 紅豬符號出現時可帶來免費遊戲，且該符號不會移動位置。
+freeGameTrigger: 紅豬符號出現在轉軸上時，會帶來免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "MAX WIN: 1000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Fortune Pig Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/33?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/qcHiZHhXxf3sS8tjqBIQmleM0dZP6Zd8aRoTTiRm.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/33?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

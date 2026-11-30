@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Golden Temple 列為 Slot，標示最高 5,000 倍，並介紹擴盤、Multiplier 與免費遊戲。官方 Paylines 欄位留白，未推測線數。
+playSummary: 得獎後石板破碎，盤面可擴大至 6×6；到達最大盤面時可進入免費遊戲。
+freeGameTrigger: 盤面擴大至最大尺寸 6×6 時，解鎖石門並進入免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "MAX WIN: 5000x"
@@ -20,6 +22,6 @@ sources:
   - { label: JILI 官方 Golden Temple Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/191?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/n2tKMxUHewOCMFJ1LjhNud2idKX227AUr8GoQVbM.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/191?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

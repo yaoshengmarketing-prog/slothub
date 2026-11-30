@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Fruity Wheel 列為 Slot，標示 243 Ways、最高 10,000 倍，並介紹 Wild 觸發幸運輪盤與免費遊戲。
+playSummary: 3 個 Wild 符號可啟動幸運轉盤，轉盤帶來倍數或免費遊戲。
+freeGameTrigger: 盤面出現 3 個 Wild 符號時，啟動幸運轉盤；轉盤會給予倍數效果或免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000X"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Fruity Wheel Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/422?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/02gSg1dMQ165QkWrNyJaclTRB0LJdkJ5siwtRlEf.png", checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/422?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---

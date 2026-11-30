@@ -6,6 +6,8 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 summary: JILI 官方將 Speed 777 列為 Slot，標示五條線、最高 2,000 倍，並介紹 Bonus Game 與 Jackpot。
+playSummary: 777 福神出現時可獲得免費遊戲，並有機會再增加回合。
+freeGameTrigger: 777 福神出現時，進入 3 次免費遊戲，並再獲得 3 次免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
@@ -21,6 +23,6 @@ sources:
   - { label: JILI 官方 Speed 777 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/27?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/NCZbvwZLfx57PHKRckx5dIaHNmMGcYOcYFNXvYYT.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/27?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+lastVerifiedAt: 2026-11-30
+updatedAt: 2026-11-30
 ---
