@@ -4,6 +4,7 @@ displayNameZhHant: 嗨起來
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 每個轉軸都出現迪斯可球時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《嗨起來》為老虎機，標示243 路及最高 116600 倍。

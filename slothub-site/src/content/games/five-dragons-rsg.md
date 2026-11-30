@@ -4,6 +4,7 @@ displayNameZhHant: 五龍爭霸
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 枚乾隆金幣免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《五龍爭霸》為老虎機，標示243 路及最高 2600 倍。

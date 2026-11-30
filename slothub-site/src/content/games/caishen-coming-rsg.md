@@ -4,6 +4,7 @@ displayNameZhHant: 有請財神
 aliases: [有请财神]
 relatedGames: []
 provider: rsg
+freeGameTrigger: 連續消除達 5 次時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 summary: RSG 官方列為熱門作品的 20 線老虎機；原廠頁確認連續消除五次進入免費遊戲，免費遊戲中會累積倍數並把指定符號轉為 Wild。

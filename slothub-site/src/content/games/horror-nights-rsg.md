@@ -4,6 +4,7 @@ displayNameZhHant: 農場夜驚魂
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個 BONUS 免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《農場夜驚魂》為老虎機，標示25線及最高 5500 倍。

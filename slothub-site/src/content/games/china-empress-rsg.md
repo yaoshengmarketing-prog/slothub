@@ -4,6 +4,7 @@ displayNameZhHant: 武媚娘
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個龍椅免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《武媚娘》為老虎機，標示50線及最高 6000 倍。

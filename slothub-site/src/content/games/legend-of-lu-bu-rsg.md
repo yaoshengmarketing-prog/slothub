@@ -7,6 +7,8 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《戰神呂布》為老虎機，標示隨處支付及最高 51000 倍。
+playSummary: 得獎符號連續消除後，倍數符號會計入該次贏分；免費遊戲內，參與贏分的倍數符號會累積倍數。
+freeGameTrigger: 出現 4 個呂布免費遊戲符號時，進入免費遊戲。
 winMechanism: pay-anywhere
 paylines: 隨處支付
 seoTitle: "戰神呂布老虎機｜RSG 隨處支付與試玩｜Slot Hub"

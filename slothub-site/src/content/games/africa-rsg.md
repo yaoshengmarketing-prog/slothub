@@ -4,6 +4,7 @@ displayNameZhHant: 非洲
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個紅寶石免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《非洲》為老虎機，標示243路及最高 4800 倍。

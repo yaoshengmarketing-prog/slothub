@@ -4,6 +4,7 @@ displayNameZhHant: 狗來富
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 4 個元寶免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《狗來富》為老虎機，標示2025–32400 路及最高 120000 倍。

@@ -4,6 +4,7 @@ displayNameZhHant: 麻將發了
 aliases: [麻將发了]
 relatedGames: [rich-mahjong-2-rsg]
 provider: rsg
+freeGameTrigger: 出現 3 個免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門作品的 1,024 路老虎機；原廠頁說明連鎖消除、金色符號轉為 Wild，以及免費遊戲倍數提升。

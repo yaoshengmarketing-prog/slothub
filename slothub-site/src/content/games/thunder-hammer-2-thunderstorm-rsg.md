@@ -4,6 +4,7 @@ displayNameZhHant: 雷神之錘 II：雷霆風暴
 aliases: ["雷神之鎚 II 雷霆風暴","雷神之錘 II 雷霆風暴"]
 relatedGames: [thunder-hammer-rsg]
 provider: rsg
+freeGameTrigger: 出現 4 個雷神免費遊戲符號時，進入免費遊戲；若同時出現超級免費遊戲符號，會帶來額外倍數。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門作品的《雷神之錘》續作；單款頁確認隨處支付、最高 25,000 倍、免費遊戲與免費遊戲內倍數累積。

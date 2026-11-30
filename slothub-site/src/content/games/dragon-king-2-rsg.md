@@ -4,6 +4,7 @@ displayNameZhHant: 龍王2
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個寶箱符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《龍王2》為老虎機，標示243 路及最高 36200 倍。

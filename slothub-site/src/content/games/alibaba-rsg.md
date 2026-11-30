@@ -4,6 +4,7 @@ displayNameZhHant: 阿里巴巴
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《阿里巴巴》為老虎機，標示50線及最高 800 倍。

@@ -4,6 +4,7 @@ displayNameZhHant: 福娃發發
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 由左至右出現 3 株招財樹免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《福娃發發》為老虎機，標示243路及最高 4800 倍。

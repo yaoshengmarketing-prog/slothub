@@ -4,6 +4,7 @@ displayNameZhHant: 迪斯可之夜
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個霓虹球免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方《迪斯可之夜》為 25 線老虎機，頁面標示最高 800X。兔子 Wild 可延展並覆蓋轉軸；三個霓虹球符號啟動免費遊戲，期間的贏分線採雙向計分。

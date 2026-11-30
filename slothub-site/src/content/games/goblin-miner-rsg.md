@@ -4,6 +4,7 @@ displayNameZhHant: 哥布林礦工
 aliases: ["哥布林礦工","礦工哥布林"]
 relatedGames: []
 provider: rsg
+freeGameTrigger: 出現 3 個礦坑免費遊戲符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《礦工哥布林》為老虎機，標示30線及最高 1000 倍。

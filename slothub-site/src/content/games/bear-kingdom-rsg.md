@@ -4,6 +4,7 @@ displayNameZhHant: 小熊王國
 aliases: []
 relatedGames: []
 provider: rsg
+freeGameTrigger: 同時出現 3 個糖果符號時，進入免費遊戲。
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《小熊王國》為老虎機，標示50線及最高 100 倍。
