@@ -17,6 +17,7 @@ rtpVariants: [96.08]
 image: { src: /assets/games/cowboy-coins-pragmatic-play.png, alt: Pragmatic Play 官方 Cowboy Coins™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/02/s0zstLrY.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 source: { label: Pragmatic Play 官方 Cowboy Coins™ 單款頁, url: "https://www.pragmaticplay.com/en/games/cowboy-coins/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/cowboy-coins/", checkedAt: 2026-11-07 }

@@ -18,6 +18,7 @@ rtpVariants: []
 image: { src: /assets/games/chicken-chase-pragmatic-play.png, alt: Pragmatic Play 官方 Chicken Chase 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Chicken-Chase_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 source: { label: Pragmatic Play 官方 Chicken Chase 單款頁, url: "https://www.pragmaticplay.com/en/games/chicken-chase/", checkedAt: 2026-11-08 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/chicken-chase/", checkedAt: 2026-11-08 }

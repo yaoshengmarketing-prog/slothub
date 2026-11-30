@@ -21,6 +21,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/caishens-cash-pragmatic-play.png, alt: Pragmatic Play 官方 Caishen’s Cash™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2019/03/Caishens-Cah™_339x180px-2.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現至少 6 個現金符號，隨機觸發免費旋轉或現金重新旋轉功能。"
 source: { label: Pragmatic Play 官方 Caishen’s Cash™ 單款頁, url: "https://www.pragmaticplay.com/en/games/caishens-cash-slot/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/caishens-cash-slot/", checkedAt: 2026-11-10 }

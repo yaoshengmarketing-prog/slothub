@@ -18,6 +18,7 @@ gameId: "vsways4ptgld"
 image: { src: /assets/games/caishens-cash-pots-pragmatic-play.png, alt: Pragmatic Play 官方 Caishen’s Cash Pots 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/05/Caishens-Cash-Pots_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "鳳凰、龍或虎 Scatter 出現並被對應獎池收集時，可能隨機觸發 6 次免費旋轉，附帶出現符號對應的變換器；回合中鳳凰、龍、虎 Scatter 再觸發可加 3 次，魚 Scatter 獎池觸發亦可加 3 次。"
 source: { label: Pragmatic Play 官方 Caishen’s Cash Pots 單款頁, url: "https://www.pragmaticplay.com/en/games/caishens-cash-pots/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/caishens-cash-pots/", checkedAt: 2026-11-01 }

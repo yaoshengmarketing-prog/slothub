@@ -16,6 +16,7 @@ gameId: "vswayscongcash"
 image: { src: /assets/games/congo-cash-xl-pragmatic-play.png, alt: Pragmatic Play 官方 Congo Cash XL 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Congo-Cash-XL_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "收集至少 1 個免費遊戲寶石，觸發免費遊戲回合；起始次數為各寶石所累積的免費遊戲總數，規則列出 8 至 100 次。"
 source: { label: Pragmatic Play 官方 Congo Cash XL 單款頁, url: "https://www.pragmaticplay.com/en/games/congo-cash-xl/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/congo-cash-xl/", checkedAt: 2026-11-02 }

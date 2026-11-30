@@ -17,6 +17,7 @@ gameId: "vs50frenzy"
 image: { src: /assets/games/deep-sea-frenzy-pragmatic-play.png, alt: Pragmatic Play 官方 Deep Sea Frenzy 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/09/Deep-Sea-Frenzy_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現至少 8 個現金符號，且第 5 軸出現收集符號，觸發 5 次免費旋轉；若該收集符號帶有 +1 SPIN，則以 6 次開始。啟用底注時，門檻為至少 7 個現金符號及第 5 軸收集符號。回合中再出現 +1 SPIN 收集符號可加 1 次。"
 source: { label: Pragmatic Play 官方 Deep Sea Frenzy 單款頁, url: "https://www.pragmaticplay.com/en/games/deep-sea-frenzy/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/deep-sea-frenzy/", checkedAt: 2026-11-01 }

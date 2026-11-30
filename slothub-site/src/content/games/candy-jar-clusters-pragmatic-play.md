@@ -13,6 +13,7 @@ gameId: "vs20cjcluster"
 image: { src: /assets/games/candy-jar-clusters-pragmatic-play.png, alt: Pragmatic Play 官方 Candy Jar Clusters™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/11/Candy-Jar-Cluster_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "收集紅色、黃色或綠色糖果時，可能隨機觸發免費旋轉功能；一般獲得 10 次，若免費旋轉變換器啟動則為 11 至 14 次，回合中 EXTRA FREE SPIN 符號可再加 1 次。"
 source: { label: Pragmatic Play 官方 Candy Jar Clusters™ 單款頁, url: "https://www.pragmaticplay.com/en/games/candy-jar-clusters/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/candy-jar-clusters/", checkedAt: 2026-11-05 }

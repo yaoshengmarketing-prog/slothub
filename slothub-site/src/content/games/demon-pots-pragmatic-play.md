@@ -15,6 +15,7 @@ gameId: "vs40demonpots"
 image: { src: /assets/games/demon-pots-pragmatic-play.png, alt: Pragmatic Play 官方 Demon Pots™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/09/Demon-Pots_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "免費旋轉罐子啟動時，觸發 6 次免費旋轉；回合中再次啟動可再加 6 次。"
 source: { label: Pragmatic Play 官方 Demon Pots™ 單款頁, url: "https://www.pragmaticplay.com/en/games/demon-pots/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/demon-pots/", checkedAt: 2026-11-05 }

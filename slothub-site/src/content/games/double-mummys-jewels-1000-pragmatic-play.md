@@ -15,6 +15,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/double-mummys-jewels-1000-pragmatic-play.png, alt: Pragmatic Play 官方 Double Mummy’s Jewels 1000 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/11/Double-Mummys-Jewels-1000_339x180_EN.png", retrievedAt: 2026-11-21 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 source: { label: Pragmatic Play 官方 Double Mummy’s Jewels 1000 單款頁, url: "https://www.pragmaticplay.com/en/games/double-mummys-jewels-1000/", checkedAt: 2026-11-21 }
 sources:
   - { label: Pragmatic Play 官方單款玩法頁, url: "https://www.pragmaticplay.com/en/games/double-mummys-jewels-1000/", checkedAt: 2026-11-21 }

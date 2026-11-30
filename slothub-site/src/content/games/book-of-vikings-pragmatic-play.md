@@ -17,6 +17,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/book-of-vikings-pragmatic-play.png, alt: Pragmatic Play 官方 Book of Vikings 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/06/BOV__EN_339x180.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉軸任意位置出現至少 3 個 Scatter 符號，觸發 10 次免費旋轉；回合中再出現至少 3 個可加 10 次，且再觸發次數不限。"
 source: { label: Pragmatic Play 官方 Book of Vikings 單款頁, url: "https://www.pragmaticplay.com/en/games/book-of-vikings/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/book-of-vikings/", checkedAt: 2026-11-09 }

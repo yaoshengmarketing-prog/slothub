@@ -17,6 +17,7 @@ rtpVariants: [96.49]
 image: { src: /assets/games/day-of-dead-pragmatic-play.png, alt: Pragmatic Play 官方 Day of Dead 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/Day-of-Dead_339x180-2.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 source: { label: Pragmatic Play 官方 Day of Dead 單款頁, url: "https://www.pragmaticplay.com/en/games/day-of-dead/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/day-of-dead/", checkedAt: 2026-11-09 }
