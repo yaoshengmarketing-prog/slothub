@@ -13,7 +13,8 @@ rows: 3
 winMechanism: paylines
 winCount: 2
 paylines: "2 Lines"
-bonusFeatures: ["Official release month: 2024-10"]
+bonusFeatures: ["Collect Symbol", "Mystery Jackpot", "Multi Volcano", "Eruption", "Life Volcano", "Grow Volcano"]
+releaseDate: 2024-10-10
 image: { src: /assets/games/bng-3-coin-volcanoes.png, alt: "BNG 官方《3座金爆火山》標誌", sourceUrl: "https://asia.bng.games/media/public/3_coin_volcanoes/3_coin_volcanoes_logo_ncsjc.png", retrievedAt: 2026-11-30 }
 editorialFeatured: false
 status: published

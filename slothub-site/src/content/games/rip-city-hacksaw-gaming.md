@@ -1,5 +1,6 @@
 ---
 name: Rip City
+displayNameZhHant: "RIP城市"
 aliases: [R.I.P. City]
 relatedGames: []
 provider: hacksaw-gaming
@@ -9,6 +10,7 @@ summary: Hacksaw Gaming 原廠《Rip City》為 5×5、19 條賠線老虎機；�
 rtp: 96.22
 rtpVariants: [96.22, 94.27, 92.32, 88.02]
 volatilityOriginal: "3 / 5"
+volatilityNormalized: medium
 maxWinMultiplier: 12500
 maxWinLabelOriginal: "12 500x"
 reels: 5x5

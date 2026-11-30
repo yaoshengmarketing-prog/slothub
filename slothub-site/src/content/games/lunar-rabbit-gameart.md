@@ -1,11 +1,14 @@
 ---
 name: Lunar Rabbit
+displayNameZhHant: "月兔"
 aliases: []
 relatedGames: []
 provider: gameart
 primaryType: slots
 subtypes: [video-slots]
-summary: "GameArt 官方《Lunar Rabbit》介紹群集消除、免費旋轉與獎勵玩法；RTP、波動度與整款遊戲最高倍數原廠未公布。"
+summary: "GameArt 官方《Lunar Rabbit》介紹群集消除、免費旋轉與獎勵玩法，並列出 Very High 波動度；RTP 與整款遊戲最高倍數原廠未公布。"
+volatilityOriginal: Very High
+volatilityNormalized: very-high
 reels: 7x7
 rows: 7
 winMechanism: cluster-pays

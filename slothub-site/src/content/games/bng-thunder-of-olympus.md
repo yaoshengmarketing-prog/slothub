@@ -13,7 +13,8 @@ rows: 3
 winMechanism: paylines
 winCount: 25
 paylines: "25 Lines"
-bonusFeatures: ["Official release month: 2020-09"]
+bonusFeatures: ["Bonus Game", "Free Spins", "Jackpot Bonus"]
+releaseDate: 2020-09-24
 image: { src: /assets/games/bng-thunder-of-olympus.png, alt: "BNG 官方《諸神之戰－集鴻運》標誌", sourceUrl: "https://asia.bng.games/media/public/thunder_of_olympus/thunder_of_olympus_logo_dhnxt.png", retrievedAt: 2026-11-30 }
 editorialFeatured: false
 status: published

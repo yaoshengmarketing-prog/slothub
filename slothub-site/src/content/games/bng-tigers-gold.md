@@ -13,7 +13,8 @@ rows: 3
 winMechanism: paylines
 winCount: 25
 paylines: "25 Lines"
-bonusFeatures: ["Official release month: 2020-01"]
+bonusFeatures: ["Bonus Game", "Free Spins", "Jackpot Bonus"]
+releaseDate: 2020-01-30
 image: { src: /assets/games/bng-tigers-gold.png, alt: "BNG 官方《福虎生風－集鴻運》標誌", sourceUrl: "https://asia.bng.games/media/public/tigers_gold/tigers_gold_logo_vznqu.png", retrievedAt: 2026-11-30 }
 editorialFeatured: false
 status: published

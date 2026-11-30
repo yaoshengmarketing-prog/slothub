@@ -16,7 +16,7 @@ maxWinLabelOriginal: "20000X"
 reels: "6x6"
 rows: 6
 winMechanism: cluster-pays
-paylines: "5+ cluster pays"
+paylines: "Cluster Pays"
 bonusFeatures: ["Roaming Multiplier", "Power Ups", "Free Spins Bonus", "Super Free Spins Bonus"]
 minBet: 0.2
 maxBet: 100

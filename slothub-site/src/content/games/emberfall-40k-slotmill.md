@@ -16,7 +16,7 @@ maxWinLabelOriginal: "40000X"
 reels: "6x6"
 rows: 6
 winMechanism: pay-anywhere
-paylines: "8+ cluster pays"
+paylines: "8+ Scatter Pays"
 bonusFeatures: ["Super Bonus", "Free Spins", "Super Free Spins", "Super Mode Super Free Spins"]
 minBet: 0.2
 maxBet: 50

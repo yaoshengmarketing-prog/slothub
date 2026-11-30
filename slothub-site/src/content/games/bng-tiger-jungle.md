@@ -13,7 +13,8 @@ rows: 3
 winMechanism: paylines
 winCount: 25
 paylines: "25 Lines"
-bonusFeatures: ["Official release month: 2021-09"]
+bonusFeatures: ["Collect Bonus", "Sticky Wilds", "Free Spins"]
+releaseDate: 2021-09-23
 image: { src: /assets/games/bng-tiger-jungle.png, alt: "BNG 官方《叢林之王－集鴻運》標誌", sourceUrl: "https://asia.bng.games/media/public/tiger_jungle/tiger_jungle_logo_ynhxz.png", retrievedAt: 2026-11-30 }
 editorialFeatured: false
 status: published

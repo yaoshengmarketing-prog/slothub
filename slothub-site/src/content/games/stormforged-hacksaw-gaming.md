@@ -1,5 +1,6 @@
 ---
 name: Stormforged
+displayNameZhHant: "風暴聚集"
 aliases: []
 relatedGames: []
 provider: hacksaw-gaming

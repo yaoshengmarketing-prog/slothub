@@ -13,7 +13,8 @@ rows: 3
 winMechanism: paylines
 winCount: 25
 paylines: "25 Lines"
-bonusFeatures: ["Official release month: 2019-11"]
+bonusFeatures: ["Hold and Win", "Free Spins", "Jackpot Bonus"]
+releaseDate: 2019-11-28
 image: { src: /assets/games/bng-sun-of-egypt.png, alt: "BNG 官方《太陽神殿－集鴻運》標誌", sourceUrl: "https://asia.bng.games/media/public/sun_of_egypt/sun_of_egypt_logo_timsf.png", retrievedAt: 2026-11-30 }
 editorialFeatured: false
 status: published
