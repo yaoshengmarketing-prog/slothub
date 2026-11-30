@@ -1,0 +1,32 @@
+---
+const models = [
+  { name: '模型 A', hits: 48, payout: 2, misses: 52, color: '#267b73' },
+  { name: '模型 B', hits: 12, payout: 8, misses: 88, color: '#9b5d25' },
+];
+---
+<figure class="rtp-models" aria-labelledby="rtp-models-title">
+  <h2 id="rtp-models-title">兩種 96% 的結果分布</h2>
+  <div class="rtp-models-grid">
+    {models.map((model) => <section aria-label={`${model.name}：100 格中 ${model.hits} 格派 ${model.payout}，${model.misses} 格派 0`}>
+      <h3>{model.name}</h3>
+      <div class="rtp-cells" role="img" aria-label={`${model.hits} 格派 ${model.payout}；${model.misses} 格派 0`}>
+        {Array.from({ length: 100 }, (_, index) => <span class:list={{ hit: index < model.hits }} style={`--model-color:${model.color}`} aria-hidden="true"></span>)}
+      </div>
+      <p>{model.hits} 格 × {model.payout} ＋ {model.misses} 格 × 0 ＝ <strong>96</strong></p>
+      <p>每次成本 1；理論 RTP <strong>96%</strong>，有派獎的結果比例 <strong>{model.hits}%</strong>。</p>
+    </section>)}
+  </div>
+  <figcaption>100 格是所有可能結果，不代表連續 100 轉；這是本站算術示範，不對應任何真實遊戲。</figcaption>
+</figure>
+<style>
+  .rtp-models { margin: 2rem 0; padding: clamp(1rem,3vw,2rem); border: 1px solid #d7dfda; border-radius: 1rem; background: #f7faf7; }
+  .rtp-models h2 { margin-top: 0; }
+  .rtp-models-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); }
+  .rtp-models section { padding: 1rem; border-radius: .75rem; background: white; }
+  .rtp-models h3 { margin: 0 0 .75rem; }
+  .rtp-cells { display: grid; grid-template-columns: repeat(10,minmax(0,1fr)); gap: 3px; max-width: 22rem; }
+  .rtp-cells span { aspect-ratio: 1; border: 1px solid #bcc7c1; border-radius: 2px; background: #eef1ee; }
+  .rtp-cells span.hit { background: var(--model-color); border-color: var(--model-color); }
+  .rtp-models p { margin: .65rem 0 0; line-height: 1.5; }
+  .rtp-models figcaption { margin-top: 1rem; font-size: .9rem; line-height: 1.5; }
+</style>
