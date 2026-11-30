@@ -70,7 +70,7 @@ updatedAt: 2026-11-30
 | 《戰神賽特2－覺醒之力》免費遊戲中 | 再出現三個以上 SCATTER，加 5 回合，原廠寫明最多累積到 100 回合。 | 看剩餘回合和總倍數，這裡的變化都有規則可以對。 |
 
 <figure class="guide-source-figure">
-  <img src="/assets/guides/slot-room-selection-and-signals/161-C.png" alt="ATG《戰神賽特 2》原廠規則：主遊戲四個以上 SCATTER 得到 15 回合免費遊戲，免費遊戲中三個以上 SCATTER 加 5 回合，最多 100 回合" width="1600" height="135" loading="lazy" />
+  <img src="/assets/guides/slot-room-selection-and-signals/161-C.png" alt="ATG《戰神賽特 2》原廠規則：主遊戲四個以上 SCATTER 得到 15 回合免費遊戲，免費遊戲中三個以上 SCATTER 加 5 回合，最多 100 回合" width="904" height="288" loading="lazy" />
   <figcaption>圖：ATG 官方遊戲頁</figcaption>
 </figure>
 
