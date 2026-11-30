@@ -4,6 +4,7 @@ originalName: "Graffiti Rush"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Graffiti Rush 是 4 軸、4 列老虎機，RTP 96.75%、中波動度，最高可贏 5,000 倍。黏著圖案功能的倍數最高 100 倍；3 個 Scatter 觸發 10 次免費旋轉，期間與黏著圖案相同的圖案也會變成黏著圖案。官方未明列賠線或 Ways 數，本站保留缺值。"
 volatility: medium
 releaseDate: 2025-03-17

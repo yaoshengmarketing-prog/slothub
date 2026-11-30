@@ -4,6 +4,7 @@ originalName: "Midas Fortune"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發至少 8 次免費旋轉。"
 summary: "Midas Fortune 是 5×5 符號組合電子遊戲。Midas Gold 功能在至少 3 個金色符號水平或垂直相連時，會將它們轉成 Wild；出現 3 個 Scatter 可獲至少 8 次免費旋轉。官方列 RTP 96.73%、中波動度及最高 5,000 倍，未明列賠線或 Ways 數。"
 rtp: 96.73
 volatilityOriginal: Medium

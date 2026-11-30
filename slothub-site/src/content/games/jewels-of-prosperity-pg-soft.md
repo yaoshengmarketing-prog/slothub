@@ -4,6 +4,7 @@ originalName: "Jewels of Prosperity"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "任意位置出現至少 3 個 Scatter 符號，觸發 7 次免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Jewels of Prosperity 是6 軸、4 列的電子遊戲，列 RTP 96.73%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及Wild 符號、免費旋轉、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.73
 volatilityOriginal: Medium
