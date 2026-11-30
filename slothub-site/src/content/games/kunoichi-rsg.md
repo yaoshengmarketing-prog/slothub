@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個忍法免費遊戲符號，觸發免費遊戲。"
 summary: RSG 官方單款頁確認《女忍者》為老虎機，標示243路及最高 4800 倍。
 maxWinMultiplier: 4800
 maxWinLabelOriginal: "最大倍數 4800X"
