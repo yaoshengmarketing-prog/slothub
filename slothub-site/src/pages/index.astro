@@ -5,7 +5,11 @@ import SearchHub from '../components/SearchHub';
 import { loadPublishedGameCatalog } from '../lib/game-catalog';
 import { buildPublishedSearchCatalog } from '../lib/search-catalog';
 import { createGuideRelationshipIndex, relationshipSearchItems } from '../lib/guide-relationship-catalog';
+import { rankTaiwanHotGames } from '../lib/tw-hot-games';
+import queueCsv from '../../data/tw-casino-queue/queue.csv?raw';
 const { games, providers: providerEntries } = await loadPublishedGameCatalog();
+const hotGames = rankTaiwanHotGames(games, queueCsv).slice(0, 24);
+const searchExamples = hotGames.filter((game) => /[\u3400-\u9fff]/u.test(game.name)).slice(0, 2).map((game) => game.name);
 const guides=(await getCollection('guides')).filter(x=>x.data.status==='published');
 const relationships=createGuideRelationshipIndex(guides,games);
 const searchItems=buildPublishedSearchCatalog(games,providerEntries,guides,relationshipSearchItems(relationships));
@@ -23,9 +27,18 @@ const schema={'@context':'https://schema.org','@type':'WebSite',name:'Slot Hub',
   <section class="home-v3-stage shell">
     <div class="hero-kicker"><span>GAME DATA / KNOWLEDGE / DISCOVERY</span><i>資料持續核對</i></div>
     <div class="home-v3-head">
-      <div class="home-v3-copy"><p class="eyebrow">SLOT HUB</p><h1>用你記得的線索，<br/><em>找到並看懂<span class="keep">老虎機。</span></em></h1><p>搜尋名稱、從廠商開始，或先看懂某個玩法。Slot Hub 會保留來源、版本與未知欄位，不用排行榜替你猜答案。</p></div>
-      <div class="home-v3-search" id="home-search"><SearchHub items={searchItems} compact client:load/><dl class="home-v3-counts"><div><dt>遊戲</dt><dd>{games.length}</dd></div><div><dt>廠商</dt><dd>{providerEntries.length}</dd></div><div><dt>教學</dt><dd>{guides.length}</dd></div></dl></div>
+      <div class="home-v3-copy"><p class="eyebrow">SLOT HUB</p><h1>用你記得的線索，<br/><em>找到並看懂<span class="keep">老虎機。</span></em></h1><p>搜尋名稱、從廠商開始，或先看懂某個玩法。Slot Hub 會保留來源、版本與未知欄位，不替你猜獲利結果。</p></div>
+      <div class="home-v3-search" id="home-search"><SearchHub items={searchItems} placeholder={`例如：${searchExamples.join('、')}`} compact client:load/><dl class="home-v3-counts"><div><dt>遊戲</dt><dd>{games.length}</dd></div><div><dt>廠商</dt><dd>{providerEntries.length}</dd></div><div><dt>教學</dt><dd>{guides.length}</dd></div></dl></div>
     </div>
+  </section>
+
+  <section class="home-hot-games shell" aria-labelledby="home-hot-games-title">
+    <header class="home-hot-games__head"><div><p class="eyebrow">TAIWAN GAME DISCOVERY</p><h2 id="home-hot-games-title">台灣熱門老虎機</h2></div><p>從台灣遊戲大廳常見的已收錄遊戲開始，點開資料頁查看玩法與原廠來源。</p></header>
+    <div class="home-hot-games__grid">{hotGames.map((game) => <a class="home-hot-games__card" href={game.url}>
+      <span class="home-hot-games__image">{game.image ? <img src={game.image.src} alt="" loading="lazy" /> : <span aria-hidden="true">{game.name.slice(0, 1)}</span>}</span>
+      <span class="home-hot-games__body"><strong>{game.name}</strong><span>{game.providerName}</span></span>
+    </a>)}</div>
+    <a class="home-hot-games__more" href="/games/">瀏覽完整遊戲庫 →</a>
   </section>
 
   <section class="home-v3-routes shell" aria-labelledby="home-routes-title"><div class="home-v3-route-head"><div><p class="eyebrow">CHOOSE A START</p><h2 id="home-routes-title">你現在記得什麼？</h2></div><p>四條路都會回到同一份遊戲與來源資料，你可以隨時換一種找法。</p></div><ol>{intentRoutes.map((route)=><li><span>{route.index}</span><div><h3>{route.title}</h3><p>{route.description}</p></div><a href={route.href} data-home-intent-route={route.index}>{route.action} →</a></li>)}</ol></section>

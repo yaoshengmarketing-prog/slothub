@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { rankSearch } from '../lib/search.js';
 import type { SearchItem as Item } from '../lib/search.js';
 import { readSearchQuery, searchStateUrl, writeCanonicalHistory } from '../lib/core-flow-state.mjs';
-export default function SearchHub({items, compact=false, urlState=false}:{items:Item[];compact?:boolean;urlState?:boolean}) {
+export default function SearchHub({items, compact=false, urlState=false, placeholder='例如：Chaos Crew、Slotmill、RTP'}:{items:Item[];compact?:boolean;urlState?:boolean;placeholder?:string}) {
   const [q,setQ]=useState('');
   const replaceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => {
@@ -68,7 +68,7 @@ export default function SearchHub({items, compact=false, urlState=false}:{items:
   }[kind]);
   return <div className={`search-hub ${compact?'compact':''}`}>
     <label htmlFor="site-search">搜尋遊戲、廠商或教學</label>
-    <form className="search-field" action="/search/" method="get" onSubmit={submit}><span aria-hidden="true">⌕</span><input id="site-search" name="q" value={q} onChange={e=>updateQuery(e.target.value)} onKeyDown={submitFromInput} placeholder="例如：Chaos Crew、Slotmill、RTP" autoComplete="off"/><button className="button primary" type="submit">搜尋</button></form>
+    <form className="search-field" action="/search/" method="get" onSubmit={submit}><span aria-hidden="true">⌕</span><input id="site-search" name="q" value={q} onChange={e=>updateQuery(e.target.value)} onKeyDown={submitFromInput} placeholder={placeholder} autoComplete="off"/><button className="button primary" type="submit">搜尋</button></form>
     {!hasQuery && !compact && <div className="search-start-guide"><p>可以輸入繁中名稱、原文名稱、別名、遊戲廠商或想了解的概念。</p><nav aria-label="其他找遊戲入口"><a href="/games/">依條件找遊戲</a><a href="/providers/">從遊戲廠商開始</a><a href="/slots/">從玩法與資料開始</a><a href="/guide/">瀏覽全部教學</a></nav></div>}
     {hasQuery && <div className="search-results" aria-label="搜尋結果" aria-live="polite">
       {results.length ? <>
