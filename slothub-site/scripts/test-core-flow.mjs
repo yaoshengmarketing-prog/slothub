@@ -110,7 +110,7 @@ assert.match(header, /aria-expanded="false"/, 'The mobile navigation must expose
 assert.match(header, /event\.key !== 'Escape'/, 'The mobile navigation must support keyboard dismissal');
 assert.match(gameDetail, /href="\/games\/">前往遊戲庫 →<\/a>/, 'The fixed game-library link must not imply filter-state restoration');
 assert.equal((home.match(/data-home-intent-route=/g) ?? []).length, 1, 'Astro source must project the four homepage routes from one definition');
-assert.match(home, /<SearchHub items=\{searchItems\} compact client:load\/>/, 'Homepage Search must retain the compact handoff presentation');
+assert.match(home, /<SearchHub items=\{searchItems\} placeholder=\{[^\n]+\} compact client:load\/>/, 'Homepage Search must retain the compact handoff presentation');
 assert.match(home, /data-home-beginner-guide/, 'Homepage must link first-time visitors to the existing Beginners Guide owner');
 assert.doesNotMatch(home, /<GameExplorer\b/, 'Homepage must not duplicate the full Explorer owner');
 assert.match(compare, /<table className="compare-table"/, 'Compare v2 must use a semantic table');
