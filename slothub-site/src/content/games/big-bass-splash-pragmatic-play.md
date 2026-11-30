@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Splash 在基本遊戲出現 3、4 或 5 個 Scatter 時，分別提供 10、15 或 20 次免費旋轉。免費旋轉期間，Wild 可收集同時出現的金錢符號；每累積第四個 Wild 可再獲得 10 次免費旋轉，並依次啟用 2 倍、3 倍、10 倍收集倍數。獎勵開始前可能隨機加入最多五種修飾效果，官方列出的 RTP 為 96.71%。
+freeGameTrigger: 出現 3、4 或 5 個 Scatter 符號，分別觸發 10、15 或 20 次免費旋轉。
 rtp: 96.71
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "maximum win of 5,000x"

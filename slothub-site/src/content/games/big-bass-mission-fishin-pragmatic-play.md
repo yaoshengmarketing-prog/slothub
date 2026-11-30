@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Mission Fishin’ 是 Big Bass 系列的釣魚冒險老虎機。三個以上魚形 Scatter 讓玩家選擇免費旋轉或 Stack the Cash 獎勵，後者以魚幣與重轉收集獎金。
+freeGameTrigger: 任意位置出現至少 3 個魚 Scatter 符號，可選擇免費旋轉或 Stack the Cash 獎勵。
 features: [scatter, free-spins, respins, multiplier, cash-collection]
 bonusFeatures: [three or more fish Scatters open a choice of Free Spins or Stack the Cash, Fisherman collects fish cash values, Stack the Cash respins reset when a fish coin lands]
 gameId: "vs10bbfmission"

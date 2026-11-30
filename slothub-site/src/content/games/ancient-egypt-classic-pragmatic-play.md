@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Ancient Egypt Classic™ 是 5 軸 3 列、10 條賠線的老虎機。三個 Scattered Wild 可觸發免費旋轉；免費旋轉中會揭示一個擴展特殊符號，該符號可在任意位置賠付。官方頁列示 RTP 96.51%。
+freeGameTrigger: 出現 3 個 Scattered Wild 符號，觸發免費旋轉。
 rtp: 96.51
 releaseDate: 2018-10-31
 reels: 5x3

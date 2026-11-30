@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Halloween 2 是系列萬聖節續作。三至五個 Scatter 分別帶來十至二十次免費旋轉，獎勵前隨機選擇加強功能。每第四個漁夫可再帶來十次免費旋轉，並逐步提升獎勵倍數。
+freeGameTrigger: 主遊戲出現 3 至 5 個 Scatter 符號，觸發 10 至 20 次免費旋轉。
 maxWinMultiplier: 5000
 releaseDate: 2024-10-21
 features: [wild, scatter, free-spins, multiplier, cash-collection]
