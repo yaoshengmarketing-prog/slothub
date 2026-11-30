@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Win Win Fish Prawn Crab 是 6 軸電子遊戲，第 1、6 軸為 4 格，其餘為 5 格。收集 3、4 或 5 個 Free Spin 符號會分別觸發帶 3、4 或 5 條生命的免費旋轉，期間可重設生命次數並有遞增倍數。官方列 RTP 96.72%、低波動度與最高 20,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "收集 3、4 或 5 個 Free Spin 符號，觸發免費旋轉功能，分別獲得 3、4 或 5 條命；期間有機會重設命數。"
 rtp: 96.72
 volatilityOriginal: Low
 volatilityNormalized: low

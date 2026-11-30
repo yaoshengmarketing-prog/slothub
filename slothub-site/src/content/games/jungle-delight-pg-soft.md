@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Jungle Delight 是5 軸、3 列的電子遊戲，列 RTP 96.03%、Medium 波動度及最高可贏 15,000 倍。官方說明提及 Mystery Box 圖示，以及 Scatter 觸發的免費旋轉與黏附圖示。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，分別觸發 8、10 或 15 次免費旋轉。"
 rtp: 96.03
 volatilityOriginal: Medium
 volatilityNormalized: medium

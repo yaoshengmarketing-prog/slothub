@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁確認 Touchdown Wins 是 3 軸電子遊戲，第一與第三軸各 2 列，中間軸 3 列；列 RTP 96.74%、Medium 波動度及最高可贏 5,000 倍。得獎可啟動倍數，免費旋轉中的倍數最高 x2048；遊戲可能隨機觸發 8 次免費旋轉，並將所有倍數加倍。官方未明列賠線或 Ways 數，本站保留缺值。
+freeGameTrigger: "可隨機觸發 8 次免費旋轉，期間所有倍率加倍。"
 rtp: 96.74
 volatilityOriginal: Medium
 volatilityNormalized: medium

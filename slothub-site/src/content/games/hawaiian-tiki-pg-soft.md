@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hawaiian Tiki 是 6 軸電子遊戲，軸高依序為 3、4、5、5、4、3 格。中獎後，第 3、4 軸的 Wild 會保留，並在最下方 Wild 下方新增 Wild；集滿 3 個 Scatter 可獲 12 次免費旋轉。官方列 RTP 96.76%、中波動度與最高 2,500 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "收集 3 個 Scatter 符號，獲得 12 次免費旋轉。"
 rtp: 96.76
 volatilityOriginal: Medium
 volatilityNormalized: medium

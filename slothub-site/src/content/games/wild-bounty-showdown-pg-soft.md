@@ -6,6 +6,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Wild Bounty Showdown 是 6 軸電子遊戲，軸高依序為 3、4、5、5、4、3 格，設有金框符號與遞增倍數。3 個 Scatter 可觸發免費旋轉，每次從 8 倍開始；免費旋轉中若有中獎符號，倍數會再翻倍。官方列 RTP 96.75%、高波動度與最高 5,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發免費旋轉；每次免費旋轉以 x8 獎金倍率開始，若轉輪上有至少 1 個得獎符號，倍率加倍。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

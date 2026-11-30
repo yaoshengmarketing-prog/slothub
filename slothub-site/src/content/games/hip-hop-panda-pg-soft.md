@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Hip Hop Panda 是3 軸、3 列的電子遊戲，列 RTP 95.75%、Medium 波動度及最高可贏 600 倍。官方說明提及 Chain Combo 玩法、Bomb 清除圖示，以及免費旋轉中的較高獎勵倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "每次旋轉結束時，轉輪任意位置出現至少 1 個 Free Spins 符號，即觸發免費旋轉，每個符號給予 3 次；免費旋轉期間每出現 1 個同類符號再加 3 次。"
 rtp: 95.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

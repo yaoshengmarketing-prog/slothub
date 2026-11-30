@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 summary: "PG SOFT 官方單款頁確認 Tree Of Fortune 是電子遊戲，列 RTP 95.01%、Medium 波動度及最高可贏 5,000 倍。官方長述明列 30 線，紅包盛開可給免費旋轉，搖樹與金色紅包另有獎勵功能。"
+freeGameTrigger: "財富樹上的紅包完全盛開時，可獲得免費旋轉。"
 rtp: 95.01
 volatilityOriginal: Medium
 volatilityNormalized: medium

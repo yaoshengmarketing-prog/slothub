@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Mafia Mayhem 是 6 軸老虎機，前兩軸各 3 列，後四軸各 4 列；RTP 96.77%、高波動度，最高可贏 10,000 倍。黏性 Wild 可轉為倍數圖案；每次旋轉結束時，所有 Wild 都會轉成 2 至 100 倍的倍數圖案。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 15 次免費旋轉；每多 1 個 Scatter 再加 2 次。每次旋轉結束時，所有 Wild 轉為 x2 至 x100 的倍率符號；免費旋轉可再次觸發。"
 rtp: 96.77
 volatilityOriginal: High
 volatilityNormalized: high

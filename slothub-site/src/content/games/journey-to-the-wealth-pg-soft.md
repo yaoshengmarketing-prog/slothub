@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Journey To The Wealth 是5 軸、3 列的電子遊戲，列 RTP 96.39%、Medium 波動度及最高可贏 8,000 倍。官方玩法說明提及Wild 符號、免費旋轉、重轉、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "第 2、3、4 軸任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉；期間累積 3、6、9 或 12 個 Wild 符號時，每次再加 2 次免費旋轉，並依門檻將指定角色符號轉為 Wild。"
 rtp: 96.39
 volatilityOriginal: Medium
 volatilityNormalized: medium

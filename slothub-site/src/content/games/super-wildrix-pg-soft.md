@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Super Wildrix 是 5 軸、5 列的老虎機，RTP 96.75%、高波動度，最高可贏 20,000 倍。擴展 Wild 可帶倍數；5 個 Scatter 觸發 20 次免費旋轉，倍數轉輪最高 x100。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 5 個 Scatter 符號，觸發 20 次免費旋轉；每次免費旋轉的倍率轉盤最高可顯示 x100，轉輪上 Wildrix 符號的 x2 倍率會乘上轉盤顯示的倍率。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

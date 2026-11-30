@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Honey Trap of Diao Chan 是電子遊戲，列 RTP 96.96%、High 波動度及最高可贏 100,000 倍。官方說明指出角色選擇影響免費遊戲獎勵：Dong Zhuo 倍數、Diao Chan 擴展 Wild，Lu Bu 高額贏分。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "主遊戲任意位置出現 2 個 Scatter，可獲 1 次隨機角色免費旋轉；出現至少 3 個 Scatter，觸發免費旋轉功能，可選貂蟬 8 次、董卓 10 次或呂布 12 次。由 4 或 5 個 Scatter 觸發時，該輪獎金分別乘以 x2 或 x4。"
 rtp: 96.96
 volatilityOriginal: High
 volatilityNormalized: high

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Oishi Delights 是 5 軸、8 列老虎機，RTP 96.75%、高波動度，最高可贏 10,000 倍。帶風鈴的中獎圖案會啟動或提高倍數，倍數最高 1,024 倍；3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

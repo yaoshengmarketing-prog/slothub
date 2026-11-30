@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Piggy Gold 是3 軸、1 列的電子遊戲，列 RTP 95.86%、Medium 波動度及最高可贏 5,000 倍。官方說明指出第 2 軸出現 2、5 或 10 倍 Wild 且形成贏分時會套用該倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 95.86
 volatilityOriginal: Medium
 volatilityNormalized: medium
