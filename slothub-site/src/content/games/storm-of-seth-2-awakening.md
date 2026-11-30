@@ -33,9 +33,3 @@ demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested"
 lastVerifiedAt: 2026-08-28
 updatedAt: 2026-08-28
 ---
-
-## 原廠規則問答
-
-### 主遊戲看到三個 SCATTER 有用嗎？
-
-ATG 原廠寫的是主遊戲出現 **4 個以上 SCATTER**才進入免費遊戲；三個尚未達到入口條件。進入免費遊戲後，**再次出現 3 個以上 SCATTER**才會增加 5 回合。這兩個條件適用的階段不同，不能混在一起看。

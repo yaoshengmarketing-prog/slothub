@@ -22,9 +22,3 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
-
-## 原廠規則問答
-
-### 看到兩隻白象有用嗎？
-
-RSG 原廠寫的是遊戲中出現 **3 個白象免費遊戲符號**才可進入免費遊戲。兩隻尚未達到該條件；原廠頁沒有說兩隻會保留到下一轉。
