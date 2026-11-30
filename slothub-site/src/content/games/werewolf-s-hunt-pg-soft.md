@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Werewolf's Hunt 是 6 軸老虎機，首尾轉軸各 4 列，中間 4 軸各 5 列；RTP 96.75%、高波動度，最高可贏 10,000 倍。至少 4 個 Scatter 會觸發獎勵功能，期間以滿月圖案得獎會提高倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

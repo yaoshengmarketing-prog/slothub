@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Vampire's Charm 是 5 軸、3 列的電子遊戲，列 RTP 96.75%、Medium 波動度及最高可贏 20,000 倍。官方玩法說明提及隨機擴張符號，以及由 3 至 5 個 Scatter 觸發的免費旋轉；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "轉輪出現 3、4 或 5 個 Scatter 符號時，分別有機會獲得 10、15 或 20 次免費旋轉。"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Knockout Riches 是 5 軸老虎機，RTP 96.75%、高波動度，最高可贏 10,000 倍。第 1、5 軸可由 1 列擴至 3 列，第 2 至 4 軸由 4 列擴至 20 列；Stacked Symbols 功能累積中獎圖案，2 個 Scatter 觸發 5 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "轉輪出現 2 個 Scatter 符號，觸發 5 次免費旋轉。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Rave Party Fever 是 7×7 符號組合電子遊戲。中獎組合涉及三個功能啟動位置時，可觸發 Bass Blast、Mass Transform 與 Wild Deejay 功能。官方列 RTP 96.73%、中波動度及最高 5,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.73
 volatilityOriginal: Medium
 volatilityNormalized: medium

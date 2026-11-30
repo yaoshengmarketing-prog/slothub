@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Mystic Potion 採 6×6 圖案組合，RTP 96.70%、高波動度，最高可贏 10,000 倍。四個相同圖案以方形相連會形成 Big Symbol，帶 2 至 500 倍倍數；3 個 Scatter 觸發 15 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 15 次免費旋轉。"
 rtp: 96.70
 volatilityOriginal: High
 volatilityNormalized: high

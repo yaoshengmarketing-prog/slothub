@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方遊戲資訊顯示 Mayan Destiny 是 3 軸、3 列、5 條賠線的老虎機，RTP 96.74%、高波動度，最高可贏 10,000 倍。Prize Wheel 可給 1、2、5 倍或進入 Bonus；Bonus Wheel 有 2、4、10 倍與 Double 格。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.74
 volatilityOriginal: High
 volatilityNormalized: high

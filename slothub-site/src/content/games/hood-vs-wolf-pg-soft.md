@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Hood vs Wolf 是電子遊戲，列 RTP 95.39%、Medium 波動度及最高可贏 4,000 倍。官方說明有角色對戰與三回合猜拳獎勵模式，可獲免費旋轉或 Wild；Mini Janken 亦涉及第 2、4 軸。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "主遊戲的 Hood 或 Wolf 分數達 18 時，分別啟動對應角色功能；在該功能的猜拳回合中，每贏 1 回合可獲 5 次免費旋轉。"
 rtp: 95.39
 volatilityOriginal: Medium
 volatilityNormalized: medium

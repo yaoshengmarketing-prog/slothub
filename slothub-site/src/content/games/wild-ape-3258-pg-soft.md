@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Wild Ape #3258 是 6 軸、6 列老虎機，RTP 96.73%、高波動度，最高可贏 10,000 倍。主遊戲連續兩次得獎會啟動 Wild Bored Ape 並提高倍數；集齊 4 個 Scatter 可觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 10 次免費旋轉。"
 rtp: 96.73
 volatilityOriginal: High
 volatilityNormalized: high

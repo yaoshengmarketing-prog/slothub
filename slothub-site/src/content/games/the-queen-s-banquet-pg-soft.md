@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 The Queen's Banquet 是 6 軸、5 列的電子遊戲，並描述第 2 至 5 軸下方的額外轉軸。官方列 RTP 96.70%、中波動度與最高 100,000 倍；4 個 Scatter 符號可觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "轉輪出現 4 個 Scatter 符號，觸發 10 次免費旋轉。"
 rtp: 96.70
 volatilityOriginal: Medium
 volatilityNormalized: medium

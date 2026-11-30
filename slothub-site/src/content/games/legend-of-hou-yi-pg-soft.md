@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Legend of Hou Yi 是電子遊戲，列 RTP 95.78%、Low 波動度及最高可贏 5,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "第 2、3、4 軸任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；倍率從 x1 開始，每次免費旋轉後加 1，最後一次最高 x10。"
 rtp: 95.78
 volatilityOriginal: Low
 volatilityNormalized: low

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Wild Heist Cashout 採兩組各 5 軸的階梯式排列，RTP 96.77%、中波動度，最高可贏 2,500 倍。每次旋轉有移動 Wild；竊賊圖案抵達保險庫時，同軸圖案會轉成 Wild，且每次得獎提高倍數。3 個 Scatter 可觸發 8 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 8 次免費旋轉。"
 rtp: 96.77
 volatilityOriginal: Medium
 volatilityNormalized: medium
