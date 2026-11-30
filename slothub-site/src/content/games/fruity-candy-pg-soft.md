@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料以 5-4-5-4-5 描述 Fruity Candy 的排列，RTP 96.75%、高波動度，最高可贏 10,000 倍。遊戲有擴展轉軸及遞增倍數；3 個 Free Spins 圖案觸發 10 次免費旋轉，期間可追加次數，轉軸上方倍數按圖案增加 1、2、3 或 5。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: 出現 3 個 Free Spins 符號，觸發 10 次免費旋轉。
+freeGameTrigger: "出現 3 個 Free Spins 符號，觸發 10 次免費旋轉；期間每次旋轉結束時，每個 Free Spins 符號可再獲 2 次，且轉輪上方的倍率分別增加 1、2、3、5。"
 volatility: high
 rtp: 96.75
 volatilityOriginal: High

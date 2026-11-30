@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Cocktail Nights 是 6 軸、5 列電子遊戲，並描述第 2 至 5 軸下方的額外轉軸。官方列 RTP 96.75%、中波動度與最高 100,000 倍；收集 4 個 Scatter 符號可觸發 10 次免費旋轉，額外 Scatter 可增加次數。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: 收集 4 個 Scatter 符號，觸發 10 次免費旋轉。
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。"
 rtp: 96.75
 volatility: medium
 volatilityOriginal: Medium

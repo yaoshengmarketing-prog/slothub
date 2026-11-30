@@ -16,6 +16,7 @@ gameId: "125"
 image: { src: /assets/games/butterfly-blossom-pg-soft.png, alt: "PG SOFT Butterfly Blossom 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/cc9e1cff-f7b7-4c42-885c-042909529531.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "收集 3 個 Free Spin 符號，觸發 8 次免費旋轉；期間轉輪上方的倍率依序提高至 x3、x6、x9、x15。"
 source: { label: "PG SOFT 官方 Butterfly Blossom 單款頁", url: "https://www.pgsoft.com/en/games/113/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方 Butterfly Blossom 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/113/", checkedAt: 2026-11-29 }

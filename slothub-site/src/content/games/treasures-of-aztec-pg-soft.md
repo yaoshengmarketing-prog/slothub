@@ -6,7 +6,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Treasures of Aztec 是6 軸、5 列的電子遊戲，列 RTP 96.71%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: 轉輪任意位置出現 4 個 Scatter 符號，觸發 10 次免費旋轉。
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。起始獎金倍率為 x2；免費旋轉中若有得獎符號，結算並落下新符號後倍率增加 2。免費旋轉可再次觸發。"
 rtp: 96.71
 volatilityOriginal: Medium
 volatilityNormalized: medium
