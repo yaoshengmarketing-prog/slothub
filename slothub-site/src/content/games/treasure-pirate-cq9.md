@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 242 收錄 Treasure Pirate（海盜尋寶），標示 RTP 96.12%、High 波動及最高 10,000 倍。官方單款新聞使用 Pirate Treasure 字序，但文章連到相同 ID 242 的精確官方遊戲入口，官方客戶端標題及標題圖均為 Treasure Pirate。五個金錢符號由左至右成列可觸發符號面額獎勵；免費遊戲中的海盜船長可收取畫面上的金錢符號數值，銀幣符號另有局部加倍。
+freeGameTrigger: "任意位置出現 3、4 或 5 個神奇羅盤，可抽出隨機免費遊戲場數，最多 40 場；免費遊戲中出現海盜王時，盤面所有金錢圖標乘上獎勵倍數，倍數由 1 倍起，每出現 1 枚銀幣加 1 倍（下一場起生效），最高 100 倍。"
 rtp: 96.12
 volatility: high
 volatilityOriginal: High

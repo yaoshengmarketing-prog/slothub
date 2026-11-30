@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 46 收錄 Wolf Moon（狼月），標示 RTP 96.27%、Medium 波動及整體最高 3,000 倍。官方描述提到免費遊戲及高分圖示升級為 WILD。美國出口唯讀 Demo 顯示相符標題、40 LINES、五欄三列轉輪及 EXTRA PLAY 按鈕；未實際旋轉或投注，未推定按鈕的具體玩法。
+freeGameTrigger: "第 2、3、4 轉輪任意位置各出現 1 個 BONUS 圖標，獲得 5 場免費遊戲；以額外投注進入時，免費遊戲中再觸發除增加場數外，大獎圖標會升級為百搭，免費遊戲最多 25 場。"
 rtp: 96.27
 volatility: medium
 volatilityOriginal: Medium

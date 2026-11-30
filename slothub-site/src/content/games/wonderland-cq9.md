@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 116 收錄 Wonderland（夢遊仙境），標示 RTP 96.09%、Medium 波動及整體最高 3,000 倍。官方敘述稱遊戲採 243 Ways；免費遊戲中，五種特定圖示出現時會向上延伸，並可替代基本圖示，以增加中獎組合機會。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個兔子，分別贏得總押注 5、10 或 50 倍並觸發免費遊戲，可選 15、12、10、8 或 5 場；免費遊戲中以相同條件再觸發，可再得原本所選的場數，最多 100 場。"
 rtp: 96.09
 volatility: medium
 volatilityOriginal: Medium

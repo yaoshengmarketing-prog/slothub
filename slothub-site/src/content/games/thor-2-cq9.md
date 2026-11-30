@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 182 收錄 Thor 2（雷神2），標示 RTP 96.19%、High 波動及整體最高 3,000 倍。官方敘述指出 Wild 出現在指定組合時可獲五場免費遊戲，主遊戲也提供直接購買五場免費遊戲的功能；目錄未提供購買價格或觸發機率。
+freeGameTrigger: "雷神百搭出現在宮殿、船、劍盾或號角的 5 連線得分線上，獲得 5 場免費遊戲；也可在主遊戲購買 5 場免費遊戲。免費遊戲中每個雷神之錘可得到與觸發免費遊戲連線分數相同的獎勵（購買的免費遊戲中獎勵還有機會再乘 2 倍）。"
 rtp: 96.19
 volatility: high
 volatilityOriginal: High

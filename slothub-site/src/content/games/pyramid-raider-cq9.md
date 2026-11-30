@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 112 收錄 Pyramid Raider（盜法老墓），標示 RTP 96.06%、Medium 波動及整體最高 3,000 倍。官方敘述稱遊戲有 7,776 種連線方式，轉輪尺寸在 3×5 至 6×5 之間隨機變化；這是玩法範圍描述，不表示每一局都顯示同一尺寸。
+freeGameTrigger: "出現 3 個以上聖甲蟲之書分散圖標進入免費遊戲，可選擇 3x5 的 15 場、4x5 的 10 場、5x5 的 5 場或 6x5 的 3 場，或選「隨機選擇」分開抽出滾輪高度與場數；免費遊戲中由最左轉輪起連續出現 2 個以上分散圖標再得 3 場，最多 100 場。"
 rtp: 96.06
 volatility: medium
 volatilityOriginal: Medium

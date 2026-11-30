@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 33 收錄 Fire Chibi（火烧连环船），標示 RTP 96.13%、High 波動及整體最高 4,000 倍。官方敘述以赤壁之戰為背景，提到連接兩端的 Wild 船圖示會鎖在轉輪上，文中的 1,500 倍為局部獎勵敘述。美國出口唯讀 Demo 顯示 Fire Chibi、60 LINES、五欄四列轉輪與操作介面；未實際旋轉或投注。
+freeGameTrigger: "任意位置出現 3、4 或 5 個東風旗免費遊戲圖標，分別獲得 10、15 或 25 場免費遊戲；免費遊戲中第 2～5 轉輪出現的連環船百搭會鎖定到免費遊戲結束。"
 rtp: 96.13
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID GB9 收錄原版 Football Fever（足球狂熱），標示 RTP 96.08%、High 波動、最高 15,000 倍及 243 種得獎方式。官方單款新聞說明足球明星圖示與 Wild 可觸發免費遊戲，金球提供額外免費遊戲與倍數，並可使用 Buy Feature 直接進入免費遊戲。手機版 Football Fever M 使用另一個官方 ID GB13，本站分別收錄。
+freeGameTrigger: "任一球星大獎圖標五連線得分且連線上搭配 1 個百搭時，獲得 5 場免費遊戲；免費遊戲中任意位置出現金牌足球即可得分（分數等於觸發免費遊戲的連線分數），並再加 1 場，最多 100 場。也可購買特色直接進入免費遊戲，每出現 1 顆金牌足球額外倍數加 1 倍，最高 5 倍。"
 rtp: 96.08
 volatility: high
 volatilityOriginal: High

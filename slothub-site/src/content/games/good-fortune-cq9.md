@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 50 收錄 Good Fortune（鸿福齐天），標示 RTP 96.19%、Medium 波動及整體最高 3,000 倍。官方描述稱可選擇投注額升級圖示，並有免費遊戲與堆疊高分圖示。美國出口唯讀 Demo 顯示相符標題、243 WAYS、五欄三列轉輪與倍數選項；未實際旋轉或投注，也未推定選項的實際效果。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個鞭炮分散圖標，觸發 10 場免費遊戲，並分別贏得總押注 5、10 或 50 倍。"
 rtp: 96.19
 volatility: medium
 volatilityOriginal: Medium

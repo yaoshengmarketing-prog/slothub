@@ -7,6 +7,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 78 收錄 Apollo（阿波罗），標示 RTP 96.13%、Medium 波動及整體最高 3,000 倍。官方描述稱出現五個盾牌圖示時可獲得 100 次免費遊戲，並提及堆疊圖示及雙向計分。美國出口唯讀 Demo 畫布顯示 APOLLO、40 LINES 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "任意位置出現 3 個以上盾牌，獲得 10 至 100 場免費遊戲，出現 5 個盾牌可獲得 100 場；免費遊戲中也有機會再獲得免費遊戲。"
 rtp: 96.13
 volatility: medium
 volatilityOriginal: Medium

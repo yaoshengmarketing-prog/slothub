@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 188 收錄 Cricket Fever（板球狂热），標示 RTP 95.97%、High 波動及整體最高 5,000 倍。官方敘述指出以板球賽事為主題，免費遊戲可再次觸發。美國出口唯讀 Demo 顯示 Cricket Fever、243 Ways、轉輪與操作介面，未實際旋轉或投注。
+freeGameTrigger: "百搭圖標出現在大獎圖標五連線時觸發免費遊戲，獲得 5 場，最多可累積到 50 場；免費遊戲中任意位置出現板球，即可獲得與觸發免費遊戲連線相同的分數。"
 rtp: 95.97
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 173 收錄 6 Toros（官方中文名稱「666」），標示 RTP 96.06%、Medium 波動及整體最高 7,000 倍。官方敘述指出連接至少六個相同圖示會啟動消除，直到沒有新組合；免費遊戲中每次消除會讓分數加倍，局部倍數最高 100 倍。
+freeGameTrigger: "第一排掉落鈴鐺圖標時，進入 8 場免費遊戲；免費遊戲中每消除一次，倍數增加 2 倍，最高 100 倍。"
 rtp: 96.06
 volatility: medium
 volatilityOriginal: Medium

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 127 收錄 God of War M（直式武圣），標示 RTP 96.10%、Medium 波動及整體最高 3,000 倍。官方敘述將它稱為 God of War 的直式版本，免費遊戲中可選擇五種圖示之一，之後該圖示會出現在轉輪上。美國出口唯讀 Demo 顯示 God of War M、243 Ways、五欄三列轉輪與操作介面；未實際旋轉或投注。
+freeGameTrigger: "由左至右連續出現 3 個以上武聖 BONUS 圖標，進入免費遊戲；進場前可選 20、15、12、9 或 6 場，各對應一種統一的高分圖標，場數越少，該圖標分數越高。"
 rtp: 96.10
 volatility: medium
 volatilityOriginal: Medium

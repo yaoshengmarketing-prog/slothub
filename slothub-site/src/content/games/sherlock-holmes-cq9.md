@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 42 收錄 Sherlock Holmes（福尔摩斯），標示 RTP 96.11%、Medium 波動及整體最高 3,000 倍。官方敘述以解謎探案為題，提到五種免費遊戲模式與最高 30 倍的局部獎勵。美國出口唯讀 Demo 顯示 Sherlock Holmes、243 Ways、五欄三列轉輪及「3 WAY」控制；未操作該控制，也未旋轉或投注。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個懷錶分散圖標觸發免費遊戲，並分別贏得總押注 5、10 或 50 倍；進場前可選 25、20、15、13 或 10 場，含百搭的得分分別隨機乘 2／3／5、3／5／8、5／8／10、8／10／15 或 10／15／30 倍。"
 rtp: 96.11
 volatility: medium
 volatilityOriginal: Medium

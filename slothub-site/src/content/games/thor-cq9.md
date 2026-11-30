@@ -6,6 +6,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 89 收錄 Thor（雷神），標示 RTP 95.96%、High 波動及整體最高 5,000 倍。官方描述稱 WILD 形成指定組合時會進入免費遊戲，免費遊戲中 SCATTER 圖示出現即有獎勵。美國出口唯讀 Demo 畫布顯示 THOR、243 WAYS 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "雷神百搭出現在大獎圖標的 5 連線上，獲得 5 場免費遊戲；免費遊戲中再出現大獎圖標百搭 5 連線可再得 5 場，每個雷神之錘可得到與觸發免費遊戲連線分數相同的獎勵。"
 rtp: 95.96
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 9 收錄 Zhong Kui（钟馗运财），標示 RTP 96.10%、High 波動及整體最高 5,000 倍。官方敘述以鍾馗神話為主題，免費遊戲中的轉輪只出現高賠付圖示。美國出口唯讀 Demo 顯示 ZHONG KUI、243 WAYS、五欄三列轉輪及操作介面，未實際旋轉或投注。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個八卦，觸發 10 場免費遊戲並分別贏得總押注 5、10 或 50 倍；免費遊戲中轉輪只有大獎圖標，再次出現八卦可再得 10 場，最多 100 場。"
 rtp: 96.10
 volatility: high
 volatilityOriginal: High

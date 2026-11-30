@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 230 收錄 Baseball Fever（棒球狂熱），標示 RTP 96.09%、High 波動及最高 10,000 倍。官方單款新聞說明 Wild 可帶來最高 5 倍加成，另有 Spin Again 重轉選項；免費遊戲中出現 Burning Ball 符號即可取得獎勵。新聞將連線組合倍數說為最高 125 倍，目錄對該倍數的敘述角度不同，因此不將 125 倍解讀為單一 Wild 的固定效果。
+freeGameTrigger: "百搭圖標出現在大獎圖標五連線的得分線上時，獲得 5 場免費遊戲；免費遊戲中任意位置出現燃燒球圖標即可直接得分，分數與觸發免費遊戲的連線分數相同。"
 rtp: 96.09
 volatility: high
 volatilityOriginal: High

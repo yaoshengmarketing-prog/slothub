@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 142 收錄 Hephaestus（火神），標示 RTP 96.07%、High 波動及整體最高 4,000 倍。官方描述稱火神以 Super WILD 出現，並隨機將圖示燃成 WILD 火球，文案提及 3,000 倍獎項。美國出口唯讀 Demo 顯示相符標題、243 WAYS 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "由最左轉輪起相鄰出現 3 個免費遊戲圖標，觸發 8 場免費遊戲並贏得總押注 2 倍；免費遊戲中相同條件可再獲得 8 場與 2 倍，可多次再觸發，最多 40 場。"
 rtp: 96.07
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 143 收錄 Fa Cai Fu Wa（发财福娃），標示 RTP 96.09%、Low 波動及整體最高 3,000 倍。官方描述提及三輪免費遊戲、鎖定轉輪上的 WILD，以及超過 1,000 倍的獎項。美國出口唯讀 Demo 起初為黑色載入畫面，稍後顯示相符標題、243 WAY 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "福娃免費遊戲圖標只出現在第 2、3、4 轉輪，由左至右連續出現 3 個時，觸發 10 場免費遊戲；免費遊戲最多 3 回合，每回合出現的福娃會讓下一回合各加 1 場，最後一回合不會出現福娃，最多 70 場。"
 rtp: 96.09
 volatility: low
 volatilityOriginal: Low

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 183 收錄 Wolf Disco（野狼Disco），標示 RTP 96.16%、High 波動及整體最高 6,000 倍。官方敘述將其定位為八〇年代迪斯可風格的復古題材。美國出口唯讀 Demo 顯示相同標題、243 Ways、轉輪及操作介面；官方目錄未提供更具體的獎勵玩法，本站不推測。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 顆銀球，分別贏得總押注 2、5 或 20 倍並獲得 10 場免費遊戲；免費遊戲中每次得分可獲得隨機倍數，最高 100 倍，同樣條件可再獲得免費遊戲。"
 rtp: 96.16
 volatility: high
 volatilityOriginal: High

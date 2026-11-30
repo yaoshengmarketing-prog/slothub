@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 226 收錄 Lucky Tigers（多虎多財），標示 RTP 96.14%、High 波動及最高 4,000 倍。官方單款新聞指出第 1、3、5 軸的鞭炮符號可觸發免費遊戲，並描述相應倍數；官網沒有公開觸發機率。
+freeGameTrigger: "第 1、3、5 轉輪都出現招財鞭炮時，進入免費遊戲並贏得總押注 5 倍；開始前 9 個鞭炮依序爆開，每個隨機加 1、2 或 3 場，決定免費遊戲總場數。免費遊戲中福氣虎百搭會鎖定到結束，得分線上的百搭另乘 1、2 或 3 倍隨機倍數並相加。"
 rtp: 96.14
 volatility: high
 volatilityOriginal: High

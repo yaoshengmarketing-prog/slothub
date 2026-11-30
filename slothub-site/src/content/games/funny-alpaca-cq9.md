@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 54 收錄 Funny Alpaca（火草泥马），標示 RTP 96.07%、High 波動及整體最高 8,000 倍。官方描述稱畫面上連續出現五個 SC 圖示可獲得至多總投注 50 倍分數，另提及最多 50 次免費遊戲。美國出口唯讀 Demo 顯示相符標題、5 LINES 與五欄三列轉輪；未實際旋轉或投注，也未推定 SC 圖示的其他作用。
+freeGameTrigger: "草泥馬百搭出現在大獎圖標的得分連線上時，除連線派彩外另獲得 5 場免費遊戲；免費遊戲中百搭再出現在大獎圖標得分線上可再加 5 場，最多 50 場，任意位置出現分散圖標可獲得與觸發連線相同倍數的獎勵。"
 rtp: 96.07
 volatility: high
 volatilityOriginal: High

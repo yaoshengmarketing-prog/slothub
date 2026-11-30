@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方遊戲目錄以遊戲 ID 252 收錄 Wild Disco Night（蹦迪狂歡夜），資料欄列 RTP 97.07%、Medium 波動與 maximum_win 7000。官方單款新聞確認 Wild 可在第 2 至第 4 軸分裂；出現五個 Scatter 觸發 12 次免費遊戲，免費遊戲另有 ALL WIN 倍數功能。官方未明列軸數與連線數，本站不補推測值。
+freeGameTrigger: "集齊 5 顆 SCATTER 立即觸發 12 場免費遊戲，SCATTER 越多倍數越高；免費遊戲中另有 ALL WIN 倍數功能。"
 rtp: 97.07
 volatility: medium
 volatilityOriginal: Medium

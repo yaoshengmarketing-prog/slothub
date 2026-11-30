@@ -7,6 +7,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 83 收錄 Fire Queen（火之女王），標示 RTP 96.02%、High 波動及整體最高 3,000 倍。官方明確說明此款為三欄三列、五條線，並提及堆疊 WILD、整欄同圖示觸發免費遊戲，以及免費遊戲指定圖示越多獎勵越高。美國出口唯讀 Demo 畫布顯示 FIRE QUEEN、5 LINES 與三欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "盤面出現任意 9 個相同圖標（女王圖標可代替所有圖標）時，進入免費遊戲；免費遊戲中任意位置出現指定圖標即可獲得該圖標獎勵。"
 rtp: 96.02
 volatility: high
 volatilityOriginal: High

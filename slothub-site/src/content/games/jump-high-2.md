@@ -11,6 +11,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
 summary: CQ9 Gaming 的 243 Ways 作品；官方 Guide 列出五種 Free Game 選項與累積倍數，官方資料欄另保存 96.07 RTP、High 及 maximum_win 5000，但該欄未在同一處完整定義投注基準。
+freeGameTrigger: "主遊戲 5 個轉輪都出現金球時，進入免費遊戲，並從 5 種選項中選擇：12 場（倍數從 1 倍起每場加 1 倍，最多 50 場）、8 場（2 倍起每場加 2 倍，最多 24 場）、5 場（5 倍起每場加 5 倍，最多 15 場）、3 場（12 倍起每場加 12 倍，最多 9 場）或 1 場（固定 50 倍，最多 3 場）；觸發的金球越多，倍數再額外加乘，7 顆金球為 3 倍。"
 rtp: 96.07
 volatility: high
 volatilityOriginal: High
