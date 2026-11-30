@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3、4 或 5 個 Scatter 符號，分別觸發 10、15 或 20 次免費旋轉；只出現 2 個也可能隨機觸發。每收集第 4 個 Fisherman 再加 10 次，倍數最高 10 倍。
 summary: Pragmatic Play 官方 Big Bass Christmas Blast 1000 單款頁描述漁夫 Wild 可收集同次旋轉的魚形金額符號，基本遊戲的 Wild 也可能帶最高 10 倍乘數。三至五個 Scatter 可開啟免費旋轉；獎勵中每收集四個漁夫可追加十次旋轉並提高得獎倍數。官方頁列示 RTP 96.50%。
 rtp: 96.5
 features: [wild, scatter, free-spins, multiplier, cash-collection]

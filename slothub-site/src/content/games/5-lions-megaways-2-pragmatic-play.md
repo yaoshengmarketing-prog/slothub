@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [megaways, video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號觸發免費旋轉；Scatter 與 Super Scatter 合計至少 3 個則觸發 Super Free Spins。免費旋轉選項為 5 次搭配 20 至 100 倍，或 25 次搭配 2 至 8 倍；Super Free Spins 額外給予 1 至 10 次，收集每 3 個 Level Up Coin 再加 3 次。
 summary: Pragmatic Play 官方 5 Lions Megaways™ 2 的 Wild 倍數最高可達 100 倍，官方最高獎金為 8,000 倍。三個 Scatter 啟動免費旋轉，可選五次高倍數或 25 次低倍數等方案；三個以上 Scatter 與 Super Scatter 的組合可啟動 Super Free Spins。功能中每收集三枚 Level Up 硬幣，可增加三次旋轉並移除最低的獎勵倍數。
 rtp: 96.5
 maxWinMultiplier: 8000

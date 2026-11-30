@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個金字塔符號，觸發免費遊戲；寶箱可能額外給予 1 至 5 場免費遊戲或 1 至 4 倍倍率。"
 summary: RSG 官方單款頁確認《法老王 II》為老虎機，標示243 路及最高 17400 倍。
 maxWinMultiplier: 17400
 maxWinLabelOriginal: "最大倍數 17400X"

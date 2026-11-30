@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個寶箱免費遊戲符號，觸發免費遊戲；美人魚全軸百搭每次向右移動 1 軸，最多 5 回合。"
 summary: RSG 官方單款頁確認《人魚傳說》為老虎機，標示30線及最高 1000 倍。
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "最大倍數 1000X"

@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號，獲得至少 10 次免費旋轉；每第 4 個 Fisherman 再加 10 次，倍數最高 10 倍。
 summary: Pragmatic Play 官方 Big Bass Bonanza 3 Reeler 採三乘三盤面與五條賠線。三個 Scatter 至少帶來十次免費旋轉，漁夫符號會收取盤面魚符號上的金錢值。每收集第四個漁夫，可再獲十次免費旋轉，並提高倍數，最高至十倍。
 rtp: 96.5
 features: [scatter, free-spins, multiplier, cash-collection]
