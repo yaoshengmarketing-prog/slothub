@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在屏幕上任何位置出現3、4或5個SCATTER符號即可分別贏取10、15或20次免費旋轉。 每集齊4個WILD符號即可重新觸發功能，獲得10次額外免費旋轉， 而所收集現金符號的乘數會在首次重新觸發時增大爲2x，第二次重新觸發時增大爲3x，而第三次重新觸發時增大爲10x。"
 name: Bigger Bass Blizzard – Christmas Catch™
 originalName: Bigger Bass Blizzard – Christmas Catch™
 aliases: [Bigger Bass Blizzard Christmas Catch]

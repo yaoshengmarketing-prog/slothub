@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號即可觸發免費旋轉功能，並分別贏得8、15或20次免費旋轉。 回合期間，屏幕任意位置出現2、3、4或5個SCATTER符號即可重新觸發該功能，並分別贏得5、8、15或20次額外免費旋轉。"
 name: Cheetah Wild
 originalName: Cheetah Wild
 aliases: []

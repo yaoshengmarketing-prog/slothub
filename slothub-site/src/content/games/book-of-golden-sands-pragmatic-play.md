@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER可觸發免費旋轉功能。 在回合期間出現3個或更多SCATTER符號可再獲得10次包含當前特殊符號的免費旋轉。可重新觸發的次數沒有限制。"
 name: Book of Golden Sands
 displayNameZhHant: 埃及金沙之書
 originalName: Book of Golden Sands

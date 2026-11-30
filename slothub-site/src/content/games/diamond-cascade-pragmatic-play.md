@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現或收集3個或更多SCATTER符號可觸發免費旋轉功能。 在回合期間，如果免費旋轉中出現或收集3 、4、5個或更多SCATTER符號，即可重新觸發功能並分別獲得5、10或15次額外免費旋轉。"
 name: Diamond Cascade™
 originalName: Diamond Cascade™
 aliases: [Diamond Cascade]

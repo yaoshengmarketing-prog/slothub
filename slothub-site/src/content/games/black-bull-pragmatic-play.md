@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現6個或更多現金符號可觸發免費旋轉回合。"
 name: Black Bull
 displayNameZhHant: 黑公牛
 originalName: Black Bull

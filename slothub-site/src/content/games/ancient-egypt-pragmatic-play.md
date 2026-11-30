@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "若獎勵遊戲抽中免費旋轉，獲得 10 次免費旋轉；免費旋轉期間出現 3 個或以上 SCATTER 符號，再獲得 10 次免費旋轉。"
 name: Ancient Egypt™
 originalName: Ancient Egypt™
 aliases: [Ancient Egypt]

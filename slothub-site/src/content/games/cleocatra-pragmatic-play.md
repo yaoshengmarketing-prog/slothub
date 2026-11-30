@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能。 如果在免費旋轉回合中，第1轉軸上出現任何貓咪符號的完整堆疊，則會獎勵2次額外的免費旋轉。"
 name: Cleocatra
 displayNameZhHant: 埃及神貓
 originalName: Cleocatra®

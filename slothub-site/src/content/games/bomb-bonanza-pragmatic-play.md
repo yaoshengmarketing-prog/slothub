@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個FREE SPIN符號將觸發免費旋轉功能。"
 name: Bomb Bonanza
 displayNameZhHant: 轟炸富礦
 originalName: Bomb Bonanza

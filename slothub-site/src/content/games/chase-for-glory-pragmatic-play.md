@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉回合。"
 name: Chase for Glory™
 originalName: Chase for Glory™
 aliases: [Chase for Glory]

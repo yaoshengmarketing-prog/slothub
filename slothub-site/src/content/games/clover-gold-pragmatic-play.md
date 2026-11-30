@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在第2、3和4轉軸上出現3個BONUS符號將觸發免費旋轉功能。 小路上每增加4個收集符號就會重新觸發該功能，再獎勵8次免費旋轉， 並且第一次重新觸發時，收集現金符號的乘數會增大爲X2，第二次重"
 name: Clover Gold
 displayNameZhHant: 黃金三葉草
 originalName: Clover Gold

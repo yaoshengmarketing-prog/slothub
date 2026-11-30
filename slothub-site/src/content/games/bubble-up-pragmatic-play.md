@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "獲得3、4、5或6個SCATTER符號即可觸發免費旋轉功能，並分別贏得帶有1、2、3或4個變換器的6次免費旋轉。 回合期間出現的每個SCATTER符號都會收集到轉軸上方的進度軌中。每收集3個SCATTER符號， 框就會擴展一級，從2x2變爲3x3、4x4、5x5，最高可達6x6，並獎勵2次額外免費旋轉。"
 name: Bubble Up!
 originalName: Bubble Up!
 aliases: []

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: Aztec Gems™
 originalName: Aztec Gems™
 aliases: [Aztec Gems]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並獲得10次免費旋轉。 每收集4個漁夫WILD符號就會重新觸發功能，獎勵10次額外免費旋轉， 並且現金符號收集的乘數將在第二級時增大爲2x，第三級爲3x，第四級爲10x，"
 name: Big Bass Xmas Extreme
 originalName: Big Bass Xmas Extreme
 aliases: [Big Bass Xmas Xtreme]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。 在回合期間出現3個或更多SCATTER符號將再次觸發功能並贏得10次額外免費旋轉。"
 name: Book of Tut Megaways™
 originalName: Book of Tut Megaways™
 aliases: [Book of Tut Megaways, John Hunter and the Book of Tut Megaways]

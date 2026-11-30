@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號即可觸發免費旋轉功能，並分別贏得6、8或10次免費旋轉。"
 name: Chronos – Sands of Eternity
 originalName: Chronos – Sands of Eternity
 aliases: [Chronos - Sands of Eternity]

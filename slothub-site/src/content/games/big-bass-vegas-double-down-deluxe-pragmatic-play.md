@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得15、20或25次免費旋轉。 賠付300x總賭注即可觸發超級免費旋轉功能並保證在觸發旋轉中至少出現3個 SCATTER符號。在此回合中，只用在任意記錄器中集齊3個任意顏色的WILD漁夫符號即可重新觸發功能。"
 name: Big Bass Vegas Double Down Deluxe
 displayNameZhHant: 至尊雙贏瘋大鱸魚
 originalName: Big Bass Vegas Double Down Deluxe

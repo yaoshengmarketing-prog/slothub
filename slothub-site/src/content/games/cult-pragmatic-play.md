@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別獲得10、15或20次免費旋轉。 回合期間出現3、4或5個SCATTER符號將重新觸發功能並分別獲得10、15或20次額外免費旋轉。"
 name: CULT
 displayNameZhHant: 秘咒儀典
 originalName: CULT

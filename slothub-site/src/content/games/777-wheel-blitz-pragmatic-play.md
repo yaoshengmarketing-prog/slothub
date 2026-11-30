@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: 777 Wheel Blitz
 originalName: 777 Wheel Blitz
 aliases: []

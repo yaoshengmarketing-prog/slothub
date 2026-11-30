@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: 888 Dragons™
 originalName: 888 Dragons™
 aliases: [888 Dragons]

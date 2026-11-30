@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多BONUS符號可觸發免費旋轉回合。"
 name: Colossal Cash Zone
 displayNameZhHant: 巨大的現金區域
 originalName: Colossal Cash Zone

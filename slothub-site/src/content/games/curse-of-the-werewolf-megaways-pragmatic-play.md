@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多BONUS符號可觸發免費旋轉功能。"
 name: Curse of the Werewolf Megaways™
 originalName: Curse of the Werewolf Megaways™
 aliases: [Curse of the Werewolf Megaways]

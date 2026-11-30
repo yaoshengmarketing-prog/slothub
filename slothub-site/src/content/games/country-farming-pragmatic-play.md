@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉回合併贏得10次免費旋轉。 在回合期間出現3個SCATTER符號將重新觸發功能並贏得10次額外免費旋轉。"
 name: Country Farming™
 originalName: Country Farming™
 aliases: [Country Farming]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能。 在回合期間，出現2、3、4或5個SCATTER符號可重新觸發功能，並分別贏得3、5、10或15次額外免費旋轉。 每次獎勵重新觸發時，總乘數都將增加1x。"
 name: Devilicious
 displayNameZhHant: 超級惡魔
 originalName: Devilicious

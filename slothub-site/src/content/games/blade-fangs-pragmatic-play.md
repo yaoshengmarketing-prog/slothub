@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "兩個屏幕中任意一個出現3個或更多SCATTER符號可觸發免費旋轉回合，並獲得8次免費旋轉。 在回合期間出現3個或更多SCATTER符號將重新觸發功能並獲得4次額外免費旋轉。"
 name: Blade & Fangs
 displayNameZhHant: 刀光 & 獠牙
 originalName: Blade & Fangs

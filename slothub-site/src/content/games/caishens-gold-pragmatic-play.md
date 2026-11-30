@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "從最左轉軸開始，相鄰轉軸上從左到右出現三個或更多SCATTER 符號將觸發免費旋轉功能，同時獲得10次免費旋轉機會。"
 name: Caishen’s Gold™
 originalName: Caishen’s Gold™
 aliases: [Caishen's Gold, Caishens Gold]

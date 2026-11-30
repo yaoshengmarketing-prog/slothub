@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸任意位置出現3個或更多SCATTER符號可觸發免費旋轉回合。 在回合期間出現3個或更多SCATTER符號可贏得5次額外的免費旋轉。"
 name: Candy Stars
 displayNameZhHant: 糖果星星
 originalName: Candy Stars

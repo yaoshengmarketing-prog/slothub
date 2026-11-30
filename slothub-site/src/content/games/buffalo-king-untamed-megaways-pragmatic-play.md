@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5、6個或更多BONUS符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。 出現3、4、5或6個BONUS符號即可重新觸發免費旋轉功能， 並分別獲得5、10、 15或20次額外免費旋轉。"
 name: Buffalo King Untamed Megaways
 displayNameZhHant: 王者野牛奔放Megaways
 originalName: Buffalo King Untamed Megaways

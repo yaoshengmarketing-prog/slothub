@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER符號即可觸發免費旋轉功能。 在免費旋轉功能期間，每次出現 3 個或更多該符號都會觸發額外的免費旋轉回合。"
 name: 7 Piggies™
 originalName: 7 Piggies™
 aliases: [7 Piggies]

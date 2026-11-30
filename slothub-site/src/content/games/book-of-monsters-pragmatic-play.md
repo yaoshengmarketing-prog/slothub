@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5、6或7個BONUS符號即可觸發免費旋轉功能，並分別贏得5、6、7或8次免費旋轉。"
 name: Book of Monsters
 displayNameZhHant: 怪獸之書
 originalName: Book of Monsters

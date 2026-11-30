@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能。 在回合期間出現2個或更多SCATTER符號可獲得4次額外免費旋轉，而每多出現1個SCATTER將再獎勵4次機會。"
 name: Cash Bonanza
 displayNameZhHant: 水果銀行
 originalName: Cash Bonanza

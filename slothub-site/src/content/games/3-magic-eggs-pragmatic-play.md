@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: 3 Magic Eggs
 originalName: 3 Magic Eggs
 aliases: []

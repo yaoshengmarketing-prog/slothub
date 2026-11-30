@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能。 - +2次旋轉 - 後續回合從一開始就會增加2次免費旋轉，並且每次重新觸發都會增加2次旋轉。"
 name: Bigger Bass Splash
 displayNameZhHant: 超瘋大鱸魚濺水
 originalName: Bigger Bass Splash

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸上任意位置出現三個或更多 SCATTER 符號將觸發免費旋轉功能。"
 name: 8 Dragons™
 originalName: 8 Dragons™
 aliases: [8 Dragons]

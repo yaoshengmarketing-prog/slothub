@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "第2、3和4轉軸上出現3個BONUS符號將觸發8次免費旋轉。 在免費旋轉功能期間，第2、3和4轉軸上出現3個BONUS符號即可重新觸發8次額外免費旋轉。次數無限制！"
 name: Cash Patrol
 displayNameZhHant: 巡邏現警
 originalName: Cash Patrol

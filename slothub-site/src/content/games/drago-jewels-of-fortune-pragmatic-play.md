@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "屏幕的四個角出現4個BONUS符號可觸發免費旋轉功能"
 name: Drago – Jewels of Fortune™
 originalName: Drago – Jewels of Fortune™
 aliases: [Drago - Jewels of Fortune, Drago Jewels of Fortune]

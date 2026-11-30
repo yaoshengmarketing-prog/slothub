@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5、6或7個SCATTER符號即可觸發免費旋轉功能，並分別獲得10、12、14或16次免費旋轉。 出現4、5、6或7個SCATTER符號即可重新觸發免費旋轉功能， 並分別獲得10、12、14或16次額外免費旋轉。"
 name: Cyclops Smash™
 originalName: Cyclops Smash™
 aliases: [Cyclops Smash]

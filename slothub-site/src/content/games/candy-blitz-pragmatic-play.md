@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5或6個SCATTER符號可觸發免費旋轉功能並分別贏得10、12或14次免費旋轉。 回合期間出現4、5或6個SCATTER符號將重新觸發功能並額外贏得5、8或10次免費旋轉。"
 name: Candy Blitz™
 originalName: Candy Blitz™
 aliases: [Candy Blitz]

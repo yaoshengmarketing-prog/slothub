@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個BONUS符號或任意數量的BONUS符號和一個RENEGADE符號即可觸發免費旋轉功能。 只要出現3個BONUS符號或任意數量的BONUS符號和一個RENEGADE符號，功能最多可重新觸發3次 每次重新觸發都會增加5次免費旋轉並增大現金收集功能的乘數，整個回合最多可達25次旋轉和5X乘數。"
 name: Cowboys Gold™
 originalName: Cowboys Gold™
 aliases: [Cowboys Gold]
