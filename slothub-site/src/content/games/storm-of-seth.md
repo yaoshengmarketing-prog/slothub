@@ -40,3 +40,9 @@ demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested"
 lastVerifiedAt: 2026-08-28
 updatedAt: 2026-11-10
 ---
+
+## 原廠規則問答
+
+### 看到三隻聖甲蟲（眼睛）有用嗎？
+
+ATG 原廠寫的是轉軸集滿 **4 隻聖甲蟲**才觸發免費遊戲。看到三隻代表這一轉還沒達到該條件；原廠沒有說三隻會保留到下一轉。

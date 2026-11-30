@@ -25,3 +25,9 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
 ---
+
+## 原廠規則問答
+
+### 看到三個呂布免費遊戲符號有用嗎？
+
+RSG 原廠寫的是出現 **4 個呂布免費遊戲符號**才會進入免費遊戲。三個尚未達到這一轉的觸發條件；原廠頁也沒有說三個會保留到下一轉。
