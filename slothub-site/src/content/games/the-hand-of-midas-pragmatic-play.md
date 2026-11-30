@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Hand of Midas™ 的 Wild 在一般遊戲帶隨機 1、2 或 3 倍，數個 Wild 可疊加。三至五個 Scatter 啟動免費旋轉，對應最低 10、20 或 30 倍獎金；五個 Scatter 最多可帶來四十五次免費旋轉。官方最高獎金為 5,000 倍，RTP 為 96.54%。
+freeGameTrigger: "3個或更多SCATTER即可觸發免費旋轉回合。 在回合開始之前，對於觸發功能的每個SCATTER， 會出現3個迷你轉軸，它可能會包含1、2或3次免費旋轉。 畫面上的所有迷你轉軸都會旋轉，然後獎勵一定次數的免費旋轉， 並將獎勵的總金額用於遊戲。 如果免費旋轉次數耗盡並且未達到最低獎金，則回合將重新觸發。 對於最初觸發功能的每個SCATTER符號，會出現一個迷你轉軸並隨機添加1、2或3次免費旋轉。"
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Wilds carry random 1x 2x or 3x multipliers that stack, three to five Scatters trigger Free Spins with guaranteed minimum wins, sticky Wilds in bonus game]
 gameId: "vs20midas"

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fire Strike™ 是 5 軸 3 列、10 條賠線的老虎機。6 個以上 Fire Strike 符號可在任意位置支付直接獎勵；15 個 Wild Fire Strike 符號對應官方頁所述最高 25,000 倍投注額的 Jackpot。官方頁列示 RTP 96.50%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 winMechanism: paylines

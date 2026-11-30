@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Joker’s Jewels Wild 是復古符號主題的五軸三列老虎機。Joker Wild 落下後會擴展至整條轉軸；三個以上 Scatter 可直接給獎。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, scatter]
 bonusFeatures: [Joker Wild expands vertically across its reel, three or more Scatters award instant wins, special Scatters pay on reels one three and five]
 gameId: "vs5jjwild"

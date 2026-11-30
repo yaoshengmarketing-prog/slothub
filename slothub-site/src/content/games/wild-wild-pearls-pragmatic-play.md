@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Wild Pearls 由第 1、2 軸的 Wild 收取第 3 至 6 軸相鄰金錢符號。某軸被金錢符號填滿時，該軸上方的 2 倍或 4 倍會提高獎金。Wild 與第 3 軸的 Bonus 或 Super Bonus 符號可啟動十次免費旋轉或超級免費旋轉，後者帶更高倍數；功能最多可再觸發兩次。
+freeGameTrigger: "在第1和2轉軸上出現WILD符號並在第3和4轉軸上出現BONUS或SUPER BONUS符號，即可觸發免費旋轉或超級免費旋轉功能。 獎勵10次免費旋轉。 在免費旋轉功能期間，在第1和2轉軸上出現WILD符號並且在第3轉軸上出現BONUS即可額外獲得5次免費旋轉。 功能最多可重新觸發兩次。 在超級免費旋轉功能期間，在第1和2轉軸上出現WILD符號並且在第3轉軸上出現BONUS即可額外獲得5次免費旋轉。 功能最多可重新觸發兩次。每次重新觸發功能時，轉軸頂部的乘數將翻倍。"
 features: [wild, free-spins, multiplier, cash-collection, jackpot]
 bonusFeatures: [Wilds on first two reels collect adjacent money symbols, full money reel applies two or four times multiplier, Bonus or Super Bonus on third reel starts ten Free Spins, feature can retrigger twice with extra spins]
 gameId: "vswayspearls"

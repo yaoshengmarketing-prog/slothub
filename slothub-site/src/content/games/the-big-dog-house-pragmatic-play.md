@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Big Dog House 的 Wild 可帶 2 倍或 3 倍倍數，並以一般、1×3 擴張或 3×3 大型符號出現。3 個狗掌 Scatter 觸發獎勵遊戲，先由 9 個迷你軸決定最多 27 次免費旋轉；獎勵中的 Wild 倍數會固定保留，Ghost Wild 可帶最高 3 倍倍數並移除部分固定 Wild。
+freeGameTrigger: "第1、3、5轉軸出現3個紅色BONUS符號，觸發免費旋轉。3×3方格中的每格隨機顯示1、2或3次免費旋轉，九格相加為本回合起始次數。 功能無法重新觸發。"
 features: [wild, multiplier, scatter, free-spins]
 bonusFeatures: [Wild multipliers 2x or 3x, normal 1x3 or 3x3 Wilds, three paw Scatters trigger bonus, nine mini reels award up to 27 Free Spins, sticky Wild multipliers, Ghost Wilds up to 3x, Biggie and Ghost Out modifiers]
 gameId: "vs20bgdoghouse"

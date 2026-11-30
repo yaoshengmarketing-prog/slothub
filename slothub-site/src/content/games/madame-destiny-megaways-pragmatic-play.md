@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Madame Destiny Megaways™ 的 Madame Destiny Wild 參與得獎時帶 2 倍。三至六個 Scatter 可啟動免費旋轉，並支付投注額 5 至 100 倍；獎勵轉盤最高可給十二次免費旋轉和 25 倍得獎倍數。官方 RTP 為 96.56%。
+freeGameTrigger: "轉軸任意位置出現3個或更多SCATTER觸發免費旋轉。開始前轉輪隨機選擇5、8、10或12次免費旋轉，以及2x、3x、5x、8x、10x、15x、20x或25x乘數；回合中再出現3個或更多SCATTER，轉輪再選次數與乘數並累加至目前數值。"
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Wild doubles winning combinations, three to six Scatters trigger Free Spins and pay 5x to 100x stake, bonus wheel offers up to twelve Free Spins and up to 25x win multiplier]
 gameId: "vswaysmadame"

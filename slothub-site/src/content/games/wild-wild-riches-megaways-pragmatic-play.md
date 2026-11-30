@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Wild Wild Riches Megaways™ 提供最高 117,649 種中獎方式。Money 符號與 Wild 可組成獎項，盤面另有 Jackpot 值及倍數；獎勵遊戲提供六至二十次免費旋轉，官方列出的最高獎項為投注的 10,000 倍。
+freeGameTrigger: "第1和2轉軸上出現WILD符號並且第3轉軸上出現BONUS即可觸發免費旋轉功能。 在回合開始前會隨機選擇以下可能的免費旋轉次數：6、7、8、10、12、15、18或20次免費旋轉。 回合期間在第1和2轉軸上出現WILD符號並且在第3轉軸上出現BONUS符號即可額外獲得6次免費旋轉。次數無限制！"
 maxWinMultiplier: 10000
 features: [wild, multiplier, free-spins, jackpot]
 bonusFeatures: [Up to 117649 possible ways, Money symbols carry random values from 1x to 20x, Jackpot values from 25x to 250x, Random 2x 3x or 5x multipliers, Six to twenty Free Spins with extra Wilds and Money symbols]

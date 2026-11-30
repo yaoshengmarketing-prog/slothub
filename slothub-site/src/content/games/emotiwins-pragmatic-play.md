@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Emotiwins 使用 5×3 盤面與 10 條得獎線，鄰接的相同表情圖案可給獎。任意位置出現 6 至 15 個愛心或 Wild 符號的組合，可得 1 至 5,000 倍；若盤面全部 15 格皆是 Wild，則得 25,000 倍最高獎金。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.5
 maxWinMultiplier: 25000
 features: [wild, jackpot]

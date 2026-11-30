@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: cluster-pays
 summary: Pragmatic Play 官方 Wild Beach Party 採 7×7 群聚給獎，搭配水果符號、百搭倍數與晝夜變換的海灘場景。三顆珍珠可啟動免費旋轉，官方列出的最高獎金為投注額的 5,000 倍，RTP 為 96.53%。
+freeGameTrigger: "出現3個或更多SCATTER符號將觸發免費旋轉功能。 3個SCATTER - 獎勵10次免費旋轉 4個SCATTER - 獎勵12次免費旋轉 5個SCATTER - 獎勵15次免費旋轉 6個SCATTER - 獎勵20次免費旋轉 7個SCATTER - 獎勵25次免費旋轉 在回合期間出現3個或更多SCATTER符號可重新觸發5次額外的免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [7x7 cluster pays, Wild multipliers, Three pearls trigger Free Spins, 5000x maximum win]
 gameId: "vs20bchprty"

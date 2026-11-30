@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Octobeer Fortunes 採 5x3 轉輪與 20 條固定支付線。基本遊戲中的收集功能可給予即時現金獎項；免費旋轉期間則會累積各次即時獎項。官方列出的最高獎項為 4,500 倍，RTP 為 96.53%。
+freeGameTrigger: "出現5個或更多現金符號觸發9次免費旋轉；此回合不能再次觸發。"
 features: [free-spins]
 bonusFeatures: [5x3 reels, 20 fixed paylines, Base-game collection feature awards instant cash prizes, Free Spins accumulate instant cash prizes, Maximum win 4500x]
 maxWinMultiplier: 4500

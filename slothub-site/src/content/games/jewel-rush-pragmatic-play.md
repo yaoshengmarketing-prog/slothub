@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Jewel Rush™ 採 7x7 盤面，五個以上相連同種寶石可得獎並觸發消除補入。得獎群組可能帶有 Wild 倍數；三個 Scatter 啟動十次免費旋轉，期間 Wild 倍數可在參與得獎時提高。
+freeGameTrigger: "出現3個或更多SCATTER符號將觸發免費旋轉功能。 將開始包含10次免費旋轉的回合。"
 winMechanism: cluster-pays
 features: [cascading, wild, multiplier, free-spins, scatter]
 bonusFeatures: [7x7 grid with clusters of five or more adjacent matching symbols, Wins trigger cascading replacement symbols, Wild multiplier can increase with additional wins, Three Scatters trigger ten Free Spins, Wild multiplier values are tripled for wins during Free Spins]

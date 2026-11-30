@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lucky Tiger Gold 是 3×3 東方主題老虎機。三個相同符號可帶來即時獎勵；基本遊戲若同一符號覆蓋全盤，贏獎可能乘上隨機最高 100 倍。隨機觸發的重轉會選定一種付費符號並累積全盤倍數，金幣符號則可能啟動額外生命、倍數升級或符號升級。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [multiplier, respins]
 bonusFeatures: [3x3 layout, matching three symbols awards instant payouts, full grid in base game may multiply wins up to 100x, random respin feature, selected symbol and full screen multiplier up to 1000x, coins may award Extra Life or Multiplier Upgrader or Symbol Upgrade]
 gameId: "vs5luckytru"

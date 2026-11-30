@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Power of Thor Megaways™ 提供最高 117,649 種得獎方式。橫向落在頂列的雷神之鎚會將下方圖示變成 Wild；以 Scatter 在盤面拼出 THOR 可啟動免費旋轉，免費遊戲中每次消除得獎圖示後，倍數會增加。官方 RTP 為 96.55%。
+freeGameTrigger: "任意位置出現4、5、6、7、8、9個SCATTER組成THOR，分別觸發10、14、18、22、26、30次免費旋轉。回合中出現3個SCATTER再加4次。回合獎金乘數從1x開始，每次翻轉加1x。"
 features: [wild, scatter, free-spins, multiplier, cascading]
 bonusFeatures: [Thor's Hammer transforms symbols below into Wilds, THOR Scatter arrangement triggers Free Spins, Free Games multiplier grows after each tumble]
 gameId: "vswayshammthor"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lucky Fortune Tree 的第 1、2 軸可出現最高 1,000 倍的金錢符號；第 3 軸 Collect 符號可收取其獎值，並帶有最高 8 倍乘數。兩軸各有金錢符號且同時出現 Collect 時會觸發 3 次起始重轉，金錢或黏著 Collect 再落下會重設次數。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [multiplier, respins]
 bonusFeatures: [money symbols up to 1000x on reels one and two, collect symbol on reel three pays money values with multiplier up to 8x, collect with money on both reels triggers three initial respins, money or sticky collect symbols reset respins, sticky collect symbols gather all money values during the feature]
 gameId: "vssg5luckycol"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Might of Ra 以埃及太陽神為主題，採六軸畫面，三個相鄰符號可得獎。Ra 為百搭符號，聖甲蟲作為獎勵 Scatter；收集生命之符可加入最多 24 個百搭符號。官方單款頁列出 RTP 96.49%。
+freeGameTrigger: "出現3個或更多BONUS符號觸發15次免費旋轉。回合中出現2、3或4個BONUS符號，分別加3、6或9次。"
 features: [wild]
 bonusFeatures: [Six reels, Three adjacent symbols pay, Bonus scatters, Collect ankhs to add up to 24 wild symbols]
 gameId: "vs50mightra"

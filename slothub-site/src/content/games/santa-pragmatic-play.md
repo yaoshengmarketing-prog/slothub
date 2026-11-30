@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Santa 單款頁指出 Santa 符號是 Wild，並提到 Bonus Game 中可能出現 Jackpot。官方頁列示 RTP 95.92%；未提供足以確認主要賠付機制或整局最高倍數的資料。
+freeGameTrigger: "SCATTER符號僅出現在轉軸2、3和4上。 出現3個SCATTER符號將觸發免費旋轉回合。 您將獲得6次免費旋轉。"
 features: [wild, jackpot]
 bonusFeatures: [Santa Wild appears across the reels, Bonus Game may reveal jackpots]
 gameId: "vs20santa"

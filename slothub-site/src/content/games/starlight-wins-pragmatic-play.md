@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Starlight Wins 提供最多 2,000 種得獎方式。第 2 至 4 軸的金色符號可在下一次連續消除變成百搭符號；基本遊戲的連續消除乘數最高 5 倍。3 個 Scatter 可觸發 10 次免費旋轉，額外 Scatter 增加次數，獎勵乘數最高 10 倍。
+freeGameTrigger: "出現3個或更多SCATTER，觸發10次免費旋轉，第3個之後每多1個再加2次；回合中再次出現3個或更多SCATTER，也加10次及每個額外SCATTER的2次。免費旋轉中的獎金乘數從2x起，每次翻轉依序升至4x、6x、10x，此後維持10x，翻轉結束後重置為2x。"
 features: [free-spins, multiplier, wild]
 bonusFeatures: [gold symbols on reels two to four turn wild on the next tumble, base game tumble multipliers rise to five times, three scatters trigger ten free spins with two more for each additional scatter, all reel three symbols are gold in free spins with multipliers up to ten times]
 gameId: "vswayssw"

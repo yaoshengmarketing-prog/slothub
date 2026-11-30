@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hot to Burn Multiplier 是復古水果與幸運 7 主題的五軸三列老虎機，設有五條支付線。火焰落在符號上會增加倍數，最高可累加至五倍。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [multiplier]
 bonusFeatures: [each flame adds 1x to a symbol, total flames determine the multiplier applied to the win up to 5x]
 gameId: "vs5hotbmult"

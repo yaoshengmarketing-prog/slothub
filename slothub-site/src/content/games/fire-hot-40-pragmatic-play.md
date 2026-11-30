@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fire Hot 40 單款頁將本作列為 Fire Hot 系列，採傳統水果機風格的設計和符號。官方說明系列中 Wild 落下後會擴展成整軸 Wild；各版本在波動度、支付線、RTP 和最高獎項上有所差異。此單款頁列出的 RTP 為 96.43%，並未逐項提供本版本的支付線數或最高獎項。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild]
 bonusFeatures: [Classic fruit-machine symbols, Wild expands to a full Wild reel]
 gameId: "vs40firehot"

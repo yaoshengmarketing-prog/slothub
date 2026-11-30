@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Joker’s Jewels™ 使用 5 軸 3 列盤面，由左至右連成得獎組合。官方頁列示最高 1,040 倍；小丑符號最高可支付 1,000 倍，任意位置出現三至五個 Bonus 符號可獲 10 至 250 倍投注額。官方頁列示 RTP 96.50%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 features: []

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Joker's Jewels Hold & Spin 的 3 個以上金錢符號會觸發 Hold & Spin，先給 3 次重轉。獎勵局中的金錢符號會固定，每再落下金錢符號便重設次數；填滿全部格位時，官方標示可獲得 10,000 倍獎。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [hold-and-spin, respins]
 bonusFeatures: [three or more money symbols trigger Hold and Spin, three initial respins reset by each new money symbol, sticky money symbols pay at feature end, full grid awards 10000x]
 gameId: "vs5jokjewhs"

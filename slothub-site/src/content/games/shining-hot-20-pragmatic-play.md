@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [classic-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Shining Hot 20 是經典水果機風格遊戲，官方單款頁列出 20 條支付線、火焰鑽石與鈴鐺符號，以及最高投注額 2,500 倍的獎金。官方列出的 RTP 為 96.35%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 bonusFeatures: [20 paylines, Classic fruit symbols, 2500x maximum win]
 gameId: "vs20sh"
 rtpVariants: [96.35]

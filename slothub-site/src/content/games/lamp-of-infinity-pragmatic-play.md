@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lamp Of Infinity™ 採 5x3 盤面與 30 條賠付線。三個以上 Scatter 可啟動八次免費旋轉與 2 倍乘數；獎勵回合中後三軸可出現 Wild，前兩軸具消除補入效果，再次出現三個 Scatter 可重啟並提高倍數。
+freeGameTrigger: "畫面任意位置出現3、4或5個BONUS可贏得8次免費旋轉。 在免費旋轉回合結束時，有可能會隨機重新觸發功能。 如果重新觸發，則會添加8次免費旋轉，同時從可能的乘數中為WILD隨機挑選新的乘數。 如果在基本遊戲中出現4或5個BONUS符號， 則觸發的旋轉將保證在後續免費旋轉回合中分別獲得1或2次重新觸發機會。"
 features: [free-spins, multiplier, wild, cascading, scatter]
 bonusFeatures: [5x3 grid with 30 paylines, Three or more Scatters trigger eight Free Spins with 2x multiplier, Wild occupies reels three through five during Free Spins, First two bonus reels use cascades, Three more Scatters retrigger and increase multiplier]
 gameId: "vs20lampinf"

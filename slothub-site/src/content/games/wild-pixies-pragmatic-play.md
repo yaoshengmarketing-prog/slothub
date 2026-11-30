@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Pixies™ 是 5 軸 3 列的老虎機。官方頁描述 Scatter Diamond 可觸發 roaming wilds 免費旋轉，魔法蝴蝶也是主題功能之一；官方頁列示 RTP 96.50%。
+freeGameTrigger: "轉軸1、3和5上出現3個SCATTER符號將觸發移動WILD免費旋轉功能。 功能開始時會獎勵8次免費旋轉。"
 reels: 5x3
 rows: 3
 features: [scatter, free-spins, wild]

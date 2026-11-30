@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Olympus Wins 的金色標記符號在得獎後可於下一次掉落變成 Wild，連續掉落會提高得獎乘數。3 個 Scatter 觸發 10 次免費旋轉，每多 1 個再加 2 次；Super Scatter 可另外給予即時獎值，4 個時最高 100,000 倍。
+freeGameTrigger: "出現3個或更多任意種類SCATTER 符號的組合將觸發免費旋轉功能並贏得10次免費旋轉， 而超出三個之外的每個SCATTER將額外獎勵2次免費旋轉。 回合期間觸發3個或更多SCATTER 符號將重新觸發功能並獲得10次額外免費旋轉， 而超出三個之外的每個SCATTER將額外獎勵2次免費旋轉。 在免費旋轉中，所有獎金均從2x乘數開 始並適用於所有贏獎組合。當前翻轉的獎金 乘數會在每次翻轉後依次增大為4x、 6x和10x。從第四次翻轉開始，乘數將在後 續遊戲中保持10x。乘數將在所有翻轉結束後重置為2x。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [gold marked symbols can become Wilds after winning tumbles, consecutive tumbles increase the win multiplier up to 5x in base play or 10x during Free Spins, three scatters trigger ten Free Spins plus two per extra scatter, one to four Super Scatters award instant prizes up to 100000x]
 gameId: "vswaysolwfp"
