@@ -15,6 +15,7 @@ gameId: "61"
 image: { src: /assets/games/flirting-scholar-pg-soft.png, alt: "PG SOFT Flirting Scholar 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/4afc4039-1e93-47fc-b7c6-93129a57f4a2.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，觸發 5 次免費旋轉；若出現 5 個 Scatter，會啟用全部 5 項新娘選項，其中包含所有獎金 x3 與額外 10 次免費旋轉。"
 source: { label: "PG SOFT 官方 Flirting Scholar 單款頁", url: "https://www.pgsoft.com/en/games/46/", checkedAt: 2026-11-01 }
 sources:
   - { label: "PG SOFT 官方 Flirting Scholar 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/46/", checkedAt: 2026-11-01 }

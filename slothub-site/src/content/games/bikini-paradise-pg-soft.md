@@ -16,6 +16,7 @@ gameId: "69"
 image: { src: /assets/games/bikini-paradise-pg-soft.png, alt: "PG SOFT Bikini Paradise 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/dcec02ae-0290-443d-815b-91bc1aff7b34.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，分別觸發 8、12 或 20 次免費旋轉；免費旋轉可再次觸發。"
 source: { label: "PG SOFT 官方 Bikini Paradise 單款頁", url: "https://www.pgsoft.com/en/games/59/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方 Bikini Paradise 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/59/", checkedAt: 2026-11-29 }
