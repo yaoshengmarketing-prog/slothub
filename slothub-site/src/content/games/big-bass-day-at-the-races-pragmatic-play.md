@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號觸發免費旋轉；只出現 2 個時，隨機功能也可能補入第 3 個。每出現第 4 個 Fisherman 可再加 10 次免費旋轉並提高倍數。
 summary: Pragmatic Play 官方 Big Bass Day at the Races 採五乘三盤面與十條固定賠付線。三個 Scatter 可啟動免費旋轉，兩個 Scatter 也有機會觸發補出第三個的隨機功能；獎勵開始前可選馬匹決定回合效果，每累積四個漁夫符號再得十次免費旋轉並提高倍數。
 rtp: 96.07
 features: [free-spins, multiplier]

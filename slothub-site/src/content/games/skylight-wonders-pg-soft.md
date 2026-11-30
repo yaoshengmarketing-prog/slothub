@@ -4,6 +4,7 @@ originalName: "Skylight Wonders"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3、4 或至少 5 個 Free Spin 符號，分別觸發 10、15 或 20 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Skylight Wonders 是 5×5 圖案組合老虎機，RTP 96.74%、中等波動度，最高可贏 5,000 倍。倍數會遞增；三個軸框上的中獎圖案在下一回合變成 Wild。收集 3、4、至少 5 個 Free Spin 圖案，分別觸發 10、15、20 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.74
 volatilityOriginal: Medium

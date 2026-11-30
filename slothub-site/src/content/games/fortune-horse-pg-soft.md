@@ -4,6 +4,7 @@ originalName: "Fortune Horse"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Fortune Horse 是 3 軸、5 列老虎機，RTP 96.76%、中等波動度，最高可贏 10,000 倍。遊戲有 x10 倍數、獎勵旋轉與 Fortune Horse 玩法：可得一次重轉，完整觸發時有 3 次獎勵旋轉；另列 Sure Win Bet。官方未明列賠線或 Ways 數，本站保留缺值。"
 releaseDate: 2026-01-19
 volatility: medium

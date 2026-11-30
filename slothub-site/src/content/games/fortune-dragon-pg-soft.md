@@ -4,6 +4,7 @@ originalName: "Fortune Dragon"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Fortune Dragon 是 3 軸、3 列老虎機，RTP 96.74%、中波動度，最高可贏 2,500 倍。倍數轉軸最高 10 倍；隨機觸發 Fortune Dragon 功能時會獲得 8 次 Fortune Spins，每次含 2 或 3 個倍數。Sure Win Bet 可保證一般旋轉得獎，但不涵蓋 Fortune Spins。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.74
 volatility: medium

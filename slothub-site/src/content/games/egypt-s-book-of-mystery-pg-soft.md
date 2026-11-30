@@ -17,6 +17,7 @@ gameId: "73"
 image: { src: /assets/games/egypt-s-book-of-mystery-pg-soft.png, alt: "PG SOFT Egypt's Book of Mystery 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/69e1fa39-5763-491e-b5ce-d29968da9e75.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉輪上出現至少 4 個 Scatter 符號，可獲得額外免費旋轉。"
 source: { label: "PG SOFT 官方 Egypt's Book of Mystery 單款頁", url: "https://www.pgsoft.com/en/games/61/", checkedAt: 2026-11-01 }
 sources:
   - { label: "PG SOFT 官方 Egypt's Book of Mystery 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/61/", checkedAt: 2026-11-01 }

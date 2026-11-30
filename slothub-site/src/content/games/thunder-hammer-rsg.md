@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門推薦的老虎機；原廠單款頁標示隨處支付、最高 51,000 倍與免費遊戲，並說明連鎖消除後的倍數符號會累積。
+freeGameTrigger: 出現 4 個英靈殿免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 winMechanism: pay-anywhere

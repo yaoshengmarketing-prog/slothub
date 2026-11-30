@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 兩名巫師符號相遇時觸發不限次數的免費旋轉，回合中有隨機與黏性 Wild，倍數最高 3 倍。
 summary: Pragmatic Play 官方 Aladdin and the Sorcerer™ 是 5 軸 3 列、20 條賠線的老虎機。兩位巫師可在轉輪上加入隨機 Wild，相遇時可啟動免費旋轉，期間設有隨機與黏著 Wild，倍數最高 3 倍；官方頁列示 RTP 96.23%。
 rtp: 96.23
 maxWinMultiplier: 6532

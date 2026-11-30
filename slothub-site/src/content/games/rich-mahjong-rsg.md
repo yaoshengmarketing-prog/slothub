@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門作品的 1,024 路老虎機；原廠頁說明連鎖消除、金色符號轉為 Wild，以及免費遊戲倍數提升。
+freeGameTrigger: 出現 3 個免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 16000
 maxWinLabelOriginal: "最大倍數 16000X"
 winMechanism: ways-to-win

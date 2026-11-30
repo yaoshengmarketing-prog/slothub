@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個火柴盒免費遊戲符號，觸發免費遊戲。"
 summary: RSG 官方單款頁確認《賣火柴的小女孩》為老虎機，標示25線及最高 2000 倍。
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "最大倍數 2000X"

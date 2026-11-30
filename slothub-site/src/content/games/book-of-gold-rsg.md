@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《黃金之書》為老虎機，標示10線及最高 5000 倍。
+freeGameTrigger: 出現 3 本黃金之書時，進入免費遊戲。
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "最大倍數 5000X"
 gameId: "61"

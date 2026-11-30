@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3、4 或 5 個 Scatter 符號，分別觸發 10、15 或 20 次免費旋轉；只出現 2 個時，也可能隨機補入第 3 個。每收集第 4 個 Wild 再加 10 次，第 1、2、3 次再觸發倍數分別為 2、3、10 倍。
 summary: Pragmatic Play 官方 Big Bass Bonanza 1000 是釣魚系列的獨立版本，最高獎金為 20,000 倍。三至五個 Scatter 啟動 10、15 或 20 次免費旋轉；免費旋轉中漁夫 Wild 收集畫面上的金錢符號，每累積四個 Wild 可再獲 10 次旋轉，並依次啟動 2、3、10 倍的獎金倍數。
 rtp: 96.51
 features: [wild, scatter, free-spins, multiplier]

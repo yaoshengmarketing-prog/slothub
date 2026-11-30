@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《野蠻遊戲》為老虎機，標示50線及最高 400 倍。
+freeGameTrigger: 出現 2 至 4 個獵人免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 400
 maxWinLabelOriginal: "最大倍數 400X"
 gameId: "12"

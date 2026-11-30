@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Halloween™ 採五軸三列、十條賠付線。帶數值的魚符號與漁夫 Wild 會出現；至少三個 Scatter 可啟動最多二十次免費旋轉。獎勵回合中，漁夫會收集畫面上的魚符號數值，每收集四個漁夫符號可增加旋轉次數。
+freeGameTrigger: 單次旋轉出現至少 3 個 Scatter 符號，觸發最多 20 次免費旋轉。
 winMechanism: paylines
 paylines: "10"
 features: [wild, free-spins, multiplier]

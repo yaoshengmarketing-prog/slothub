@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Bali Vacation 是至少 3 軸、4 列的 Infinity Reels 電子遊戲，列 RTP 96.71%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發 8 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。"
 rtp: 96.71
 volatility: high
 volatilityOriginal: High

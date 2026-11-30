@@ -4,6 +4,7 @@ originalName: "Majestic Empire"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Majestic Empire 是 5×6 圖案組合老虎機，另有一軸 5 個圖案；RTP 96.74%、高波動度，最高可贏 10,000 倍。大圖案與遞增倍數是主要玩法；4 個 Scatter 觸發 10 次免費旋轉，期間每個中獎圖案可使倍數增加 2。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.74
 volatilityOriginal: High

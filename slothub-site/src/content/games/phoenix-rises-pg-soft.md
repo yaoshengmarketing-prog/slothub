@@ -4,6 +4,7 @@ originalName: "Phoenix Rises"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "任意位置出現 5、6 或 7 個 Free Spins 符號，觸發 12 次免費旋轉；回合中倍數最高 150 倍。"
 summary: "PG SOFT 官方單款頁確認 Phoenix Rises 是5 軸、3 列的電子遊戲，列 RTP 96.70%、Medium 波動度及最高可贏 20,000 倍。官方玩法說明提及免費旋轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.70
 volatilityOriginal: Medium
