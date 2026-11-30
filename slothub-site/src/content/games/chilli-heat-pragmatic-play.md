@@ -17,7 +17,7 @@ jackpotType: multiple
 image: { src: /assets/games/chilli-heat-pragmatic-play.png, alt: Pragmatic Play 官方 Chilli Heat® 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2018/01/thumbs-pt-site_Chilli-Heat_330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "第 2、3、4 軸上出現 3 個指定符號，觸發 8 次免費旋轉；回合中再出現該組合可加 8 次，次數不限。"
+freeGameTrigger: "第 2、3 和 4 軸上出現的 3x 符號可觸發 8 次免費旋轉；遊戲回合中每次再出現 3x，再獎勵 8 次免費旋轉，次數無限制。"
 source: { label: Pragmatic Play 官方 Chilli Heat® 單款頁, url: "https://www.pragmaticplay.com/en/games/chilli-heat-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/chilli-heat-slot/", checkedAt: 2026-11-12 }
