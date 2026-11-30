@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gold Party 2 – After Hours 的百搭符號可能附帶 2、3 或 5 倍乘數，多個百搭乘數同時參與得獎時彼此相乘。6 個以上金額符號觸發 8 次 Money Respin；獎勵在四個 3×5 區域進行，金額、超級獎池、乘數與額外旋轉等符號可提高最終獎勵。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.5
 maxWinMultiplier: 10312
 volatility: high

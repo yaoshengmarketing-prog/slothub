@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Penguins Christmas Party Time 是五軸三列遊戲。第一、三、五軸各出現一個金色 Scatter 時，可從三種獎勵功能中選擇：Boogie Back 的追加旋轉、Wild Party 的整軸 Wild，或 Snowball Booster 的隨機倍數。
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉回合並贏得10次免費旋轉。 在回合期間，隨機轉軸會在符號後標記雪花。如果在一次免費旋轉結束時所有五個轉軸都被標記， 則會獲得10次額外免費旋轉。 最初的10次免費旋轉結束時會出現一個包含輸贏兩側的轉輪，其中顯示了另外10次免費旋轉和2x、3x、5x或 8x隨機乘數。一個箭頭會旋轉，如果它停在贏一側， 則該回合將重新觸發10次免費旋轉，並且所獲免費旋轉的所有獎金都將乘以該乘數。 如果它停在輸一側，則回合結束。"
 rtp: 96.54
 rtpVariants: [96.54]
 reels: "5"

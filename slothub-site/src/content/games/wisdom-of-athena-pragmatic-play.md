@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Wisdom of Athena™ 採 5x6 盤面，任意位置至少八個相同符號可得獎，連續消除會逐步解鎖額外一軸。十次免費旋轉期間會保留已獲得的倍率，以及額外軸的解鎖進度。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 將開始包含10次免費旋轉的回合。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 rtp: 96.07
 reels: 5x6
 rows: 6

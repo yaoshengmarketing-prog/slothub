@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Starlight Princess Super Scatter 在一般局可落下最高 500 倍乘數，連續消除結束時合計並套用。4 個以上 Scatter 觸發免費旋轉；1 至 4 個 Super Scatter 可直接給予 100 至 50,000 倍獎項。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 4個或更多SCATTER和SUPER SCATTER符號的組合將觸發免費旋轉功能。 回合將從15次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 features: [multiplier, free-spins]
 bonusFeatures: [base-game multiplier symbols up to 500x add together after tumbles, four or more scatters trigger Free Spins with multipliers accumulating through winning tumbles, one to four Super Scatter symbols can award 100x to 50000x]
 gameId: "vs20starprss"

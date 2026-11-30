@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Zeus vs Hades POP 單款頁描述 5×3 盤面。擴展 Wild 在基本遊戲中可填滿整軸並帶有最高 100 倍的隨機乘數；三個 Scatter 觸發五次免費旋轉，獎勵中的擴展 Wild 會保留至功能結束。官方頁列示 RTP 96.50%。
+freeGameTrigger: "3個SCATTER或POP符號的組合將觸發免費旋轉功能。 回合將從5次免費旋轉開始。 每當該符號在基礎遊戲或免費旋轉中出現時，如果擴展後 會形成任何贏獎，它就會縱向擴展至整個轉軸， 並獲得一個隨機乘數。可能的數值為：x2、x3、x4、 x5、x6、x7、x8、x9、x10、x20、x25、x50或x100。 功能無法被重新觸發。"
 reels: "5"
 rows: 3
 features: [wild, scatter, free-spins, multiplier, sticky-symbols, jackpot]

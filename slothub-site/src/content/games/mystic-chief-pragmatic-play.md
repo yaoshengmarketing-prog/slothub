@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mystic Chief 是 576 種得獎方式的遊戲。官方單款頁指出免費旋轉期間每個 Bonus 符號可增加免費回合，並列出 RTP 96.55%。
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉功能。 回合將從8次免費旋轉開始。 回合期間，每次出現BONUS符號都會額外獎勵一次免費旋轉機會。 如果在回合期間同一次免費旋轉出現了兩個BONUS符號，則會額外獎勵兩次免費旋轉，BONUS符號仍將保持粘附直至結束，而功能將升級為超級免費旋轉。"
 features: [free-spins]
 bonusFeatures: [Bonus symbols add free games]
 gameId: "vswayswest"

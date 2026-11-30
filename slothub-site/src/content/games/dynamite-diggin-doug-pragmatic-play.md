@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dynamite Diggin Doug 是礦坑探險主題的五軸三列老虎機，設有十條支付線。收集炸藥符號可擴大爆破；三個功能符號啟動免費旋轉模式。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.51
 features: [free-spins, multiplier]
 bonusFeatures: [plunger can increase collected dynamite symbols, three feature symbols trigger Free Spins, mine bonuses can offer 2x 3x or 5x multipliers]

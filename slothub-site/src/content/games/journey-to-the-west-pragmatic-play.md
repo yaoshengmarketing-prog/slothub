@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Journey to the West™ 單款頁描述 3×5、25 條賠線。悟空、玄奘、豬與沙的角色符號可堆疊；免費旋轉期間可選擇增加某個符號在轉輪上的堆疊數量，並可獲得最高 5 倍乘數。官方頁列示 RTP 96.47%。
+freeGameTrigger: "轉軸上任意位置的三個或更多Scatter符號將獎勵5次免費旋轉。 免費旋轉輪期間出現三個或更多Scatter符號將額外獎勵3次與當前選項相同的免費旋轉。沒有限制！"
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

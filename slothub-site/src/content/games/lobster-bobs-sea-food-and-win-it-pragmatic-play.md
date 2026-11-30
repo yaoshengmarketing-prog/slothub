@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lobster Bob’s Sea Food and Win It 採五乘三盤面，設有 Hold & Spinner 與免費旋轉。基本遊戲的螃蟹符號可帶來即時獎勵；Hold & Spinner 期間收集 Crab Coins，免費旋轉期間則可能啟動最高五倍的獎勵倍數。
+freeGameTrigger: "出現3個FREE SPIN符號即可觸發免費旋轉功能。 回合開始前會隨機獎勵10、15、20、25或30次免費旋轉，從屏幕上挑選三個小桶之一，還可以在後續回合中獲得2x、3x或5x乘數。 回合期間出現1個FREE SPIN符號將贏得1次額外的免費旋轉。 回合期間出現2個FREE SPIN符號將贏得2次額外的免費旋轉。 回合期間出現3個FREE SPIN符號將贏得與回合開始時所獲得的免費旋轉相同的次數。"
 features: [hold-and-spin, free-spins, multiplier]
 bonusFeatures: [three or more crab symbols in the base game award a prize, ten crab symbols can award an instant 500x prize, Hold and Spinner collects Crab Coins, three Scatter symbols can award up to thirty Free Spins and a multiplier up to 5x]
 gameId: "vs20lobseafd"

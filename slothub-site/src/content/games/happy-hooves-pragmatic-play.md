@@ -8,6 +8,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Happy Hooves 採 5x4 轉輪與 40 條支付線，符號分成四組，每組各有兩種同色符號及可代替組內符號的 Wild。三個 Scatter 會開啟 PowerNudge 玩法，持續至盤面上沒有神祕符號；每次旋轉使獲獎倍數增加 1 倍，神祕符號可能揭示一般符號、即時獎項或增加旋轉次數的上移效果。官方列出的最高獎項為 5,000 倍，RTP 為 96.50%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 releaseDate: 2022-09-08
 maxWinMultiplier: 5000
 rtp: 96.5

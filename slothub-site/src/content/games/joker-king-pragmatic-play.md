@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Joker King™ 有二十五條賠付線。每次 Wild 落下，小丑會隨機選一種圖示轉成 Wild；Scatter 可帶最高 25 倍，免費旋轉最多二十次，並保留倍數與 Wild Symbols 功能。官方 RTP 為 96.50%。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合。 3個SCATTER符號獎勵8次免費旋轉。 4個SCATTER符號獎勵10次免費旋轉。 5個SCATTER符號獎勵15次免費旋轉。 6個SCATTER符號獎勵20次免費旋轉。 3個SCATTER符號額外增加8次免費旋轉。 4個SCATTER符號額外增加10次免費旋轉。 5個SCATTER符號額外增加15次免費旋轉。 6個SCATTER符號額外增加20次免費旋轉。"
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Joker transforms one random symbol into Wild when a Wild lands, Scatter multiplier up to 25x, up to twenty Free Spins with multipliers and Wild Symbols feature]
 gameId: "vs25jokerking"

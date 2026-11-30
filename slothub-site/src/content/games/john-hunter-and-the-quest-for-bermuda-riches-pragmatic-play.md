@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the Quest for Bermuda Riches 是 7×7 探險主題遊戲。官方單款頁指出百搭符號可從左至右及從右至左形成得獎組合；頁面列出 RTP 96.33%。
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER可觸發免費旋轉功能。 回合將從12次免費旋轉開始。 在回合期間出現3個或更多SCATTER符號可獲得5次額外的免費旋轉。次數無限制！"
 features: [wild]
 bonusFeatures: [Bidirectional Wild wins]
 gameId: "vs20bermuda"

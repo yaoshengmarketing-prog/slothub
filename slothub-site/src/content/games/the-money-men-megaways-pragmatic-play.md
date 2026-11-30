@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 The Money Men Megaways™ 採六軸動態盤面，得獎組合會移除並補入新符號。基本遊戲的 Wild 可能觸發隨機修飾功能，加入更多 Wild 或 Mystery 符號，也可能啟動免費旋轉；獎勵回合的 Wild 可增加旋轉次數與倍率。
+freeGameTrigger: "在基本遊戲中，當第3或4轉軸上出現1個WILD符號就會隨機觸發免費旋轉功能。 回合將從10次免費旋轉開始。 如果WILD符號出現在第3或4轉軸上，則會重新觸發功能並獎勵2次額外免費旋轉， 而一般獎金乘數會隨機增大1x、2x或3x。乘數會收集在表中，而當前數值會在回合期間應用於所有獎金。"
 winMechanism: megaways
 features: [wild, free-spins, cascading, multiplier]
 bonusFeatures: [six variable-height reels with up to seven symbols per reel, winning symbols are removed and replaced, Wilds may trigger Random Wild Modifiers, bonus Wilds may add Free Spins and increase a general multiplier]

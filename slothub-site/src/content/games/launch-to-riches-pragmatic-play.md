@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Launch to Riches 的基本遊戲有三種火箭 Collect 符號，可射向盤面上方 5×4 小行星格，揭示現金獎、Scatter 或炸彈。至少 3 個 Scatter 觸發 10 次免費旋轉，每多 1 個再加 2 次；獎勵中火箭射向 5×7 小行星格，全部擊中可為總獎金加上最高 10 倍。
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉功能並贏得10次額外免費旋轉， 而超出3個之外的每個SCATTER符號將額外獎勵2次免費旋轉。 功能無法被重新觸發。"
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [three rocket Collect symbols, base 5x4 asteroid grid, cash Scatter or bomb reveals, three Scatters trigger ten Free Spins, each extra Scatter adds two spins, feature 5x7 asteroid grid, full-clear multiplier up to 10x]
 gameId: "vswaysrocktrls"

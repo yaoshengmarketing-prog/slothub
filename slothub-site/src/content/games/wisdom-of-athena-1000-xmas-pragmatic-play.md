@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wisdom of Athena 1000 Xmas 採 6×6 盤面，8 個以上相同符號即可得獎。連續消除會逐格解鎖頂排；最高 1,000 倍的乘數可在任意旋轉出現。4 個以上 Scatter 觸發 10 次免費旋轉，獎勵局乘數累積並用於每次得獎。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 將開始包含10次免費旋轉的回合。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 features: [multiplier, free-spins]
 bonusFeatures: [consecutive tumbles unlock positions in the top row, multiplier symbols up to 1000x may land on any spin, four or more scatters trigger ten Free Spins, multipliers accumulate through the bonus round and apply to every win]
 gameId: "vs20procountxm"

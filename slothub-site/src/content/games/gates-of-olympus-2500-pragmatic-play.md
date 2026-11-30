@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Slot。6×5 盤面中任意位置出現 8 個以上相同符號即得獎並觸發 Tumble，倍數符號可達最高 2,500 倍。至少 4 個 Scatter 觸發初始 15 次免費旋轉，開始前由輪盤決定獎勵模式；不同模式會以當次得獎或後續得獎方式累積與套用倍數。
+freeGameTrigger: "當 4 個或更多 SCATTER 符號在屏幕任意位置命中時，將獎勵免費旋轉功能。 回合從 15 次免費旋轉開始。 每當任何免費旋轉類型的回合中命中 3 個或更多 SCATTER 符號時，將獎勵 5 次額外免費旋轉。"
 maxWinMultiplier: 25000
 volatility: high
 volatilityNormalized: high

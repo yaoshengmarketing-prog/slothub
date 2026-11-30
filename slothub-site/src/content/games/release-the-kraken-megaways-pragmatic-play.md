@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Release the Kraken Megaways 是六軸海底冒險老虎機，最多有 117,649 種得獎方式。三個以上 Wild 觸發漫遊 Wild 重轉；三個以上 Scatter 則啟動免費旋轉與寶箱加強功能。
+freeGameTrigger: "出現3、4、5或6個BONUS符號即可觸發免費旋轉功能，並贏得6次初始免費旋轉機會。 回合期間在第6轉軸上出現一個BONUS符號即可獲得額外免費旋轉， 並有一次額外機會打開裝有隨機升級的寶箱。"
 features: [wild, scatter, free-spins, respins, multiplier]
 bonusFeatures: [three or more Wilds trigger roaming Wild respins, three or more Scatters grant six starting Free Spins, bonus chests may add spins roaming Wilds multipliers or minimum ways]
 gameId: "vswayskrakenmw"

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Juicy Fruits™ 是 5×5、五十條賠付線的遊戲。Progressive Free Spins 中，Scatter 可增加免費旋轉次數，Wild 則可逐步擴大，最大覆蓋整個 5×5 盤面。官方 RTP 為 96.51%。
+freeGameTrigger: "3個或更多SCATTER即可觸發免費旋轉回合。 回合將從6次免費旋轉開始。 免費旋轉中出現的所有SCATTER符號都會被收集，直至回合結束。 每收集3個SCATTER符號即可重新觸發功能，隨機獎勵1-3次免費旋轉， 並且漫遊WILD符號會逐漸變大成2x2、3x3、4x4和5x5。"
 features: [wild, scatter, free-spins]
 bonusFeatures: [Progressive Free Spins, Scatters award additional Free Games, expanding Wilds up to a 5x5 format]
 gameId: "vs50juicyfr"

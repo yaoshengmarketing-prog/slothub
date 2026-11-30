@@ -9,6 +9,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Sweet Bonanza® Xmas 是節慶版的任意位置賠付老虎機。8 個以上相同符號可得獎；4 個以上 Scatter 啟動 10 次免費旋轉，期間倍數符號最高可達 100 倍並於消除序列結束時合計。官方頁列示 RTP 96.48%。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 回合將從10次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 winMechanism: pay-anywhere
 features: [cascading, scatter, free-spins, multiplier]
 bonusFeatures: [8-12+ matching symbols anywhere on grid, 4+ Scatter symbols trigger 10 Free Spins, Free Spins multipliers up to 100x combine after tumble sequence, Official Demo intro says WIN OVER 21,100X BET without establishing a maximum]

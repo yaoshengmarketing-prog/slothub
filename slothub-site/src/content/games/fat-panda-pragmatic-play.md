@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fat Panda™ 使用 5x3 盤面；三個以上 Scatter 可啟動免費旋轉。盤面上方的特殊轉輪可提供 Wild 擴展等效果，獎勵回合還可能增加免費旋轉與黏性 Wild。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、12或15次免費旋轉。 額外免費旋轉 – 一旦出現，就會隨機獎勵2、3、4、5、6、 7、8、9或10次額外免費旋轉。"
 rtp: 96.07
 maxWinMultiplier: 20000
 releaseDate: 2023-06-15

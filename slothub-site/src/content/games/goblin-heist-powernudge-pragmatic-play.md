@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Goblin Heist PowerNudge 以哥布林尋寶為主題，採 3x5 遊戲格，設有 PowerNudge 功能、倍數硬幣及神秘硬幣。官方列出的最高獎金為投注額的 4,000 倍，RTP 為 96.47%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.47
 maxWinMultiplier: 4000
 releaseDate: 2022-05-12

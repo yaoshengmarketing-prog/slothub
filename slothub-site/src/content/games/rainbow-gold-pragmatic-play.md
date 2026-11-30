@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Rainbow Gold 採 3 行 5 軸，結合聖派翠克節、幸運井、馬蹄鐵與四葉草等意象。官方列出的最高獎金為投注額的 5,000 倍，RTP 為 96.63%；頁面未說明的支付方式不另行推定。
+freeGameTrigger: "只要出現小妖精符號並從頂部追蹤器收集了SUPER SPINS物品，則會觸發免費旋轉回合。 獎勵8次免費旋轉。 額外免費旋轉獎勵，會為當前回合隨機獎勵2、3或5次額外的免費旋轉。"
 features: []
 bonusFeatures: [3x5 reels, 5000x maximum win]
 gameId: "vs20rainbowg"

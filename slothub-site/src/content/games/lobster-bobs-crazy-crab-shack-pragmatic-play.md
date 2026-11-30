@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lobster Bob’s Crazy Crab Shack™ 以金色螃蟹符號提供即時獎勵；同次出現至少三個螃蟹可獲得最高 2000x 獎金。至少三個免費旋轉符號可啟動最多三十次旋轉，回合獎金適用 2x 或 3x 倍率。
+freeGameTrigger: "出現3個FREE SPINS符號將觸發免費旋轉功能。 在回合開始之前，將隨機獎勵10、12、15、20、25或30次免費旋轉，並且後續回合還將隨機獎勵2x或3x乘數。 回合期間出現3個FREE SPINS符號可重新觸發功能。重新觸發的回合將在當前回合結束之後進行，並獲得新的隨機免費旋轉次數和隨機乘數。"
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [three or more golden crab symbols can award up to x2000, three or more Free Spins symbols trigger up to thirty Free Spins, x2 or x3 multiplier applies to all bonus wins including crab symbols]
 gameId: "vs20lobcrab"

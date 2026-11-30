@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sweet Burst 是 3×5 糖果主題老虎機，任意位置出現 5 個以上相同糖果即可得獎。至少 3 個 Scatter 觸發 10 次免費旋轉，獎勵局可再觸發最多 10 次；期間可能出現最高 1,000 倍的乘數符號。
+freeGameTrigger: "屏幕任意位置出現3個或更多 SCATTER符號均可獲得免費旋轉功能。 回合將從10次免費旋轉開始。 只要在免費旋轉回合期間出現2個或3個 或以上的SCATTER符號，即可分別獲得5次或10次額外的免費旋轉。"
 features: [multiplier, free-spins]
 bonusFeatures: [3x5 layout, five or more matching symbols anywhere on grid pay, three scatters trigger ten Free Spins, up to ten additional Free Spins can retrigger, multiplier symbols up to 1000x can land during feature]
 gameId: "vs10luckybnz"

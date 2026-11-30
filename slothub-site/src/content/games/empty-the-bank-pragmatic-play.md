@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Empty the Bank 是 4×5、二十五條賠付線的遊戲。Empty the Bank Respin Feature 中的符號可增加重轉次數，或給總投注套用最高十倍的隨機倍數；官方 RTP 為 96.48%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.48
 maxWinMultiplier: 10000
 volatility: high

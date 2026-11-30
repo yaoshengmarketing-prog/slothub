@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Juicy Fruits Multihold™ 採五軸五列、二十條賠付線，Wild 可帶兩倍或三倍倍率並以不同尺寸出現。三個以上 Scatter 可啟動六次免費旋轉；獎勵回合可逐步解鎖四個額外盤面，藍色 Scatter 則會升級 Wild。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並獲得6次免費旋轉。 新的鑽石SCATTER符號會在免費旋轉中出現在所有轉軸上。所有出現的鑽石SCATTER 符號都會被收集到它們所出現矩陣中的WILD符號上，直至回合結束。在WILD上每收集到 3個符號就會重新觸發該功能，並獲得1次額外的免費旋轉，而且漫遊WILD符號的大小會 逐漸增大，首先變成2x2，然後變成3x3、4x4，最後變成5x5。 綠色SCATTER符號只會出現在最後解鎖的矩陣中。每解鎖一個新矩陣就會額外獲得1次免費旋轉。 如果在同一旋轉中解鎖了兩個矩陣，則會獲得兩次額外免費旋轉。"
 features: [wild, free-spins, multiplier]
 bonusFeatures: [5x5 grid with twenty paylines, Wilds can carry double or triple multipliers and vary in size, three or more Scatters award six Free Spins, Scatters can unlock four additional bonus gameboards and grant more spins, blue Scatters upgrade Wild size for newly unlocked boards]
 gameId: "vs50jfmulthold"

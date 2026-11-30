@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Luxor of Cleopatra 中，3 至 5 個蓮花 Scatter 觸發 10 次免費旋轉，Wild 在獎勵期間可帶 2 倍倍數。獎勵左側有初始 20 倍的寶庫數值；Wild 與 Scatter 可再提高它。第一圈免費旋轉先標記 8 個鑰匙位置，後續 Cleopatra 符號可增添標記；結束時若 20 個位置皆有鑰匙，就加發寶庫數值。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。"
 features: [wild, multiplier, scatter, free-spins, other]
 bonusFeatures: [3-5 lotus Scatter, ten Free Spins, 2x Wild multipliers, vault starting at 20x, Wild and Scatter add vault values, Cleopatra key-marked positions, all twenty keys unlock vault prize]
 gameId: "vswaysladythf"

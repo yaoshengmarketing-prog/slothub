@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Queen of Gods 以古埃及文化為主題，包含阿努比斯與荷魯斯等符號。普通 Wild 與倍數 Wild 都可代替遊戲符號；最高獎金為投注額的 5,000 倍，官方列出的 RTP 為 96.38%。
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉功能。 在回合開始之前，選擇4種可能的免費旋轉選項之一： - 15次免費旋轉，WILD符號不帶有乘數 - 11次免費旋轉，WILD符號帶有2x乘數，適用於所有包含它的贏獎組合 - 8次免費旋轉，WILD符號帶有3x乘數，適用於所有包含它的贏獎組合 - 帶有隨機免費旋轉次數（15、11或8）以及隨機乘數（無乘數、2x或3x）的神秘選項 功能無法被重新觸發。"
 features: [wild, multiplier]
 bonusFeatures: [Ancient Egyptian symbols, Regular and multiplier wilds, 5000x maximum win]
 gameId: "vs10egrich"
