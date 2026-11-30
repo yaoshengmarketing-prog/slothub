@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sword of Ares™ 採不限固定獎線位置的得獎方式；每次得獎後會觸發可連續發生的符號掉落。遊戲有三或六層的 Multiplier Collection，倍數最高 15 倍，並有 Bomb 符號；免費旋轉中倍數最高 500 倍。官方列出的最高獎項為 10,000 倍，RTP 為 96.40%。
+freeGameTrigger: 畫面任意位置出現至少 4 個 SCATTER，觸發 15 次免費旋轉；功能無法被重新觸發。
 features: [cascading, multiplier, free-spins]
 bonusFeatures: [Pays anywhere, Repeatable tumbles after wins, Three or six Multiplier Collection levels, Collection multipliers up to 15x, Bomb symbols, Free Spins multipliers up to 500x, Maximum win 10000x]
 gameId: "vs20swordofares"

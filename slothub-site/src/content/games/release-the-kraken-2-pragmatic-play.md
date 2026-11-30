@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Release the Kraken® 2 採 5x4 盤面。一般遊戲包含 Wild 再旋轉、移動的堆疊 Wild 與保證得獎旋轉等隨機機制；獎勵回合可透過官方所述的 gamble 機制增加旋轉次數，並有逐步提高的倍數。官方列出的 RTP 為 96.50%。
+freeGameTrigger: 出現至少 3 個 BONUS 可觸發免費旋轉；開始前可透過寶箱取得免費旋轉次數與倍數組合。功能無法被重新觸發。
 features: [wild, respins, free-spins, multiplier]
 bonusFeatures: [5x4 grid, Random Wild Respins in base game, Shifting stacked Wilds, Guaranteed Win Spins, Bonus gamble for additional spins, Increasing bonus multiplier]
 gameId: "vs20kraken2"

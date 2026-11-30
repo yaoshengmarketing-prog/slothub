@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Monkey Warrior™ 是 5 軸 3 列、243 Ways 的老虎機。重轉回合可追逐錢幣與 Jackpot，官方描述重轉次數無上限；免費旋轉回合只保留高價值符號。官方頁列示 RTP 96.50%。
+freeGameTrigger: 第 2、3、4 轉軸出現 3 個指定符號，觸發 8 次免費旋轉；回合中每次再出現 3 個，加 8 次，次數不限。
 reels: 5x3
 rows: 3
 winMechanism: ways-to-win

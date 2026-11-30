@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Treasure Horse™ 是 3 軸 3 列的老虎機。收集三個 Treasure Horse 符號可觸發 8 次免費旋轉，免費旋轉時會加入第 4 軸，以該軸倍數乘上總得獎。官方頁列示 RTP 96.52%。
+freeGameTrigger: 出現 3 個 SCATTER 可觸發 8 次免費旋轉；回合中每出現 1 個指定符號，再加 1 次，次數不限。
 reels: 3x3
 rows: 3
 features: [free-spins, multiplier]

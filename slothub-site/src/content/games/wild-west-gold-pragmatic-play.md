@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild West Gold® 採 5×4 西部主題盤面。基本遊戲中的 Wild 附帶 2、3 或 5 倍倍率，多個 Wild 同時出現時倍率會相加。三個 Scatter 開啟八次免費旋轉，獎勵中的倍率 Wild 會固定，額外 Scatter 可追加旋轉；官方頁列示 RTP 96.51%。官方 Demo 另顯示最高 10,000 倍。
+freeGameTrigger: 第 1、3、5 轉軸出現 3 個 SCATTER，觸發 8 次免費旋轉；回合中出現 2、3、4 或 5 個指定符號，分別增加 4、8、12 或 20 次。
 reels: 5x4
 rows: 4
 features: [wild, scatter, free-spins, multiplier]

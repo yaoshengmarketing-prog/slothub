@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the secrets of Da Vinci’s Treasure 是 5 軸 3 列、25 條賠線的老虎機。官方頁提到尋找線索可獲得即時獎勵，免費旋轉中的倍數每次增加 1 倍、最高累積至 60 倍。官方頁列示 RTP 96.53%。
+freeGameTrigger: 第 2、3、4 轉軸出現 3 個 BONUS，隨機觸發 3 種獎勵遊戲之一；若進入累積乘數免費旋轉，初始有 12 次、起始倍數 1 倍，每轉增加 1 倍。回合中再出現 3 個 BONUS，可加 12 次，總數最多 60 次。
 reels: 5x3
 rows: 3
 winMechanism: paylines

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Pig Farm 有金額重轉與免費旋轉兩種特色。6 個金額符號觸發 3 次重轉，新的金額符號會留在盤面並重設重轉次數；填滿 15 格可取得 1,000 倍獎金。3 個 Scatter 觸發免費旋轉，此時第 2 至 4 軸結合成一個大型轉軸。
+freeGameTrigger: 第 1、3、5 轉軸出現 3 個指定符號，觸發 5 次免費旋轉；回合中每次再出現 3 個，加 3 次，次數不限。
 features: [free-spins, respins, cash-collection, giant-symbols]
 bonusFeatures: [six money symbols trigger three Money Respins with sticky money symbols, each new money symbol resets respins, filling all fifteen positions awards one thousand times jackpot, three scatters trigger Free Spins where reels two to four combine into one giant reel, three scatters retrigger three extra Free Spins]
 gameId: "vs25pfarmfp"

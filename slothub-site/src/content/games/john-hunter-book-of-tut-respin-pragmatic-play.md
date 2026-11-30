@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the Book of Tut Respin™ 在一般旋轉中會隨機選出一種 Mystery 符號，使它擴展填滿轉軸並觸發再旋轉；若選定符號繼續出現，再旋轉也會持續。至少三個 Book Scatter 開啟十次免費旋轉，玩家可選擇獎勵期間的擴展符號；該符號擴展時同樣觸發再旋轉，免費旋轉內再落下三個 Book 可重新觸發獎勵。官方列出的最高獎項為 4,000 倍，RTP 為 96.50%。
+freeGameTrigger: 轉軸任意位置出現至少 3 個 Scatter，可觸發 10 次免費旋轉；回合中再出現至少 3 個，可加 10 次，重新觸發次數不限。
 features: [respins, free-spins, scatter]
 bonusFeatures: [Random Mystery symbol expands to fill reels in base game, Expanding symbol triggers repeating respins until absent, Three Book Scatters trigger ten Free Spins, Player chooses expanding symbol for bonus, Bonus expansion also triggers respins, Three more Books retrigger Free Spins, Maximum win 4000x]
 gameId: "vs10tut"

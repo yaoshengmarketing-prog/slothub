@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mustang Gold™ 的 Money 符號出現在第 1 至第 4 軸，標示 1 至 35 倍；若第 5 軸同時出現 Collect，可收集可見數值。收集帶 Jackpot 數值的 Money 符號可觸發配對獎項功能；三個 Scatter 觸發 8 次免費旋轉。官方頁列示 RTP 96.53% 及最高得獎 12,000 倍。
+freeGameTrigger: 第 2、3、4 轉軸出現 3 個 SCATTER，觸發 8 次免費旋轉；回合中同樣出現 3 個，再加 8 次，次數不限。
 maxWinMultiplier: 12000
 maxWinLabelOriginal: "12,000x maximum win"
 features: [scatter, free-spins, multiplier]

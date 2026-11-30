@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Extra Juicy™ 是 5 軸 3 列、10 條賠線的老虎機。第 1、3、5 軸的鑽石可觸發 Progressive Multiplier Free Spins，起始 12 次，每轉得獎倍數增加 1 倍；回合中再得三個 Scatter 最多可重新觸發四次，功能倍數最高 60 倍。官方頁列示 RTP 96.52%。
+freeGameTrigger: 第1、3、5 轉軸出現 3 個 SCATTER，觸發 12 次累積乘數免費旋轉，起始倍數為 1 倍，每轉增加 1 倍；回合中同樣出現 3 個 SCATTER 再加 12 次，總數最多 60 次。
 reels: 5x3
 rows: 3
 winMechanism: paylines

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Money Mouse™ 是 5 軸 3 列、25 條賠線的老虎機。官方頁確認金錢符號重轉、免費旋轉中的巨型符號及 Jackpot，RTP 96.01%；官方 Demo 進入畫面另顯示 Stacked Wilds 與 Blazing Reels 模式。
+freeGameTrigger: 第 1、3、5 轉軸出現 3 個指定符號，觸發 5 次免費旋轉；回合中每次再出現 3 個，加 3 次，次數不限。
 reels: 5x3
 rows: 3
 winMechanism: paylines

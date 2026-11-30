@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the Mayan Gods™ 為 3×5、10 條賠付線的老虎機。遊戲設有 Progressive Free Spins 功能，每提升一個等級會取得更多免費旋轉，並有倍數功能。官方 RTP 為 96.46%。
+freeGameTrigger: 出現至少 3 個 SCATTER 可觸發 12 次免費旋轉；回合中再出現至少 3 個 SCATTER，可重新觸發並增加 12 次。
 features: [free-spins, multiplier]
 bonusFeatures: [Progressive Free Spins award more spins at each level, Mayan Gods multipliers]
 gameId: "vs10mayangods"

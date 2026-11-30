@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Vampires vs Wolves™ 是 5 軸 3 列、10 條賠線的老虎機。免費旋轉可選狼人或吸血鬼陣營；狼人模式以群體狩獵為特色，吸血鬼模式可轉成黏著 Wild。官方頁列示 RTP 96.49%，官方 Demo 進入畫面標示最高 1,000 倍。
+freeGameTrigger: 第 1 與第 5 轉軸全為 SCATTER 時，觸發免費旋轉並可在吸血鬼與狼人回合間選擇；官方規則列出 14 次與 8 次免費旋轉。功能無法重新觸發。
 reels: 5x3
 rows: 3
 winMechanism: paylines

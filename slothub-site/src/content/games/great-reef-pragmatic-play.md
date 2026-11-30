@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Great Reef 單款頁描述五轉輪、25 條賠線。Pearl Hunter 免費旋轉回合最多提供 33 次旋轉及 6 倍乘數。官方頁列示 RTP 96.64%。
+freeGameTrigger: 出現至少 3 個貝殼 Scatter，進入珍珠獵人獎勵回合，最多可得 33 次免費旋轉及 6 倍倍數；回合中再出現至少 3 個 Scatter，可獲得依目前倍數計算的額外免費旋轉。
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"
