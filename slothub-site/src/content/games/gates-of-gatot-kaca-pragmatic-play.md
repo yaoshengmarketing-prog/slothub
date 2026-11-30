@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: "Pragmatic Play 官方發行稿介紹加多鐸卡神廟主題、6×5 盤面與 Scatter 免費旋轉；官方單款頁對賠付線的描述與發行稿不一致，成獎方式待核對。"
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 回合將從15次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 rtp: 96.5
 gameId: "vs20gatotgates"
 rtpVariants: [96.50]

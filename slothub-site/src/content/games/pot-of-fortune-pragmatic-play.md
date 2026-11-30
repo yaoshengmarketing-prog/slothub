@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pot of Fortune 採五乘四盤面，Wild Pot 可替代其他符號，出現三至五個 Wild Pot 時可獲得即時獎勵。六個以上 Wild Pot 與 Scatter Pot 的組合啟動八次免費旋轉，觸發符號在獎勵回合轉為保留在盤面的 Wild。
+freeGameTrigger: "出現6個或更多WILD罐子或SCATTER罐子符號即可觸發免費旋轉回合，並贏取8次免費旋轉。"
 rtp: 96
 reels: 5x4
 rows: 4

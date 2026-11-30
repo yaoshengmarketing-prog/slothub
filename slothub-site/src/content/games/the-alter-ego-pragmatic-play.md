@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Alter Ego 採三、四、四、四、三的盤面配置，基本遊戲最多有 576 種得獎方式。Scatter 可逐步擴大轉輪，最多讓五軸各達十格並形成 100000 種得獎方式；三個以上 Scatter 啟動免費旋轉，獎勵回合中的擴大盤面會保留。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發功能並獲得3次免費旋轉。"
 features: [free-spins, wild]
 bonusFeatures: [3-4-4-4-3 starting grid with up to 576 ways, Wilds on reels two to four, Scatters can expand each reel up to ten symbols and 100000 ways, three or more Scatters trigger Free Spins, bonus Scatters extend the round by three spins and expanded reels persist, mystery modifiers can turn matching mystery symbols into one symbol]
 gameId: "vswaysalterego"

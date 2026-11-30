@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pub Kings™ 採 5x4 盤面與二十條得獎線。第一、三、五軸可出現 Scatter；同次出現兩個 Scatter 可觸發隨機獎勵。免費旋轉期間會收集高價符號，並在回合結束時計算獎金。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合並贏得10次免費旋轉。"
 features: [scatter, free-spins, cash-collection]
 bonusFeatures: [5x4 grid with twenty paylines, Scatters on reels one three and five, two Scatters can trigger a random award up to x5000, high-paying symbols are collected by linked reels during Free Spins and paid at the end]
 gameId: "vs20lvlup"

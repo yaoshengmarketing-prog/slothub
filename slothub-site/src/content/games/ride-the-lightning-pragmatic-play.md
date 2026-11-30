@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Ride The Lightning 是 3×3、九條得獎線的遊戲，具 Wild 倍數與四種獎項。第三軸出現 Bonus 符號可啟動 10 次免費旋轉，每次旋轉對一般獎金及獎項隨機套用 2 至 20 倍；功能中再次出現 Bonus 可延長免費旋轉。官方最高獎金為 10,000 倍。
+freeGameTrigger: "這是BONUS符號。它只會出現在第3轉軸上。出現BONUS符號時，將觸發免費旋轉功能並獎勵10次免費旋轉。 如果回合期間出現BONUS符號，則會獎勵10次額外免費旋轉。"
 features: [wild, multiplier, jackpot, free-spins]
 bonusFeatures: [three by three grid with nine paylines, wild three times multiplies line wins except jackpots, wilds on a payline can award four jackpot tiers, Bonus symbol on third reel awards ten free spins, free spin wins and jackpots receive random two to twenty times multiplier, bonus can retrigger]
 gameId: "vs9ridelightng"

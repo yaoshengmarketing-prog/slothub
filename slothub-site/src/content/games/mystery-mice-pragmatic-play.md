@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 Mystery Mice 是 6×6 偵探老鼠主題老虎機，五個以上相同符號相連可得獎。Power Wild 在連續消除時保持黏著並逐步降低等級；三個以上 Scatter 帶來免費旋轉。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並贏得8次免費旋轉。對於觸發功能的每個SCATTER符號，遊戲獎勵賠付1x總賭注。 回合期間出現2個或更多SCATTER符號可重新觸發功能。額外免費旋轉次數等於出現的SCATTER數量加1。"
 features: [wild, sticky-symbols, cascading, scatter, free-spins]
 bonusFeatures: [Power Wilds have one to ten levels and remain sticky during tumbles, Level Ups can extend Power Wild life, three or more Scatters grant ten to eighteen Free Spins]
 gameId: "vs20powerwild"

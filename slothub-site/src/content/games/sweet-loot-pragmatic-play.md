@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方將 Sweet Loot 列為 2026 年推出的 Slot。主盤面為 6×5，另在第 2 至 5 軸上方有橫向符號列；8 個以上相同符號於任意位置得獎並觸發 Tumble。上方符號可帶最高 500 倍倍數，4 至 6 個 Scatter 觸發 10 至 30 次免費旋轉，Super Scatter 可開啟加強版免費旋轉。
+freeGameTrigger: "屏幕任意位置出現4、5或6個SCATTER或SUPER SCATTER符號即可觸發免費旋轉功能，並分別贏得10、20或30次免費旋轉。 如果觸發該功能的SCATTER組合包含至少一個SUPER SCATTER符號，則該回合被視為超級免費旋轉回合。 回合期間出現3個或更多SCATTER符號即可重新觸發該功能，並贏得5次額外免費旋轉。"
 winMechanism: pay-anywhere
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [Tumble, top-row multiplier overlays up to 500x, 4-6 Scatter, 10-30 Free Spins, Super Free Spins]

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sweet Rush Bonanza 在任意位置出現 8 個以上相同符號即可得獎，得獎格位再落下符號時會累增乘數，最高 128 倍。4 個以上 Scatter 觸發 10 次免費旋轉，期間已標記格位和乘數會保留；同一組合中的多個乘數相加後套用。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號可贏得10次免費旋轉。 底注 - 賭注乘數60x - 觸發免費旋轉功能需要至少3個SCATTER符號，而不是至少4個。 在回合期間屏幕任意位置出現4個或更多SCATTER符號將贏得10次額外免費旋轉。"
 features: [multiplier, free-spins]
 bonusFeatures: [eight or more matching symbols pay anywhere on the grid, repeated hits on winning positions double a multiplier up to 128x, four scatters trigger ten Free Spins, marked positions and multipliers persist during Free Spins]
 gameId: "vs20swrbon"

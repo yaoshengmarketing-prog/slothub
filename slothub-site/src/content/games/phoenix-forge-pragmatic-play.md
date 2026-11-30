@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Phoenix Forge 是 3×5、二十條賠付線的遊戲。至少三個 Phoenix Bonus 符號可啟動免費旋轉；Hot Spot Multiplier 在一般遊戲與免費旋轉中標記得獎格位，倍數隨後續消除增加。官方 RTP 為 96.51%。
+freeGameTrigger: "出現 3 個或更多 BONUS 符號即可觸發免費旋轉功能。 3個BONUS符號獎勵10次免費旋轉。 4個BONUS符號獎勵15次免費旋轉。 5個BONUS符號獎勵20次免費旋轉。 在回合期間出現3個或更多BONUS符號將再次觸發功能並贏得5次額外免費旋轉。"
 features: [free-spins, multiplier, cascading]
 bonusFeatures: [Hot Spot Multiplier]
 gameId: "vs20phoenixf"

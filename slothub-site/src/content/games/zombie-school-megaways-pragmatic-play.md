@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Zombie School Megaways 以連續消除符號與可變軸高提供最多 117,649 種得獎方式。4 至 6 個 Scatter 可觸發 10 至 20 次免費旋轉；獎勵期間的得獎可獲乘數加成。
+freeGameTrigger: "出現4、5、6個或更多SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。"
 features: [free-spins, multiplier]
 bonusFeatures: [tumbling wins can increase the number of symbols on a reel, four to six scatters award ten to twenty free spins, feature wins receive a tumble based multiplier]
 gameId: "vswayspompmr2"

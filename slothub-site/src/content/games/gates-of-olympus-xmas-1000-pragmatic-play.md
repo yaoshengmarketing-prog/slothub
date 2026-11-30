@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Gates of Olympus Xmas 1000 採六乘五盤面，八個以上相同符號即可中獎。基礎遊戲的倍數符號介於 2 倍至 1,000 倍。四個以上 Scatter 啟動十五次免費旋轉，獎勵中出現的倍數會加入累積總倍數。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 回合將從15次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 rtp: 96.5
 maxWinMultiplier: 15000
 maxWinLabelOriginal: "wins of up to 15,000x"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Sumo Supreme Megaways 是相撲主題的五軸老虎機，結合 Megaways 與連續消除。符號重量可使轉軸破裂並獲得特殊符號；四個 Scatter 可啟動八次免費旋轉。
+freeGameTrigger: "出現4、5、6、7、8、9個或更多SCATTER符號可觸發免費旋轉功能並分別贏得8, 12, 16, 20、24或28次免費旋轉。 在回合期間出現4個或更多SCATTER符號將重新觸發免費旋轉功能並贏得4次額外免費旋轉。"
 features: [wild, cascading, scatter, free-spins, multiplier]
 bonusFeatures: [reel weight mechanic can break reels and award special symbols, four Scatters grant eight Free Spins, bonus may stack Wilds and add multiplier symbols]
 gameId: "vswaysmegwghts"

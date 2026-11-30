@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wildies 是咖啡館與甜點主題老虎機。Wild 可啟動重轉並在重轉中保留，三個 Scatter 糖果渦旋觸發六次免費旋轉。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉回合並贏得6次免費旋轉。 回合期間出現的所有SCATTER符號都會被收集。 每集齊三個符號，就會保證在下一次免費旋轉時出現一個額外的WILD符號， 同時獎勵3次額外的免費旋轉。添加的第二個WILD會帶有x2乘數，第三個帶有x3乘數，第四個帶有x5乘數， 而第五個帶有x10乘數。在第五個之後，該回合期間不會再出現WILD符號，功能也無法再重新觸發。 如果通過4或5個SCATTER符號觸發了該功能，則在回合開始時屏幕上會分別出現2或3個WILD符號， 以及3或6個已收集的SCATTER。已收集的SCATTER不會獎勵額外的免費旋轉。"
 features: [wild, scatter, free-spins, respins, multiplier]
 bonusFeatures: [Wild remains through respins until no new Wild lands, three Scatters grant six Free Spins, more Scatters add starting Wilds and meter progress]
 gameId: "vs25wildies"

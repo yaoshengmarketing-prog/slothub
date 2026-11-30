@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 Moleionaire 採七乘七盤面，五個以上相連相同符號即可中獎。每次旋轉前隨機選出 React Pair，兩種符號相鄰出現時會轉為 Wild。四至七個 Scatter 可啟動八至十四次免費旋轉，獎勵中的 React Pair 還可帶來倍數。
+freeGameTrigger: "出現4、5、6或7個FREE SPINS符號即可觸發免費旋轉功能，並分別贏得8、10、12或14次免費旋轉。 回合期間出現3、4、5、6或7個FREE SPINS符號即可重新觸發該功能，並分別贏得8、10、12、14或16次免費旋轉。"
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [adjacent React Pair symbols transform into Wilds, four to seven Scatters award eight to fourteen Free Spins, React Pair multipliers apply during the bonus]
 gameId: "vs20clreacts"

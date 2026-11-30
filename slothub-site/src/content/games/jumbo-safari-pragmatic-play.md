@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Jumbo Safari 的基本遊戲有百搭符號與最高 500 倍的組合獎。出現 3、4 或 5 個 Scatter 時，分別觸發 15、30 或 50 次免費旋轉；獎勵開始時選擇寶箱決定一種堆疊動物符號，五個相同動物可取得該動物對應的獎金。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得15、30或50次免費旋轉。"
 features: [wild, free-spins]
 bonusFeatures: [three four or five scatters award fifteen thirty or fifty free spins, bonus chest selects an animal to become stacked, five matching animals award the corresponding prize, unawarded animal prizes increase on spins without a prize, final bonus spin guarantees a selected animal prize if none was won during free spins]
 gameId: "vs20jjjack"

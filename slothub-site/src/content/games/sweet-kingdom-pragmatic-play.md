@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sweet Kingdom 是糖果王國主題的七乘七格老虎機。五個以上相同圖示形成群集並連續消除；寶箱現金符號可留在場上，由鑰匙 Collector 收取。
+freeGameTrigger: "出現3、4, 5, 6或7個SCATTER符號可觸發免費旋轉功能並分別贏得10、12、15、20或30次免費旋轉。 回合期間出現3、4、5、 6、或7個SCATTER符號將重新觸發免費旋轉功能，並分別贏取10、12、15、20或30次額外免費旋轉。"
 features: [scatter, cascading, free-spins, cash-collection]
 bonusFeatures: [sticky treasure chest cash symbols are collected by a key, three Scatters grant ten Free Spins, three Scatters in the bonus can retrigger ten spins]
 gameId: "vs20clustcol"

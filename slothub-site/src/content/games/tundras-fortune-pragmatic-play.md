@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Tundra’s Fortune™ 採六乘六蜂巢狀盤面，連續符號由左至右組合得獎。基本遊戲中的 Wild 可出現在第一軸以外的各軸；至少三個 Scatter 可啟動免費旋轉，獎勵回合的 Wild 帶有至少兩倍倍率。
+freeGameTrigger: "出現3、4、5或6個BONUS符號即可觸發功能，並分別獲得8、15、20或40次免費旋轉。 在回合期間，出現2、3、4、5或6個BONUS符號可重新觸發功能， 並分別贏得5、8、15、20或40次額外的免費旋轉。"
 features: [wild, free-spins, multiplier]
 bonusFeatures: [6x6 honeycomb-like grid with left-to-right wins, Wilds may appear on every reel except the first, three or more Scatters trigger Free Spins, bonus Wilds each carry at least x2 and can multiply each other]
 gameId: "vswaysraghex"

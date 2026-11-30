@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Loki’s Riches 採七乘七格的群集得獎盤面，五個以上相鄰同圖示可得獎並消除，讓新圖示落下續玩。基本遊戲可能隨機選出擴大圖示；四個以上 Scatter 可啟動十次免費旋轉，獎勵回合每次旋轉都有擴大圖示。
+freeGameTrigger: "屏幕上任意位置出現4個或更多SCATTER符號可觸發免費旋轉功能並獲得10次免費旋轉。 屏幕上任意位置出現4個或更多SCATTER符號將再次觸發功能並獲得10次額外免費旋轉。"
 features: [cascading, free-spins]
 bonusFeatures: [7x7 cluster-pays grid, five or more adjacent matching symbols trigger a win, winning clusters tumble away, randomly selected expanding symbol can grow into a 2x2 group, four or more Scatters award ten Free Spins, extra Scatters add spins, expanding symbol active on every bonus spin]
 gameId: "vs20loksriches"

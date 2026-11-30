@@ -9,6 +9,7 @@ primaryType: slots
 rtp: 96.48
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Heart of Cleopatra 採七乘七盤面，五個以上相連符號形成群集獎勵。Cleopatra Wild 可在中獎群集留下 Money Spots，隨後連續消除會使其倍數增加；三至七個 Bonus 符號啟動免費旋轉。
+freeGameTrigger: "屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別贏得10、12、15、20或30次免費旋轉。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號， 即可分別額外贏得10、12、15、20或30次免費旋轉。"
 rtpVariants: [96.48]
 features: [wild, cascading, multiplier, free-spins]
 bonusFeatures: [Cleopatra Wilds in winning clusters leave Money Spots, Money Spot values double after subsequent wins at the same position, three to seven Bonus symbols award ten to thirty Free Spins, Free Spins can retrigger]

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lady of the Moon 單款頁描述五轉輪、13 條賠線。找到 Tschang O 可進入獎勵遊戲，最高獲得 3,300 獎勵點數；免費旋轉最多 13 次。官方頁列示 RTP 96.52%。
+freeGameTrigger: "在卷軸1、3和5上出現三個 Scatter符號，可以贏得13次免費旋轉。"
 winMechanism: paylines
 winCount: 13
 paylines: "13 lines"

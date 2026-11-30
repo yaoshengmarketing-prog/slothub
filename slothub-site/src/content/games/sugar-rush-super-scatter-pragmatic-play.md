@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sugar Rush Super Scatter 的連續消除會標記格位，同一位置在同輪再次消除可產生由 2 倍逐次翻倍至 1,024 倍的乘數。3 至 7 個 Scatter 可觸發最多 30 次免費旋轉；若含 Super Scatter，官方標示最高 50,000 倍即時獎。
+freeGameTrigger: "屏幕任意位置出現3、4、5、6或7個SCATTER符號，可贏得10、12、15、20或30次免費旋轉。 3個或更多SCATTER與超級SCATTER符號 的組合將觸發或重新觸發免費旋轉功能。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別額外贏得10、12、15、20或30次免費旋轉。"
 features: [multiplier, free-spins]
 bonusFeatures: [consecutive tumbles on marked positions double multipliers up to 1024x, three to seven scatters trigger up to 30 Free Spins, Super Scatter can award an instant win up to 50000x, marked multipliers persist through the bonus round]
 gameId: "vs20sugrushss"

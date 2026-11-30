@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sweet Bonanza 2500 是 6×5 遊戲，8 個以上相同糖果符號可計獎，官方頁明列整款最高得獎 25,000 倍。4 個以上棒棒糖啟動 10 次免費旋轉；獎勵中的糖果炸彈可帶最高 2,500 倍倍數，至少再出現 3 個棒棒糖可增加 5 次免費旋轉。
+freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 features: [multiplier, scatter, free-spins]
 bonusFeatures: [6x5 grid, eight-plus matching symbols, max win up to 25000x, four lollipops trigger ten Free Spins, candy bomb multipliers up to 2500x, three more lollipops add five spins]
 gameId: "vs20swbon2500"
