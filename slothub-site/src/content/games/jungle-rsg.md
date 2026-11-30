@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《動物叢林》為老虎機，標示40線及最高 500 倍。
+freeGameTrigger: 出現 3 隻變色龍免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 500
 maxWinLabelOriginal: "最大倍數 500X"
 gameId: "10"
