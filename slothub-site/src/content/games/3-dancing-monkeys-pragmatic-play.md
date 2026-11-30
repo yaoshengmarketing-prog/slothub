@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 紅、綠、藍寶石由對應的猴子收集後，可隨機觸發免費旋轉；觸發當轉每個寶石給予 5 次免費旋轉，獎勵回合中每次觸發修改功能再加 5 次。
 summary: Pragmatic Play 官方 3 Dancing Monkeys™ 採 5x3 盤面。三種寶石各自啟動不同機制；免費旋轉回合提供十次旋轉及至少兩種修正效果，可擴成 5x5 盤面、增加 Wild 或提高乘數。
 rtp: 96
 maxWinMultiplier: 12077

@@ -4,6 +4,7 @@ originalName: "Legendary Monkey King"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發 8 次免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Legendary Monkey King 是5 軸、4 列的電子遊戲，列 RTP 96.71%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.71
 volatilityOriginal: Medium

@@ -4,6 +4,7 @@ originalName: "Plushie Frenzy"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發免費旋轉獎勵回合。"
 summary: "PG SOFT 官方單款頁確認 Plushie Frenzy 是電子遊戲，列 RTP 94.82%、Medium 波動度及最高可贏 10,000 倍。官方說明指出稀有獨角獸玩偶可給 Wild；3 個 Scatter 啟動免費旋轉獎勵。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 94.82
 volatilityOriginal: Medium

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁將 Azteca Legacy 列為 4／5／6／7／6／5／4 列、七軸組合的老虎機，RTP 96.75%，最高獎金為投注額的 10,000 倍。玩法包含四角同步符號、Wild 與逐步增加的乘數；解開全部符號位置會觸發 10 次免費旋轉。官方頁未以文字明示賠線或 Ways 數，本站保留缺值。
+freeGameTrigger: 解鎖所有符號位置，觸發 10 次免費旋轉。
 rtp: 96.75
 volatility: high
 volatilityOriginal: High

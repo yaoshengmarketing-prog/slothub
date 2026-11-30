@@ -7,6 +7,7 @@ relatedGames: []
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: PG SOFT 的三軸十條賠線老虎機，採 3／4／3 不規則盤面，包含連續重轉、全軸得獎倍數與 Fortune Ox Feature；不與 Fortune Tiger 建立正式系列或代數。
 rtp: 96.75
 rtpVariants: [94, 95, 96.75, 97, 98, 99, 100]

@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《虎克船長》為老虎機，標示25線及最高 2500 倍。
+freeGameTrigger: 出現 3 個海盜船免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 2500
 maxWinLabelOriginal: "最大倍數 2500X"
 gameId: "11"

@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個糖果城堡免費遊戲符號，觸發免費遊戲。"
 summary: RSG 官方單款頁確認《甜蜜糖果》為老虎機，標示40線及最高 500 倍。
 maxWinMultiplier: 500
 maxWinLabelOriginal: "最大倍數 500X"

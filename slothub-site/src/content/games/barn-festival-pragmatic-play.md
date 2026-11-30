@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 winMechanism: pay-anywhere
+freeGameTrigger: 出現 4 個 Money 符號，觸發免費旋轉回合；回合中先有 3 次 Respin 可解鎖更多輪軸。
 summary: Pragmatic Play 官方 Barn Festival 結合連續下落與任意位置給獎。三個金錢符號可解鎖累加倍數，四個可進入免費旋轉；該回合有三次重轉機會以擴增轉輪並收集獎金。官方列出的最高獎金為投注額的 20,000 倍，RTP 為 96.45%。
 rtp: 96.45
 maxWinMultiplier: 20000

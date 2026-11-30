@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 至 6 個 Scatter 符號，觸發 10 至 25 次免費旋轉。
 summary: Pragmatic Play 官方 Anaconda Gold 從 6×4 格位開始，連續消除可逐步擴展至 6×8。兩個森蚺符號會在格位間形成路徑並轉換經過的符號；3 至 6 個 Scatter 可觸發 10 至 25 次免費旋轉，獎勵局擴展的格位不會在每次旋轉後重設。
 rtp: 96.54
 maxWinMultiplier: 10000

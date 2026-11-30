@@ -4,6 +4,7 @@ originalName: "Grimms’ Bounty: Princess & the Frog"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 8 次免費旋轉。"
 summary: PG SOFT 官方單款頁確認本作為 3 軸、5 列的連接式得獎電子遊戲，列 RTP 96.77%、High 波動度及最高可贏 10,000 倍。Collector 符號的倍數最高 x10，Prize 符號價值最高為投注額的 500 倍；取得 3 個 Scatter 符號可觸發 8 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。
 releaseDate: 2026-09-14
 volatility: high

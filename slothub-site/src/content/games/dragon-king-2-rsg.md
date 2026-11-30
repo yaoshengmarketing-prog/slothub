@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《龍王2》為老虎機，標示243 路及最高 36200 倍。
+freeGameTrigger: 出現 3 個寶箱符號時，進入免費遊戲。
 maxWinMultiplier: 36200
 maxWinLabelOriginal: "最大倍數 36200X"
 gameId: "81"

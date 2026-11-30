@@ -4,6 +4,7 @@ originalName: "Reel Royale Showdown"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 10 次免費旋轉；回合中每次得獎使倍數增加 1。"
 summary: "PG SOFT 官方資料顯示 Reel Royale Showdown 是 6 軸老虎機，第 1、6 軸為 4 列，其餘為 5 列；RTP 96.75%、高波動度，最高可贏 5,000 倍。4 個 Scatter 觸發 10 次免費旋轉，中獎組合逐次增加免費旋轉倍數；三個 Wild 位置全啟動時，可在第 2 至 5 軸的空位隨機補 Wild。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: High

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Circus Delight 是5 軸、3 列的電子遊戲，列 RTP 96.70%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，觸發免費旋轉功能並選擇砲台；最多可獲 32 次免費旋轉及 x12 倍率，含 Wild 符號的獎金另乘以 2。"
 rtp: 96.70
 volatility: high
 volatilityOriginal: High

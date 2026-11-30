@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現至少 5 個 Money 符號觸發免費旋轉；出現 5 個時獲得 9 次。
 summary: Pragmatic Play 官方 Aztec Treasure Hunt 是阿茲特克寶藏主題老虎機。面具 Wild 可收集金錢符號，並帶最高 50 倍倍數；五枚以上金錢符號可啟動免費旋轉，獎值在寶箱中累積。
 rtp: 96.03
 features: [wild, free-spins, multiplier, cash-collection]

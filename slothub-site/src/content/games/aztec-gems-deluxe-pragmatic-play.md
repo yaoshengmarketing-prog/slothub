@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 官方規則沒有免費遊戲功能
 summary: Pragmatic Play 官方 Aztec Gems Deluxe™ 為 3×3 老虎機。四個 Money 符號可觸發三次重轉；獎勵盤面填滿時可能出現 2 至 10 倍倍數或獎勵轉盤。官方頁列示 RTP 96.50%。官方頁與 Demo 的最高得獎倍數不同，因此本站暫不收錄該數值。
 rtp: 96.5
 features: [respins, multiplier, jackpot]

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Floats My Boat 採五乘三盤面與十條賠付線。基本遊戲中的魚符號有機會被收集，顯示的即時獎勵最高可乘五十倍；至少三個 Scatter 啟動免費旋轉，更多 Scatter 可帶來最多二十次。獎勵回合中的魚會為其位置累加倍數，每四個漁夫 Wild 再給十次免費旋轉。
+freeGameTrigger: 出現至少 3 個 Scatter 符號，進入最多 20 次的免費旋轉。
 rtp: 96.07
 features: [free-spins, wild, multiplier]
 bonusFeatures: [5x3 reels with ten paylines, base-game fish may be collected with instant prizes multiplied up to x50, three or more Scatters trigger up to twenty Free Spins, bonus fish add increasing multipliers to their positions, every four Wild Fishermen award ten more Free Spins, an octopus can transform symbols into fish when a Fisherman lands without fish]

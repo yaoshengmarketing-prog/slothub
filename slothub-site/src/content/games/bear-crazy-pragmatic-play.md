@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bear Crazy 在 5×3 盤面以 3 至 5 個 Scatter 觸發最多 20 次免費旋轉。開始前從三個蜂蜜罐選取隨機加成；免費旋轉中每收集第 7 個熊掌，再增加 10 次免費旋轉並加入 Wild。Mega Bear、Multiplier Bear 與 Expanding Bear 各有不同效果。
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號，觸發最多 20 次免費旋轉。
 rtp: 96.52
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [5x3 grid, three-to-five Scatter trigger, up to 20 initial Free Spins, three random modifier jars, every seventh pawprint awards ten extra Free Spins, Mega Bear, Multiplier Bear, Expanding Bear]

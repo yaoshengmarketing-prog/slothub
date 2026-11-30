@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號觸發獎勵回合，可選最多 25 次免費旋轉與最高 40 倍 Wild 倍數的組合。
 summary: Pragmatic Play 官方 5 Lions™ 是 5 軸 3 列的老虎機。基礎遊戲中，含金獅 Wild 的得獎可獲隨機倍數，最高 40 倍；三至五個 Scatter 可啟動最多 25 次免費旋轉，免費旋轉會在盤面上方增加一列。官方頁列示 RTP 96.50%。
 rtp: 96.5
 maxWinMultiplier: 3520

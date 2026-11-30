@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方《永不停止》為 20 線老虎機，頁面標示最高 200X。三個賽車女郎符號啟動免費遊戲，免費遊戲中有雙倍 Wild 符號；官方另列出該回合的結束條件。
+freeGameTrigger: 出現 3 個賽車女郎免費遊戲符號時，啟動免費遊戲。
 features: [wild, free-spins, multiplier]
 maxWinMultiplier: 200
 maxWinLabelOriginal: "最大倍數 200X"

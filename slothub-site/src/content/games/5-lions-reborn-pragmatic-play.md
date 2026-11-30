@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號觸發獎勵回合，可從 7 種方案選擇，最多 20 次免費旋轉，起始 Wild 倍數最高 15 倍；回合中也可能隨機增加 1 至 3 次免費旋轉。
 summary: Pragmatic Play 官方 5 Lions Reborn 是五獅系列的獨立版本。三個 Scatter 可啟動免費旋轉，並從七種組合中選擇最多 20 次旋轉及最高 15 倍的初始 Wild 倍數。免費旋轉中有 Wild 的得獎組合可提高倍數，並可能再得到 1 至 3 次旋轉；Super Free Spins 則直接以 20 次旋轉及 15 倍初始倍數開始。
 rtp: 96.5
 rtpVariants: [96.5]
