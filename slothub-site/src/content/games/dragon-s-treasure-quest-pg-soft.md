@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Dragon's Treasure Quest 是 5 軸、3 列老虎機，RTP 96.76%、高波動度，最高可贏 10,000 倍。中獎的大型轉軸視窗會拆成兩個小視窗；收集 4 個 Scatter 可啟動 15 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 收集 4 個 Scatter 符號，解鎖 15 次免費旋轉。
 volatility: high
 releaseDate: 2025-07-08
 rtp: 96.76

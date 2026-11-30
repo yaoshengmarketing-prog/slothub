@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Bakery Bonanza 是 6 軸、5 列老虎機，第 2 至 5 軸下方另有附加轉軸；RTP 96.72%、高波動度，最高可贏 35,000 倍。4 個 Scatter 可觸發 10 次免費旋轉，起始得獎倍數為 3 倍；倍數轉軸每出現一個得獎圖案，倍數增加 3。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 收集 4 個 Scatter 符號，觸發 10 次免費旋轉。
 rtp: 96.72
 volatility: high
 volatilityOriginal: High

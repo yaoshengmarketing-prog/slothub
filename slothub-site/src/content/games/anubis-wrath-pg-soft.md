@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Anubis Wrath 是 5 軸、4 列老虎機，RTP 96.75%、高波動度，最高可贏 10,000 倍。倍數轉軸最高 500 倍，隨機出現的 Anubis 圖案可啟動其倍數；3 個 Scatter 觸發 15 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 收集 3 個 Scatter 符號，觸發 15 次免費旋轉。
 rtp: 96.75
 volatility: high
 volatilityOriginal: High

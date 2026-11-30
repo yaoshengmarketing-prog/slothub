@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Candy Superwin 是6×6 符號組合的電子遊戲，列 RTP 96.73%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及Wild 符號、免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 收集 3 個 Free Spins 符號，觸發 10 次免費旋轉。
 rtp: 96.73
 volatility: medium
 volatilityOriginal: Medium
