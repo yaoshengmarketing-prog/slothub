@@ -5,7 +5,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'START HERE',
     title: '第一次使用',
     description: '先確認遊戲身份、欄位順序與常見術語，再進入個別數據。',
-    guideSlugs: ['slot-beginners-guide', 'slot-screen-beginners-guide', 'slot-win-words-explained', 'slot-terms-glossary'],
+    guideSlugs: ['slot-beginners-guide', 'slot-screen-beginners-guide', 'slot-win-words-explained', 'slot-info-page-and-disconnect', 'slot-terms-glossary'],
   },
   {
     id: 'core-data',
