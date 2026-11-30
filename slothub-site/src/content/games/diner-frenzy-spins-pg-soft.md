@@ -4,6 +4,7 @@ originalName: "Diner Frenzy Spins"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Diner Frenzy Spins 是 5 軸、4 列老虎機，RTP 96.80%、高波動度，最高可贏 2,105 倍。遊戲有相連 Ways 與黏著圖案重轉；Mystery Respin 隨機觸發，功能期間若盤面共有 30 個指定低價與高價圖案，轉軸可擴至 7 列。官方未明列 Ways 數，本站保留缺值。"
 rtp: 96.80
 volatility: high

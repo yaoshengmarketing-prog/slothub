@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號，觸發至少 10 次免費旋轉。
 summary: Pragmatic Play 官方 5 Lions Dance™ 為 4×5、1024 種得獎方式的老虎機。獅子符號可將第 1、2 軸合成擴展轉軸並帶來倍數；免費旋轉期間，所有獅頭符號會轉為同一種隨機獅子符號。官方 RTP 為 96.50%。
 rtp: 96.5
 maxWinMultiplier: 2700

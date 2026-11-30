@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現至少 4 個 Bonus 符號，可在 The Deep Free Spins 與 Even Deeper Free Spins 之間選擇；前者按免費旋轉次數結束，後者持續至達到保證倍數。起始可選或賭取最多 16 次免費旋轉或 30 倍保證倍數。
 summary: Pragmatic Play 官方 Beware The Deep Megaways™ 採六軸動態高度盤面，最多有 117649 種得獎方式。得獎符號消除後由新符號補位，鯊魚 Wild 可替代基本符號；至少四個 Scatter 可進入免費旋轉或倍數獎勵兩種模式之一。
 rtp: 97.47
 features: [free-spins, wild, multiplier]

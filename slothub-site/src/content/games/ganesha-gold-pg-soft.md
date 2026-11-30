@@ -4,6 +4,7 @@ originalName: "Ganesha Gold"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，分別觸發 12、15 或 20 次免費旋轉；收集 3 個 Wild 可提高倍數，最高 20 倍。"
 summary: "PG SOFT 官方單款頁確認 Ganesha Gold 是5 軸、3 列的電子遊戲，列 RTP 96.08%、Medium 波動度及最高可贏 100,000 倍。官方說明指出 3、4、5 個 Scatter 分別給 12、15、20 次免費旋轉；收集 Wild 可提升贏分倍數，最高 20 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
 releaseDate: 2019-03-10
 volatility: medium

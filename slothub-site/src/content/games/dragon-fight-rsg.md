@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方單款頁確認《龍行天下》為老虎機，標示1線及最高 88 倍。
 maxWinMultiplier: 88
 maxWinLabelOriginal: "最大倍數 88X"

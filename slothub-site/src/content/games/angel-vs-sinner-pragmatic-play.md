@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號，獲得 10 次免費旋轉。
 summary: Pragmatic Play 官方 Angel vs Sinner 是天使與惡魔主題的 5×5 老虎機，設有 20 條賠付線。心形符號可化為帶 2 至 100 倍的擴展 Wild；三個 Scatter 可啟動十次免費旋轉。
 reels: 5x5
 rows: 5

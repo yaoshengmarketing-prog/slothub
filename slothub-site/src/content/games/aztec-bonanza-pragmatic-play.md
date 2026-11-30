@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
+freeGameTrigger: 圖騰完全解除鎖鏈後，觸發免費旋轉。
 summary: Pragmatic Play 官方 Aztec Bonanza™ 為 5×6、可變中獎方式的老虎機。連消可解鎖神祕符號、替換符號與巨型轉軸；免費旋轉每次有隨機功能。官方頁列示最高 7,776 種中獎方式與 RTP 96.53%。
 reels: 5x6
 rows: 6

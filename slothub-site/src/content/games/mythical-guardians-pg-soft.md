@@ -4,6 +4,7 @@ originalName: "Mythical Guardians"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Mythical Guardians 是 5 軸、4 列老虎機，RTP 96.76%、中等波動度，最高可贏 15,000 倍。框住的圖案可水平或垂直擴展；中獎框住圖案變成 Wild，並啟動同軸或同列位置。3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatilityOriginal: Medium

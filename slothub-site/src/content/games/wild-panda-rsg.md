@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個元寶免費遊戲符號，觸發免費遊戲；熊貓全軸百搭每場向左移動 1 軸。"
 summary: RSG 官方單款頁確認《竹林熊貓》為老虎機，標示40線及最高 500 倍。
 maxWinMultiplier: 500
 maxWinLabelOriginal: "最大倍數 500X"

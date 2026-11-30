@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 5 Lions Megaways 由三個 Scatter 啟動獎勵遊戲，可從七種免費旋轉方案中選擇，最高二十五次免費旋轉；一般遊戲與免費旋轉的 Wild 帶有最高四十倍倍數。官方 RTP 為 96.50%。
-freeGameTrigger: 任意位置出現至少 3 個 Bonus 符號，觸發可選免費旋轉的功能。
+freeGameTrigger: 任意位置出現至少 3 個 Bonus 符號，觸發可選的 7 種免費旋轉方案，最多 25 次免費旋轉，Wild 倍數最高 40 倍。
 rtp: 96.5
 maxWinMultiplier: 5000
 volatility: high

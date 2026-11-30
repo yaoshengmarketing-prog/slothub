@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [megaways, video-slots]
+freeGameTrigger: 出現 4、5 或 6 個 Scatter 符號，分別觸發 15、20 或 25 次免費旋轉；回合中再出現 3 至 6 個 Scatter 可再觸發，最多增加 30 次。
 summary: Pragmatic Play 官方 Bandit Megaways™ 以滾落盤面提供最多 117,649 種得獎方式。基本遊戲與免費旋轉中的炸藥倍數符號最高為 500 倍，同次得獎的倍數可相加。出現 4 至 6 個 Scatter 會啟動 15、20 或 25 次免費旋轉；功能中得獎時出現的新倍數會累加至持續倍數，3 至 6 個 Scatter 最多可再增加 30 次旋轉。
 rtp: 96.55
 features: [multiplier, scatter, free-spins]

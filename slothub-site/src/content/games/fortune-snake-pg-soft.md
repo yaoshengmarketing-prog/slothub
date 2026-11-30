@@ -4,6 +4,7 @@ originalName: "Fortune Snake"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Fortune Snake 是 3 軸老虎機，第 1、3 軸各 3 列，第 2 軸 4 列；RTP 96.76%、低波動度，最高可贏 5,000 倍。遊戲有重轉及 10 倍堆疊 Wild，Fortune Snake 功能可隨機觸發，Bonus Bet 可提高觸發機率。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatility: low

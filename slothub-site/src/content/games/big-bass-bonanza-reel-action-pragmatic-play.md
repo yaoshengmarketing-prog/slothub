@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3、4 或 5 個魚形 Scatter 符號，可獲得 10 至 20 次免費旋轉；每第 4 個 Fisherman 再觸發額外免費旋轉，倍數最高 10 倍。
 summary: Pragmatic Play 官方 Big Bass Bonanza – Reel Action 是釣魚主題的五軸三列老虎機。三至五個魚形 Scatter 可啟動十至二十次免費旋轉，獎勵中漁夫符號能增加旋轉次數與倍數。
 rtp: 96.5
 features: [scatter, free-spins, multiplier, cash-collection]

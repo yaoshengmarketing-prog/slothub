@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 主遊戲出現 3、4 或 5 個 Bonus 符號，分別觸發 10、15 或 20 次免費旋轉。
 summary: Pragmatic Play 官方 African Elephant™ 採 5x4 盤面。轉輪上的特定位置可形成圖案，當次旋轉結束後轉為 Wild；三個 Scatter 可觸發十次免費旋轉，期間圖案機制更常啟動。
 rtp: 96.04
 maxWinMultiplier: 15000
