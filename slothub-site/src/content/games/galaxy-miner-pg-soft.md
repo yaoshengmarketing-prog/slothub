@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Galaxy Miner 是 3 軸、3 列老虎機，RTP 96.78%、高波動度，最高可贏 5,000 倍。盤面出現至少 6 個 Prize 圖案會觸發 Bonus；Win Vortex 收集所有 Prize 圖案的數值，Prize 最高可達 1,000 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 volatility: high
 releaseDate: 2025-07-21
 rtp: 96.78

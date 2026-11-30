@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Win Win Won 是電子遊戲，列 RTP 94.14%、High 波動度及最高可贏 2,600 倍。官方玩法說明提及倍數，以及選擇 Ingot Bet 3 的獎勵機會。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 94.14
 volatilityOriginal: High
 volatilityNormalized: high

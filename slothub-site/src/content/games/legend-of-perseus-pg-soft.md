@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Legend of Perseus 是 6 軸 5 列電子遊戲，設有帶倍數的大型符號與免費旋轉。大型符號參與中獎後，其倍數會在中獎符號消除後被收集作為中獎倍數。官方列 RTP 96.77%、中波動度與最高 50,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 再加 2 次，且可再次觸發。"
 rtp: 96.77
 volatilityOriginal: Medium
 volatilityNormalized: medium

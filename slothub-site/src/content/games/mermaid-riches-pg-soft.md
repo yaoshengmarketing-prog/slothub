@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Mermaid Riches 是 5 軸電子遊戲，基本盤面各軸依序為 1、2、3、4、5 格，免費旋轉期間會鏡像變化。官方列 RTP 96.71%、中波動度與最高 20,000 倍，另有黏著 Wild 與最高 10 倍的倍數功能。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉；每多 1 個 Scatter 再加 2 次，且可再次觸發。"
 rtp: 96.71
 volatilityOriginal: Medium
 volatilityNormalized: medium

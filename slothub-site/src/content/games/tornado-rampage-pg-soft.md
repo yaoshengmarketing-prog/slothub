@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁確認 Tornado Rampage 是 5 軸電子遊戲，各軸列數為 3、4、5、4、3；列 RTP 96.75%、Medium 波動度及最高可贏 5,000 倍。移動 Wild 符號的倍數會增加；主遊戲出現至少一個 Golden Wild 可觸發重轉，包含 Golden Wild 的得獎可獲 x2 或更高倍數。官方未明列賠線或 Ways 數，本站保留缺值。
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉；每多 1 個 Scatter 再加 2 次。"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

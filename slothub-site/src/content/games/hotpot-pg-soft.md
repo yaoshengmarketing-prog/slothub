@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, jackpot-slots]
 summary: "PG SOFT 官方單款頁確認 Hotpot 是電子遊戲，列 RTP 95.83%、Medium 波動度及最高可贏 15,000 倍。官方說明稱為 9 個單軸與 3 層 Jackpot：火鍋中出現至少 3 種食材可得獎，收集辣椒圖示可獲 Jackpot。未明列賠線或 Ways 數。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 95.83
 volatilityOriginal: Medium
 volatilityNormalized: medium

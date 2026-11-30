@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Supermarket Spree 是6×6 符號組合的電子遊戲，列 RTP 96.71%、Medium 波動度及最高可贏 25,000 倍。官方玩法說明提及免費旋轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 再加 2 次。免費旋轉期間出現 2 個 Scatter 再加 5 次，且可再次觸發。"
 rtp: 96.71
 volatilityOriginal: Medium
 volatilityNormalized: medium

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Zombie Outbreak 是 5 軸老虎機，第 1、3、5 軸各 4 列，第 2、4 軸各 5 列；RTP 96.75%、高波動度，最高可贏 5,000 倍。擴展 Wild 有三種可收集倍數，中獎時可收集其倍數；3 個 Scatter 觸發 15 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "轉輪出現 3 個 Scatter 符號，可觸發 15 次免費旋轉。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

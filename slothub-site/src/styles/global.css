@@ -302,6 +302,13 @@ body { background:var(--white); }
 
 /* Guide typography and reading layout v1 */
 .article-shell{padding-top:64px}
+.article-shell .guide-source-figure,.net-tool figure{margin:28px 0 36px;scroll-margin-top:110px}
+.article-shell .guide-source-figure img,.net-tool figure img{display:block;max-width:100%;height:auto}
+.article-shell .guide-source-figure figcaption,.net-tool figure figcaption{margin-top:8px;color:var(--muted);font-size:.78rem;line-height:1.5}
+.guide-source-figure__pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.guide-source-figure__grids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.guide-source-figure__grids svg{display:block;width:100%;height:auto}
+@media(max-width:620px){.guide-source-figure__pair,.guide-source-figure__grids{grid-template-columns:1fr}}
 .guide-reading-intro{position:relative;max-width:850px;padding-left:22px}
 .guide-reading-intro:before{position:absolute;inset:4px auto 2px 0;width:4px;border-radius:4px;background:linear-gradient(var(--lime) 0 26%,var(--navy) 26% 100%);content:""}
 .guide-reading-eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 18px!important;color:var(--muted)!important;font:750 .72rem/1.2 "Cascadia Mono",monospace;letter-spacing:.11em;text-transform:uppercase}

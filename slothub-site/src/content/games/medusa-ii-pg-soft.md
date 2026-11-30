@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 summary: "PG SOFT 官方單款頁確認 Medusa II 是5 軸、3 列的電子遊戲，列 RTP 94.96%、Medium 波動度及最高可贏 2,000 倍。官方長述明列 30 線，並提及免費旋轉與獎勵關卡。"
+freeGameTrigger: "主遊戲收集 3 顆 Soul Stone，觸發免費旋轉功能，起始給予 10 次免費旋轉。"
 rtp: 94.96
 volatilityOriginal: Medium
 volatilityNormalized: medium

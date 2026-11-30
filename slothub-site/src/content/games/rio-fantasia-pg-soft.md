@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Rio Fantasia 是 3 軸、3 列老虎機，RTP 96.75%、中波動度，最高可贏 2,000 倍。遊戲有堆疊 Wild、倍數及重轉直到中獎功能；後者可在任意旋轉隨機觸發，獎金倍數最高 20 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

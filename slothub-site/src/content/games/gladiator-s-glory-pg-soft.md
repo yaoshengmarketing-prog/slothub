@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Gladiator's Glory 是 5 軸老虎機，轉軸列數依序為 3、4、5、4、3；RTP 96.75%、中波動度，最高可贏 5,000 倍。得獎的 Wild 會轉成倍數圖案，提高總得獎倍數；3 個 Scatter 可觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 releaseDate: 2023-09-29
 volatility: medium
 rtp: 96.75

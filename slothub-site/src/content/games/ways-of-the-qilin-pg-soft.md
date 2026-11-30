@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Ways of the Qilin 是6 軸、6 列的電子遊戲，列 RTP 96.69%、Medium 波動度及最高可贏 80,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "出現至少 4 個 Scatter 符號，觸發免費旋轉；Scatter 符號會增加免費旋轉次數或獎金倍率。期間每次得獎可提高獎金倍率，+1 Spin 符號可增加免費旋轉次數。"
 rtp: 96.69
 volatilityOriginal: Medium
 volatilityNormalized: medium

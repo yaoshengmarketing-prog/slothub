@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁確認 Monkeys Wild Party 是 5×5 符號組合電子遊戲，列 RTP 96.75%、Medium 波動度及最高可贏 10,000 倍。Wild Mushroom 可將相鄰 Monkey 符號轉成 Wild；與 Wild Mushroom 相連的 Monkey 會變成 Wild Monkey，每次得獎組合都會提高倍數。官方未明列賠線或 Ways 數，本站保留缺值。
+freeGameTrigger: "任意位置出現 3 個 Free Spin 符號，觸發 8 次免費旋轉；每多 1 個 Free Spin 符號再加 2 次。"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

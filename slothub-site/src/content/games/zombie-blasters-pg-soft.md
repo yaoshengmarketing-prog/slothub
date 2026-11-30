@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Zombie Blasters 是 5×6 符號組合電子遊戲，列 RTP 96.75%、High 波動度及最高可贏 10,000 倍。得獎的 Alarm 符號可轉成最高 x50 的倍數；取得至少 4 個 Scatter 符號可觸發免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集至少 4 個 Scatter 符號，觸發對應次數的免費旋轉。"
 rtp: 96.75
 volatilityOriginal: High
 volatilityNormalized: high

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Futebol Fever 是 3 軸、3 列老虎機，RTP 96.75%、中波動度，最高可贏 2,000 倍。遊戲有單軸重轉與全畫面獎勵中獎；一種圖案佔滿所有位置可獲全畫面獎勵，任意中獎旋轉可隨機給最高 10 倍倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 releaseDate: 2024-07-01
 volatility: medium
 rtp: 96.75
