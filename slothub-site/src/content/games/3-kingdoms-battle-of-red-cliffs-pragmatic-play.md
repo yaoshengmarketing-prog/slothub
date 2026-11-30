@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "轉軸 1、3 和 5 上出現 3 個 SCATTER 符號將觸發“赤壁之戰”免費旋轉回合"
+freeGameTrigger: "第 1、3、5 轉軸出現 3 個 SCATTER 符號，觸發「赤壁之戰」免費旋轉；可選 20、10 或 5 次的三種玩法。回合中第 1、3、5 轉軸再出現該觸發符號，可獲與原選項相同的免費旋轉次數。"
 name: 3 Kingdoms – Battle of Red Cliffs™
 displayNameZhHant: 三國
 originalName: 3 Kingdoms – Battle of Red Cliffs™

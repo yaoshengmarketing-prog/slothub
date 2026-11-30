@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "轉軸上任意位置出現三個或更多 SCATTER 符號將觸發免費旋轉功能。"
+freeGameTrigger: "轉軸任意位置出現 3 個或更多 SCATTER 符號，觸發免費旋轉並從 5 個選項中選擇：5 次（WILD 乘數 8、10、15 倍）、8 次（6、8、10 倍）、15 次（3、4、6 倍）、20 次（2、3、4 倍），或從上述選項隨機決定場次與乘數。免費旋轉期間再出現 3 個或更多 SCATTER 符號，可獲與原選項相同的場次，次數不限。"
 name: 8 Dragons™
 originalName: 8 Dragons™
 aliases: [8 Dragons]
