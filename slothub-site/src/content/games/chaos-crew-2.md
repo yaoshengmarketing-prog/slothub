@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 BONUS! Scatter 符號，觸發 Bonus 或 Super Bonus，以 3 條可補滿的生命進行；同時出現 Best of Bonus Scatter 時連玩 3 次對應回合。"
+gameId: "1352"
 name: Chaos Crew 2
 displayNameZhHant: 混亂小組2
 originalName: Chaos Crew 2

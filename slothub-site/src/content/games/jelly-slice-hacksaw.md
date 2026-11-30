@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現 5 至 20 個 FS Scatter 符號觸發 Razor-Sharp，每個 FS 給 1 次免費旋轉；回合中再出現 FS 符號可加 1 至 4 次。"
 name: "Jelly Slice"
 originalName: "Jelly Slice"
 displayNameZhHant: "果凍切片"

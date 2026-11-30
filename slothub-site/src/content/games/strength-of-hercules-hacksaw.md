@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號可選 Labors（10 次）或 Labyrinth（8 次），出現 4 個可選 Godly Labors 或 Godly Labyrinth（10 次）；Labors 回合中再出現 2 或 3 個 FS 加 2 或 4 次，Labyrinth 每收集 1 個 FS 加 1 次。"
 name: "Strength of Hercules"
 originalName: "Strength of Hercules"
 displayNameZhHant: "赫拉克勒斯的力量"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 3 種獎勵回合（5 個為Epic 回合），各 10 次免費旋轉；True Grit 回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次，另兩種回合不會出現 FS 符號，Four Shots to Freedom 每解鎖一級加 3 次；3 或 4 個時可先選擇 Gamble。"
 name: "Epic Bullets and Bounty"
 originalName: "Epic Bullets and Bounty"
 displayNameZhHant: Epic 子彈與賞金

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個會擴展的 FS Scatter 符號，分別觸發 3 種獎勵回合（5 個為隱藏 Epic 回合），次數由 FS 覆蓋位置的數字加總；前兩種回合每個新的擴展 FS 加 4 至 12 次。"
 name: "Circle of Life"
 originalName: "Circle of Life"
 displayNameZhHant: "生命之環"

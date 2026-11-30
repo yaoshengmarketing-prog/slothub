@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Small Menu 10 次免費旋轉，出現 4 個觸發 Big Menu 15 次；免費旋轉中不會出現 FS 符號。"
 name: "Freds Food Truck"
 originalName: "Freds Food Truck"
 displayNameZhHant: "弗雷德的行動餐車"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，或在 respin 中累積到 3 或 4 個，觸發 Tricks of Hades 或 Triple Tricks of Hades，各 8 次免費旋轉；獎勵回合中不會出現 FS 符號。"
 name: Divine Drop
 originalName: Divine Drop
 displayNameZhHant: 神聖掉落

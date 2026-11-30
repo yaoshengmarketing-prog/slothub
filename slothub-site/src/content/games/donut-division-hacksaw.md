@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號可選 Warehouse（3 條可補滿的生命）或 Stakeout（10 次免費旋轉），4 個可選兩者的 Super 版；Stakeout 回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Donut Division"
 originalName: "Donut Division"
 displayNameZhHant: "多拿滋小隊"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號可選擇獎勵回合：Stormbreaker／Legacy of Lightning 各 3 次，Perfect Storm／Hammer of the Heavens 各 10 次（後兩者回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次）；出現 5 個觸發隱藏 Epic 回合 5 次。"
 name: "Stormborn"
 originalName: "Stormborn"
 displayNameZhHant: "風暴之子"

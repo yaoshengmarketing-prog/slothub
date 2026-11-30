@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 10 次免費旋轉，出現 4 個觸發 Epig Bonus 10 次；回合中再同時出現 3 個 FS 符號加 4 次，Piggy Points 全部集滿再加 10 次。"
 name: "Magic Piggy OG"
 originalName: "Magic Piggy OG"
 displayNameZhHant: "魔法小豬 OG"

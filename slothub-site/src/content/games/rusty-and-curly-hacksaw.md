@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同一轉出現 3 個 FS Scatter 符號觸發 Stick to the Plan! 6 次免費旋轉，出現 4 個觸發 Who Shot the Sheriff? 12 次（分 3 個 Cycle）；後者回合中再出現 1、2 或 3 個 FS 符號，分別加 1、2 或 3 個 Cycle。"
 name: "Rusty & Curly"
 originalName: "Rusty & Curly"
 displayNameZhHant: "生鏽和捲曲"

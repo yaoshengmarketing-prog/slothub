@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現至少 1 個會擴展的 FS 或 Super FS Scatter 符號，分別觸發 Stash N Stack 或 Coin Craze，5 至 30 次免費旋轉；回合中再出現擴展的同類符號，加 5 至 30 次。"
 name: "Wicked Grin"
 originalName: "Wicked Grin"
 displayNameZhHant: "邪惡笑容"

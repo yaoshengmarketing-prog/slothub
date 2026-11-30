@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 8、10 或 10 次免費旋轉（5 個為隱藏 Epic 回合）；獎勵回合中不會出現 FS 符號。"
 name: "The Wildwood Curse"
 originalName: "The Wildwood Curse"
 displayNameZhHant: 野木詛咒

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號觸發 The Student，分別 10 或 12 次免費旋轉，每啟動一個倍數加 3 次；出現 5 個觸發 The Master，以 3 次可重置的旋轉進行。"
 name: "Shaolin Master"
 originalName: "Shaolin Master"
 displayNameZhHant: "少林大師"

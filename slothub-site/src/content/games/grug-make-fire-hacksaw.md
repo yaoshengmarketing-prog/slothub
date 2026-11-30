@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，觸發 Grug Find Food 6 至 18 次或 Grug Fight Dino 8 至 24 次免費旋轉，次數由 FS 上的數字加總；回合中再出現 FS 符號可再加次數。"
 name: "Grug Make Fire"
 originalName: "Grug Make Fire"
 displayNameZhHant: "格魯格生火"

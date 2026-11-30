@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，分別觸發 2 種獎勵回合，各 10 次免費旋轉；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次；進入回合時可選擇 Gamble，抽 Hellfire Orb 加 2 至 10 次或升級。"
 name: "Hounds of Hell"
 originalName: "Hounds of Hell"
 displayNameZhHant: "地獄獵犬"

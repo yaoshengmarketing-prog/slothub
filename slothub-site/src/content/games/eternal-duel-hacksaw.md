@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS DuelReels，分別觸發 3 種獎勵回合（5 個為隱藏 Epic 回合），至少 6、8 或 10 次免費旋轉；前兩種回合每個新的 FS DuelReel 加 2 至 10 次。"
 name: "Eternal Duel"
 originalName: "Eternal Duel"
 displayNameZhHant: "永恆決鬥"

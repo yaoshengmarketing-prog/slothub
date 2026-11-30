@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "出現 3 個免費旋轉符號進入免費旋轉，起始 3 次；每出現得分符號重置為 3 次，連續 3 次沒有得分符號即結束。"
+gameId: "1059"
 name: Chaos Crew
 provider: hacksaw-gaming
 primaryType: slots

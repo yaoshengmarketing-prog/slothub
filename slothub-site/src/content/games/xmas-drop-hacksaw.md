@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Night Before Xmas 10 次免費旋轉，出現 4 個觸發 Santa Claus Is Coming To Town 10 次；回合中再同時出現 3 個 FS 符號加 4 次，Night Before Xmas 中出現 4 個會升級。"
 name: "Xmas Drop"
 originalName: "Xmas Drop"
 displayNameZhHant: "聖誕天降大獎"

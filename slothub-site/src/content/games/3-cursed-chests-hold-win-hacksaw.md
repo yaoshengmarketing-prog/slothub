@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "藍色寶箱啟動後進入 Cursed FS Respin：至少 7 個 FS 符號觸發 Treasure Cove，至少 6 個 FS 加 1 個 FS Upgrade 觸發 Ghostly Gallows，皆為 7 至 15 次免費旋轉；回合中再觸發 Cursed FS Respin 可加 2 至 10 次。"
 name: "3 Cursed Chests: Hold & Win"
 originalName: "3 Cursed Chests: Hold & Win"
 displayNameZhHant: 3個詛咒寶箱：鎖定贏利

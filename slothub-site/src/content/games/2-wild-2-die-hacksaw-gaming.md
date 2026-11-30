@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Most Wanted!，以 3 條可補滿的生命進行；出現 4 個觸發 Shootin’ Wild! 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次；同時出現 Best of Bonus Scatter 時連玩 3 次對應回合。"
+gameId: "1400"
 name: 2 Wild 2 Die
 displayNameZhHant: "生死百搭"
 aliases: []

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 8、10 或 10 次免費旋轉（5 個為隱藏 Epic 回合）；前兩種回合每次升級分別加 8 或 10 次。"
 name: "Marlin Masters: The Big Haul"
 originalName: "Marlin Masters: The Big Haul"
 displayNameZhHant: "馬林大師：大漁獲"

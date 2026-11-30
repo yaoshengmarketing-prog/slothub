@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Fear and Flame 10 次免費旋轉；出現 4 或 5 個觸發 Wrath and Ruin 或隱藏 Epic 回合 Ares Ascends，以 3 條可補滿的生命進行；獎勵回合中不會出現 FS 符號。"
 name: "Army of Ares"
 originalName: "Army of Ares"
 displayNameZhHant: "阿瑞斯之軍"

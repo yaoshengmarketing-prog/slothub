@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現至少 3 個 Surtur 或 Viking Scatter 符號，分別觸發兩種獎勵回合，3、4、5 個給 10、12、14 次免費旋轉；回合中再同時出現 2 至 5 個同類符號，加 2 至 8 次。"
 name: Stormforged
 displayNameZhHant: "風暴聚集"
 aliases: []

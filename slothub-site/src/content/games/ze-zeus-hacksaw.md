@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 8、12 或 12 次免費旋轉；前兩種回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次，第一種回合出現 4 個 FS 會升級並加 4 次。"
 name: "Ze Zeus"
 originalName: "Ze Zeus"
 displayNameZhHant: "澤宙斯"

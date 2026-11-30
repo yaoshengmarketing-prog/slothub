@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲 Wicked Wheel 轉出 1、2 或 3 個「6」符號，分別觸發 3 種獎勵回合，各 10 次免費旋轉；前兩種可選擇 Deal with the Devil 轉盤，把次數改為 5、8、12、16 或 20 次，或升級到下一種回合。"
 name: SixSixSix
 originalName: SixSixSix
 displayNameZhHant: 六六六

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，觸發 Book of Stackways 或 Super Book of Stackways，各 10 次免費旋轉；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次，Book of Stackways 中出現 4 個會升級並加 4 次。"
 name: "Benny the Beer"
 originalName: "Benny the Beer"
 displayNameZhHant: "啤酒班尼"

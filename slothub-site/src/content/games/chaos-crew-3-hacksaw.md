@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 3 種獎勵回合（5 個為隱藏 Epic 回合），都以 3 條可補滿的生命進行，Crazy Multiplier 符號落下時補回 3 條。"
 name: "Chaos Crew 3"
 originalName: "Chaos Crew 3"
 displayNameZhHant: "混沌英雄 3"

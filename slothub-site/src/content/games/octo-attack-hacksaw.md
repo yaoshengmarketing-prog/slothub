@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現至少 3 個一般 FS 或 epic FS Scatter 符號，分別觸發 Eighth Arm Is the Charm 或 Give Me Eight!，免費旋轉次數等於觸發的 FS 數量；回合中每同時出現 3 個同類 FS 加 1 次。"
 name: Octo Attack
 originalName: Octo Attack
 displayNameZhHant: 章魚攻擊

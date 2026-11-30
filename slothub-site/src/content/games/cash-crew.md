@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 The Vault 6 次免費旋轉，出現 4 個觸發 The High-Security Vault 9 次；回合中出現 Stopwatch 符號加 2 至 6 次。"
+gameId: "1456"
 name: Cash Crew
 displayNameZhHant: 現金船員
 aliases: ["Cash Crew"]
