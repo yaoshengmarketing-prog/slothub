@@ -28,3 +28,7 @@ demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/op
 lastVerifiedAt: 2026-11-09
 updatedAt: 2026-11-09
 ---
+
+## 同名遊戲：這款是 Pragmatic Play 廠商的版本
+
+同樣顯示為「賞金獵人」的還有 [RSG 版本](/games/bounty-hunter-rsg/)。Pragmatic Play 官方名稱是 Bounty Gold，原廠頁重點是 Money Respin 與金錢符號，站內最高倍數為 5,000 倍；RSG 官方名稱是 Bounty Hunter，原廠標示 5,000 倍，特色是金框符號轉成百搭符號，贏分消除後乘數提升。

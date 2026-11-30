@@ -21,3 +21,7 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
 ---
+
+## 同名遊戲：這款是 RSG 廠商的版本
+
+同樣叫「黃金之書」的還有 [JILI 版本](/games/book-of-gold-jili/)。RSG 原廠標示最高 5,000 倍，三本黃金之書可觸發免費遊戲，並隨機選出擴展符號；JILI 原廠標示最高 1,000 倍，特色包含 Free Game 與擴展 Wild。兩款不能只憑中文名稱視為同一遊戲。

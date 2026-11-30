@@ -24,3 +24,7 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
 ---
+
+## 同名遊戲：這款是 RSG 廠商的版本
+
+同樣顯示為「賞金獵人」的還有 [Pragmatic Play 版本](/games/bounty-gold-pragmatic-play/)。RSG 官方名稱是 Bounty Hunter，原廠標示最高 5,000 倍，特色是金框符號轉成百搭符號，贏分消除後乘數提升；Pragmatic Play 官方名稱是 Bounty Gold，官方頁重點是 Money Respin 與金錢符號。
