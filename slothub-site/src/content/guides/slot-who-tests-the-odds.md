@@ -19,6 +19,11 @@ updatedAt: 2026-11-30
 
 **第二件：原廠事先做好的多個 RTP 版本。** 例如 Hacksaw Gaming《亡命狂野》（Wanted Dead or a Wild）的原廠頁面，同時列出 **96.38%、94.55%、92.33%、88.42%** 四個 RTP，但沒有寫網頁上的 Demo 用哪一個。你能確認的是原廠公布了四個值；眼前這版是哪一個，要看這一版自己的資訊頁。
 
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-who-tests-the-odds/164-D.webp" alt="Hacksaw 官方頁列出 Wanted Dead or a Wild 的四個 RTP 版本" width="1220" height="400" loading="lazy" />
+  <figcaption>圖：Hacksaw 官方遊戲頁</figcaption>
+</figure>
+
 如果業者真的要改賠付表或得獎機率，英國 RTS 7 的指引一般要求先把遊戲下線或暫停再改，並在畫面上告知玩家遊戲已經變更，例如「規則已變更」「新賠率」。另外，遊戲照事先寫好的規則進入免費遊戲等獎勵回合，可以用那個回合另外設計的一套玩法，這不算補償式調整。
 
 ## 自己查這款的 RTP，3 步驟
@@ -113,7 +118,10 @@ UKGC 自己舉的例子：一款理論 RTP **91.68%** 的遊戲，一個月總�
 | Flock Me | 96.00% | 23.00% |
 | Willy's Hot Chillies | 96.00% | 21.00% |
 
-<!-- 圖 164-C（官方截圖）：NetEnt《Flock Me》與《Willy's Hot Chillies》官方頁的 RTP／Hit Frequency 數據列並排。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-who-tests-the-odds/164-C.webp" alt="NetEnt 官方頁：Flock Me 與 Willy's Hot Chillies 的 RTP 都是 96.00%，出獎頻率分別是 23.00% 和 21.00%" width="1600" height="229" loading="lazy" />
+  <figcaption>圖：NetEnt 官方遊戲頁</figcaption>
+</figure>
 
 想看長期回報讀 RTP，想看多常有派獎讀 Hit Frequency。但想知道「這一轉有沒有淨賺」，要把押注從實際派獎裡扣掉，出獎次數回答不了。
 
