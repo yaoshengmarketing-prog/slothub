@@ -48,8 +48,14 @@ updatedAt: 2026-11-30
 | 故障 | **Malfunction voids all pays and plays.** |
 | 理論 RTP | 規則頁寫明這一版的理論 RTP 是 96.46%。 |
 
-<!-- 圖 165-B（官方截圖）：Bomb Bonanza 原廠說明 PDF 第 12 頁，主畫面按鈕（☰、i、CREDIT/BET）。規格見 assets-needed.md -->
-<!-- 圖 165-C（官方截圖）：Bomb Bonanza 原廠說明 PDF 第 13 頁，SETTINGS 選單的 GAME HISTORY。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-info-page-and-disconnect/165-B.webp" alt="Bomb Bonanza 原廠說明的主畫面按鈕：☰ 打開設定選單，i 打開資訊頁，CREDIT 和 BET 顯示餘額與押注" width="1600" height="911" loading="lazy" />
+  <figcaption>圖：Pragmatic Play 原廠遊戲說明</figcaption>
+</figure>
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-info-page-and-disconnect/165-C.webp" alt="Bomb Bonanza 原廠說明的設定選單，GAME HISTORY 用來打開遊戲紀錄頁" width="1600" height="911" loading="lazy" />
+  <figcaption>圖：Pragmatic Play 原廠遊戲說明</figcaption>
+</figure>
 
 這是**這一款**的寫法，不能直接套到所有遊戲。查自己正在玩的那款時，先找四件事：這一版的 RTP、賠付表、功能怎麼觸發、斷線和故障怎麼處理。某一項找不到，就先記下來，不要拿別款遊戲的畫面代替。
 
@@ -65,7 +71,10 @@ updatedAt: 2026-11-30
 
 保留錯誤訊息原文，詢問時可以問：「這一局是斷線後已經完成、還在等待處理，還是被判定為遊戲故障？請幫我對一下這筆回合紀錄。」
 
-<!-- 圖 165-D（官方截圖）：Bomb Bonanza 原廠說明 PDF 第 11 頁 GAME RULES，標出免費遊戲派獎、MAX WIN、Malfunction 三段。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-info-page-and-disconnect/165-D.webp" alt="Bomb Bonanza 原廠規則頁：免費遊戲贏分在整輪結束後派發、最高派獎 2,015 倍上限、故障作廢條款" width="1600" height="911" loading="lazy" />
+  <figcaption>圖：Pragmatic Play 原廠遊戲說明</figcaption>
+</figure>
 
 ## 免費遊戲只玩到一半，剩下的次數去哪了？
 
