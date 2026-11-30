@@ -4,7 +4,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { gameUrl, guideUrl } from '../../lib/urls';
 import { loadPublishedGameCatalog } from '../../lib/game-catalog';
 import { createGuideRelationshipIndex, guideConceptLinks } from '../../lib/guide-relationship-catalog';
-import SlotRtpHitModels from '../../components/SlotRtpHitModels.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('guides', ({ data }) => data.status === 'published');
@@ -30,7 +29,6 @@ const titleSegments = entry.data.title.split(/(怎麼看[？?])/u).filter(Boolea
     </header>
     <div class="guide-reading-start"><span>從這裡開始</span></div>
     <Content />
-    {entry.id === 'slot-who-tests-the-odds' && <SlotRtpHitModels />}
     {relatedGames.length > 0 && <section class="guide-related-games" aria-labelledby="guide-related-title">
       <div class="guide-relationship-heading"><p class="eyebrow">FROM KNOWLEDGE TO DATA</p><h2 id="guide-related-title">用實際遊戲看懂概念</h2><p>以下遊戲由本文的結構化關聯自動整理，不是熱門排行。</p></div>
       <div class="guide-game-grid">{relatedGames.map((game) => <a href={gameUrl(game.slug)}>{game.image ? <img src={game.image.src} alt="" loading="lazy" /> : <span aria-hidden="true">{game.name.slice(0, 1)}</span>}<strong>{game.name}</strong>{game.displayNameZhHant && <small>{game.originalName}</small>}<b>{game.providerName}</b></a>)}</div>
