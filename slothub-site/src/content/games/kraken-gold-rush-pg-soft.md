@@ -4,6 +4,7 @@ originalName: "Kraken Gold Rush"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉；回合中每 3 次得獎提高一級倍數，最高 100 倍。"
 summary: "PG SOFT 官方資料顯示 Kraken Gold Rush 是 6×5 圖案組合老虎機，RTP 96.75%、高波動度，最高可贏 5,000 倍。黏住的 Wild Kraken 與倍數最高 x100；3 個 Scatter 觸發 10 次免費旋轉，免費旋轉中每 3 回合中獎可把倍數提高一級。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: High

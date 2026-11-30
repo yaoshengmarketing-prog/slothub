@@ -4,6 +4,7 @@ originalName: "Mr. Treasure's Fortune"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "主遊戲任一旋轉都可能隨機觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Mr. Treasure's Fortune 是 3 軸、3 列老虎機，RTP 96.71%、中波動度，最高可贏 5,000 倍。圖案倍數最高 100 倍；10 次免費旋轉可隨機觸發，免費旋轉期間收集的倍數會累積並保留在轉軸上方。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.71
 volatilityOriginal: Medium

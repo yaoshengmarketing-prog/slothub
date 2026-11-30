@@ -4,6 +4,7 @@ originalName: "Speed Winner"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 8 次免費旋轉。"
 summary: "Speed Winner 是 6 軸 5 列電子遊戲，第 2 至 5 軸下方另有附加軸。盤面倍數符號最高 10 倍，每次旋轉結束會加總符號倍數並乘上該次獎金；4 個 Scatter 可觸發 8 次免費旋轉。官方列 RTP 96.72%、中波動度與最高 100,000 倍，未明列賠線或 Ways 數。"
 rtp: 96.72
 volatilityOriginal: Medium

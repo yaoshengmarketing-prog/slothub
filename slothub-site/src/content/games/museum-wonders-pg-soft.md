@@ -4,6 +4,7 @@ originalName: "Museum Wonders"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Museum Wonders 是 5 軸老虎機，第 1、5 軸各 4 列，第 2 至 4 軸各 6 列；RTP 96.71%、高波動度，最高可贏 5,000 倍。參與中獎的 Mystery 圖案提供 2 倍倍數並合計套用；3 個 Scatter 可得投注額 3 倍並觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.71
 volatilityOriginal: High

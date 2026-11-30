@@ -4,6 +4,7 @@ originalName: "Lucky Clover Riches"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發 15 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Lucky Clover Riches 是 5×6 符號組合老虎機，RTP 96.77%、高波動度，最高可贏 7,500 倍。至少 8 個相同圖案構成得獎組合；Lucky Clover 圖案可帶來 Level-up 或倍數圖案，並有黏性得獎圖案。3 個 Scatter 可觸發 15 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.77
 volatilityOriginal: High

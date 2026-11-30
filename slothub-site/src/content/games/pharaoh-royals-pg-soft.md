@@ -4,6 +4,7 @@ originalName: "Pharaoh Royals"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Pharaoh Royals 是 3 軸、1 列老虎機，RTP 96.76%、中等波動度，最高可贏 2,000 倍。倍數最高 x10，另有 Multiplier、Nudge 與 Guaranteed Win 三種特殊玩法；3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatilityOriginal: Medium
