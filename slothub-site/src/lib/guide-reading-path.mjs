@@ -49,7 +49,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'DATA LIMITS',
     title: '資料限制',
     description: '最後確認原廠值、統一顯示、缺值、版本、來源與可比較範圍。',
-    guideSlugs: ['slot-hub-data-methodology', 'slot-demo-vs-real-money'],
+    guideSlugs: ['slot-hub-data-methodology', 'slot-demo-vs-real-money', 'taiwan-slot-game-rating'],
   },
   {
     id: 'risk-literacy',
