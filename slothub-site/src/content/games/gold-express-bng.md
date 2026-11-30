@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Gold Express》採 5×4、20 線。收集金幣可啟動 Hold and Win 獎勵遊戲；火車 Scatter 可觸發免費遊戲，另有 Piggy Bank 收集功能。"
+freeGameTrigger: "主遊戲中出現3個火車Scatter即可觸發8次免費旋轉，包含Wild乘數。"
 features: [hold-and-spin, free-spins, scatter, cash-collection]
 releaseDate: 2021-11-04
 gameId: gold_express

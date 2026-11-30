@@ -11,6 +11,7 @@ reels: "6"
 rows: 5
 winMechanism: pay-anywhere
 summary: "BNG《轟炸糖果》（Candy Boom）採 6×5 盤面、任意位置得獎與連續消除玩法。彩虹果凍倍數、免費遊戲與購買功能見於官方介紹；文中提到 x10,000 的機會，但未明定為整款遊戲最高倍數。RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "主遊戲中出現4個巧克力松餅即可觸發10次免費遊戲；若在免費遊戲期間再獲得3個松餅，可另外獲得5次免費遊戲。"
 seoTitle: "轟炸糖果老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《轟炸糖果》官方資料整理：糖果符號得獎後會觸發連續消除，讓新符號落入盤面。原廠也列出彩虹果凍倍數、免費遊戲與購買功能。"
 features: [cascading, multiplier, free-spins, bonus-buy]

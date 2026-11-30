@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Lotus Charm》採 5×3、20 線。盆栽 Scatter 啟動免費遊戲，蓮花 Wild 可觸發隨機 Wild 功能；收集月亮符號則進入 Hold and Win 獎勵遊戲。"
+freeGameTrigger: "3個Scatter可為玩家帶來10次免費旋轉；若再抓到3個Bonsai-Scatter，可再獲得5次免費旋轉。"
 features: [free-spins, wild, scatter, hold-and-spin]
 releaseDate: 2022-07-21
 gameId: lotus_charm

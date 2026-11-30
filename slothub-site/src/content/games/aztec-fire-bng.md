@@ -12,6 +12,7 @@ rows: 4
 winMechanism: paylines
 winCount: 20
 summary: "BNG《烈焰阿茲特克－集鴻運》（Aztec Fire Hold and Win）採 5×4 盤面與 20 條線。至少 6 個火焰流星可觸發擴張盤面的重轉回合；3 個 Scatter 可觸發免費遊戲。Royal Jackpot 的 10,000 倍是特定獎勵回合獎項，不能當作整款遊戲最高倍數。RTP 與波動度在已核對的官方公開資料中未列出。"
+freeGameTrigger: "發現3個奪寶符號即可獲得8次免費遊戲。"
 seoTitle: "烈焰阿茲特克－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《烈焰阿茲特克－集鴻運》（Aztec Fire Hold and Win）採 5×4 盤面與 20 條線。至少 6 個火焰流星可觸發擴張盤面的重轉回合；3 個 Scatter 可觸發免費遊戲。"
 features: [hold-and-spin, respins, free-spins, jackpot]

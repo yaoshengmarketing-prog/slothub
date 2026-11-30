@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Wolf Night: Hold and Win》採 5×3、25 線。山峰 Scatter 啟動免費遊戲，狼 Wild 在該回合具有倍數效果；收集月亮符號則進入 Hold and Win 重轉遊戲。"
+freeGameTrigger: "收集3個山峰（Mountain-Scatter）可獲得10次免費旋轉；之後每再出現3個新的分散符號，可觸發10次額外免費旋轉。免費旋轉期間，每個狼WILD符號會變為WILD x2。"
 features: [free-spins, scatter, wild, multiplier, hold-and-spin, respins]
 releaseDate: 2021-08-26
 gameId: wolf_night

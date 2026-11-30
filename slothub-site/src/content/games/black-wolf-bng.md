@@ -12,6 +12,7 @@ rows: 4
 winMechanism: paylines
 winCount: 25
 summary: "BNG《黑狼－集鴻運》（Black Wolf Hold and Win）採 5×4 盤面與 25 條線。6 個月亮可觸發 Hold and Win 重轉，Boost 收集額外獎值，Mystery 月亮可揭示獎勵；3 個 Huntress 符號可觸發免費遊戲。Grand Jackpot 的 1,000 倍是獎勵回合獎項，整款最高倍數未確認；RTP 與波動度在已核對的官方公開資料中未列出。"
+freeGameTrigger: "出現3個Fearless Huntress符號將觸發8次免費旋轉，卷軸上的Bonus Moon符號數量增加，並增加Boost符號。"
 seoTitle: "黑狼－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《黑狼－集鴻運》（Black Wolf Hold and Win）採 5×4 盤面與 25 條線。6 個月亮可觸發 Hold and Win 重轉，Boost 收集額外獎值，Mystery 月亮可揭示獎勵；3 個 Huntress 符號可觸發免費遊戲。"
 features: [hold-and-spin, cash-collection, free-spins, jackpot]

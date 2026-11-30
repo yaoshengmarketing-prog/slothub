@@ -12,6 +12,7 @@ rows: 4
 winMechanism: paylines
 winCount: 25
 summary: "BNG《亞利桑那劫案－集鴻運》（Arizona Heist: Hold and Win）採 5×4 盤面與 25 條線。獎勵回合頂部的額外轉輪會落下強化獎勵符號的效果；免費遊戲可提高 Wild 倍數，金色獎勵符號可逐步提升彩金。RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "透過觸發3個以上的Scatter即可啟動免費旋轉，並增加Wild倍率。"
 seoTitle: "亞利桑那劫案－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《亞利桑那劫案－集鴻運》（Arizona Heist: Hold and Win）採 5×4 盤面與 25 條線。獎勵回合頂部的額外轉輪會落下強化獎勵符號的效果；免費遊戲可提高 Wild 倍數，金色獎勵符號可逐步提升彩金。"
 features: [hold-and-spin, free-spins, wild, jackpot]

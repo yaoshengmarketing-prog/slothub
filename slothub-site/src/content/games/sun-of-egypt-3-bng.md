@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG《太陽神殿3－集鴻運》（Sun of Egypt 3 Hold and Win）。3 個 Scatter 觸發 8 次免費遊戲；6 個以上獎勵符號觸發重轉，另有 Mystery 與 Super Bonus 功能。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
+freeGameTrigger: "主遊戲中出現3個Scatter符號可觸發8次免費旋轉；若在免費旋轉期間再捕獲3個Scatter符號，可獲得8次額外免費旋轉。"
 seoTitle: "太陽神殿3－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《太陽神殿3－集鴻運》官方資料整理：3 個 Scatter 觸發 8 次免費遊戲；6 個以上獎勵符號觸發重轉，另有 Mystery 與 Super Bonus 功能。"
 features: [hold-and-spin, free-spins, scatter, jackpot]

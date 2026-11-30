@@ -6,6 +6,7 @@ provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: JDB Gaming 官方單款資料確認 Pinata BON 採 20 Lines、連續消除與金色符號；第 2 至 4 軸的金色符號可帶來 2 至 100 倍乘數及符號升級。3 個以上 Scatter 可啟動至少 15 次免費遊戲，最多升級三種符號。官方規格列 RTP 96.5%、MEDIUM 波動、最高 6,800 倍及 2026 年發行。
+freeGameTrigger: "出現3個或更多SCATTER，即可贏得15次或更多免費遊戲；免費遊戲期間，升級標誌有機會觸發強化，最多將3種低分標誌升級為高分標誌。"
 rtp: 96.5
 volatilityOriginal: MEDIUM
 maxWinMultiplier: 6800

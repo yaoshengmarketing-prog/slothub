@@ -12,6 +12,7 @@ rows: 3
 winMechanism: paylines
 winCount: 10
 summary: "BNG《驚天大盜》（Big Heist）採 5×3 盤面與 10 條線。保險箱 Scatter 可開啟免費遊戲；Collect 收集盤面金錢符號，Super Collect 則觸發額外的 Collect 符號。免費遊戲中的進度表可增加旋轉次數及收集符號倍數。RTP、波動度與整款遊戲最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "3個保險箱Scatter可獲得10次免費旋轉，4個可獲得12次，5個可獲得15次；免費旋轉期間收集Collect與Super Collect符號會累積進度條，每達成一階段可增加10次免費旋轉，並為Collect及Super Collect符號提供乘數。"
 seoTitle: "驚天大盜老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《驚天大盜》官方資料整理：5×3、10 條線；保險箱 Scatter 開啟免費遊戲，Collect 收集盤面金錢符號。"
 features: [free-spins, scatter, cash-collection, multiplier]

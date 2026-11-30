@@ -12,6 +12,7 @@ rows: 3
 winMechanism: paylines
 winCount: 20
 summary: "BNG《超級豬寶大盜》（Super Sticky Piggy）採 5×3 盤面與 20 條線。主遊戲的 Piggy Wild 有 x2 或 x3 倍數，免費遊戲中 Wild 會留在盤面；進度表另可開啟 Super Free Spins。這些符號與功能倍數不代表整款遊戲的最高倍數；RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "獲得至少3個Safe Scatter即可啟動免費旋轉，官方規格列出依奪寶符號可獲得9至45次免費遊戲；另有超級免費旋轉，透過用Scatter符號填滿主遊戲計量啟動。免費旋轉期間小豬Wild保持黏性；每升一級可獲得兩次額外免費旋轉，並出現帶乘數的跳躍小豬Wild。"
 seoTitle: "超級豬寶大盜老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《超級豬寶大盜》官方資料整理：豬寶竊盜主題續作；主遊戲的 Piggy Wild 帶有倍數，免費遊戲中 Wild 會留在盤面。原廠另介紹進度表與 Super Free Spins。"
 features: [free-spins, wild, multiplier]
