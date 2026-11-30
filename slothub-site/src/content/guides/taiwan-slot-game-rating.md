@@ -52,7 +52,10 @@ updatedAt: 2026-11-30
 
 搜到名稱相近、但廠商或平台不同的結果，先對廠商和平台；還是對不上，就不要硬挑一個最像的級別。
 
-<!-- 圖 166-B（官方截圖）：數位產業署「遊戲軟體分級查詢」頁的搜尋欄與平台、級別篩選。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/taiwan-slot-game-rating/166-B.webp" alt="數位產業署遊戲軟體分級查詢頁，可輸入產品名稱並依平台和級別篩選" width="1600" height="988" loading="lazy" />
+  <figcaption>圖：數位產業署遊戲軟體分級查詢頁</figcaption>
+</figure>
 
 ### 第 3 步：「級別」和「情節」一起看
 
@@ -76,7 +79,10 @@ updatedAt: 2026-11-30
 | 遊戲廣告 | 規定要在明顯處揭露分級級別；上市前級別還沒確定的，要用中文明顯標示「本遊戲尚未上市，分級級別評定中」。 |
 | 想看官方圖示長怎樣 | 全國法規資料庫的《遊戲軟體分級管理辦法》頁面附有「分級標識」附圖，可以對照完整圖示和文字，不要只靠顏色判斷。 |
 
-<!-- 圖 166-C（官方圖）：全國法規資料庫附圖「分級標識」中的輔十二級、輔十五級標識。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/taiwan-slot-game-rating/166-C.webp" alt="台灣遊戲軟體分級標識：輔導十二歲級與輔導十五歲級官方圖示" width="648" height="479" loading="lazy" />
+  <figcaption>圖：全國法規資料庫附圖</figcaption>
+</figure>
 
 這些標示由誰負責？第 10 條規定，發行或代理遊戲軟體的人要在上市前標示分級資訊，並把級別、情節和有效的聯絡資料登錄到主管機關的資料庫供查詢；如果遊戲不是由他們供應，就由實際供應的人負責。所以名稱對不起來時，問「你們用哪個產品名稱登錄」，會比問「這張圖是幾級」更具體。
 
