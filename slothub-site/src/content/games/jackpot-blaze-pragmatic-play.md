@@ -14,6 +14,7 @@ gameId: "vs10jpblaze"
 image: { src: /assets/games/jackpot-blaze-pragmatic-play.png, alt: Pragmatic Play 官方 Jackpot Blaze 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/08/Jackpot-Blaze_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "屏幕任意位置出現4、5或6個SCATTER符號可觸發免費旋轉功能，並分別贏得15、20或25次免費旋轉。 在回合期間，出現3、4、5或6個SCATTER符號可重新觸發免費旋轉功能，並分別贏得15、20、25或30次額外的免費旋轉。"
 source: { label: Pragmatic Play 官方 Jackpot Blaze 單款頁, url: "https://www.pragmaticplay.com/en/games/jackpot-blaze/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/jackpot-blaze/", checkedAt: 2026-11-02 }

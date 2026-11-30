@@ -14,6 +14,7 @@ gameId: "vs10fdsnake"
 image: { src: /assets/games/floating-dragon-year-of-the-snake-pragmatic-play.png, alt: Pragmatic Play 官方 Floating Dragon Year of the Snake 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/12/Floating-Dragon-Year-of-the-Snake_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別獲得10、15或20次免費旋轉。 - 額外免費旋轉 - 後續回合從一開始就會增加2次免費旋轉，並且每次重新觸發都會增加2次旋轉。 每收集到第4個WILD符號即可重新觸發該功能， 再獎勵10次免費旋轉，現金符號收集的乘數在第二關將增大為2x，第三關將增大為3x，而第四關將增大為10x。 重新觸發的旋轉在上一批免費旋轉結束後進行。乘數適用於重新觸發的旋轉。"
 source: { label: Pragmatic Play 官方 Floating Dragon Year of the Snake 單款頁, url: "https://www.pragmaticplay.com/en/games/floating-dragon-year-of-the-snake/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/floating-dragon-year-of-the-snake/", checkedAt: 2026-11-02 }

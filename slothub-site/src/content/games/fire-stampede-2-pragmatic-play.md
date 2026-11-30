@@ -19,6 +19,7 @@ gameId: "vswaysfirest2"
 image: { src: /assets/games/fire-stampede-2-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Stampede 2 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/08/Fire-Stampede-2_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "通過CONNECT & COLLECT或出現3、4或5個SCATTER符號即可收集到一個FREE SPIN符號，從而觸發免費旋轉功能。 回合開始時，免費旋轉的總次數相當於所有收集到的FREE SPIN符號，加上觸發功能的旋轉中出現的3、4或5個SCATTER符號（如有）所分別獲得的7、10或15次免費旋轉。"
 source: { label: Pragmatic Play 官方 Fire Stampede 2 單款頁, url: "https://www.pragmaticplay.com/en/games/fire-stampede-2/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fire-stampede-2/", checkedAt: 2026-11-02 }

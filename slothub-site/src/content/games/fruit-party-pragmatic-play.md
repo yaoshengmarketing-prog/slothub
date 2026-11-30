@@ -23,6 +23,7 @@ releaseDate: 2020-05-27
 image: { src: /assets/games/fruit-party-pragmatic-play.png, alt: Pragmatic Play 官方 Fruit Party 原作作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2020/05/Fruit-Party%E2%84%A2_339x180_01-1.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號將觸發免費旋轉功能。 3個SCATTER - +10次免費旋轉 4個SCATTER - +11次免費旋轉 5個SCATTER - +12次免費旋轉 6個SCATTER - +13次免費旋轉 7個SCATTER - +14次免費旋轉"
 source: { label: Pragmatic Play 官方 Fruit Party 原作單款頁, url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方 Fruit Party 原作玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/", checkedAt: 2026-11-01 }

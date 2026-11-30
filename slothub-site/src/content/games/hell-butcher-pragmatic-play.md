@@ -15,6 +15,7 @@ gameId: "vs20multcann"
 image: { src: /assets/games/hell-butcher-pragmatic-play.png, alt: Pragmatic Play 官方 Hell Butcher 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/06/Hell-Butcher_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "畫面任意位置出現3、4、5或6個任意類型的SCATTER符號， 可觸發免費旋轉功能，並分別獲得12、15、20或30次免費旋轉。 在免費旋轉回閤中出現3、4、5或6個任意類型的SCATTER符號， 可重新觸發該功能，並分別贏得12、15、20或30次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Hell Butcher 單款頁, url: "https://www.pragmaticplay.com/en/games/hell-butcher/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/hell-butcher/", checkedAt: 2026-11-01 }

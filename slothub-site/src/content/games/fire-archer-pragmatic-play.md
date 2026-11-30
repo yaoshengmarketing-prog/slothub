@@ -18,6 +18,7 @@ rtpVariants: [96.07]
 image: { src: /assets/games/fire-archer-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Archer 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/01/Fire_Archer_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合並贏得5次免費旋轉。"
 source: { label: Pragmatic Play 官方 Fire Archer 單款頁, url: "https://www.pragmaticplay.com/en/games/fire-archer/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fire-archer/", checkedAt: 2026-11-07 }

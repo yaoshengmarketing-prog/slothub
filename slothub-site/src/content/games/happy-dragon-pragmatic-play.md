@@ -15,6 +15,7 @@ gameId: "vs10dmreels"
 image: { src: /assets/games/happy-dragon-pragmatic-play.png, alt: Pragmatic Play 官方 Happy Dragon 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/03/Happy-Dragon_339x180_NB.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "基本遊戲中每當出現WILD符號，就有機會隨機觸發免費旋轉功能， 獎勵5次免費旋轉。"
 source: { label: Pragmatic Play 官方 Happy Dragon 單款頁, url: "https://www.pragmaticplay.com/en/games/happy-dragon/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/happy-dragon/", checkedAt: 2026-11-01 }

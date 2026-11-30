@@ -17,6 +17,7 @@ gameId: "vs20gemfirefor"
 image: { src: /assets/games/gem-fire-fortune-pragmatic-play.png, alt: Pragmatic Play 官方 Gem Fire Fortune 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/06/Gem-Fire-Fortune_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合。 回合將從10次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Gem Fire Fortune 單款頁, url: "https://www.pragmaticplay.com/en/games/gem-fire-fortune/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/gem-fire-fortune/", checkedAt: 2026-11-02 }

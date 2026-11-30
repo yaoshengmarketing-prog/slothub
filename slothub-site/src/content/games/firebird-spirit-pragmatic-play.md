@@ -17,6 +17,7 @@ rtpVariants: [96.00]
 image: { src: /assets/games/firebird-spirit-pragmatic-play.png, alt: Pragmatic Play 官方 Firebird Spirit 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Firebird-Spirit_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "免費旋轉 - 在當前旋轉的所有其他獎勵賠付完畢之後，只要連接鏈條達到符號的位置， 就會觸發免費旋轉回合並獎勵2x總賭注。FREE SPINS符號始終會顯示隨機的免費旋轉次數 - 5、8、10、15、20或25次。"
 source: { label: Pragmatic Play 官方 Firebird Spirit 單款頁, url: "https://www.pragmaticplay.com/en/games/firebird-spirit/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/firebird-spirit/", checkedAt: 2026-11-07 }

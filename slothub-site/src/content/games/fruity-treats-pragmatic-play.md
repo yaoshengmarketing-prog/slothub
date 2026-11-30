@@ -19,6 +19,7 @@ gameId: "vs20fortbon"
 image: { src: /assets/games/fruity-treats-pragmatic-play.png, alt: Pragmatic Play 官方 Fruity Treats 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/04/Fruity-Treats_339x180.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。"
 source: { label: Pragmatic Play 官方 Fruity Treats 單款頁, url: "https://www.pragmaticplay.com/en/games/fruity-treats/", checkedAt: 2026-11-04 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fruity-treats/", checkedAt: 2026-11-04 }

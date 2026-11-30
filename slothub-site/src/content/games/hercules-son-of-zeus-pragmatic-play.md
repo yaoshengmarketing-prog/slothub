@@ -19,6 +19,7 @@ rtpVariants: [95.19]
 image: { src: /assets/games/hercules-son-of-zeus-pragmatic-play.png, alt: Pragmatic Play 官方 Hercules Son of Zeus™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/12/thumbs-pt-site_Hercules-son-of-Zeus_330x140px-2.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "Scatter僅出現在卷軸2、3和4上。 3個scatter符號觸發6次免費旋轉。"
 source: { label: Pragmatic Play 官方 Hercules Son of Zeus™ 單款頁, url: "https://www.pragmaticplay.com/en/games/hercules-son-zeus-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/hercules-son-zeus-slot/", checkedAt: 2026-11-12 }

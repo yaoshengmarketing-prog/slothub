@@ -14,6 +14,7 @@ gameId: "vs10luckfort"
 image: { src: /assets/games/good-luck-good-fortune-pragmatic-play.png, alt: Pragmatic Play 官方 Good Luck & Good Fortune 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/12/Good-Luck-Good-Fortune_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號即可觸發功能並分別贏得10、15或20次免費旋轉。"
 source: { label: Pragmatic Play 官方 Good Luck & Good Fortune 單款頁, url: "https://www.pragmaticplay.com/en/games/good-luck-good-fortune/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/good-luck-good-fortune/", checkedAt: 2026-11-05 }

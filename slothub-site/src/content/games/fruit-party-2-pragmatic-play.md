@@ -20,6 +20,7 @@ rtpVariants: [96.53]
 image: { src: /assets/games/fruit-party-2-pragmatic-play.png, alt: Pragmatic Play 官方 Fruit Party 2 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/07/Fruit_Party_2_EN_339x180.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號將觸發免費旋轉功能。 3個SCATTER - 獎勵10次免費旋轉 4個SCATTER - 獎勵12次免費旋轉 5個SCATTER - 獎勵15次免費旋轉 6個SCATTER - 獎勵20次免費旋轉 7個SCATTER - 獎勵25次免費旋轉"
 source: { label: Pragmatic Play 官方 Fruit Party 2 單款頁, url: "https://www.pragmaticplay.com/en/games/fruit-party-2/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fruit-party-2/", checkedAt: 2026-11-09 }

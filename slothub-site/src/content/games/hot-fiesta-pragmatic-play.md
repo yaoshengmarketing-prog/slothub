@@ -18,6 +18,7 @@ rtpVariants: [96.56]
 image: { src: /assets/games/hot-fiesta-pragmatic-play.png, alt: Pragmatic Play 官方 Hot Fiesta 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/04/Hot_Fiesta_EN_339x180.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個BONUS符號將觸發免費旋轉功能。 回合開始前，將隨機獎勵9至27次免費旋轉。"
 source: { label: Pragmatic Play 官方 Hot Fiesta 單款頁, url: "https://www.pragmaticplay.com/en/games/hot-fiesta/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/hot-fiesta/", checkedAt: 2026-11-10 }

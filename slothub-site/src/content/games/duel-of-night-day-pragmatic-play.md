@@ -14,6 +14,7 @@ gameId: "vswaysyinyang"
 image: { src: /assets/games/duel-of-night-day-pragmatic-play.png, alt: Pragmatic Play 官方 Duel of Night & Day 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/10/Duel-of-Night-Day_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4、5或6個SCATTER符號，可觸發免費旋轉功能， 贏得10次免費旋轉，且SUN和MOON乘數記錄器的初始值為2x。 回合期間出現3、4、5或6個SCATTER符號，可重新觸發該功能並贏得10次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Duel of Night & Day 單款頁, url: "https://www.pragmaticplay.com/en/games/duel-of-night-day/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/duel-of-night-day/", checkedAt: 2026-11-02 }

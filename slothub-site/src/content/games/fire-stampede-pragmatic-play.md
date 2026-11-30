@@ -16,6 +16,7 @@ gameId: "vswaysstampede"
 image: { src: /assets/games/fire-stampede-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Stampede™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/12/Fire-Stampede_339x180-1.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "通過CONNECT & COLLECT或出現3、4或5個SCATTER符號即可收集到一個FREE SPIN符號，從而觸發免費旋轉功能。 回合開始時，免費旋轉的總次數相當於所有收集到的FREE SPIN符號，加上觸發功能的旋轉中出現的3、4或5個SCATTER符號（如有）所分別獲得的7、10或15次免費旋轉。"
 source: { label: Pragmatic Play 官方 Fire Stampede™ 單款頁, url: "https://www.pragmaticplay.com/en/games/fire-stampede/", checkedAt: 2026-11-05 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fire-stampede/", checkedAt: 2026-11-05 }

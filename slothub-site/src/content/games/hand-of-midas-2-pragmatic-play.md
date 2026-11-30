@@ -17,6 +17,7 @@ gameId: "vs20midas2"
 image: { src: /assets/games/hand-of-midas-2-pragmatic-play.png, alt: Pragmatic Play 官方 Hand of Midas 2 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/06/Hand-of-Midas-2_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉回合。 在回合開始之前，對於觸發功能的每個SCATTER，會出現3個迷你轉軸， 它可能會包含1、2或3次免費旋轉。屏幕上的所有迷你轉軸都會旋轉， 然後獎勵一定次數的免費旋轉，並將獎勵的總金額用於遊戲。"
 source: { label: Pragmatic Play 官方 Hand of Midas 2 單款頁, url: "https://www.pragmaticplay.com/en/games/hand-of-midas-2/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/hand-of-midas-2/", checkedAt: 2026-11-02 }

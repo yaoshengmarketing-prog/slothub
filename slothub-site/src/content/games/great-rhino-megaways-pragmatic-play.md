@@ -21,6 +21,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/great-rhino-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Great Rhino® Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2020/04/Great-Rhino-Megaways™_EN_339x180_02-2.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉軸任意位置出現4個或更多SCATTER符號可觸發免費旋轉回合"
 source: { label: Pragmatic Play 官方 Great Rhino® Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2026-11-10 }

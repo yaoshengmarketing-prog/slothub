@@ -17,6 +17,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/egyptian-fortunes-pragmatic-play.png, alt: Pragmatic Play 官方 Egyptian Fortunes™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2019/02/Egyptian-Fortunes™_Thumb_339x180-1-1.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉軸1、3和5上出現3個BONUS符號將觸發6次免費旋轉。"
 source: { label: Pragmatic Play 官方 Egyptian Fortunes™ 單款頁, url: "https://www.pragmaticplay.com/en/games/egyptian-fortunes-slot/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/egyptian-fortunes-slot/", checkedAt: 2026-11-10 }

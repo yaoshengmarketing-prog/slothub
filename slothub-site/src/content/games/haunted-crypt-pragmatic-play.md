@@ -15,6 +15,7 @@ gameId: "vs20dhousehm"
 image: { src: /assets/games/haunted-crypt-pragmatic-play.png, alt: Pragmatic Play 官方 Haunted Crypt 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/02/Haunted-Crypt_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合並贏得10次免費旋轉。 回合期間出現3個SCATTER符號，可重新觸發該功能並贏得5次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Haunted Crypt 單款頁, url: "https://www.pragmaticplay.com/en/games/haunted-crypt/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/haunted-crypt/", checkedAt: 2026-11-01 }

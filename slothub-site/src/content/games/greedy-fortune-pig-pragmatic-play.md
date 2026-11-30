@@ -16,6 +16,7 @@ gameId: "vs10fortnpig"
 image: { src: /assets/games/greedy-fortune-pig-pragmatic-play.png, alt: Pragmatic Play 官方 Greedy Fortune Pig 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/02/Greedy-Fortune-Pig_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個BONUS符號將觸發免費旋轉功能。 回合開始時，將隨機獎勵5、6、7或8次免費旋轉。"
 source: { label: Pragmatic Play 官方 Greedy Fortune Pig 單款頁, url: "https://www.pragmaticplay.com/en/games/greedy-fortune-pig/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/greedy-fortune-pig/", checkedAt: 2026-11-02 }

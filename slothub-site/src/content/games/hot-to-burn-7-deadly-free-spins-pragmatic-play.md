@@ -16,6 +16,7 @@ gameId: "vs10hottb7fs"
 image: { src: /assets/games/hot-to-burn-7-deadly-free-spins-pragmatic-play.png, alt: Pragmatic Play 官方 Hot to Burn 7 Deadly Free Spins 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Hot-to-Burn-7-Deadly-Free-Spins_339x180-2.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "在基本遊戲中出現3個SCATTER符號、作為旋轉的結果或在重新旋轉功能期間，以及在重新旋轉功能期間連 贏7次均可觸發免費旋轉功能。如果在免費旋轉功能期間出現3個SCATTER，則重新旋轉功能將立即結束並開始免費旋轉功能。 在回合期間出現3個SCATTER符號將重新觸發回合並贏得7次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Hot to Burn – 7 Deadly Free Spins 單款頁, url: "https://www.pragmaticplay.com/en/games/hot-to-burn-7-deadly-free-spins/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/hot-to-burn-7-deadly-free-spins/", checkedAt: 2026-11-02 }

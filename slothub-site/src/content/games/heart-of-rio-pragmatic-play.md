@@ -17,6 +17,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/heart-of-rio-pragmatic-play.png, alt: Pragmatic Play 官方 Heart of Rio 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/05/Heart_of_-Rio_EN_339x180.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "第2、3和4轉軸上出現3個BONUS符號將觸發8次免費旋轉。 在免費旋轉功能期間，第2、3和4轉軸上出現3個BONUS符號即可重新觸發8次額外免費旋轉。次數無限制！"
 source: { label: Pragmatic Play 官方 Heart of Rio 單款頁, url: "https://www.pragmaticplay.com/en/games/heart-of-rio/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/heart-of-rio/", checkedAt: 2026-11-09 }

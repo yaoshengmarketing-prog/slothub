@@ -16,6 +16,7 @@ gameId: "vs10olymppop"
 image: { src: /assets/games/gates-of-olympus-pop-pragmatic-play.png, alt: Pragmatic Play POP 官方 Gates of Olympus POP 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/07/Gates-of-Olympus-POP_339x180_NB.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "3個SCATTER或POP符號的組合將觸發免費旋轉功能。 回合初始包含15次免費旋轉。"
 source: { label: Pragmatic Play 官方 Gates of Olympus POP 單款頁, url: "https://www.pragmaticplay.com/en/games/gates-of-olympus-pop/", checkedAt: 2026-11-01 }
 sources:
   - { label: Pragmatic Play POP 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/gates-of-olympus-pop/", checkedAt: 2026-11-01 }

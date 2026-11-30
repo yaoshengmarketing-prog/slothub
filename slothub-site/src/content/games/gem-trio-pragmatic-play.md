@@ -16,6 +16,7 @@ gameId: "vs9gemtrio"
 image: { src: /assets/games/gem-trio-pragmatic-play.png, alt: Pragmatic Play 官方 Gem Trio 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/07/Gem-Trio_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "當出現綠寶石、鑽石或紅寶石符號時，它們會被屏幕上方的綠寶石、鑽石或紅寶石收集。 只要出現這種情況，它們都會隨機觸發免費旋轉功能，並隨機激活綠寶石、鑽石或紅寶石變換器。 免費旋轉回合以10次免費旋轉和與寶石系列相關的三個可能變換器中的至少一個開始。"
 source: { label: Pragmatic Play 官方 Gem Trio 單款頁, url: "https://www.pragmaticplay.com/en/games/gem-trio/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/gem-trio/", checkedAt: 2026-11-02 }

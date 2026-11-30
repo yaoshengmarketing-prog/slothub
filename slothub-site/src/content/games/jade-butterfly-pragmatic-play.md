@@ -19,6 +19,7 @@ rtpVariants: [96.47]
 image: { src: /assets/games/jade-butterfly-pragmatic-play.png, alt: Pragmatic Play 官方 Jade Butterfly™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2018/06/thumbs_jade_butterfly_330x140px-1-1.png", retrievedAt: 2026-11-11 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER符號可觸發13次免費旋轉。"
 source: { label: Pragmatic Play 官方 Jade Butterfly™ 單款頁, url: "https://www.pragmaticplay.com/en/games/jade-butterfly-slot/", checkedAt: 2026-11-11 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/jade-butterfly-slot/", checkedAt: 2026-11-11 }

@@ -20,6 +20,7 @@ rtpVariants: [96.48]
 image: { src: /assets/games/greedy-wolf-pragmatic-play.png, alt: Pragmatic Play 官方 Greedy Wolf 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Greedy-Wolf_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現6個或更多SCATTER符號可觸發免費旋轉回合。回合將從6次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Greedy Wolf 單款頁, url: "https://www.pragmaticplay.com/en/games/greedy-wolf/", checkedAt: 2026-11-07 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/greedy-wolf/", checkedAt: 2026-11-07 }

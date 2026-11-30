@@ -15,6 +15,7 @@ gameId: "vs20gengembnz"
 image: { src: /assets/games/genies-gem-bonanza-pragmatic-play.png, alt: Pragmatic Play 官方 Genie’s Gem Bonanza 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/08/Genies-Gem-Bonanza_667x414_EN-339x180-1.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER可觸發免費旋轉功能。 回合期間出現3個或更多SCATTER符號即可重新觸發功能並贏得4次額外免費旋轉， 而在第3個SCATTER之外每出現一個該符號將額外獲得2次免費旋轉。"
 source: { label: Pragmatic Play 官方 Genie’s Gem Bonanza 單款頁, url: "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/", checkedAt: 2026-11-02 }

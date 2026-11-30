@@ -21,6 +21,7 @@ gameId: "vs20stickypos"
 image: { src: /assets/games/ice-lobster-pragmatic-play.png, alt: Pragmatic Play 官方 Ice Lobster 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Ice-Lobster_339x180.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉回合並分別贏得8、12或15次免費旋轉。"
 source: { label: Pragmatic Play 官方 Ice Lobster 單款頁, url: "https://www.pragmaticplay.com/en/games/ice-lobster/", checkedAt: 2026-11-04 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/ice-lobster/", checkedAt: 2026-11-04 }

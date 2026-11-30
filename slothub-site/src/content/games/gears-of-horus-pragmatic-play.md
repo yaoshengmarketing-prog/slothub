@@ -15,6 +15,7 @@ gameId: "vs20clustext"
 image: { src: /assets/games/gears-of-horus-pragmatic-play.png, alt: Pragmatic Play 官方 Gears of Horus 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/02/Gears-of-Horus_339x180-1.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得8、12或20次免費旋轉。 回合期間出現3、4或5個SCATTER符號將重新觸發免費旋轉功能，並分別贏取8、12或20次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Gears of Horus 單款頁, url: "https://www.pragmaticplay.com/en/games/gears-of-horus/", checkedAt: 2026-11-04 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/gears-of-horus/", checkedAt: 2026-11-04 }

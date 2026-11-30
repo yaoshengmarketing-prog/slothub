@@ -17,6 +17,7 @@ rtpVariants: [96.51]
 image: { src: /assets/games/fortune-of-giza-pragmatic-play.png, alt: Pragmatic Play 官方 Fortune of Giza 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/12/Amulet_of_Egypt_667x414.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉軸1、3和5上出現3個BONUS符號將觸發免費旋轉回合。"
 source: { label: Pragmatic Play 官方 Fortune of Giza 單款頁, url: "https://www.pragmaticplay.com/en/games/fortune-of-giza/", checkedAt: 2026-11-29 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fortune-of-giza/", checkedAt: 2026-11-29 }

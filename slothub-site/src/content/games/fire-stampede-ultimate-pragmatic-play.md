@@ -16,6 +16,7 @@ gameId: "vswaysfirest3"
 image: { src: /assets/games/fire-stampede-ultimate-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Stampede Ultimate 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/02/Fire-Stampede-Ultimate_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "當通過CONNECT & COLLECT符號觸及免費旋轉符號並收集該符號時，將觸發免費旋轉功能。"
 source: { label: Pragmatic Play 官方 Fire Stampede Ultimate 單款頁, url: "https://www.pragmaticplay.com/en/games/fire-stampede-ultimate/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fire-stampede-ultimate/", checkedAt: 2026-11-02 }

@@ -17,6 +17,7 @@ rtpVariants: [96.47]
 image: { src: /assets/games/dragon-kingdom-pragmatic-play.png, alt: Pragmatic Play 官方 Dragon Kingdom™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/12/thumbs-pt-site_3-Dragon-Kingdom_330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "轉軸上任意位置的三個 或更多Scatter符號將 觸發免費旋轉輪。 轉軸上任意位置的三個或更多Scatter符號將獎勵5次免費旋轉。"
 source: { label: Pragmatic Play 官方 Dragon Kingdom™ 單款頁, url: "https://www.pragmaticplay.com/en/games/dragon-kingdom-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/dragon-kingdom-slot/", checkedAt: 2026-11-12 }

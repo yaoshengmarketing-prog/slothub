@@ -14,6 +14,7 @@ gameId: "vs20popbottles"
 image: { src: /assets/games/ice-mints-pragmatic-play.png, alt: Pragmatic Play 官方 Ice Mints 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/07/Ice-Mints_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。 回合期間出現3、4或5個SCATTER符號將重新觸發免費旋轉功能，並分別贏取10、15或20次額外免費旋轉。"
 source: { label: Pragmatic Play 官方 Ice Mints 單款頁, url: "https://www.pragmaticplay.com/en/games/ice-mints/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/ice-mints/", checkedAt: 2026-11-02 }

@@ -17,6 +17,7 @@ rtpVariants: [96.05]
 image: { src: /assets/games/excalibur-unleashed-pragmatic-play.png, alt: Pragmatic Play 官方 Excalibur Unleashed™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/04/Excalibur_Unlished_339x180.png", retrievedAt: 2026-11-06 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "第1和5轉軸上出現2個WILD符號將觸發免費旋轉回合。回合將從6次免費旋轉開始。"
 source: { label: Pragmatic Play 官方 Excalibur Unleashed™ 單款頁, url: "https://www.pragmaticplay.com/en/games/excalibur-unleashed/", checkedAt: 2026-11-06 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/excalibur-unleashed/", checkedAt: 2026-11-06 }

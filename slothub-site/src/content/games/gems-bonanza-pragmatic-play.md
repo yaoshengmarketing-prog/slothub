@@ -15,6 +15,7 @@ rtpVariants: [96.51]
 image: { src: /assets/games/gems-bonanza-pragmatic-play.png, alt: Pragmatic Play 官方 Gems Bonanza® 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2020/09/Gems-Bonanza™_339x180_01-1.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現3個或更多SCATTER符號將觸發免費旋轉功能。 3個SCATTER - +10次免費旋轉 4個SCATTER - +11次免費旋轉 5個SCATTER - +12次免費旋轉 6個SCATTER - +13次免費旋轉 7個SCATTER - +14次免費旋轉"
 source: { label: Pragmatic Play 官方 Gems Bonanza® 單款頁, url: "https://www.pragmaticplay.com/en/games/gems-bonanza/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/gems-bonanza/", checkedAt: 2026-11-10 }
