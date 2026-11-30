@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉回合。"
+freeGameTrigger: "出現 3、4 或 5 個 SCATTER 符號，觸發共 25 次免費旋轉；選擇不同鬥士可使用帶 2、3 或 5 倍乘數的 WILD。"
 name: Chase for Glory™
 originalName: Chase for Glory™
 aliases: [Chase for Glory]

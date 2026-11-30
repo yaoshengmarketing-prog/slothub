@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現3個或更多BONUS符號可觸發免費旋轉功能。"
+freeGameTrigger: "出現 3、4、5 或 6 個 BONUS 符號，分別觸發 8、10、12 或 15 次免費旋轉。免費旋轉期間再出現 2、3、4、5 或 6 個 BONUS 符號，分別加 2、3、4、5 或 10 次。"
 name: Curse of the Werewolf Megaways™
 originalName: Curse of the Werewolf Megaways™
 aliases: [Curse of the Werewolf Megaways]

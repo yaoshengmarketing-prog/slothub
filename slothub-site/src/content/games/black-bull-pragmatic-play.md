@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現6個或更多現金符號可觸發免費旋轉回合。"
+freeGameTrigger: "出現 6 個或更多現金符號可觸發免費旋轉：6 至 11 個獲得 6 次、12 至 17 個獲得 8 次、18 至 20 個獲得 10 次。回合期間每再收集 6 個現金符號，額外增加 2 次免費旋轉。"
 name: Black Bull
 displayNameZhHant: 黑公牛
 originalName: Black Bull
