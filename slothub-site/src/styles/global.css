@@ -302,9 +302,9 @@ body { background:var(--white); }
 
 /* Guide typography and reading layout v1 */
 .article-shell{padding-top:64px}
-.article-shell .guide-source-figure{margin:28px 0 36px}
-.article-shell .guide-source-figure img{display:block;max-width:100%;height:auto}
-.article-shell .guide-source-figure figcaption{margin-top:8px;color:var(--muted);font-size:.78rem;line-height:1.5}
+.article-shell .guide-source-figure,.net-tool figure{margin:28px 0 36px;scroll-margin-top:110px}
+.article-shell .guide-source-figure img,.net-tool figure img{display:block;max-width:100%;height:auto}
+.article-shell .guide-source-figure figcaption,.net-tool figure figcaption{margin-top:8px;color:var(--muted);font-size:.78rem;line-height:1.5}
 .guide-source-figure__pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .guide-source-figure__grids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .guide-source-figure__grids svg{display:block;width:100%;height:auto}
