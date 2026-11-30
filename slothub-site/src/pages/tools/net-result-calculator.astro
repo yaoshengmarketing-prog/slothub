@@ -2,11 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="淨輸贏計算器｜Slot Hub" description="輸入每局押注與畫面贏分，算出單局及多局淨結果。" canonicalPath="/tools/net-result-calculator/">
-  <main class="shell net-tool">
+<BaseLayout title="淨輸贏計算器｜Slot Hub" description="輸入每局押注與畫面顯示贏分，算出這局淨贏、淨虧或打平，以及多局總押注、總贏分與淨結果。只計算輸入的數字。" canonicalPath="/tools/net-result-calculator/">
+  <section class="shell net-tool">
     <p class="eyebrow">TOOLS</p>
     <h1>淨輸贏計算器</h1>
-    <p>畫面上的 WIN 是這局派彩，不是扣掉押注後的獲利。淨結果＝畫面贏分－押注；押 10、顯示贏 6，就是這局淨虧 4。</p>
+    <p><strong>這局淨結果＝畫面顯示贏分－這局押注。</strong> 畫面上的 WIN 是這局派回多少，不是扣掉押注後的獲利；押 10、顯示贏 6，這局就是淨虧 4。把同一局的兩個數字填進下方欄位，按「加入這局」，就能看到這局結果和已加入各局的合計。</p>
     <form id="net-form">
       <label>這局押注<input id="bet" type="number" min="0" step="any" inputmode="decimal" required /></label>
       <label>畫面顯示贏分<input id="win" type="number" min="0" step="any" inputmode="decimal" required /></label>
@@ -22,8 +22,59 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <button id="clear-spins" type="button">清除紀錄</button>
     </section>
     <p class="note">只計算你輸入的數字；不預測結果，也不模擬 RTP。資料只留在本頁，重新整理後會清除。</p>
+    <h2>兩個欄位各填哪個數字？</h2>
+    <table>
+      <thead><tr><th scope="col">欄位</th><th scope="col">填什麼</th><th scope="col">最容易填錯的地方</th></tr></thead>
+      <tbody>
+        <tr><td>這局押注</td><td>這一局實際押下去的總額，畫面通常標為 <code>BET</code> 或 <code>Total Bet</code></td><td>畫面同時有單線押注和總押注時，填總押注；總押注已包含所有線數，不用再乘一次</td></tr>
+        <tr><td>畫面顯示贏分</td><td>同一局結算後派回的總額；有連鎖、重轉或免費遊戲時，填涵蓋整段的總贏分。整局沒拿回分數就填 <code>0</code></td><td>不要填餘額（帳上剩多少），也不要填已扣掉押注的淨輸贏，否則押注會被扣兩次</td></tr>
+      </tbody>
+    </table>
+    <p><strong>兩個欄位的單位要一致。</strong> 計算器不分單位，只拿你輸入的數字相減。有些遊戲的餘額、押注和贏分可以切換成 coins（點數）或現金顯示，押注用哪種，贏分就用同一種。</p>
+    <h2>算一遍：最後一局打平，整段仍可能淨虧</h2>
+    <p>以下為<strong>假設範例</strong>（單位：點）。每一列填好後各按一次「加入這局」：</p>
+    <table>
+      <thead><tr><th scope="col">範例</th><th scope="col">這局押注</th><th scope="col">畫面顯示贏分</th><th scope="col">這局結果</th><th scope="col">合計淨結果</th></tr></thead>
+      <tbody>
+        <tr><td>第 1 局</td><td>10</td><td>6</td><td>淨虧 4</td><td>淨虧 4</td></tr>
+        <tr><td>第 2 局</td><td>10</td><td>0</td><td>淨虧 10</td><td>淨虧 14</td></tr>
+        <tr><td>第 3 局</td><td>10</td><td>20</td><td>淨贏 10</td><td>淨虧 4</td></tr>
+        <tr><td>第 4 局</td><td>10</td><td>10</td><td>打平 0</td><td>淨虧 4</td></tr>
+      </tbody>
+    </table>
+    <p>加完 4 局，上方會顯示「這局打平 0」；「多局合計」則是總押注 40、總贏分 36、淨結果淨虧 4、已加入 4 局。上面只看剛加入的那一局，下面看全部合起來的帳。</p>
+    <figure><img src="/assets/tools/net-result-calculator/four-round-example.webp" alt="四局假設範例：最後一局打平 0，多局合計總押注 40、總贏分 36、淨虧 4，已加入 4 局" width="780" height="1310" loading="lazy" style="display:block;max-width:100%;height:auto" /><figcaption>上面看剛加入的這一局，下面看全部合起來的帳。數字為假設範例。</figcaption></figure>
+    <h2>免費遊戲、買功能、彩金怎麼記？</h2>
+    <p>原則只有一個：<strong>同一局只記一次實際押注，和一次最後總贏分。</strong></p>
+    <table>
+      <thead><tr><th scope="col">情況</th><th scope="col">這局押注</th><th scope="col">畫面顯示贏分</th></tr></thead>
+      <tbody>
+        <tr><td>一般旋轉帶進免費遊戲或重轉</td><td>只填起始那一把的押注</td><td>整段結束後的總贏分。例如 Pragmatic Play《Bomb Bonanza》的說明寫明，免費遊戲的贏分在整段結束後派發，遊戲紀錄裡的免費遊戲總贏分包含整段</td></tr>
+        <tr><td>直接買功能（Bonus Buy）</td><td>填購買價。例如《Queenie》買免費遊戲的價格是總押注的 100 倍，原廠畫面上 <code>BET $1</code> 時購買價顯示 <code>$100</code>，這格就填 100</td><td>這次買到的整段功能最後總共派回多少</td></tr>
+        <tr><td>同一局有小獎和彩金</td><td>這局押注填一次</td><td>總贏分已包含彩金就直接填總贏分，不要再把彩金加一次</td></tr>
+      </tbody>
+    </table>
+    <p>如果你習慣把免費遊戲逐把分開記，也可以：免費那幾把的押注填 0，贏分填各把的贏分。只是不要同時又在起始那一把填入整段總贏分，否則會重複計算。</p>
+    <h2>常見問題</h2>
+    <h3>畫面有中獎動畫，怎麼還算出淨虧？</h3>
+    <p>有派彩就會顯示贏分，但派回的可能比押下去的少。以上面的第 1 局為例：開局前有 100 點、沒有其他變動，這局結束後是 <code>100 − 10 ＋ 6 ＝ 96</code> 點。畫面的 <code>WIN 6</code> 和餘額少 4 點，兩個數字都沒錯。</p>
+    <h3>為什麼總押注可以比一開始的點數還多？</h3>
+    <p>因為贏回來的分數可以繼續押。<strong>假設範例</strong>：一開始有 100 點，第一局押 60、贏回 50，剩 90 點；第二局再押 60，兩局總押注就是 120 點。英國 Gambling Commission 對總押注（turnover）的定義也包含玩家把贏回的錢再押下去的部分。</p>
+    <h3>總贏分除以總押注，就是這款遊戲的 RTP 嗎？</h3>
+    <p>不是。這個除法算的是你這段紀錄拿回幾成，計算器本身不顯示這個比例，要自己算：上面 4 局是 <code>36 ÷ 40 ＝ 90%</code>。英國 Gambling Commission 算一款遊戲的實際 RTP 也是總贏分除以總押注，但那是整款遊戲累積大量局數的數字；它也說明量測的局數越少，和理論 RTP 之間可接受的差距就越寬。原廠公布的理論 RTP 來自遊戲設計，幾局的個人紀錄反推不了，也預測不了下一局。</p>
+    <h3>填錯一局怎麼辦？重新整理後還在嗎？</h3>
+    <p>還沒按「加入這局」，直接改欄位就好。已經加入的話，目前只能按「清除紀錄」把全部合計清掉，再從原始遊戲紀錄逐局重新輸入。重新整理頁面也會清掉紀錄；想留下結果，可以先截圖「多局合計」。</p>
+    <h3>計算器會預測輸贏或模擬 RTP 嗎？</h3>
+    <p>不會。它只計算你輸入的數字，不預測結果，也不模擬 RTP；資料只留在這個頁面。</p>
+    <h2>延伸閱讀</h2>
+    <ul>
+      <li><a href="/guide/slot-paytable-and-betting-risk-explained/">賠付表與押注怎麼讀</a></li>
+      <li><a href="/guide/slot-screen-beginners-guide/">老虎機畫面怎麼看：餘額、押注與贏分</a></li>
+      <li><a href="/guide/slot-jackpot-explained/">Jackpot 是什麼？</a></li>
+      <li><a href="/guide/rtp-explained/">RTP 與版本怎麼讀</a></li>
+    </ul>
     <p><a href="/tools/">← 返回工具總覽</a></p>
-  </main>
+  </section>
 </BaseLayout>
 
 <script>
