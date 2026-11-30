@@ -75,7 +75,7 @@ updatedAt: 2026-11-30
 有人傳一張試玩爆分圖，說原廠有這筆獎金，只差你先付開通費或解鎖費。先用遊戲全名找到原廠官網，看它對試玩怎麼寫。以 ATG 官方遊戲目錄為例，頁尾寫明網站上的遊戲都是免費線上試玩，不提供贏得真實金錢或現實價值獎品的機會。所以如果對方拿 ATG 官網的試玩畫面當領錢依據，就算圖是真的，那些點數也沒有他說的兌現用途。
 
 <figure class="guide-source-figure">
-  <img src="/assets/guides/slot-scam-signs/163-C.webp" alt="ATG 官方遊戲目錄頁尾寫明網站遊戲皆為免費線上試玩，不提供贏得真實金錢或現實價值獎品的機會" width="1600" height="261" loading="lazy" />
+  <img src="/assets/guides/slot-scam-signs/163-C.webp" alt="ATG 官方遊戲目錄頁尾寫明網站遊戲皆為免費線上試玩，不提供贏得真實金錢或現實價值獎品的機會" width="680" height="168" loading="lazy" />
   <figcaption>圖：ATG 官方遊戲頁</figcaption>
 </figure>
 
