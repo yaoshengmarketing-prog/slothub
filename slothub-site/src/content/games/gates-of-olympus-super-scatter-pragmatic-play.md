@@ -17,7 +17,7 @@ gameId: "vs20olympgold"
 image: { src: /assets/games/gates-of-olympus-super-scatter-pragmatic-play.png, alt: Pragmatic Play 官方 Gates of Olympus Super Scatter 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Gates-Of-Olympus-Super-Scatter_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "4個或更多SCATTER和SUPER SCATTER符號的組合將觸發免費旋轉功能。 回合將從15次免費旋轉開始。"
+freeGameTrigger: "4個或更多SCATTER和SUPER SCATTER符號的組合將觸發免費旋轉功能。回合將從15次免費旋轉開始。免費旋轉期間出現 3 個或更多 SCATTER 符號，即可再獲得 5 次免費旋轉。"
 source: { label: Pragmatic Play 官方 Gates of Olympus Super Scatter 單款頁, url: "https://www.pragmaticplay.com/en/games/gates-of-olympus-super-scatter/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/gates-of-olympus-super-scatter/", checkedAt: 2026-11-02 }

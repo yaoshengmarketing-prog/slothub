@@ -17,7 +17,7 @@ rtpVariants: [96.47]
 image: { src: /assets/games/dragon-kingdom-pragmatic-play.png, alt: Pragmatic Play 官方 Dragon Kingdom™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/12/thumbs-pt-site_3-Dragon-Kingdom_330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "轉軸上任意位置的三個 或更多Scatter符號將 觸發免費旋轉輪。 轉軸上任意位置的三個或更多Scatter符號將獎勵5次免費旋轉。"
+freeGameTrigger: "轉軸任意位置出現 3 個或更多 Scatter 符號，觸發免費旋轉輪並獎勵 5 次免費旋轉。免費旋轉輪開始時，從 5 個選項中選擇，每個選項有不同的重疊符號與贏獎乘數；期間再出現 3 個或更多 Scatter 符號，額外獎勵 3 次與目前選項相同的免費旋轉，次數無限制。"
 source: { label: Pragmatic Play 官方 Dragon Kingdom™ 單款頁, url: "https://www.pragmaticplay.com/en/games/dragon-kingdom-slot/", checkedAt: 2026-11-12 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/dragon-kingdom-slot/", checkedAt: 2026-11-12 }
