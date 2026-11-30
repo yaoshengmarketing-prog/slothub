@@ -119,7 +119,7 @@ UKGC 自己舉的例子：一款理論 RTP **91.68%** 的遊戲，一個月總�
 | Willy's Hot Chillies | 96.00% | 21.00% |
 
 <figure class="guide-source-figure">
-  <img src="/assets/guides/slot-who-tests-the-odds/164-C.webp" alt="NetEnt 官方頁：Flock Me 與 Willy's Hot Chillies 的 RTP 都是 96.00%，出獎頻率分別是 23.00% 和 21.00%" width="1600" height="229" loading="lazy" />
+  <img src="/assets/guides/slot-who-tests-the-odds/164-C.webp" alt="NetEnt 官方頁：Flock Me 與 Willy's Hot Chillies 的 RTP 都是 96.00%，出獎頻率分別是 23.00% 和 21.00%" width="1200" height="1284" loading="lazy" />
   <figcaption>圖：NetEnt 官方遊戲頁</figcaption>
 </figure>
 
