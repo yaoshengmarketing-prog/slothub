@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "同時出現 3 個百搭符號，觸發免費遊戲；百搭符號出現在得獎線上可使得獎達 3 倍，3 個同時出現可達 27 倍。"
 summary: RSG 官方單款頁確認《霓虹圓》為老虎機，標示25線及最高 22600 倍。
 maxWinMultiplier: 22600
 maxWinLabelOriginal: "最大倍數 22600X"

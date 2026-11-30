@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個免費遊戲符號，觸發免費遊戲；同軸 4 位魔法師同時出現時會鎖定至回合結束。"
 summary: RSG 官方單款頁確認《魔法石》為老虎機，標示40線及最高 1000 倍。
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "最大倍數 1000X"
