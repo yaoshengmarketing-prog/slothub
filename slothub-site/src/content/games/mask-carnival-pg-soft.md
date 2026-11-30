@@ -4,6 +4,7 @@ originalName: "Mask Carnival"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉，起始得獎倍數為 2 倍；每個額外的加轉符號可再加 1 次。"
 summary: "PG SOFT 官方單款頁確認 Mask Carnival 是5 軸、4 列的電子遊戲，列 RTP 96.70%、Medium 波動度及最高可贏 20,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.70
 volatilityOriginal: Medium

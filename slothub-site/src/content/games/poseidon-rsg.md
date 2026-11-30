@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "每一軸都出現美人魚時，觸發免費遊戲；得獎時滾輪持續旋轉，最多 100 場。"
 summary: RSG 官方單款頁確認《海神》為老虎機，標示720路及最高 200 倍。
 maxWinMultiplier: 200
 maxWinLabelOriginal: "最大倍數 200X"

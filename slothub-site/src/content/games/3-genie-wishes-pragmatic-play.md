@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 找到神燈後，可獲得 3 種願望之一：Raining Wilds 免費旋轉、Sticky Wilds 免費旋轉或直接獎金。
 summary: Pragmatic Play 官方 3 Genie Wishes™ 單款頁描述 4×5、50 條賠線。精靈符號可堆疊於所有轉輪並替代其他符號；魔法神燈可帶來 Raining Wilds 免費旋轉、Sticky Wilds 免費旋轉或直接獎勵。官方頁列示 RTP 96.53%。
 rtp: 96.53
 releaseDate: 2016-12-05

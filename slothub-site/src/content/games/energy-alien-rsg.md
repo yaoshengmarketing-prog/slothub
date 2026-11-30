@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方單款頁確認《能量外星人》為老虎機，標示區域配分及最高 2400 倍。
 maxWinMultiplier: 2400
 maxWinLabelOriginal: "最大倍數 2400X"

@@ -6,6 +6,7 @@ relatedGames: [5-lions-dance-pragmatic-play, 5-lions-reborn-pragmatic-play, 5-li
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 個 Scatter 符號，觸發獎勵回合；可從 7 種方案選擇，最多 25 次免費旋轉，Wild 倍數最高 40 倍。
 summary: Pragmatic Play 官方 5 Lions Gold™ 的三個 Scatter 可觸發獎勵回合，玩家可在七種功能選項中選擇，組合最多 25 次免費旋轉與最高 40 倍 Wild 倍數。Golden Reels Jackpot 功能提供三種 Jackpot，官方頁列示最高 2,000 倍及 RTP 96.50%。
 rtp: 96.5
 maxWinMultiplier: 7342

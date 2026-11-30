@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《果凍27》為老虎機，標示27路及最高 60 倍。
+freeGameTrigger: 糖果百搭符號落在第 3 軸時，啟動免費遊戲。
 maxWinMultiplier: 60
 maxWinLabelOriginal: "最大倍數 60X"
 gameId: "47"

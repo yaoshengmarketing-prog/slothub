@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《金雞報喜》為老虎機，標示25線及最高 36900 倍。
+freeGameTrigger: 出現 3 個金雞報喜免費遊戲符號時，進入免費遊戲。
 winMechanism: paylines
 winCount: 25
 paylines: 25線

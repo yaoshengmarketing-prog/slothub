@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號，觸發 15 至 25 次免費旋轉；每一種球衣顏色的第 4 個 Wild 各可再加 10 次，倍數依序升至 2、3、10 倍。
 summary: Pragmatic Play 官方 Big Bass Football Bonanza 以 3 至 5 個 Scatter 觸發 15 至 25 次免費旋轉。免費旋轉中紅、藍球衣的漁夫 Wild 可收集最高 5,000 倍的 Money 符號；每收集第 4 個 Wild，可增加 10 次免費旋轉並提升得獎倍數，依序至 2、3、10 倍。
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [three-to-five Scatters trigger 15-to-25 Free Spins, two base Scatters may add a third, red and blue fisherman Wild meters, Money symbols up to 5000x, every fourth Wild adds ten spins, retrigger multipliers 2x 3x 10x]

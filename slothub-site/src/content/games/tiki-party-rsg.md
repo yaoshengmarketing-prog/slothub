@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個夏威夷風景免費遊戲符號，觸發免費遊戲；可選擇提金決定場次與倍數。"
 summary: RSG 官方單款頁確認《提金派對》為老虎機，標示243路及最高 1200 倍。
 maxWinMultiplier: 1200
 maxWinLabelOriginal: "最大倍數 1200X"

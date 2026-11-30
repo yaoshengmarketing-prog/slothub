@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Alchemy Gold 是 5×5 符號組合電子遊戲，設有黏著中獎符號與遞增倍數；金框符號可轉為 Wild。3 個 Scatter 可觸發 10 次免費旋轉並提高中獎倍數。官方列 RTP 96.78%、中波動度與最高 5,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: 出現 3 個 Scatter 符號，觸發 10 次免費旋轉。
 rtp: 96.78
 volatility: medium
 volatilityOriginal: Medium

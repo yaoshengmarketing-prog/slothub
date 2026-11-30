@@ -4,6 +4,7 @@ originalName: "Rooster Rumble"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 8 次免費旋轉，起始得獎倍數為 2 倍。"
 summary: "PG SOFT 官方單款頁確認 Rooster Rumble 是 6 軸、4 列的電子遊戲，第 2 至 5 軸各有額外一列。官方列 RTP 96.75%、中波動度與最高 20,000 倍；3 個 Scatter 符號可觸發 8 次免費旋轉，另有黏著 Wild 與倍數功能。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: Medium

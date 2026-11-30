@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個金字塔免費遊戲符號，觸發免費遊戲。"
 summary: RSG 官方單款頁確認《法老王》為老虎機，標示243 路及最高 10300 倍。
 maxWinMultiplier: 10300
 maxWinLabelOriginal: "最大倍數 10300X"

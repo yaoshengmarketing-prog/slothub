@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
+freeGameTrigger: 出現至少 3 個 Scatter 符號觸發免費旋轉；回合中每收集 4 個 Fisherman 再觸發，倍數依次為 2、3、10 倍，第 4 次起每次再增加 10 倍。
 summary: Pragmatic Play 官方 Big Bass Hold & Spinner Megaways™ 採六軸動態列數，最多 147456 種得獎方式，得獎符號會消除並補入新符號。作品含可重啟的免費旋轉，以及落下即時獎金並重設剩餘次數的 Hold and Spin 獎勵。
 features: [cascading, free-spins, hold-and-spin, respins, cash-collection, multiplier]
 bonusFeatures: [six variable-height reels with up to 147456 ways, cascading wins, mystery symbols reveal matching symbols, Free Spins can retrigger without a stated cap, Hold and Spin starts with three spins and cash prizes reset the counter]
