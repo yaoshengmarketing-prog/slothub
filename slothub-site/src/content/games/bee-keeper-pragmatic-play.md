@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bee Keeper 由 3、4 或 5 個 Scatter 觸發 10、15 或 20 次免費旋轉。免費旋轉期間 Wild 會收取盤面可見的金額符號；每出現第 4 個 Wild，可依次啟動蜂蜜罐，增加旋轉並給予 2 倍、3 倍、20 倍乘數。
+freeGameTrigger: 出現 3、4 或 5 個 Scatter 符號，分別觸發 10、15 或 20 次免費旋轉。
 rtp: 96.51
 features: [wild, free-spins, cash-collection, multiplier]
 bonusFeatures: [three to five scatters award ten to twenty Free Spins, wilds collect visible money symbols during the feature, each fourth wild can retrigger up to three times, successive honey pots add spins and 2x 3x or 20x multipliers]

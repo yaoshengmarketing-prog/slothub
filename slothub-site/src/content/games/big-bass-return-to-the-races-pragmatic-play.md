@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Return to the Races 由 3 至 5 個 Scatter 啟動免費旋轉；兩個 Scatter 也可能補出第三個。玩家從 12 張卡片選出一般或 Golden Cup 免費旋轉。一般功能由 Wild 收取金錢獎值，Golden Cup 功能則只保留金錢、Wild 與空格；兩者每收集四個 Wild 都會增加十次旋轉並提高獎金倍數，最高達 10 倍。
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號，觸發免費旋轉。
 features: [wild, scatter, free-spins, multiplier, cash-collection]
 bonusFeatures: [three to five Scatters award Free Spins and two can sometimes add a third, twelve cards choose ordinary or Golden Cup Free Spins, Wilds collect money symbols, every fourth Wild adds ten spins and raises multiplier up to ten times]
 gameId: "vs10bbrttr"

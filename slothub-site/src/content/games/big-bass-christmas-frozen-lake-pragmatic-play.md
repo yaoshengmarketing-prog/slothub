@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Big Bass Christmas – Frozen Lake 的 3 至 5 個 Scatter 觸發卡片揭曉，決定進入一般免費旋轉或 Frozen Lake 免費旋轉。兩種獎勵局的漁夫 Wild 均可收取畫面上的金額符號；每第 4 個 Wild 增加 10 次旋轉，乘數依序為 2、3、10 倍。
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號，觸發選擇免費旋轉模式的卡牌功能。
 features: [wild, multiplier, free-spins]
 bonusFeatures: [three to five scatters trigger card reveal for one of two Free Spins modes, fisherman Wilds collect all money symbols, every fourth Wild adds ten spins with 2x then 3x then 10x multipliers, Frozen Lake Free Spins contain only Wilds and money symbols]
 gameId: "vs10bbglxmas"

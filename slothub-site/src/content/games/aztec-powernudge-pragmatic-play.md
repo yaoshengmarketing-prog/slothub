@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Aztec Powernudge 採六乘五盤面，任意位置至少八個相同符號即可中獎。Powernudge 會將中獎轉輪往下移動，讓新符號進入盤面並再次計獎；在同一序列累積四個以上 Scatter 可啟動免費旋轉。
+freeGameTrigger: Powernudge 期間累積至少 4 個 Scatter 符號，觸發免費旋轉。
 rtp: 96.46
 features: [multiplier, free-spins]
 bonusFeatures: [eight or more matching symbols anywhere trigger a win, Powernudge shifts winning reels down and collects repeated wins, four or more Scatters in a Powernudge sequence trigger Free Spins, three further Scatters in a bonus nudge sequence retrigger five more Free Spins]

@@ -9,6 +9,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 的 6×5 任意位置賠付老虎機，官方資料記錄 Tumbling、Scatter、免費旋轉與倍數符號。
+freeGameTrigger: 出現 4 至 6 個 Scatter 符號，觸發 10 次免費旋轉。
 rtp: 96.51
 rtpVariants: [96.51, 96.48]
 volatility: high
