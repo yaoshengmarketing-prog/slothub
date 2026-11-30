@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《小熊王國》為老虎機，標示50線及最高 100 倍。
+freeGameTrigger: 同時出現 3 個糖果符號時，進入免費遊戲。
 maxWinMultiplier: 100
 maxWinLabelOriginal: "最大倍數 100X"
 gameId: "76"

@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《狗來富》為老虎機，標示2025–32400 路及最高 120000 倍。
+freeGameTrigger: 出現 4 個元寶免費遊戲符號時，進入免費遊戲。
 winMechanism: ways-to-win
 paylines: 2025–32400路
 maxWinMultiplier: 120000
