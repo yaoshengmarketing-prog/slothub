@@ -69,7 +69,10 @@ updatedAt: 2026-11-30
 | 《戰神賽特2－覺醒之力》主遊戲（一般轉動） | 原廠寫的是主遊戲轉出四個以上 SCATTER 才得到 15 回合免費遊戲，三個還不夠。一般符號的消除得分另外算。 | 看同一盤最後有沒有到四個。規則看的是同一盤，沒有寫這次的三個能留到下一轉湊數。 |
 | 《戰神賽特2－覺醒之力》免費遊戲中 | 再出現三個以上 SCATTER，加 5 回合，原廠寫明最多累積到 100 回合。 | 看剩餘回合和總倍數，這裡的變化都有規則可以對。 |
 
-<!-- 圖 161-C（官方截圖）：ATG《戰神賽特2－覺醒之力》原廠頁「免費遊戲」段落，標出「主遊戲四個以上 SCATTER → 15 回合」和「免遊中 3 個以上 +5 回合，最高 100 回合」。規格見 assets-needed.md -->
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-room-selection-and-signals/161-C.png" alt="ATG《戰神賽特 2》原廠規則：主遊戲四個以上 SCATTER 得到 15 回合免費遊戲，免費遊戲中三個以上 SCATTER 加 5 回合，最多 100 回合" width="1600" height="135" loading="lazy" />
+  <figcaption>圖：ATG 官方遊戲頁</figcaption>
+</figure>
 
 覺得「差一顆好可惜」，通常是符號停在旁邊，或聽牌動畫拉得特別長，最後還是沒湊齊。核對時一樣數規則認的位置和符號，再看規則有沒有寫「沒達到門檻的符號下次繼續累積」。以英國規範涵蓋的遠端遊戲為例，英國不允許遊戲把原本沒中的結果，換成刻意做出來的「差一點」畫面；自然出現的差一顆，規範也沒有說下一轉會補。[差一點的感覺與真實進度](/guide/slot-near-miss-explained/)有更多說明。
 
@@ -78,6 +81,11 @@ updatedAt: 2026-11-30
 有，但要寫在規則裡，而且畫面上看得到。
 
 - **《轟炸富礦》（Bomb Bonanza）**：免費遊戲裡出現的金塊，會收集在一個計量表裡；集到規則指定的數量就升級，並多給免費旋轉。畫面上的金塊、計量表和說明裡的升級條件，三樣都對得上。
+
+<figure class="guide-source-figure">
+  <img src="/assets/guides/slot-room-selection-and-signals/161-E.webp" alt="Bomb Bonanza 原廠說明：免費遊戲中收集金塊升級並增加免費旋轉" width="1600" height="721" loading="lazy" />
+  <figcaption>圖：Pragmatic Play 原廠遊戲說明</figcaption>
+</figure>
 - **《戰神賽特2－覺醒之力》**：免費遊戲裡，每次消除後盤面上的倍數會加進總倍數，用來算這次免費遊戲的贏分。但「倍數變大」和「下一轉一定中」要分開看：倍數乘在哪裡看規則，有沒有中要看那一轉有沒有先形成得分。
 
 <img src="/assets/guides/slot-room-selection-and-signals/three-signal-screens.svg" alt="三種看起來像訊號的畫面：本轉條件成立、規則寫明會保留的進度、看起來很近但條件沒成立" width="1600" height="680" loading="lazy" />
