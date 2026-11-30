@@ -80,7 +80,7 @@ updatedAt: 2026-11-30
 | 想看官方圖示長怎樣 | 全國法規資料庫的《遊戲軟體分級管理辦法》頁面附有「分級標識」附圖，可以對照完整圖示和文字，不要只靠顏色判斷。 |
 
 <figure class="guide-source-figure">
-  <img src="/assets/guides/taiwan-slot-game-rating/166-C.webp" alt="台灣遊戲軟體分級標識：輔導十二歲級與輔導十五歲級官方圖示" width="648" height="479" loading="lazy" />
+  <img src="/assets/guides/taiwan-slot-game-rating/166-C.webp" alt="台灣遊戲軟體分級標識：輔導十二歲級與輔導十五歲級官方圖示" width="648" height="399" loading="lazy" />
   <figcaption>圖：全國法規資料庫附圖</figcaption>
 </figure>
 
