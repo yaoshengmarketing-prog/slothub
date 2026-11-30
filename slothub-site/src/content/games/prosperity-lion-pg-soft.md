@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Prosperity Lion 是5 軸、3 列的電子遊戲，列 RTP 95.77%、Medium 波動度及最高可贏 800 倍。官方說明指出第 2、4 軸出現 Lion 與 Ball 圖示可觸發 Lion Dance，舞獅碰過的圖示會變成 Wild。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 95.77
 volatilityOriginal: Medium
 volatilityNormalized: medium

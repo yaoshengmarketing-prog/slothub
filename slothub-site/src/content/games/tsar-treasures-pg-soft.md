@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Tsar Treasures 是 5 軸老虎機，首尾轉軸各 3 列，中間 3 軸各 4 列；RTP 96.75%、中波動度，最高可贏 2,500 倍。3 個 Scatter 可觸發 10 次免費旋轉，期間得獎倍數最高 15 倍；從第 4 次免費旋轉起，Treasure Egg 會轉成 Wild。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，獲得 10 次免費旋轉；期間獎金倍率最高 x15，第 4 回合起所有 Treasure Egg 符號會轉為 Wild。"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

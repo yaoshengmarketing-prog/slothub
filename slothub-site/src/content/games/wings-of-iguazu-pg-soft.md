@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Wings of Iguazu 是 3 軸老虎機，第 1、3 軸各 3 列，第 2 軸 4 列；RTP 96.78%、中波動度，最高可贏 2,000 倍。每個出現的 Blue Macaw 圖案使倍數增加 2；3 個 Scatter 觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Scatter 符號，獲得 10 次免費旋轉。"
 rtp: 96.78
 volatilityOriginal: Medium
 volatilityNormalized: medium

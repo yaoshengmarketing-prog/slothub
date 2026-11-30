@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Shaolin Soccer 是 5 軸、4 列的電子遊戲，列 RTP 96.93%、Medium 波動度及最高可贏 4,000 倍。官方玩法說明提及球員符號轉換，以及免費旋轉時選擇球員符號；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "第 2、3、4 軸任意位置出現 3 個 Scatter 符號，觸發免費旋轉；可從 5 種球員符號中選擇免費旋轉模式。"
 rtp: 96.93
 volatilityOriginal: Medium
 volatilityNormalized: medium

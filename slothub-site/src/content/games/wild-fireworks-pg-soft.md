@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Wild Fireworks 是 5 軸、3 列的電子遊戲，列 RTP 96.75%、Medium 波動度及最高可贏 20,000 倍。官方玩法說明提及堆疊與黏附 Wild、Wild 參與得獎的 2 倍獎勵，以及 Scatter 增加免費旋轉次數；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "觸發免費旋轉功能可獲得 10 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。"
 rtp: 96.75
 volatilityOriginal: Medium
 volatilityNormalized: medium

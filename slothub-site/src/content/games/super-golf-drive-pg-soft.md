@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Super Golf Drive 是 6 軸、6 列老虎機，RTP 96.77%、高波動度，最高可贏 8,000 倍。轉軸出現至少 3 個 Mystery 圖案時，每個圖案使得獎倍數增加 1；官方另列出可獲得 10 次免費旋轉的功能，但未明列其觸發條件。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 再加 2 次，且可再次觸發。"
 rtp: 96.77
 volatilityOriginal: High
 volatilityNormalized: high

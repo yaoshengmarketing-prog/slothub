@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Genie's 3 Wishes 是5 軸、3 列的電子遊戲，列 RTP 96.75%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，觸發免費旋轉；可選 12 次高額符號、8 次移動 Wild，或 5 次遞增倍率免費旋轉。遞增倍率模式從 x5 開始，每次加 5，最高 x100；每個 +1 Free Spin 符號再加 1 次。"
 volatility: medium
 rtp: 96.75
 volatilityOriginal: Medium

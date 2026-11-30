@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Perfect Strike 是 3 軸、3 列的保齡球主題老虎機，RTP 96.78%、中等波動度，最高可贏 4,000 倍。3 個以上 Trophy 圖案觸發重轉，Trophy 獎勵最高達投注額 200 倍；另有最多 10 次免費旋轉與最高 x10 倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任何一次旋轉都可能隨機觸發 10 次免費旋轉；期間獎金倍率最高 x10。"
 rtp: 96.78
 volatilityOriginal: Medium
 volatilityNormalized: medium

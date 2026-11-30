@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Santa’s Gift Rush 是5 軸、3 列的電子遊戲，列 RTP 96.36%、Low 波動度及最高可贏 9,000 倍。官方說明指出 Gift Rush 圖示有機會觸發 Coin、Elf 或免費旋轉三種獎勵功能。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "出現至少 1 個 Gift Rush 符號，有機會觸發 Coin、Elf 或免費旋轉功能。"
 rtp: 96.36
 volatilityOriginal: Low
 volatilityNormalized: low

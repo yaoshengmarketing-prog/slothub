@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Ninja Raccoon Frenzy 採兩組 6 軸、3 列配置，RTP 96.80%、中波動度，最高可贏 2,500 倍。Wild 可複製，每次得獎旋轉會提高倍數；集齊 3 個 Bonus 圖案可觸發獎勵功能，並出現 Prize Multiplier、Shuriken 和 Kunai 圖案。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.80
 volatilityOriginal: Medium
 volatilityNormalized: medium

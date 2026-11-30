@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Opera Dynasty 是 6 軸、5 列，並在第 2 至 5 軸上方各增設轉軸的電子遊戲，列 RTP 96.79%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及 Wild 與免費旋轉；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 8 次免費旋轉；每多 1 個 Scatter 再加 2 次。免費旋轉結束時，每收集 1 個紅旗或藍旗功能符號，再加 1 次免費旋轉。"
 rtp: 96.79
 volatilityOriginal: Medium
 volatilityNormalized: medium

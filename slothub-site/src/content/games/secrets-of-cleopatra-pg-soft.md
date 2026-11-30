@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Secrets of Cleopatra 是至少 3 軸、4 列的 Infinity Reels 電子遊戲，列 RTP 96.74%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及遞增倍數與免費旋轉中的 Gamble 功能；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 再加 2 次，且可再次觸發。"
 rtp: 96.74
 volatilityOriginal: High
 volatilityNormalized: high

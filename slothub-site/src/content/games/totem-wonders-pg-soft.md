@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Totem Wonders 是 3 軸電子遊戲，軸高依序為 3、4、3 格。左右兩側各有中獎倍數軸，可顯示 1、2、3、5 倍或 Wild；兩側都出現 Wild 時觸發 Double Wild 功能。官方列 RTP 96.73%、中波動度與最高 2,500 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.73
 volatilityOriginal: Medium
 volatilityNormalized: medium

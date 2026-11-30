@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Poker Kingdom Win 是 5 軸、3 列老虎機，RTP 96.74%、高波動度，最高可贏 5,000 倍。遊戲有黏住的圖案與遞增的 Ways；參與中獎的 Multiplier-Ways 圖案會保留到下一回合並加 1，偶數時轉為 Wild，奇數時轉為隨機圖案。官方未明列確切 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉；每多 1 個 Scatter 再加 2 次。"
 rtp: 96.74
 volatilityOriginal: High
 volatilityNormalized: high

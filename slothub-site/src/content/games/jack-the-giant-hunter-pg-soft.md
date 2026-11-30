@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Jack the Giant Hunter 是 5 軸、4 列老虎機，RTP 96.75%、高波動度，最高可贏 10,000 倍。前一輪參與中獎的框選圖案可變成 Sprouting Seed 或 Golden Egg，分別增加轉軸高度或總倍數；免費旋轉起始總倍數為 2 倍，每軸起始 6 個圖案。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 12 次免費旋轉；每多 1 個 Scatter 再加 2 次。每次免費旋轉起始總倍率為 x2、每軸有 6 個符號；免費旋轉可再次觸發。"
 releaseDate: 2025-06-09
 rtp: 96.75
 volatilityOriginal: High

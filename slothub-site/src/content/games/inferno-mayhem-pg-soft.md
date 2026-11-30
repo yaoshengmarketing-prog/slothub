@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Inferno Mayhem 是 5×5 圖案組合老虎機，RTP 96.76%、高波動度，最高可贏 25,000 倍。Wild 圖案帶最高 x500 倍數，每個 Wild 可給一次重轉；Super Feature Buy 可保證 x2 至 x500 的 Wild 倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "任意位置出現 3、4 或 5 個 Scatter 符號，分別觸發 10、12 或 15 次免費旋轉。"
 rtp: 96.76
 volatilityOriginal: High
 volatilityNormalized: high
