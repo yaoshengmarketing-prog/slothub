@@ -6,10 +6,12 @@ level: beginner
 tags: [Jackpot, 累積彩金, Progressive, 獎池]
 status: published
 publishedAt: 2026-09-19
-updatedAt: 2026-09-19
+updatedAt: 2026-11-30
 ---
 
-Jackpot 是遊戲規則中命名的特別獎項，可能只有一級，也可能分成 Mini、Minor、Major、Grand 等級。它不一定是整款遊戲的最高派彩，也不一定有會持續累積的共同獎池。
+**Mini、Minor、Major、Grand 是同一款遊戲內用來區分 Jackpot 獎項的名稱，通常由小到大排列；每款遊戲自己決定獎值、觸發方式與資格。** 有些原廠也使用 Mega，不能把它當成跨遊戲通用的固定級距。Jackpot 可能是固定獎，也可能是會累積的獎池；名稱本身無法判斷是哪一種。
+
+Jackpot 是遊戲規則中命名的特別獎項，可能只有一級，也可能分成多級。它不一定是整款遊戲的最高派彩，也不一定有會持續累積的共同獎池。
 
 讀這類資料時，先不要只看畫面上的大數字。真正需要確認的是：獎金如何計算、哪些遊戲或機器共同參與、當前投注是否符合資格，以及觸發後如何結算。
 
@@ -44,6 +46,14 @@ Jackpot 是遊戲規則中命名的特別獎項，可能只有一級，也可能
 - 同樣叫 Major 的兩款遊戲，金額、投注基準、資格與觸發方式可能完全不同。
 
 因此，等級名稱只能幫助你辨認同一套規則內的相對位置；不能拿來跨遊戲換算或排名。
+
+### 看原廠遊戲怎麼命名
+
+- [3 Magic Eggs](/games/3-magic-eggs-pragmatic-play/) 的 Pragmatic Play 單款頁把 Mini、Minor、Major、Grand 列在紅色蛋啟動的獎勵回合，並明確稱為固定 Jackpot。這四個名稱在這款遊戲表示固定獎的級別，不能因為叫 Grand 就認定是累積彩金。
+- [3 Dragon Pots](/games/3-dragon-pots/) 的 1X2 Network 單款頁使用 Mini 到 Mega；官方標示 Mini 為投注額的 15 倍、Mega 為 5,000 倍。這是這款遊戲的標示，不能拿 Mega 去換算其他遊戲的 Grand。官方遊戲規格表也將此功能的獎項稱為固定 Jackpot。
+- [Divine Fortune](/games/divine-fortune/) 的 NetEnt 單款頁則使用 Minor、Major、Mega 三級；金幣填滿整個盤面才取得會持續成長的 Mega Jackpot。它與前兩款的固定獎不同，且沒有 Mini 或 Grand 這兩級。
+
+這些例子分別說明「等級名稱」、「獎項值」與「固定或累積」都要回到該款原廠規則核對。
 
 ## Jackpot 常見怎麼觸發？
 
@@ -97,6 +107,10 @@ RTP 要核對是否已包含 Jackpot 部分，以及正在查看的投注條件�
 
 ## 規則核對來源
 
+- [Pragmatic Play：3 Magic Eggs 單款頁](https://www.pragmaticplay.com/en/games/3-magic-eggs/)
+- [1X2 Network：3 Dragon Pots 單款頁](https://www.1x2network.com/games/3-dragon-pots/)
+- [1X2 Network：3 Dragon Pots 官方規格表](https://www.1x2network.com/wp-content/uploads/2025/02/3-Dragon-Pots-gamesheet.pdf)
+- [NetEnt：Divine Fortune 單款頁](https://netent.com/games/divine-fortune)
 - [UK Gambling Commission：RTS 9 Progressive jackpot systems](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-9-progressive-jackpot-systems)
 
 RTS 9 要求其適用業者揭露獎池起始值、資格、RTP 範圍及重置資訊，可作為閱讀欄位的權威參考；它有管轄範圍，不表示全球每個遊戲頁都已使用相同揭露方式。
