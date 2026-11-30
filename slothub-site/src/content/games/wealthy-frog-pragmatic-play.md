@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Wealthy Frog 有五條得獎線，最多五個相同水果符號可形成得獎組合。3 至 5 個鑽石 Scatter 可在任意位置提供獎金；同一條得獎線上的五個金蛙符號則是此款的最高獎勵組合。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [scatter]
 bonusFeatures: [three to five diamond scatters pay anywhere up to two hundred fifty times, five golden frogs on one payline award up to one thousand times]
 gameId: "vs5wfrog"

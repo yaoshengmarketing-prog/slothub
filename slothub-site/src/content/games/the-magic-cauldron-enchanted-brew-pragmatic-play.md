@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Magic Cauldron – Enchanted Brew 是 7×7 群集賠付遊戲，至少五個相同符號可得獎。得獎符號累積藥鍋進度並觸發變化效果，標記符號形成得獎組合後會留下 Wild；官方 RTP 為 96.44%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [cascading, wild, multiplier]
 bonusFeatures: [Enchanted brew modifiers, Potion of Darkness, Unicorn Dust]
 gameId: "vs20magicpot"

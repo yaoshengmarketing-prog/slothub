@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wheel O’Gold 使用六乘五盤面，八個以上相鄰符號形成得獎組合並觸發掉落補位。單次旋轉連續五次掉落得獎後，轉輪可選出倍數，作用於該次旋轉後續的獎勵；四個以上 Scatter 啟動十次免費旋轉。
+freeGameTrigger: "畫面任意位置出現4、5或6個BONUS符號，分別觸發10、15或20次免費旋轉。回合中每收集4個BONUS，再獲4次免費旋轉，轉輪選出的新隨機乘數會與先前乘數累加至回合結束。"
 features: [free-spins, multiplier]
 bonusFeatures: [eight or more adjacent symbols form a win, five consecutive base-game tumbles can reveal a wheel multiplier from x2 to x50, four or more Scatters trigger ten Free Spins, three additional Scatters during the bonus award ten more Free Spins]
 gameId: "vs20multiup"

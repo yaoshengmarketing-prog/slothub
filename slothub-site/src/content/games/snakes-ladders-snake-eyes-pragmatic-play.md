@@ -8,6 +8,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Snakes & Ladders – Snake Eyes™ 的基礎遊戲有 10 條獎線，Wild 可代替 Scatter 以外的符號，並帶有 1x 至 3x 倍率。三個 Scatter 開啟獎勵回合，玩家沿 12x12 棋盤收集獎值、攀梯與遇蛇；額外 Scatter 可增加旋轉，Big Scatter 有機會再加更多次。官方列出的 RTP 為 96.08%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Ten base-game paylines, Wild substitutes except Scatters and carries 1x to 3x, Three Scatters trigger bonus, 12x12 Snakes and Ladders bonus board, Additional Scatters add spins, Big Scatter may add further spins]
 gameId: "vs10snakeeyes"

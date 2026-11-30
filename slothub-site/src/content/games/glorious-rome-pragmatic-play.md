@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Glorious Rome 單款頁描述五轉輪、20 條賠線，遊戲角色包含皇帝、維斯塔貞女、百夫長與角鬥士。「Jupiter’s Gift」獎勵回合最多提供 10 次免費旋轉。官方頁列示 RTP 94.11%。
+freeGameTrigger: "轉軸出現3個或更多四馬二輪戰車符號，可觸發木星大禮回合，最多獲10次免費旋轉，回合次數不限。"
 winMechanism: paylines
 winCount: 20
 paylines: "20 lines"

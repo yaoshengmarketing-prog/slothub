@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Oracle of Gold 以 5 個以上相同符號組成得獎群組；Wild 可帶 2 或 3 倍乘數，金色得獎符號可在下次連續消除留下 Wild。4、5、6 個 Scatter 分別觸發 10、15、20 次免費旋轉，獎勵局每次連續消除使乘數增加 1 倍並持續累積。
+freeGameTrigger: "畫面任意位置出現4、5或6個SCATTER，分別觸發10、15或20次免費旋轉。回合中出現3個或更多SCATTER可再次觸發，獲5、10、15或20次免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [Wilds can carry 2x or 3x multipliers that multiply together in one win, golden winning symbols may leave a Wild on the next tumble, four five or six scatters trigger ten fifteen or twenty Free Spins, feature win multiplier rises by one after each tumble and persists]
 gameId: "vs20oragold"

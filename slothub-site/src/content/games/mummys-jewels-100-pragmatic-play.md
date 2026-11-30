@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mummy’s Jewels 100 的第 1 軸可出現 Eye of Ra 收集或超級收集符號，收取相鄰軸的金錢符號；超級收集另可給予最高 100 倍倍數。不同顏色的 Wild 可啟動升級、額外指針與重轉功能；紫色提高獎輪獎值，綠色增加最多 3 個指針，紅色可給予 5 至 50 次重轉，多種功能也可能同時啟動。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, multiplier, respins]
 bonusFeatures: [reel-one Eye of Ra collects adjacent money symbols, super collect multipliers up to 100x, money symbols up to 10000x, purple Wild can upgrade wheel values, green Wild can add up to three wheel pointers, red Wild awards five to fifty Respins, multiple colored Wild features can trigger together]
 gameId: "vswaysmjwl2"

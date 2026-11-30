@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Vegas Magic™ 是 5 軸 3 列、25 條賠線的老虎機。得獎符號會消除並由新符號補上，形成連續得獎機會；每次消除後倍數也會提高。官方頁列示 RTP 96.08%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 winMechanism: paylines

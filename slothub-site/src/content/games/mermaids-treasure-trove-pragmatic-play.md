@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mermaid’s Treasure Trove 以 5 個以上相同符號連群得獎。得獎後可出現從 1 倍起累增的 Wild 乘數；3 至 7 個 Scatter 觸發 10 至 18 次免費旋轉，期間 Wild 乘數會固定，額外 Scatter 還可增加旋轉次數。
+freeGameTrigger: "出現3、4、5、6或7個SCATTER符號可再次觸發免費旋轉，分別獲10、12、14、16或18次；回合中每出現1個SCATTER再加1次免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [winning clusters can produce a Wild multiplier that rises on later wins, three to seven scatters trigger ten to eighteen Free Spins, Wild multipliers remain sticky during the feature, each feature scatter adds one spin]
 gameId: "vs20mmdtres"

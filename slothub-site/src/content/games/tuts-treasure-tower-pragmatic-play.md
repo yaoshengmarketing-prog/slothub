@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Tut’s Treasure Tower 是 3×3 古埃及主題老虎機。4 枚以上金幣可觸發 Lucky Respin Tower，1 至 3 枚金幣也可能隨機觸發。功能起始開放 3 列並給予 3 次重轉；每枚新增金幣都會固定並重設次數。持續收集可將塔樓擴展至 7 列，若 21 個位置全被金幣填滿，官方標示可獲得 5,000 倍 Grand Jackpot。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [respins, jackpot]
 bonusFeatures: [3x3 layout, four or more golden coins trigger Lucky Respin Tower, one to three coins may randomly trigger, three starting respins, new coins lock and reset respins, tower unlocks up to seven rows, filling 21 positions awards 5000x Grand Jackpot]
 gameId: "vs5luckytwr"

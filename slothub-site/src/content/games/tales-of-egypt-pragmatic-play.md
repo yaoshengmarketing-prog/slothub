@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Tales of Egypt 單款頁描述 20 條賠線及兩種 Wild 符號。「Raiding the Pyramid」免費旋轉回合以古埃及金字塔為主題；官方頁列示 RTP 91.93%。
+freeGameTrigger: "轉軸出現3個或更多大金字塔SCATTER符號觸發「掃蕩金字塔」回合，最多可得10次免費旋轉；回合中再出現3個或更多SCATTER，可按當前乘數再得免費旋轉，次數不限。"
 winMechanism: paylines
 winCount: 20
 paylines: "20 lines"

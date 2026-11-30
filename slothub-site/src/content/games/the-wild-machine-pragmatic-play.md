@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Wild Machine™ 為 5×5、40 條賠線的老虎機。機器可產生 Wild 符號，免費旋轉可選擴展 Wild 或固定 Wild 模式；官方頁列示 RTP 96.52%。官方 Demo 進入畫面另標示最高 7,000 倍。
+freeGameTrigger: "轉盤獎勵免費旋轉時觸發回合，可得5次或8次免費旋轉；同一轉盤旋轉最多獲5個獎勵。"
 reels: 5x5
 rows: 5
 winMechanism: paylines

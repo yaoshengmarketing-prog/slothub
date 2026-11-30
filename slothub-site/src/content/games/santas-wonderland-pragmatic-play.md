@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Santa’s Wonderland 採 8×8 聖誕主題盤面，橫向或縱向連接五個圖示可得獎。百搭符號能參與不同圖示的組合；得獎圖示會消除並由新圖示補入。底層彩色標記在上方形成得獎組合時可觸發額外的 Spin Features。官方頁列出 RTP 96.23%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, cascading]
 bonusFeatures: [Connected symbol wins, Tumble Feature, Spin Features]
 gameId: "vs20santawonder"

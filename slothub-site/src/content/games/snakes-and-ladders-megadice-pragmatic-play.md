@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Snakes and Ladders Megadice 採 3 行 5 軸及 10 條支付線，百搭倍數骰子可放大獎項。獎勵回合移至 12×12 棋盤，沿途有現金獎、倍數與捷徑；抵達頂端可獲投注額 1,000 倍的即時獎。官方頁列出 RTP 96.68%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, multiplier]
 bonusFeatures: [3x5 reels, 10 paylines, Wild multiplier dice, 12x12 bonus board, 1000x instant prize at board top]
 gameId: "vs10snakeladd"

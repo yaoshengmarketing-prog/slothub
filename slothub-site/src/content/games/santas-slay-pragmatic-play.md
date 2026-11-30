@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Santa’s Slay 的 3、4、5 個馴鹿 Scatter 分別觸發 10、15、30 次免費旋轉。獎勵局每次旋轉最多隨機加入 8 個 Wild，直到參與得獎組合前保持在原位；同格重疊的 Wild 會增加乘數。
+freeGameTrigger: "基本遊戲出現3個或更多SCATTER符號可獲免費旋轉；回合中再出現3、4或5個SCATTER，分別再獲10、15或30次免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [three four or five reindeer scatters trigger ten fifteen or thirty Free Spins, up to eight Wilds can land in random bonus positions and remain until a win, overlapping Wilds add plus one multiplier and winning Wild multipliers add together]
 gameId: "vs10santasl"

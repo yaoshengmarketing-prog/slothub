@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [classic-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Shining Hot 5 是經典水果機風格遊戲，官方單款頁列出 5 條支付線、火焰鑽石與鈴鐺符號，以及最高投注額 2,500 倍的獎金。官方列出的 RTP 為 96.33%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 bonusFeatures: [5 paylines, Classic fruit symbols, 2500x maximum win]
 gameId: "vs5sh"
 rtpVariants: [96.33]

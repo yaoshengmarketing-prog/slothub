@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 The Dog House Megaways™ 提供最高 117,649 種連線方式。Wild 帶有 2 倍或 3 倍倍數；集滿 3 至 6 個 Scatter 可選擇 Sticky Wilds 或 Raining Wilds 免費旋轉，官方頁列示 RTP 96.55%。
+freeGameTrigger: "轉軸任意位置出現3個或更多SCATTER符號觸發免費旋轉，開始前可選黏附WILD或下雨WILD回合；依觸發SCATTER數量，黏附WILD回合可獲7、12、15或20次，下雨WILD回合可獲15、18、25或30次。黏附WILD回合中出現WILD時，隨機帶1x、2x或3x乘數，並留到回合結束；功能無法重新觸發。"
 rtp: 96.55
 winCount: 117649
 winMechanism: megaways

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wolf Gold 4 Pack 的獎勵模式使用四個 5×3 盤面。3 個 Scatter 啟動 Bonus Wheel，或由至少 5 個 Moon 符號觸發獎勵；Moon 會固定保留並重設對應盤面的重轉次數，金色 Moon 可重設全部盤面。填滿盤面另得 1,000 倍獎項。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [respins, cash-collection]
 bonusFeatures: [Bonus Wheel or five or more moon symbols can trigger four grid bonus play, moon symbols stay sticky and reset three respins on their own grid, gold moons reset all four grids, filling every position adds a 1000x prize, Super Bonus begins with all four grids unlocked]
 gameId: "vs25quadwolf"

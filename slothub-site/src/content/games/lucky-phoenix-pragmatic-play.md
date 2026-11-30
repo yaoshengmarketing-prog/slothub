@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Lucky Phoenix 會收集百搭符號，並可能隨機觸發 10 次免費旋轉。獎勵期間每完成一次旋轉，得獎乘數提高 1 倍；額外的百搭符號也可能再增加 10 次旋轉。
+freeGameTrigger: "出現WILD符號時，可隨機觸發10次免費旋轉。回合中再出現WILD，可隨機再次觸發並加10次。回合獎金乘數從首轉1x開始，此後每次免費旋轉加1x。"
 features: [free-spins, multiplier, wild]
 bonusFeatures: [collected wilds may randomly trigger ten Free Spins, win multiplier increases by one after every feature spin, additional wilds may award ten more spins]
 gameId: "vs5luckyphnly"

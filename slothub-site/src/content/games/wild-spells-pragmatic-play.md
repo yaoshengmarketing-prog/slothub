@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Spells™ 單款頁描述 3×5、25 條賠線。火、水、自然三位女巫可在所有轉輪堆疊，相遇可獲得獎勵；免費旋轉期間可選擇法術，將最多三位女巫轉為 Wild。官方頁列示 RTP 96.40%。
+freeGameTrigger: "轉軸出現3個或更多SCATTER符號觸發免費旋轉，開始前可選20次、10次或5次的三種WILD轉換模式。回合中第1、3、5轉軸再出現對應符號，可按所選模式取得相同次數的免費旋轉，次數不限。"
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

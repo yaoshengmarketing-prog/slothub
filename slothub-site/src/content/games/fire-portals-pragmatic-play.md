@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fire Portals 採七乘七盤面，五個以上相連符號可形成得獎組合，並以消除補位繼續遊戲。Fire Portal Wild 可在得獎後出現，參與得獎時倍數增加並移動；三個以上 Scatter 啟動至少十次免費旋轉。
+freeGameTrigger: "出現3、4、5、6或7個SCATTER符號，可分別獲10、12、14、16或18次免費旋轉；回合中再次出現相同數量的SCATTER，也依序再獲10、12、14、16或18次。"
 rtp: 96.06
 maxWinMultiplier: 10000
 volatility: high

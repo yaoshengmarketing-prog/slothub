@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Super Joker™ 是 3 軸 3 列、5 條賠線的老虎機。堆疊符號可觸發重轉直到得獎功能；全畫面得獎可進入倍數輪盤。官方頁列示 RTP 96.52%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 3x3
 rows: 3
 winMechanism: paylines

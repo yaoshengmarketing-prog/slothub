@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Gravity Bonanza™ 採七乘七盤面，至少五個相鄰的相同符號形成得獎集群後會消除並補入新符號。黑洞可能收集一種隨機符號並計算集群獎勵；至少三個 Scatter 可啟動免費旋轉。
+freeGameTrigger: "出現3、4、5、6或7個BONUS符號，分別獲10、15、20、30或50次免費旋轉；回合中再次出現3、4、5、6或7個BONUS，也依序再獲10、15、20、30或50次。"
 rtp: 96.09
 maxWinMultiplier: 10000
 releaseDate: 2023-09-28

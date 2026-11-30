@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Triple Jokers™ 是 3 軸 3 列、5 條賠線的老虎機。所有符號皆可堆疊；同一軸出現三個 Joker 時，可觸發重轉直到得獎功能。官方頁列示 RTP 96.47%；官方玩法描述偶以單數 Triple Joker 稱呼，單款頁標題與 Demo 均使用複數名稱。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 3x3
 rows: 3
 winMechanism: paylines

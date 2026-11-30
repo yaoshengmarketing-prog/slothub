@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Plushie Wins 以 3×3 娃娃機盤面和中央一條得獎線為主。中央一列的三個相同動物符號可依種類取得不同獎金；即使三個動物不同，只要形成該線的組合也有獎勵。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: []
 bonusFeatures: [three matching puppy symbols on center line pay twenty five times, three turtles pay fifty times, three chicks pay one hundred times, any combination of three animal symbols on center line pays five times]
 gameId: "vs1dragon888"

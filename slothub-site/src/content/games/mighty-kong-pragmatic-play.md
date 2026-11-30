@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mighty Kong™ 單款頁描述 4×5、50 條賠線。第三轉輪的 Wild 在擴展後能形成獲勝組合時會填滿整列。免費旋轉獎勵依 Scatter 組合提供不同旋轉次數與倍率，最高為 40 次免費旋轉或 8 倍；官方頁列示 RTP 94.00%。
+freeGameTrigger: "轉軸出現3個或更多SCATTER符號觸發免費旋轉；開始前可從四種乘數與旋轉次數組合中選擇。"
 winMechanism: paylines
 winCount: 50
 paylines: "50 lines"

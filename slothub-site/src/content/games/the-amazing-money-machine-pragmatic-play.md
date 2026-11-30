@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Amazing Money Machine 採動態轉輪與最多六十條賠付線。Money Machine 在基本遊戲可隨機加入 Wild 與 Mystery 符號；重轉期間每個落下的 Money 符號會增加一次重轉，另有四種 Jackpot 的選取配對獎勵。官方 RTP 為 96.42%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, respins, jackpot]
 bonusFeatures: [Money Machine, Pick-and-match Jackpot]
 gameId: "vs10amm"

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Magic Crystals 單款頁描述五轉輪、243 種得獎方式。含 Wild 的獲獎組合乘以 2 倍；免費旋轉最多可達 25 次，期間獎金乘以 3 倍。官方頁列示 RTP 96.35%。
+freeGameTrigger: "轉軸出現3個或更多SCATTER符號觸發免費旋轉；回合獎金乘以3倍，回合中可再獲免費旋轉，次數不限。"
 winMechanism: ways-to-win
 winCount: 243
 paylines: "243 Ways"

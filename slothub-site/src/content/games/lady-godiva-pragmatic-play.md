@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lady Godiva™ 單款頁描述 3×5、20 條賠線及可堆疊符號。免費旋轉回合可從四種次數與倍率組合選擇；官方 Demo 畫面分別顯示 30 次 1 倍、15 次 2 倍、10 次 3 倍與 5 次 6 倍。官方頁列示 RTP 94.05%。
+freeGameTrigger: "轉軸出現3個或更多SCATTER符號觸發免費旋轉；開始前可從四種乘數與旋轉次數組合中選擇。"
 winMechanism: paylines
 winCount: 20
 paylines: "20 lines"
