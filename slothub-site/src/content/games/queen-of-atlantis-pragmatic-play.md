@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
 summary: Pragmatic Play 官方 Queen of Atlantis™ 單款頁描述 5×4、1,024 種中獎方式。女王符號可堆疊於所有轉輪；三個以上珍珠牡蠣觸發免費旋轉，黑珍珠可帶來加入更多女王符號的 Super Free Spins。兩個珍珠牡蠣可觸發 Second Chance 選擇獎勵。官方頁列示 RTP 96.41%。
-freeGameTrigger: "任意位置出現3、4、5個SCATTER，分別觸發8、15、20次免費旋轉；回合中出現3、4、5個SCATTER均再加5次。第1至4軸出現至少2個SCATTER，且第5軸出現1個SUPER SCATTER，觸發超級免費旋轉；2、3、4個SCATTER加1個SUPER SCATTER，分別給8、15、25次，超級回合中再出現3、4、5個SCATTER，分別加10、18、25次。第二次機會獎勵中，第5軸為SCATTER可隨機給6或10次免費旋轉，為SUPER SCATTER可給7或10次超級免費旋轉；在兩種回合中觸發第二次機會獎勵另加5次。額外旋轉次數不限。"
+freeGameTrigger: "任意位置出現3、4、5個SCATTER，分別觸發8、15、20次免費旋轉；回合中出現3、4、5個SCATTER均再加5次。第1至4軸出現至少2個SCATTER，且第5軸出現1個SUPER SCATTER，觸發超級免費旋轉；2、3、4個SCATTER加1個SUPER SCATTER，分別給8、15、25次，超級回合中再出現3、4、5個SCATTER，分別加10、18、25次。第二次機會獎勵中，第5軸為SCATTER可隨機給6或10次免費旋轉，為SUPER SCATTER可給7或10次超級免費旋轉；在兩種回合中觸發第二次機會獎勵另加5次。額外旋轉次數不限。在免費旋轉和超級免費旋轉期間，出現在第 2、3 或 4 軸任何位置的 WILD 符號會將該次旋轉的總獎金隨機乘以 2 倍或 3 倍。獎金高達 27 倍。"
 winMechanism: ways-to-win
 winCount: 1024
 features: [free-spins]

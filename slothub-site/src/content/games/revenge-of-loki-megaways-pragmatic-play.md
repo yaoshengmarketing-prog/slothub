@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Revenge of Loki Megaways 是北歐神話主題的六軸 Megaways 老虎機。Loki Super Symbol 可在連續消除中變化為高價圖示；至少四個 Scatter 啟動免費旋轉。
-freeGameTrigger: "畫面任意位置出現4個或更多SCATTER符號組成LOKI，觸發免費旋轉；4個給9次，基本遊戲同轉第4個之後每多一個SCATTER再加3次，最多18次。回合中出現LOKI超級符號加1次免費旋轉；另有特殊符號可加1或2次免費旋轉。開始前若已獲9至15次，可選擇博一博，每次成功加3次，最多18次，失敗則失去全部免費旋轉。"
+freeGameTrigger: "畫面任意位置出現4個或更多SCATTER符號組成LOKI，觸發免費旋轉；4個給9次，基本遊戲同轉第4個之後每多一個SCATTER再加3次，最多18次。回合中出現LOKI超級符號加1次免費旋轉；另有特殊符號可加1或2次免費旋轉，或+1x或+2x乘數。開始前若已獲9至15次，可選擇博一博，每次成功加3次，最多18次，失敗則失去全部免費旋轉。"
 features: [wild, scatter, free-spins, cascading]
 bonusFeatures: [Loki Super Symbol transforms during tumbles, four or more Scatters grant up to eighteen Free Spins, Loki can turn symbols into Wilds and add spins]
 gameId: "vswaysloki"
