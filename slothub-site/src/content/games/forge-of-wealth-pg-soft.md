@@ -4,6 +4,7 @@ originalName: "Forge of Wealth"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Forge of Wealth 是 5×6 符號組合老虎機，RTP 96.74%、高波動度，最高可贏 5,000 倍。轉軸有 4 個特殊倍數位置；每輪在啟動的位置上出現得獎圖案，可收集 2 倍倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.74
 volatility: high

@@ -8,6 +8,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3、4 或 5 個 Scatter 符號，分別觸發 10、15 或 20 次免費旋轉；每收集第 4 個 Wild 再觸發 10 次免費旋轉，第 1、2、3 次再觸發的倍數分別為 2、3、10 倍。
 summary: Pragmatic Play 發布的 Big Bass 系列原作，採 5×3 盤面與 10 條固定賠線；Bonus Round 由 Scatter 觸發 Free Spins，Fisherman Wild 可收集 Money Symbols，官方資料亦記錄其與 Reel Kingdom 的合作關係。
 rtp: 96.71
 reels: 5x3

@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "Diner Delights 是 6×6 符號組合電子遊戲，3 個 Scatter 可觸發免費旋轉。免費旋轉中獎時，倍數符號加總後乘上該次獎金；已累積的總倍數可保留並與下次中獎免費旋轉的倍數結合。官方列 RTP 96.75%、中波動度與最高 5,000 倍，未明列賠線或 Ways 數。"
+freeGameTrigger: 收集 3 個 Scatter 符號，觸發免費旋轉功能。
 rtp: 96.75
 volatility: medium
 volatilityOriginal: Medium

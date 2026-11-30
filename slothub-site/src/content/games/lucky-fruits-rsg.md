@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個鑽石免費符號，觸發免費遊戲。"
 summary: RSG 官方單款頁確認《幸運水果》為老虎機，標示40 線及最高 1000 倍。
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "最大倍數 1000X"

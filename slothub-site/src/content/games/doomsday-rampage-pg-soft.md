@@ -4,6 +4,7 @@ originalName: "Doomsday Rampage"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Doomsday Rampage 是 5 軸、1 列老虎機，RTP 96.76%、中波動度，最高可贏 5,000 倍。中獎旋轉時若出現至少 3 個帶 Power Clamp 的圖案，會啟動最高 100 倍的倍數轉盤；紅色轉盤增加取得高倍數的機會。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatility: medium

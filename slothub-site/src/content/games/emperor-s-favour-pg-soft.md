@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Emperor's Favour 是5 軸、3 列的電子遊戲，列 RTP 96.03%、Medium 波動度及最高可贏 10,000 倍。官方說明指出一般遊戲含 2×2 大圖示，免費旋轉保證 3×3 大圖示；3 至 5 個 Scatter 可觸發免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 轉輪任意位置出現 3、4 或 5 個 Scatter 符號，進入免費旋轉。
 rtp: 96.03
 volatility: medium
 volatilityOriginal: Medium

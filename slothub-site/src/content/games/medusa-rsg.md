@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個魔法甕免費遊戲符號，觸發免費遊戲；回合中第 2、3、4 軸合併為大型滾輪符號。"
 summary: RSG 官方單款頁確認《美杜莎》為老虎機，標示25線及最高 6500 倍。
 winMechanism: paylines
 winCount: 25

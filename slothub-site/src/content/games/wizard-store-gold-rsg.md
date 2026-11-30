@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個魔法卷軸免費遊戲符號，觸發免費遊戲；回合中寶箱百搭符號可使得獎隨機乘 2 或 3 倍。"
 summary: RSG 官方單款頁確認《巫師商店黃金版》為老虎機，標示1024路及最高 5100 倍。
 maxWinMultiplier: 5100
 maxWinLabelOriginal: "最大倍數 5100X"

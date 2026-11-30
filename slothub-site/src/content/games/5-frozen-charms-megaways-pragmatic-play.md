@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
+freeGameTrigger: 出現至少 3 個 Scatter 符號，觸發免費旋轉；可選擇不同方案，神秘選項最多提供 25 次免費旋轉，Wild 倍數可為 15、30 或 40 倍。
 summary: Pragmatic Play 官方 5 Frozen Charms Megaways™ 採六軸變動盤面，得獎圖示消除後可掉落新圖示形成連鎖。Wild 可帶最高四十倍倍率；三個以上 Scatter 可啟動免費旋轉，進入獎勵前可在不同旋轉次數與 Wild 倍率選項間選擇。
 rtp: 96.5
 maxWinMultiplier: 5000

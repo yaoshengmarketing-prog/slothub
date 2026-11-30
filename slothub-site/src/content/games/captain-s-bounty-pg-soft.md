@@ -17,6 +17,7 @@ gameId: "54"
 image: { src: /assets/games/captain-s-bounty-pg-soft.png, alt: "PG SOFT Captain’s Bounty 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/d21582d6-3caf-4201-9896-c23a3d6560e0.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 5 次。期間轉輪上方倍率依序增加至 x3、x6、x9、x15，免費旋轉可再次觸發。"
 source: { label: "PG SOFT 官方 Captain’s Bounty 單款頁", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方中文版 Captain’s Bounty 中文規則 PDF（赏金船长）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Captains_Bounty_Gameinformation_ZH.pdf", checkedAt: 2026-11-29 }

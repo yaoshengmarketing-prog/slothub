@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《嗨起來》為老虎機，標示243 路及最高 116600 倍。
+freeGameTrigger: 每個轉軸都出現迪斯可球時，進入免費遊戲。
 maxWinMultiplier: 116600
 maxWinLabelOriginal: "最大倍數 116600X"
 gameId: "55"

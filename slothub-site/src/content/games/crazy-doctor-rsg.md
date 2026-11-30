@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方單款頁確認《瘋狂博士》為老虎機，標示1024路及最高 8100 倍。
+freeGameTrigger: 集齊 3 個燒瓶免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 8100
 maxWinLabelOriginal: "最大倍數 8100X"
 gameId: "17"

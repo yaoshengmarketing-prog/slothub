@@ -9,6 +9,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 的任意位置賠付老虎機；官方遊戲內規則以畫面上相同符號總數判定得獎，並將 Tumble 明確列為 Feature。
+freeGameTrigger: 出現至少 4 個 Scatter 符號，觸發 15 次免費旋轉。
 rtp: 96.5
 volatilityOriginal: highly volatile
 reels: "six tumbling reels; official release also describes a 5×6 slot"

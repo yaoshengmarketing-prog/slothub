@@ -4,6 +4,7 @@ originalName: "Safari Wilds"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發 12 次免費旋轉，並提高得獎倍數。"
 summary: "PG SOFT 官方資料顯示 Safari Wilds 是 6 軸老虎機，第 3、4 軸各 6 列，其餘各 5 列；RTP 96.75%、中波動度，最高可贏 5,000 倍。每次得獎會提高倍數，並把第 3、4 軸的得獎圖案轉成 Wild；集齊 4 個 Scatter 可觸發 12 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: Medium

@@ -5,6 +5,7 @@ displayNameZhHant: 賞金女王
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現至少 3 個 Scatter 符號，觸發免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Queen of Bounty 是 5 軸、3 列的電子遊戲，列 RTP 96.74%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及消除連鎖、隨得獎增加的倍數、免費旋轉與 Scatter；未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.74
 volatilityOriginal: Medium

@@ -4,6 +4,7 @@ originalName: "Jurassic Kingdom"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Scatter 符號，觸發免費旋轉；回合中每個額外的 Free Spin 符號增加 1 次。"
 summary: "PG SOFT 官方單款頁確認 Jurassic Kingdom 是6 軸、6 列的電子遊戲，列 RTP 96.72%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 releaseDate: 2021-09-02
 rtp: 96.72

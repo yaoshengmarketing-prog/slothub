@@ -4,6 +4,7 @@ originalName: "Dragon Hatch 2"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方資料顯示 Dragon Hatch 2 採 5×5 符號排列，RTP 96.76%、中波動度，最高可贏 2,500 倍。連續消除得獎與黏性 Wild 是官方列出的玩法；收集得獎圖案可觸發 Earth、Water、Fire Dragon 及 Dragon Queen 功能。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatility: medium

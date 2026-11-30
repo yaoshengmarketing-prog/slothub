@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現 3 至 5 個 Scatter 符號，觸發 15 至 25 次免費旋轉；每第 4 個 Fisherman Wild 再加 10 次，倍數依序為 2、3、10 倍。
 summary: Pragmatic Play 官方 Big Bass Halloween 3 由 3 至 5 個 Scatter 觸發 15 至 25 次免費旋轉。藍色或紅色漁夫 Wild 可收取最高 5,000 倍金額符號，每累積 4 個對應 Wild 會增加 10 次旋轉，獎金乘數依階段提升至 2、3、10 倍。
 features: [wild, multiplier, free-spins]
 bonusFeatures: [three to five scatters trigger fifteen to twenty-five free spins, fisherman Wilds collect money symbols up to 5000x, every fourth fisherman Wild grants ten more spins, win multiplier advances to 2x then 3x then 10x]
