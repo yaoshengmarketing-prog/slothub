@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個免費遊戲符號，觸發免費遊戲；可選紅、藍籌碼決定場次與倍數。"
 summary: RSG 官方單款頁確認《皇家777》為老虎機，標示243路及最高 1300 倍。
 maxWinMultiplier: 1300
 maxWinLabelOriginal: "最大倍數 1300X"

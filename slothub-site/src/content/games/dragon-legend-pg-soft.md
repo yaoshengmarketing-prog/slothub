@@ -15,6 +15,7 @@ gameId: "29"
 image: { src: /assets/games/dragon-legend-pg-soft.png, alt: "PG SOFT Dragon Legend 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/f912c332-0ad4-438c-be7a-7e99a6fc9403.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "每出現一對相同的 Koi 符號，即可獲得免費旋轉，且所有獎金加倍。"
 source: { label: "PG SOFT 官方 Dragon Legend 單款頁", url: "https://www.pgsoft.com/en/games/19/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方 Dragon Legend 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/19/", checkedAt: 2026-11-29 }

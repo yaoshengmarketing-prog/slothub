@@ -7,6 +7,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方《暴怒棕熊》為 5 線老虎機，頁面標示最高 900X。小熊變身後可能出現金熊掌 Wild；熊掌符號可啟動免費遊戲，部分 Wild 在回合結束前鎖定於盤面。
+freeGameTrigger: 出現 3 個熊掌免費遊戲符號時，進入免費遊戲。
 features: [wild, free-spins, sticky-symbols]
 maxWinMultiplier: 900
 maxWinLabelOriginal: "最大倍數 900X"

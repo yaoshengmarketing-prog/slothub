@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Buffalo Win 是採 Infinity Reels 的電子遊戲，盤面從 3 軸以上擴展、每軸 4 列。官方列 RTP 96.71%、中波動度與最高 25,000 倍；3 個 Free Spins 符號可觸發至少 10 次免費旋轉。軸數會變動，官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "收集 3 個 Free Spins 符號，觸發至少 10 次免費旋轉；期間每增加 1 軸，獎金倍率增加 1。"
 rtp: 96.71
 volatility: medium
 volatilityOriginal: Medium

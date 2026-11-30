@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [megaways, video-slots]
+freeGameTrigger: 出現 4、5 或 6 個 Scatter 符號，分別觸發 12、14 或 16 次免費旋轉；獎勵回合的修改功能還可能額外給予 3 至 10 次。
 summary: Pragmatic Play 官方 Ancient Island Megaways™ 採 6×7 盤面，轉軸上方的修飾效果可提供金錢獎值、獎金倍數、擴大盤面、額外 Wild 軸或更換未中獎符號。第 2 至 5 軸的 Wild 會擴展並啟動對應修飾效果。四至六個 Scatter 啟動十二至十六次免費旋轉，期間每次旋轉保證四種修飾效果。
 rtp: 96.55
 maxWinMultiplier: 10000

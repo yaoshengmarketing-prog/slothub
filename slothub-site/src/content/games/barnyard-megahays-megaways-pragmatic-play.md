@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [megaways, video-slots, cascading-reels]
+freeGameTrigger: 1 或 2 個免費旋轉 Haystack 符號與 Tornado 同時出現，分別觸發 10 或 20 次免費旋轉；特殊符號還可再觸發 3 或 10 次。
 summary: Pragmatic Play 官方 Barnyard Megahays Megaways™ 採動態轉輪與連續消除玩法，農場 Wild 可協助形成中獎組合。Haystack 符號與 Tornado 同時出現時會啟動隨機獎勵；特定 Haystack 組合可開啟免費旋轉。
 rtp: 96.5
 features: [wild, cascading, free-spins]

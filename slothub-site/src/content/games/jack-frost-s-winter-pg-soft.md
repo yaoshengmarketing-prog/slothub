@@ -4,6 +4,7 @@ originalName: "Jack Frost's Winter"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發至少 10 次免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Jack Frost's Winter 是至少 3 軸、4 列的 Infinity Reels 電子遊戲，列 RTP 96.70%、High 波動度及最高可贏 100,000 倍。官方玩法說明提及擴張 Wild、免費旋轉、倍數及 Scatter。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.70
 volatilityOriginal: High

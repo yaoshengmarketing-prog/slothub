@@ -4,6 +4,7 @@ originalName: "Pinata Wins"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 15 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Pinata Wins 是 5 軸、3 列老虎機，RTP 96.76%、中波動度，最高可贏 5,000 倍。金框圖案帶最高 100 倍倍數；3 個 Scatter 觸發 15 次免費旋轉，期間收集的倍數會保留在轉軸上方直到功能結束。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.76
 volatilityOriginal: Medium

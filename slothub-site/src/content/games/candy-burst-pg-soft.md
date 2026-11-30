@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Candy Burst 是 6×6 符號組合的電子遊戲，列 RTP 96.95%、Medium 波動度及最高可贏 15,000 倍。官方玩法說明提及符號消除連鎖、特殊糖果、免費旋轉與倍數；未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "轉輪任意位置出現 3 個 Scatter 符號，觸發免費旋轉；期間所有獎金乘以 x2，若 Candy Burst 功能在此期間觸發，其獎金乘以 x10。"
 rtp: 96.95
 volatility: medium
 volatilityOriginal: Medium

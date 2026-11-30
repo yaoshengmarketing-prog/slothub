@@ -4,6 +4,7 @@ originalName: "Spirited Wonders"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉；回合中倍數最高 15 倍。"
 summary: "PG SOFT 官方單款頁確認 Spirited Wonders 是 6 軸、4 列電子遊戲，第 2 至 5 軸各有額外一列。官方列 RTP 96.70%、中波動度與最高 50,000 倍；收集 3 個 Scatter 符號可觸發 10 次免費旋轉，期間倍數最高增加至 15 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.70
 volatilityOriginal: Medium

@@ -16,6 +16,7 @@ gameId: "121"
 image: { src: /assets/games/destiny-of-sun-and-moon-pg-soft.png, alt: "PG SOFT Destiny of Sun & Moon 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/45b6cabc-48db-499f-be93-dd06e4b818fd.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。起始左右獎金倍率均為 x2；期間每個 Sun 或 Moon 符號分別使左側或右側倍率增加 2。免費旋轉可再次觸發。"
 source: { label: "PG SOFT 官方 Destiny of Sun & Moon 單款頁", url: "https://www.pgsoft.com/en/games/112/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方 Destiny of Sun & Moon 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/112/", checkedAt: 2026-11-29 }

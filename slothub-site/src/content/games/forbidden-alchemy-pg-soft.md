@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Forbidden Alchemy 是 5 軸、3 列老虎機，RTP 96.68%、高波動度，最高可贏 8,000 倍。高價圖案可變成 Wild 與倍數，Wild Transformation 也可能隨機觸發並提高倍數；3 個以上 Scatter 可觸發不同次數的免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: 轉輪上出現至少 3 個 Scatter 符號，觸發免費旋轉。
 rtp: 96.68
 volatility: high
 volatilityOriginal: High

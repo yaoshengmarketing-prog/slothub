@@ -7,6 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 出現至少 3 個蜂巢 Scatter 符號，觸發獎勵回合，並可從 3 種功能中選擇；Wild 會變形，持續提供 Wild 輪軸等主遊戲機制。
 summary: Pragmatic Play 官方 3 Buzzing Wilds™ 採 5x4 盤面與二十條得獎線。Wild 可轉換相鄰符號或形成整軸 Wild；至少三個蜂巢 Scatter 可啟動獎勵，並從三種不同 Wild 效果中選擇。
 rtp: 96.03
 maxWinMultiplier: 5000

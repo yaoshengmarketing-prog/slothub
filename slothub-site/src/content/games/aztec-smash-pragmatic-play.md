@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Aztec Smash 採七乘七盤面與連續消除玩法。每次旋轉或消除後，隨機位置可能獲得 10 倍 Smash Multiplier。三至七個 Scatter 啟動十至三十次免費旋轉，獎勵中的 Smash Multiplier 可逐步提高，最高到 1,000 倍。
+freeGameTrigger: 出現 3 至 7 個 Scatter 符號，觸發 10 至 30 次免費旋轉。
 rtp: 96.52
 features: [cascading, scatter, free-spins, multiplier]
 bonusFeatures: [random marked positions apply 10x Smash Multiplier in the base game, three to seven Scatters award ten to thirty Free Spins, Smash Multiplier increases during Free Spins up to 1000x]

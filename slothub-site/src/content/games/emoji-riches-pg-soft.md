@@ -17,6 +17,7 @@ gameId: "114"
 image: { src: /assets/games/emoji-riches-pg-soft.png, alt: "PG SOFT Emoji Riches 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/679e269d-c9a2-4233-a03d-dd55856243c6.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "任意位置出現 4 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 2 次。"
 source: { label: "PG SOFT 官方 Emoji Riches 單款頁", url: "https://www.pgsoft.com/en/games/106/", checkedAt: 2026-11-01 }
 sources:
   - { label: "PG SOFT 官方 Emoji Riches 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/106/", checkedAt: 2026-11-01 }

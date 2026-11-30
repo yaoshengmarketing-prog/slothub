@@ -5,6 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Cruise Royale 是 6 軸、4 列老虎機，第 2 至 5 軸上方另有附加轉軸；RTP 96.65%、高波動度，最高可贏 2,500 倍。4 個 Scatter 觸發 8 次免費旋轉；每次免費旋轉後倍數增加 1 倍，Wild 會保留並於下一轉向左下方移動。官方未明列賠線或 Ways 數，本站保留缺值。"
+freeGameTrigger: "出現 4 個 Scatter 符號，觸發 8 次免費旋轉；每次免費旋轉後獎金倍率增加 x1。"
 rtp: 96.65
 volatility: high
 volatilityOriginal: High

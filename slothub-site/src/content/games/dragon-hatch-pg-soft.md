@@ -4,6 +4,7 @@ originalName: "Dragon Hatch"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方單款頁確認 Dragon Hatch 採 5×5 符號排列，列 RTP 96.83%、Medium 波動度及最高可贏 15,000 倍。官方玩法說明提及消除連鎖與四種龍獎勵功能；未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.83
 volatility: medium

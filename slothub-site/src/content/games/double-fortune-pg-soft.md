@@ -16,6 +16,7 @@ gameId: "48"
 image: { src: /assets/games/double-fortune-pg-soft.png, alt: "PG SOFT Double Fortune 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/a74054b6-312a-49fe-83a7-24c25b9736b4.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "主遊戲任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉。"
 source: { label: "PG SOFT 官方 Double Fortune 單款頁", url: "https://www.pgsoft.com/en/games/39/", checkedAt: 2026-11-29 }
 sources:
   - { label: "PG SOFT 官方 Double Fortune 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/39/", checkedAt: 2026-11-29 }

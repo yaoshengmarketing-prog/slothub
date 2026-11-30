@@ -4,6 +4,7 @@ originalName: "Ninja vs Samurai"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "第 2、3、4 軸任意位置出現合計 3 個 Ninja Scatter 或 Samurai Scatter 符號，觸發 9 次免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Ninja vs Samurai 是5 軸、3 列的電子遊戲，列 RTP 97.44%、Medium 波動度及最高可贏 15,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 97.44
 volatilityOriginal: Medium
