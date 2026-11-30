@@ -2,7 +2,7 @@
 name: "15 Dragon Pearls Hold and Win"
 originalName: "15 Dragon Pearls Hold and Win"
 displayNameZhHant: "15龍珠－集鴻運"
-aliases: ["15龍珠 - 集鴻運"]
+aliases: ["15龍珠 - 集鴻運", "錢龍－集鴻運"]
 relatedGames: []
 provider: bng
 primaryType: slots
@@ -24,6 +24,7 @@ source: { label: "BNG 官方 15 Dragon Pearls Hold and Win 單款資料", url: h
 sources:
   - { label: "BNG 官方 15 Dragon Pearls Hold and Win 單款頁", url: https://bng.games/game/15_dragon_pearls/, checkedAt: 2026-11-28 }
   - { label: BNG 官方單款 API（身份、介紹與圖片路徑）, url: https://bng.games/api/games/15_dragon_pearls, checkedAt: 2026-11-28 }
+  - { label: BNG 亞洲中文單款 API（錢龍別名）, url: https://asia.bng.games/api/games/15_dragon_pearls, checkedAt: 2026-11-30 }
   - { label: BNG 官方遊戲圖片, url: https://bng.games/media/public/15_dragon_pearls/15_dragon_pearls_banner_ezukj.jpg, checkedAt: 2026-11-28 }
 demo: { status: not-verified, checkedAt: 2026-11-28, iframeStatus: not-tested, note: "原廠精確 /play/ 單款入口由終端機 GET 轉至官方 HTML，但無法目視確認遊戲載入；維持未驗證。" }
 lastVerifiedAt: 2026-11-28
