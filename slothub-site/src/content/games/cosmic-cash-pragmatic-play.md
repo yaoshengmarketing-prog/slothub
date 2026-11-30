@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號即可分別觸發10、20或50次免費旋轉。 回合期間出現3、4或5個SCATTER符號將重新觸發功能並額外獲得10、20或50次免費旋轉。"
 name: Cosmic Cash
 displayNameZhHant: 宇宙現金
 originalName: Cosmic Cash

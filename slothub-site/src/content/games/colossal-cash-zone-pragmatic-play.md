@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 BONUS 符號觸發免費旋轉；3 至 11 個 BONUS 符號分別獲得 6、8、10、12、14、16、18、20 或 22 次免費旋轉。每次免費旋轉的隨機乘數可為 1、2、3、4、5、10 或 20 倍。"
 name: Colossal Cash Zone
 displayNameZhHant: 巨大的現金區域
 originalName: Colossal Cash Zone

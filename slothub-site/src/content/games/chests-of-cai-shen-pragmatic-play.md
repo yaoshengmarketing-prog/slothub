@@ -17,6 +17,7 @@ gameId: "vs25checaishen"
 image: { src: /assets/games/chests-of-cai-shen-pragmatic-play.png, alt: Pragmatic Play 官方 Chests of Cai Shen 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Chests-of-Cai-Shen_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 source: { label: Pragmatic Play 官方 Chests of Cai Shen 單款頁, url: "https://www.pragmaticplay.com/en/games/chests-of-cai-shen/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/chests-of-cai-shen/", checkedAt: 2026-11-02 }

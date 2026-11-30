@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸任意位置出現4個或更多BONUS符號可觸發免費旋轉回合。 在功能期間出現3個或更多BONUS符號可贏得5次額外的免費旋轉。"
 name: Buffalo King Megaways
 displayNameZhHant: 王者野牛 Megaways
 originalName: Buffalo King Megaways

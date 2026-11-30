@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並贏得12次免費旋轉。"
 name: Castle of Fire
 displayNameZhHant: 烈火城堡
 originalName: Castle of Fire

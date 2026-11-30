@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5或6個SCATTER符號可觸發免費旋轉功能並分別贏得10、12或14次免費旋轉。 在回合期間出現3個或更多SCATTER符號將重新觸發功能並贏得5次額外免費旋轉。"
 name: Candy Blitz Bombs
 displayNameZhHant: 閃電糖果轟炸
 originalName: Candy Blitz Bombs

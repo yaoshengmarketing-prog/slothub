@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得8、12或16次免費旋轉。 回合期間出現 3、4 或 5 個 SCATTER 符號可重新觸發功能，並額外贏得 8、12 或 16 次免費旋轉。"
 name: Bounty Hunter
 displayNameZhHant: 黑金獵手
 originalName: Bounty Hunter

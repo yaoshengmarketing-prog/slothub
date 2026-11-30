@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別獲得10、15或20次免費旋轉。"
 name: Cyberheist City
 originalName: Cyberheist City
 aliases: []

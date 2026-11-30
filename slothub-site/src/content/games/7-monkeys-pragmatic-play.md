@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面出現 3 個或以上香蕉符號，可獲得最多 150 次免費旋轉；免費旋轉期間再出現 3 個或以上香蕉符號，可額外獲得 15 次免費旋轉，且次數不限。"
 name: 7 Monkeys
 displayNameZhHant: 7隻猴子
 originalName: 7 Monkeys

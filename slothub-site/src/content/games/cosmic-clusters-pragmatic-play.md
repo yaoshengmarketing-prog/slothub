@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "屏幕任意位置出現3、4、5或6個SCATTER符號可觸發免費旋轉功能，並分別獲得12、15、18或21次免費旋轉。 在回合期間出現2個或更多SCATTER符號將再次觸發功能並贏得2次額外免費旋轉。"
 name: Cosmic Clusters!
 originalName: Cosmic Clusters!
 aliases: []

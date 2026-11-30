@@ -20,6 +20,7 @@ paylines: "20"
 image: { src: /assets/games/down-the-rails-pragmatic-play.png, alt: Pragmatic Play 官方 Down the Rails 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/08/339x180-1.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "基本遊戲任意一轉可能隨機觸發車站功能；Pentonville 與 Kings Cross 各獎勵 5 次免費旋轉，Buckingham Palace 與 Canary Wharf 各獎勵 8 次，功能不能再觸發。螢幕任意位置出現 3 個或更多 BONUS 符號可觸發 BONUS 功能，或直接觸發 END OF THE LINE 回合（持控與重新旋轉）。"
 source: { label: Pragmatic Play 官方 Down the Rails 單款頁, url: "https://www.pragmaticplay.com/en/games/down-the-rails/", checkedAt: 2026-11-29 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/down-the-rails/", checkedAt: 2026-11-07 }

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "從最左轉軸開始，相鄰轉軸上由左到右出現3個或更多SCATTER符號將觸發免費旋轉功能，同時獲得8次免費旋轉機會。"
 name: Diamonds Of Egypt™
 originalName: Diamonds Of Egypt™
 aliases: [Diamonds of Egypt]

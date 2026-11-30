@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5、6個或更多SCATTER符號即可分別觸發12、15或20次免費旋轉。 在免費旋轉回合期間，出現3個或更多SCATTER符號即可贏得5次額外免費旋轉。"
 name: Death Dominion
 originalName: Death Dominion
 aliases: []

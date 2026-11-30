@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現6個或更多SCATTER符號可觸發免費旋轉回合。回合將從6次免費旋轉開始。 在回合期間出現3個或更多SCATTER符號將重新觸發功能並贏得1次額外免費旋轉。"
 name: Brick House Bonanza
 displayNameZhHant: 財富堆疊
 originalName: Brick House Bonanza

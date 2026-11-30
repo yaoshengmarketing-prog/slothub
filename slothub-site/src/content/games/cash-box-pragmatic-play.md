@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "如果屏幕上任意位置出現3個或更多次免費旋轉符號， 在回合期間，從錢櫃符號開出3、4或5個次免費旋轉符號將重新觸發免費旋轉功能， 並分別贏得10、15或20次額外的免費旋轉。"
 name: Cash Box™
 originalName: Cash Box™
 aliases: [Cash Box]

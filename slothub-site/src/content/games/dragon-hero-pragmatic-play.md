@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3、4 或 5 個 SCATTER 符號，分別觸發 6、8 或 10 次獎勵轉盤；每次轉盤隨機給予 1、2 或 3 次免費旋轉。"
 name: Dragon Hero™
 originalName: Dragon Hero™
 aliases: [Dragon Hero]

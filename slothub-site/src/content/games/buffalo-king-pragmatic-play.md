@@ -18,6 +18,7 @@ rtpVariants: [96.06]
 image: { src: /assets/games/buffalo-king-pragmatic-play.png, alt: Pragmatic Play 官方 Buffalo King™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2019/11/Buffalo-King_339x180_EN.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現至少 3 個 BONUS 符號觸發免費旋轉；3、4、5、6 個分別獲得 8、15、25、100 次。回合中出現至少 2 個 BONUS 可再觸發；Wild 倍數為 2x、3x 或 5x。"
 source: { label: Pragmatic Play 官方 Buffalo King™ 單款頁, url: "https://www.pragmaticplay.com/en/games/buffalo-king-slot/", checkedAt: 2026-11-10 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/buffalo-king-slot/", checkedAt: 2026-11-10 }

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "屏幕任意位置出現4、5或6個SCATTER符號可觸發免費旋轉功能， 並獲得15、20或25次免費旋轉。"
 name: Blazing Wilds Megaways
 displayNameZhHant: 熾熱狂野 Megaways
 originalName: Blazing Wilds Megaways

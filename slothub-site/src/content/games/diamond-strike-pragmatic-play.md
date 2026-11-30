@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸1、3和5上出現3個SCATTER符號將觸發免費旋轉功能。 您將獲得8次免費旋轉。"
 name: Diamond Strike®
 displayNameZhHant: 鑽石罷工
 originalName: Diamond Strike®

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面四角出現 4 個 BONUS 符號，觸發免費旋轉；開始前的特殊重新旋轉可取得免費旋轉水晶，每個隨機增加 1 至 10 次免費旋轉。"
 name: Drago – Jewels of Fortune™
 originalName: Drago – Jewels of Fortune™
 aliases: [Drago - Jewels of Fortune, Drago Jewels of Fortune]

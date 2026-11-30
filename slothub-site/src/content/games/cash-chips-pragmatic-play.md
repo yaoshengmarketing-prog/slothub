@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個SCATTER符號將觸發免費旋轉回合。 回合期間出現3個SCATTER符號可重新觸發功能，並獲得與該回合開始時相同次數的額外免費旋轉。"
 name: Cash Chips™
 originalName: Cash Chips™
 aliases: [Cash Chips]

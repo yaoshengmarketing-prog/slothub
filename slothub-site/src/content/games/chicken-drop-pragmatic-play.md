@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現4、5或6個BONUS符號即可分別觸發10、15或20次免費旋轉。 在回合期間出現3個或更多BONUS符號將再次觸發功能並獲得額外5次免費旋轉。次數無限制！"
 name: Chicken Drop
 displayNameZhHant: 金雞下蛋
 originalName: Chicken Drop

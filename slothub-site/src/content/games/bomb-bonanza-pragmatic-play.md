@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 FREE SPIN 符號，觸發 6 次免費旋轉。回合中收集金塊可進階並增加免費旋轉：第 2 級加 4 次，第 3、4 級各加 2 次，第 5 級加 1 次；同時達成多級時只取最高級的加轉。"
 name: Bomb Bonanza
 displayNameZhHant: 轟炸富礦
 originalName: Bomb Bonanza

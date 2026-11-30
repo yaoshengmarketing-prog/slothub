@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4、5、6或7個BONUS符號將隨機觸發免費 旋轉或超級免費旋轉功能，分別贏得10、12、15、20或30次免費旋轉。 屏幕任意位置出現3、4、5、6、7個BONUS符號，"
 name: Candy Rush
 displayNameZhHant: 糖果連連爆
 originalName: Candy Rush

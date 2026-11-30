@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉功能並隨機贏得5、6或8次免費旋轉。功能也可通過基本遊戲中的SUPER WHEEL獎勵單獨觸發。 如果SUPER WHEEL在回合期間獲得了免費旋轉獎勵，則會獎勵5次額外免費旋轉。"
 name: Blitz Super Wheel
 displayNameZhHant: 疾風超輪盤
 originalName: Blitz Super Wheel

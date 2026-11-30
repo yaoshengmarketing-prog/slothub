@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "命中 3、4、5 或 6 個 SCATTER 符號以觸發免費旋轉功能，並分別贏得 12、16、20 或 24 次免費旋轉。 在回合期間命中 2 個或更多 SCATTER 符號以重新觸發功能，併爲每個贏得 2 次額外免費旋轉。"
 name: Coven Rising
 originalName: Coven Rising
 aliases: []

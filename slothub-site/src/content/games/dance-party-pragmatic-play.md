@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "任意轉軸上出現至少5個SCATTER 符號可觸發累積乘數免費旋轉回合。 在累積乘數免費旋轉回合期間，任意轉軸上出現5個SCATTER 符號將獲得15次額外免費旋轉，最多總共60次免費旋轉。"
 name: Dance Party™
 originalName: Dance Party™
 aliases: [Dance Party]

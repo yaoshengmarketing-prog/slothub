@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉回合並分別贏得10、15或20次免費旋轉。 每集齊4個WILD符號即可重新觸發功能，獲得10次額外免費旋轉，而所收集現金符號的乘數 會在首次重新觸發時增大爲2x，第二次重新觸發時增大爲3x，而第三次重新觸發時增大爲10x。"
 name: Big Bass Trophy Catch
 displayNameZhHant: 大鱸魚王者獎盃賽
 originalName: Big Bass Trophy Catch

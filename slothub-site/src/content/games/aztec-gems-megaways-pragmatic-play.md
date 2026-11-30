@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: Aztec Gems Megaways™
 originalName: Aztec Gems Megaways™
 aliases: [Aztec Gems Megaways]

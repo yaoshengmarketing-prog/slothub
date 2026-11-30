@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: 官方規則沒有免費遊戲功能
 name: 6 Jokers
 displayNameZhHant: 6小丑
 originalName: 6 Jokers

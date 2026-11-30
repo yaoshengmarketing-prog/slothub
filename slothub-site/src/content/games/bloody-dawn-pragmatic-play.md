@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4、5、6、7、8、9或10個SCATTER符號，可觸發帶有初始乘數的免費旋轉功能；"
 name: Bloody Dawn
 displayNameZhHant: 血色黎明
 originalName: Bloody Dawn

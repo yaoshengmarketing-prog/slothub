@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合併贏得6次免費旋轉。"
 name: Bingo Mania
 displayNameZhHant: 賓果連珠
 originalName: Bingo Mania

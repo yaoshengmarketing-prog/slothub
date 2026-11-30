@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個FREE GAMES符號可觸發免費旋轉功能並分別獲得10、15或20次免費旋轉。 每收集到第4個WILD符號即可重新觸發該功能， 再獎勵10次免費旋轉，現金符號收集的乘數在第二關將增大爲2x，第三關將增大爲3x，而第四關將增大爲10x。"
 name: Dragon Gold 88
 displayNameZhHant: 金龍88
 originalName: Dragon Gold 88

@@ -16,6 +16,7 @@ gameId: "vswayscashsurg"
 image: { src: /assets/games/cash-surge-pragmatic-play.png, alt: Pragmatic Play 官方 Cash Surge 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Cash-Surge_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
+freeGameTrigger: "出現 5 個 SCATTER 並組成 SURGE 字樣，觸發至少 4 次免費旋轉；觸發時每多出現 1 個 SCATTER 可加 1 次。回合中再次組成 SURGE 可重新觸發，獲得與起始相同的免費旋轉次數。"
 source: { label: Pragmatic Play 官方 Cash Surge 單款頁, url: "https://www.pragmaticplay.com/en/games/cash-surge/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/cash-surge/", checkedAt: 2026-11-02 }

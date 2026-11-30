@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸任意位置出現4個或更多SCATTER符號可觸發免費旋轉回合 在免費旋轉回合期間，出現3個Scatter符號可觸發5次額外的免費旋轉。次數無限制！"
 name: Christmas Carol Megaways™
 originalName: Christmas Carol Megaways™
 aliases: [Christmas Carol Megaways]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。 普通免費旋轉期間出現3、4或5個SCATTER符號將重新觸發免費旋轉功能， 並分別贏取10、 15或20次額外免費旋轉。 特殊旋轉期間無法重新觸發功能。"
 name: Crank It Up
 displayNameZhHant: 全面啟動
 originalName: Crank It Up
