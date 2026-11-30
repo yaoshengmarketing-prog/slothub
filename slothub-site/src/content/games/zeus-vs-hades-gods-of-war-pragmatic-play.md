@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Zeus vs Hades – Gods of War™ 可選擇 Olympus 或 Hades 模式，兩者的獎勵觸發頻率與平均獎額不同。遊戲內規則標示基本玩法 RTP 分別為 96.05% 與 96.07%；購買免費旋轉的 RTP 另有數值。擴展 Wild 可帶最高 100 倍乘數；三個 Scatter 觸發十次免費旋轉，期間擴展 Wild 會保留。
-freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉功能並獲得10次免費旋轉。"
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉功能並獲得10次免費旋轉。功能無法被重新觸發。"
 rtp: 96.07
 reels: 5x5
 rows: 5

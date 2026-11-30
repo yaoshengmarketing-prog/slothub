@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Killer Night 單款頁描述 Wild 可向上或下擴展並帶有乘數。Scatter 觸發免費旋轉後，Wild 會保持在盤面；相鄰 Wild 可合併乘數，Super Scatter 則能觸發特別免費旋轉。官方頁列示 RTP 96.52%。
-freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能，並分別贏得10、15或20次免費旋轉。 如果觸發組合中包含一個SUPER SCATTER，該回合將被視為超級免費旋轉功能。"
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能，並分別贏得10、15或20次免費旋轉。 如果觸發組合中包含一個SUPER SCATTER，該回合將被視為超級免費旋轉功能。功能無法被重新觸發。"
 features: [wild, scatter, free-spins, multiplier, sticky-symbols]
 bonusFeatures: [Expanding Wilds, Merging Sticky Wild Multipliers, Super Free Spins]
 gameId: "vs15killerp"
