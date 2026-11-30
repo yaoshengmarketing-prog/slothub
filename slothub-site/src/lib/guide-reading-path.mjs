@@ -57,7 +57,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'RISK LITERACY',
     title: '風險與判讀',
     description: '辨認差一點、追輸與生活影響；理解風險，不把教學改寫成獲利策略。',
-    guideSlugs: ['slot-near-miss-explained', 'slot-chasing-losses', 'slot-gambling-harm-signs'],
+    guideSlugs: ['slot-near-miss-explained', 'slot-scam-signs', 'slot-chasing-losses', 'slot-gambling-harm-signs'],
   },
 ];
 
