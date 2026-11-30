@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方目錄中由 Pragmatic Play POP 標示的 Slot。3×5 盤面中任意位置出現 5 個以上相同符號得獎，並有 Tumble；至少 3 個棒棒糖 Scatter 或 POP 符號的組合可觸發初始 10 次免費旋轉。免費旋轉中最高 1,000 倍的倍數會留在盤面，Tumble 結束後合計作用於獎金。
-freeGameTrigger: 畫面任意位置出現合計 3 個 SCATTER 或 POP，觸發 10 次免費旋轉；回合中出現至少 2 個 SCATTER，再加 5 次。
+freeGameTrigger: 畫面任意位置出現合計 3 個 SCATTER 或 POP，觸發 10 次免費旋轉；回合中出現至少 2 個 SCATTER，再加 5 次，出現至少 3 個 SCATTER 則加 10 次。
 winMechanism: pay-anywhere
 features: [cascading, scatter, free-spins, multiplier]
 bonusFeatures: [5+ pay-anywhere, Tumble, 3+ lollipop Scatter or POP symbols, 10 initial Free Spins, sticky multipliers up to 1,000x]

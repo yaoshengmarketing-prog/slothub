@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pixie Wings® 單款頁描述 4×5、50 條賠線。皇室角色可在所有轉輪堆疊，免費旋轉期間可選擇不同陣營。官方頁列示 RTP 96.00%。
-freeGameTrigger: 轉軸任意位置出現至少 3 個 BONUS，觸發免費旋轉；開始前可選 5 種堆疊符號與旋轉次數方案，回合中每出現 1 個 BONUS 再加 1 次。
+freeGameTrigger: 轉軸任意位置出現至少 3 個 BONUS，觸發免費旋轉；開始前可選 5 種方案：超級堆疊各給 5、7、9 或 11 次，隨機超級堆疊給 3–12 次；回合中每出現 1 個 BONUS 再加 1 次。
 winMechanism: paylines
 winCount: 50
 paylines: "50 lines"

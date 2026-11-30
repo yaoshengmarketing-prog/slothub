@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Release the Kraken® 是 5 軸 4 列、20 條賠線的海底主題老虎機。官方頁說每次旋轉可能觸發隨機功能，免費旋轉結合漫遊 Wild 與累進倍數，RTP 為 96.50%；官方 Demo 進入畫面另標示最高 10,000 倍。
-freeGameTrigger: 第 1、3、5 轉軸出現指定符號，可進入寶箱獎勵並有機會觸發免費旋轉；基本遊戲也可能隨機出現觸鬚選擇功能，觸發免費旋轉。寶箱可增加 1、2 或 3 次免費旋轉。功能無法被重新觸發。
+freeGameTrigger: 第 1、3、5 轉軸出現指定符號，可進入寶箱獎勵並有機會觸發免費旋轉；基本遊戲也可能隨機出現觸鬚選擇功能，觸發免費旋轉。寶箱可增加 1、2 或 3 次免費旋轉，最多可加 12 次。功能無法被重新觸發。
 reels: 5x4
 rows: 4
 winMechanism: paylines
