@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 8、12 或 20 場免費遊戲；再次出現可增加相同場次，最多 50 場。"
 name: 行運一條龍
 displayNameZhHant: 行運一條龍
 aliases: []

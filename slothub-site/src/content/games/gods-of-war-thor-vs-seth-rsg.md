@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "第 1、3、5 轉輪出現 3 個免費旋轉符號，觸發 6 場免費旋轉；每完成 1 個階段，增加 2 場，最多 16 場。"
 name: 諸神之戰：雷神VS戰神
 displayNameZhHant: 諸神之戰：雷神VS戰神
 aliases: []
