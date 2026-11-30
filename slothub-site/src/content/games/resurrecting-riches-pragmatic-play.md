@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Resurrecting Riches 的第 1 至 5 軸可出現最高 500 倍金錢符號，第 6 軸的鳳凰符號負責收集；若至少 5 個金錢符號出現而沒有鳳凰，則觸發固定符號重轉。收集附帶 Bonus 的金錢符號可進入 8、10 或 12 次免費旋轉，期間金錢符號會留下影子，之後由保證出現的收集符號派獎。
-freeGameTrigger: "只要收集到帶有BONUS數值的現金符號，就會觸發免費旋轉功能。在回合開始前， BONUS符號會隨機顯示8、10或12次免費旋轉。回合以顯示的次數開始。"
+freeGameTrigger: "只要收集到帶有BONUS數值的現金符號，就會觸發免費旋轉功能。在回合開始前， BONUS符號會隨機顯示8、10或12次免費旋轉。回合以顯示的次數開始。 功能無法重新觸發。"
 features: [cash-collection, respins, free-spins]
 bonusFeatures: [phoenix on sixth reel collects money values from first five reels, five money symbols without phoenix trigger a respin with held money, mystery symbols transform into paying or money symbols, bonus money symbol collection awards eight ten or twelve free spins, money shadows persist during free spins and guaranteed phoenix collect awards their values]
 gameId: "vswaysresurich"

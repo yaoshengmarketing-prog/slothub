@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 Santa’s Xmas Rush 採六乘六盤面與群組中獎。旋轉期間的雪花標記可能在聖誕老人符號出現後揭示金錢或重轉獎勵，畫面上多個聖誕老人會放大金錢獎勵。四至七個 Scatter 可啟動十至二十二次免費旋轉。
-freeGameTrigger: "出現4、5、6或7個SCATTER符號可觸發免費旋轉功能並分別贏得10、14、18或22次免費旋轉。"
+freeGameTrigger: "出現4、5、6或7個SCATTER符號可觸發免費旋轉功能並分別贏得10、14、18或22次免費旋轉。 功能無法重新觸發。"
 features: [scatter, free-spins, respins, multiplier, cash-collection]
 bonusFeatures: [Santa reveals cash or respin prizes at snowflake positions, cash prizes scale with number of Santa symbols, four to seven Scatters grant ten to twenty-two Free Spins]
 gameId: "vs20rainbowrsh"
