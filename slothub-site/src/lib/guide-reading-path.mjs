@@ -13,7 +13,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'CORE DATA',
     title: '核心數據',
     description: '分開閱讀 RTP、波動度與最高倍數，避免把不同問題混成一個結論。',
-    guideSlugs: ['rtp-explained', 'volatility-explained', 'slot-max-win-explained', 'slot-rng-explained'],
+    guideSlugs: ['rtp-explained', 'volatility-explained', 'slot-max-win-explained', 'slot-rng-explained', 'slot-who-tests-the-odds'],
   },
   {
     id: 'mechanisms',
