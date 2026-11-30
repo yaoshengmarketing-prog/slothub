@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 5×3 盤面出現至少 6 個 Scatter 符號，觸發起始 6 次免費旋轉；回合中再出現 3 個蛋增加 1 次。少於 6 個 Scatter 時也可能隨機觸發免費旋轉。
 summary: Pragmatic Play 官方 Better Barn House Bonanza 在 5×3 基本盤面出現至少 6 個 Scatter 可觸發初始 6 次免費旋轉。獎勵中的 Scatter 可把標記位置從稻草逐步升級至木屋與磚屋，結束時給予獎項。基本遊戲另有三種獎輪，可觸發進階獎勵或即時獎項。
 rtp: 96.5
 features: [scatter, free-spins, other]

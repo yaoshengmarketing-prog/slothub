@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 2 至 4 個魅惑女郎，觸發免費遊戲；回合中的金剛百搭符號會鎖定至結束。"
 summary: RSG 官方單款頁確認《慾望城市》為老虎機，標示50線及最高 1000 倍。
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "最大倍數 1000X"

@@ -4,6 +4,7 @@ originalName: "Mystical Spirits"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 4 個 Free Spins 符號，觸發 12 次免費旋轉。"
 summary: "PG SOFT 官方資料顯示 Mystical Spirits 是 6 軸、5 列老虎機，RTP 96.75%、高波動度，最高可贏 5,000 倍。得獎圖案會收集到轉軸下方的倍數收集格並提高得獎倍數；集齊 4 個 Free Spins 圖案可觸發 12 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: High

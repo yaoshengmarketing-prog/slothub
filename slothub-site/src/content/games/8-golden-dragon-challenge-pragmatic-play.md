@@ -6,6 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: 任意位置出現至少 3 個 Scatter 符號，觸發 8 次免費旋轉。
 summary: Pragmatic Play 官方 8 Golden Dragon Challenge™ 採三軸五列、十條賠付線。三個 Scatter 可啟動獎勵回合，由八個小型遊戲盤面決定再旋轉機會；龍符號填滿整軸時可觸發信封獎勵。
 rtp: 96.02
 winMechanism: paylines

@@ -7,6 +7,7 @@ relatedGames: []
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: PG SOFT 的 3×3、5 條賠線老虎機，官方規則記錄 Respins、倍數、Wild 與 Fortune Tiger Feature。
 rtp: 96.81
 rtpVariants: [94, 95, 96.81, 97, 98, 99, 100]

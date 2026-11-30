@@ -4,6 +4,7 @@ originalName: "Raider Jane's Crypt of Fortune"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個 Scatter 符號，觸發 10 次免費旋轉。"
 summary: "PG SOFT 官方單款頁確認 Raider Jane's Crypt of Fortune 是 6 軸、3 列電子遊戲，第 2 至 5 軸各有額外一列。官方列 RTP 96.75%、高波動度與最高 50,000 倍；玩法包含黏著 Wild 與倍數，3 個 Scatter 符號可觸發 10 次免費旋轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatilityOriginal: High

@@ -4,6 +4,7 @@ originalName: "Heist Stakes"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 符號，觸發免費旋轉；回合中的得獎可提高倍數。"
 summary: "PG SOFT 官方單款頁確認 Heist Stakes 是5 軸的電子遊戲，列 RTP 96.72%、Medium 波動度及最高可贏 30,000 倍。官方玩法說明提及Wild 符號、免費旋轉、倍數、Scatter 符號。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.72
 volatilityOriginal: Medium

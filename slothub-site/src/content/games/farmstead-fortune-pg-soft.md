@@ -4,6 +4,7 @@ originalName: Farmstead Fortune
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: PG SOFT 官方單款頁確認 Farmstead Fortune 是 5×5 符號組合電子遊戲，列 RTP 96.76%、High 波動度及最高可贏 10,000 倍。遊戲有最高 x100 倍數、Mini Bonus 與擴大轉軸的 Bonus 功能；取得 3 個 Scatter 可觸發 3 次獎勵旋轉，轉軸擴為 7×7。Level-Up 符號可將符號升級為較高派獎的符號。官方未明列賠線或 Ways 數，本站保留缺值。
 rtp: 96.76
 volatility: high

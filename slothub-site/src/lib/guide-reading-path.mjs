@@ -5,7 +5,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'START HERE',
     title: '第一次使用',
     description: '先確認遊戲身份、欄位順序與常見術語，再進入個別數據。',
-    guideSlugs: ['slot-beginners-guide', 'slot-screen-beginners-guide', 'slot-win-words-explained', 'slot-terms-glossary'],
+    guideSlugs: ['slot-beginners-guide', 'slot-screen-beginners-guide', 'slot-win-words-explained', 'slot-info-page-and-disconnect', 'slot-terms-glossary'],
   },
   {
     id: 'core-data',
@@ -13,7 +13,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'CORE DATA',
     title: '核心數據',
     description: '分開閱讀 RTP、波動度與最高倍數，避免把不同問題混成一個結論。',
-    guideSlugs: ['rtp-explained', 'volatility-explained', 'slot-max-win-explained', 'slot-rng-explained'],
+    guideSlugs: ['rtp-explained', 'volatility-explained', 'slot-max-win-explained', 'slot-rng-explained', 'slot-who-tests-the-odds'],
   },
   {
     id: 'mechanisms',
@@ -57,7 +57,7 @@ export const GUIDE_READING_PATHS = [
     eyebrow: 'RISK LITERACY',
     title: '風險與判讀',
     description: '辨認差一點、追輸與生活影響；理解風險，不把教學改寫成獲利策略。',
-    guideSlugs: ['slot-near-miss-explained', 'slot-chasing-losses', 'slot-gambling-harm-signs'],
+    guideSlugs: ['slot-near-miss-explained', 'slot-room-selection-and-signals', 'slot-scam-signs', 'slot-chasing-losses', 'slot-gambling-harm-signs'],
   },
 ];
 
