@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="淨輸贏計算器｜Slot Hub" description="輸入每局押注與畫面贏分，算出單局及多局淨結果。" canonicalPath="/tools/net-result-calculator/">
+  <main class="shell net-tool">
+    <p class="eyebrow">TOOLS</p>
+    <h1>淨輸贏計算器</h1>
+    <p>畫面上的 WIN 是這局派彩，不是扣掉押注後的獲利。淨結果＝畫面贏分－押注；押 10、顯示贏 6，就是這局淨虧 4。</p>
+    <form id="net-form">
+      <label>這局押注<input id="bet" type="number" min="0" step="any" inputmode="decimal" required /></label>
+      <label>畫面顯示贏分<input id="win" type="number" min="0" step="any" inputmode="decimal" required /></label>
+      <button type="submit">加入這局</button>
+    </form>
+    <p id="single-result" aria-live="polite">輸入金額後，這裡會顯示本局淨結果。</p>
+    <section aria-labelledby="total-heading">
+      <h2 id="total-heading">多局合計</h2>
+      <p>總押注：<output id="total-bet">0</output></p>
+      <p>總贏分：<output id="total-win">0</output></p>
+      <p>淨結果：<output id="total-net" aria-live="polite">0</output></p>
+      <p>已加入 <output id="spin-count">0</output> 局</p>
+      <button id="clear-spins" type="button">清除紀錄</button>
+    </section>
+    <p class="note">只計算你輸入的數字；不預測結果，也不模擬 RTP。資料只留在本頁，重新整理後會清除。</p>
+    <p><a href="/tools/">← 返回工具總覽</a></p>
+  </main>
+</BaseLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#net-form')!;
+  const betInput = document.querySelector<HTMLInputElement>('#bet')!;
+  const winInput = document.querySelector<HTMLInputElement>('#win')!;
+  let totalBet = 0;
+  let totalWin = 0;
+  let count = 0;
+  const format = (value: number) => new Intl.NumberFormat('zh-TW', { maximumFractionDigits: 8 }).format(value);
+  const result = (value: number) => {
+    const rounded = Math.round(value * 1e8) / 1e8;
+    return rounded < 0 ? `淨虧 ${format(-rounded)}` : rounded > 0 ? `淨贏 ${format(rounded)}` : '打平 0';
+  };
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const bet = betInput.valueAsNumber;
+    const win = winInput.valueAsNumber;
+    if (!Number.isFinite(bet) || !Number.isFinite(win) || bet < 0 || win < 0) return;
+    totalBet += bet;
+    totalWin += win;
+    count += 1;
+    document.querySelector<HTMLElement>('#single-result')!.textContent = `這局${result(win - bet)}`;
+    document.querySelector<HTMLOutputElement>('#total-bet')!.value = format(totalBet);
+    document.querySelector<HTMLOutputElement>('#total-win')!.value = format(totalWin);
+    document.querySelector<HTMLOutputElement>('#total-net')!.value = result(totalWin - totalBet);
+    document.querySelector<HTMLOutputElement>('#spin-count')!.value = String(count);
+    form.reset();
+    betInput.focus();
+  });
+  document.querySelector<HTMLButtonElement>('#clear-spins')!.addEventListener('click', () => {
+    totalBet = 0; totalWin = 0; count = 0;
+    document.querySelector<HTMLElement>('#single-result')!.textContent = '輸入金額後，這裡會顯示本局淨結果。';
+    document.querySelector<HTMLOutputElement>('#total-bet')!.value = '0';
+    document.querySelector<HTMLOutputElement>('#total-win')!.value = '0';
+    document.querySelector<HTMLOutputElement>('#total-net')!.value = '0';
+    document.querySelector<HTMLOutputElement>('#spin-count')!.value = '0';
+    betInput.focus();
+  });
+</script>
+
+<style>
+  .net-tool { max-width: 760px; padding-block: 3rem 5rem; }
+  .net-tool form { display: grid; gap: 1rem; margin: 2rem 0; }
+  .net-tool label { display: grid; gap: .35rem; font-weight: 700; }
+  .net-tool input { width: 100%; padding: .75rem; border: 1px solid #8c959d; border-radius: .5rem; font: inherit; }
+  .net-tool button { width: fit-content; padding: .7rem 1.1rem; border: 0; border-radius: .5rem; background: #185c4c; color: white; font: inherit; cursor: pointer; }
+  .net-tool section { margin: 2rem 0; padding: 1.5rem; border: 1px solid #b5c7c0; border-radius: .75rem; }
+  .net-tool section p { margin: .5rem 0; }
+  .note { font-size: .9rem; }
+</style>
