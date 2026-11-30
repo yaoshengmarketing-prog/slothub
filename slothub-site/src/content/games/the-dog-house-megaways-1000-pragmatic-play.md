@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 The Dog House Megaways 1000 延續 The Dog House 系列，Wild 可帶最高 1,000 倍倍數；同一次旋轉出現多個 Wild 倍數時，倍數會相乘後作用於總得獎。3 至 6 個 Scatter 可觸發最多 20 次免費旋轉，並在 Sticky Wilds 與 Random Wilds 兩種模式中選擇。
-freeGameTrigger: "畫面任意位置出現3、4、5或6個BONUS符號可觸發免費旋轉功能，並分別贏得7、12、15或20次免費旋轉。 出現3、4、5或6個SUPER BONUS符號即可觸發所有SUPER BONUS免費旋轉功能，並分別贏得7、12、15或20次免費旋轉。 出現3、4、5或6個BONUS或SUPER BONUS符號（組合至少包含1個SUPER BONUS符號和1個BONUS）即可觸發SUPER BONUS免費旋轉功能。 功能無法重新觸發。"
+freeGameTrigger: "畫面任意位置出現3、4、5或6個BONUS符號可觸發免費旋轉功能，並分別贏得7、12、15或20次免費旋轉。 出現3、4、5或6個SUPER BONUS符號即可觸發所有SUPER BONUS免費旋轉功能，並分別贏得7、12、15或20次免費旋轉。 出現3、4、5或6個BONUS或SUPER BONUS符號（組合至少包含1個SUPER BONUS符號和1個BONUS）即可觸發SUPER BONUS免費旋轉功能。 功能無法被重新觸發。"
 winMechanism: megaways
 features: [wild, multiplier, scatter, free-spins, sticky-symbols]
 bonusFeatures: [Wild multipliers up to 1,000x, multiple Wild multipliers multiply together, 3-6 Scatter, up to twenty Free Spins, Sticky Wilds or Random Wilds mode, up to six random Wilds each free spin, enhanced bonus from Super Scatter]
