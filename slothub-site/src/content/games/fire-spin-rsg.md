@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方單款頁確認《烈焰轉輪》為老虎機，標示243路及最高 4800 倍。
 maxWinMultiplier: 4800
 maxWinLabelOriginal: "最大倍數 4800X"

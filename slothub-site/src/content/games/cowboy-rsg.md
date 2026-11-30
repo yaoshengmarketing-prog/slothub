@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個警長勳章觸發免費遊戲；勳章越多，場次越多，最多 100 場。含炸藥百搭符號的得獎倍數最高 8 倍。"
 summary: RSG 官方單款頁確認《西部牛仔》為老虎機，標示243路及最高 11500 倍。
 maxWinMultiplier: 11500
 maxWinLabelOriginal: "最大倍數 11500X"

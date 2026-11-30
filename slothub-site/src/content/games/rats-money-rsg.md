@@ -6,6 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個免費遊戲符號，觸發免費遊戲；開始前可選擇或隨機決定滾輪配置與場次。"
 summary: RSG 官方單款頁確認《鼠來寶》為老虎機，標示243~7776路及最高 14400 倍。
 maxWinMultiplier: 14400
 maxWinLabelOriginal: "最大倍數 14400X"
