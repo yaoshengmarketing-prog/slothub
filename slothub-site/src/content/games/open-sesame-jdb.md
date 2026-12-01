@@ -6,6 +6,7 @@ provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: JDB Gaming 官方中英單款頁確認 Open Sesame（芝麻开门）出現三個同名標誌時可進入幸運抽選，取得免費遊戲倍數與回合，並以累積機制挑戰最高 1,200 倍。官方規格列 RTP 96.25%、中波動及 243 Ways。第三方 CasinoRating 的試玩呈現因載入狀態不同而未能獨立核實，本站未將其標為可玩入口。
+freeGameTrigger: "只要畫面上出現3道芝麻開門的符號，即可進入寶藏山，透過幸運手指點點樂，獲得免費倍數和次數。"
 rtp: 96.25
 volatilityOriginal: MEDIUM
 maxWinMultiplier: 1200

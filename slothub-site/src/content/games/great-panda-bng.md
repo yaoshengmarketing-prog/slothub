@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG《福胖達－集鴻運》（Great Panda）。收集 6 個蓮花符號可進入重轉獎勵回合；3 個 Scatter 可觸發免費遊戲。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
+freeGameTrigger: "收集3個Scatter即可獲得免費旋轉。"
 seoTitle: "福胖達－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《福胖達－集鴻運》官方資料整理：收集 6 個蓮花符號可進入重轉獎勵回合；3 個 Scatter 可觸發免費遊戲。"
 features: [hold-and-spin, free-spins, scatter]

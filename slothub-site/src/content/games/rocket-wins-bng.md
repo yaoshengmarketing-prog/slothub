@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Rocket Wins》採 432 種獲勝方式。龍為 Wild；第 2 至 4 軸上方的額外獎板顯示獎項，火盆 Bonus 與火箭 Collect 符號組合可收取相應獎項或啟動免費遊戲。"
+freeGameTrigger: "當玩家在額外獎板上贏得免費旋轉時，該功能會被啟動；要贏得獎板獎勵，需在第1和第5卷軸出現兩個火碗獎金符號，並在中間三軸任一軸獲得火箭收集符號。免費旋轉期間每次旋轉保證出現一個百搭，額外獎板保持活躍，提供贏取額外免費旋轉的機會。"
 features: [wild, cash-collection, free-spins, jackpot]
 releaseDate: 2024-12-19
 gameId: rocket_wins

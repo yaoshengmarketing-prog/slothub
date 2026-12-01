@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG《小辣嬌2－集鴻運》（Green Chilli 2）。3 個 Scatter 觸發帶移動 Wild 的免費遊戲；Hold and Win 獎勵回合含倍數與收集符號。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
+freeGameTrigger: "當3個墨西哥女郎Scatter符號出現在版面上即可觸發免費遊戲；第一次免費遊戲保證在第2和第4轉軸出現兩個堆疊WILD符號；直到最後一個WILD符號從版面上消失，免費遊戲結束。"
 seoTitle: "小辣嬌2－集鴻運老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《小辣嬌2－集鴻運》官方資料整理：3 個 Scatter 觸發帶移動 Wild 的免費遊戲；Hold and Win 獎勵回合含倍數與收集符號。"
 features: [hold-and-spin, free-spins, wild, multiplier]

@@ -6,6 +6,7 @@ provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: JDB Gaming 官方中英單款頁確認 Bastet（戰神芭絲特）採 6×5 盤面，8 個以上相同符號形成勝利並連續消除；隨機倍數符號為 2 至 500 倍，同一輪可相加。4 個以上 Scatter 啟動 15 局免費遊戲，期間可增加至最多 30 局；另有 Feature Buy 及提高免費遊戲觸發機率的 Extra Bet。官方規格列 RTP 96.5%、MEDIUM 波動、最高 17,000 倍及 2026 年發行。第三方同款縮圖顯示 5,000X，本站採官方數值與圖片。
+freeGameTrigger: "出現4個或以上散射標誌（Scatter）可觸發15局免費遊戲；免費遊戲期間出現3個或以上散射標誌，可再獲得5局，最高累計30局。"
 rtp: 96.5
 volatilityOriginal: MEDIUM
 maxWinMultiplier: 17000

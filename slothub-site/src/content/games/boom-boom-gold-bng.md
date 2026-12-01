@@ -11,6 +11,7 @@ reels: "6"
 rows: 5
 winMechanism: pay-anywhere
 summary: "BNG《爆金礦坑》（Boom! Boom! Gold!）採 6×5 盤面，8 個以上相同符號可在任意位置得獎。得獎符號消除後，新符號落下可連續得獎；礦工的炸藥與倍數符號會影響消除回合。這是 BNG 作品，與站內 LLAMA Games 的同名遊戲不同。RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "出現4個礦工Scatter即可啟動15次免費旋轉；免費遊戲期間，所有獲勝的獎金倍增器都不會重置並持續增長，直到免費遊戲回合結束。"
 seoTitle: "爆金礦坑（BNG）｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《爆金礦坑》（Boom! Boom! Gold!）採 6×5 盤面，8 個以上相同符號可在任意位置得獎。得獎符號消除後，新符號落下可連續得獎；礦工的炸藥與倍數符號會影響消除回合。"
 features: [cascading, multiplier, free-spins, bonus-buy]

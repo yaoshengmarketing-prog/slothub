@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Queen of the Sun》採 5×3、25 線。神廟 Scatter 觸發免費遊戲，期間 Wild 可變成黏著 Wild；收集太陽符號可進入獎勵遊戲。"
+freeGameTrigger: "收集3個寺廟分散符號可獲得8次免費旋轉；免費旋轉期間再出現3個或以上分散符號，可觸發5次額外免費旋轉。"
 features: [free-spins, scatter, wild, sticky-symbols, hold-and-spin]
 releaseDate: 2022-02-10
 gameId: queen_of_the_sun

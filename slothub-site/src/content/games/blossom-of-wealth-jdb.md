@@ -6,6 +6,7 @@ provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: JDB Gaming 官方中英單款頁確認 Blossom of Wealth（花开富贵）以百花之王符號觸發免費旋轉；獎勵乘數每次免費旋轉遞增，最多可獲 100 次免費旋轉，另有 Feature Buy。官方規格列 RTP 96%、低波動、最高 15,000 倍及 243 Ways。
+freeGameTrigger: "幸運獲得3朵以上百花之王，即可進入免費遊戲獎賞；隨機場次，最多可獲得100場免費遊戲；免費遊戲中倍數場場遞增。"
 rtp: 96
 volatilityOriginal: LOW
 maxWinMultiplier: 15000

@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG 官方《Scarab Boost》採 5×3、25 線。公主 Scatter 啟動免費遊戲，期間 Wild 具倍數效果；收集聖甲蟲球可觸發重轉獎勵遊戲。"
+freeGameTrigger: "收集3個Princess-Scatter可獲得10次免費旋轉。"
 features: [free-spins, scatter, wild, multiplier, respins]
 releaseDate: 2021-06-24
 gameId: scarab_boost
