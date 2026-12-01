@@ -12,6 +12,7 @@ rtp: 96.5
 maxWinMultiplier: 5000
 features: [free-spins]
 bonusFeatures: [three by four by three grid with ten paylines, DJ symbol can randomly trigger eight Free Spins, only money symbols and blanks land during the bonus]
+freeGameTrigger: "DJ 符號可隨機觸發 bonus game，獲得 8 次免費旋轉。"
 gameId: "vs10djneko"
 image: { src: /assets/games/dj-neko-pragmatic-play.png, alt: Pragmatic Play 官方 DJ Neko 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/12/DJ-Neko_339x180_B-1.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

@@ -14,6 +14,7 @@ volatility: low
 volatilityNormalized: low
 features: [wild, respins, multiplier]
 bonusFeatures: [two matching full reels trigger third-reel respins until a win, a full matching grid triggers Double Multiplier Wheel, first wheel awards 2x to 5x or access to second wheel, second wheel awards 7x to 20x]
+freeGameTrigger: "兩整軸出現相同符號時觸發 Respin Until You Win，第三軸持續重新旋轉，直到獲得獎金。"
 gameId: "vs5spjokfp"
 image: { src: /assets/games/code-of-cairo-pragmatic-play.png, alt: Pragmatic Play 官方 Code of Cairo 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/10/Code-of-Cairo_339x180_NB.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

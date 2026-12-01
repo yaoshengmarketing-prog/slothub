@@ -13,6 +13,7 @@ volatility: high
 volatilityNormalized: high
 features: [hold-and-spin, cash-collection, respins]
 bonusFeatures: [six matching coins can trigger a colour chest, green chest upgrades up to three coin values, red chest adds a second Hold and Spin screen, purple chest starts with four spins instead of three]
+freeGameTrigger: "落下至少 6 個同色金幣可觸發對應 Hold & Spin；一般起始 3 次旋轉，紫色寶箱觸發時為 4 次。"
 gameId: "vs25checaishen"
 image: { src: /assets/games/chests-of-cai-shen-pragmatic-play.png, alt: Pragmatic Play 官方 Chests of Cai Shen 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Chests-of-Cai-Shen_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

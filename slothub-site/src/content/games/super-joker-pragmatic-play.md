@@ -14,6 +14,7 @@ winCount: 5
 paylines: 5 lines
 features: [respins, multiplier]
 bonusFeatures: [Stacked symbols trigger respin until you win, Full-screen wins advance to a multiplier wheel]
+freeGameTrigger: "堆疊符號觸發 respin until you win，持續重新旋轉直到中獎。"
 gameId: "vs5spjoker"
 rtpVariants: [96.52]
 image: { src: /assets/games/super-joker-pragmatic-play.png, alt: Pragmatic Play 官方 Super Joker™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2019/08/Super-Joker_339x180-1.png", retrievedAt: 2026-11-10 }

@@ -11,6 +11,7 @@ summary: Pragmatic Play 官方 Argonauts 的百搭符號可收集相鄰的金額
 rtp: 96.47
 features: [respins, multiplier, cash-collection, wild]
 bonusFeatures: [wilds collect adjacent money symbols and can carry a multiplier up to two thousand, six or more money symbols trigger three respins, new money symbols reset the respin count, a full grid doubles all money symbol values]
+freeGameTrigger: "落下至少 6 個 Money 符號觸發 respin feature，起始獲得 3 次 respins；每有新 Money 符號落下，次數重設為 3 次。"
 gameId: "vswaysargonts"
 image: { src: /assets/games/argonauts-pragmatic-play.png, alt: Pragmatic Play 官方 Argonauts 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/07/Argonauts_339x180_EN.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
