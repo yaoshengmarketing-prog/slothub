@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels]
 summary: Pragmatic Play 官方 Mochimon™ 採 7x7 盤面，至少五個相鄰同種怪物可形成群聚獎項。中獎後符號消除並補入新符號，連續中獎會提高倍數；免費旋轉期間倍數可保留。
+freeGameTrigger: "屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別贏得10、12、15、20或30次免費旋轉。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號， 即可分別額外贏得10、12、15、20或30次免費旋轉。"
 features: [cascading, multiplier, free-spins]
 bonusFeatures: [7x7 grid, Five or more adjacent matching monsters form a win, Winning clusters trigger tumbles, Each win raises a multiplier, Multipliers are held during Free Spins]
 gameId: "vs20mochimon"

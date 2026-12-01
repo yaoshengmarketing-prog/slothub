@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sugar Rush 1000 採七乘七盤面，五個以上相鄰符號形成得獎組合，得獎符號消除後由上方補位。同一位置再次發生得獎消除時會加入倍數，從二倍逐次翻倍，最高達一千零二十四倍；三個以上 Scatter 可啟動至少十次免費旋轉。
+freeGameTrigger: "屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別贏得10、12、15、20或30次免費旋轉。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號， 即可分別額外贏得10、12、15、20或30次免費旋轉。"
 rtp: 96.00
 features: [free-spins, multiplier]
 bonusFeatures: [five or more adjacent matching symbols pay, winning symbols tumble away and new symbols fall, repeated wins on a marked position double its multiplier from x2 up to x1024, three or more Scatters trigger at least ten Free Spins, marked positions and multipliers persist during the bonus, three or more Scatters in the bonus award additional Free Spins]

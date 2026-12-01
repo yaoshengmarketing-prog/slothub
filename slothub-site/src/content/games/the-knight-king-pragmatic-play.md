@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Knight King™ 採 5x3 騎士主題盤面。基本遊戲任意旋轉可能隨機選出一種符號填滿全盤；至少三個 Scatter 可觸發七次免費旋轉，期間一種特殊符號的獎值會隨每次中獎增加。
+freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉功能並獲得7次免費旋轉。 在回合期間出現2個SCATTER符號可贏得4次額外的免費旋轉。"
 features: [free-spins, wild, scatter]
 bonusFeatures: [5x3 grid, Randomly selected symbol can fill base-game screen, Three or more Scatters trigger seven Free Spins, One symbol is chosen special throughout bonus, Special symbol value grows with each win]
 gameId: "vs20sknights"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels, bonus-buy]
 summary: Pragmatic Play 官方確認 Sugar Rush 是 7×7 叢集賠付 Slot，至少 5 個相鄰同符號得獎。得獎符號消除後，同一位置再次得獎會累積最高 128 倍位置倍數；3 至 7 個 Scatter 可觸發 10 至 30 次免費旋轉。
+freeGameTrigger: "屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別贏得10、12、15、20或30次免費旋轉。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號， 即可分別額外贏得10、12、15、20或30次免費旋轉。"
 rtp: 96.50
 reels: "7"
 rows: 7

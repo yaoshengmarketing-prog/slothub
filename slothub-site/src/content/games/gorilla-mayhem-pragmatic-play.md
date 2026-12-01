@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Gorilla Mayhem 採 5x4 轉輪與 1,024 種獲勝方式，結合 Wild 倍數與叢林動物主題。寶石可觸發獎勵；漸進式免費旋轉會依找到的大猩猩數量提供更多獎勵，而且官方說明該獎勵可再次觸發。官方列出的 RTP 為 96.50%。
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER可觸發免費旋轉回合。 3、4或5個SCATTER符號可分別獎勵10、15或20次免費旋轉。 出現2、3、4或5個SCATTER符號，回合將重新觸發功能並分別獲得5、10、15或20次免費旋轉。 免費旋轉回合具有累積功能。所有出現的大猩猩和黃金大猩猩都會被收集。每出現40個大猩猩頭，就會按如下方式升級：在第2級中，黃金大猩猩符號只能作為x2或x3隨機出現。達到第2級會再獎勵3次免費旋轉。 在第3級中，黃金大猩猩符號只能作為x3出現。達到第3級會再獎勵3次免費旋轉。 達到第3級後，所有剩餘的免費旋轉和隨後可能的重新觸發都在第3級中進行。"
 rtp: 96.5
 maxWinMultiplier: 5000
 volatility: high

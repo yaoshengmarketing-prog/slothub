@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sweet Bonanza Super Scatter 以 4 至 6 個 Scatter 觸發 10 次免費旋轉。觸發時出現 Super Scatter 可依數量給予額外獎值；免費旋轉期間最高 100 倍的乘數符號可保留至獎勵結束並提高消除得獎。
+freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。 4個或更多SCATTER和SUPER SCATTER的組合將觸發免費旋轉功能。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 features: [free-spins, multiplier]
 bonusFeatures: [four to six scatters trigger ten free spins, one to four super scatters at trigger grant instant prizes from one hundred to fifty thousand times, multiplier symbols up to one hundred times persist during free spins, three or more scatters during feature add five spins]
 gameId: "vs20swbonsup"

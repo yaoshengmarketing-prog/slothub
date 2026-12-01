@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Secret City Gold 採 25 條支付線，隨機 Wild 圖案可把圖案範圍內的符號轉為同一符號。三個 Scatter 可開啟免費旋轉；獎勵期間每次中獎令倍數增加 1x，圖案出現時另增加一次旋轉。官方列出的最高獎項為投注的 10,000 倍，RTP 為 96.06%。
+freeGameTrigger: "出現3個或更多SCATTER符號即可贏得8次免費旋轉。 回合期間出現的每個SCATTER符號都會增加一次免費旋轉。"
 winMechanism: paylines
 paylines: "25"
 maxWinMultiplier: 10000

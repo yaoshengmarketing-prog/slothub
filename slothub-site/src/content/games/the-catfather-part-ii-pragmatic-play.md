@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Catfather Part II™ 單款頁描述 3×5、30 條賠線，角色符號可由左至右或由右至左支付。Wild 小貓可在隨機轉輪出現並垂直延伸填滿轉輪；獎勵回合提供 10 次免費旋轉，每次均保證出現 Random Wild。官方頁列示 RTP 96.07%。
+freeGameTrigger: "轉軸上的任意位置出現 3 個或更多 BONUS 符號可觸發免費旋轉功能。 3 個或更多 BONUS 符號可獲得 10 次免費旋轉。 在免費旋轉功能期間，3 個或更多 BONUS 符號可獲得 5 次額外的免費旋轉。沒有限制！"
 winMechanism: paylines
 winCount: 30
 paylines: "30 lines"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Savannah Legend 採 5×4 盤面，第 2 至 4 軸的 Wild 可帶 2 倍或 3 倍，若多個 Wild 同時參與中獎會相乘。三至五個 Scatter 啟動八至二十次免費旋轉，此時 Wild 均帶倍數。功能中收集 Special Lion 可逐步把其他動物符號變成最高獎符號，並可由 Scatter 再觸發額外旋轉。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別贏得8、15或20次免費旋轉。 在回合期間，重疊出現2、3、4或5個SCATTER符號可重新觸發功能， 並分別贏得5、8、15或20次額外免費旋轉。 如果在最後一次免費旋轉中收集到了第15個特殊獅子符號，並且該次旋轉中SCATTER沒有獎勵重新觸發，則會獎勵一次額外的免費旋轉。"
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [Wild multipliers multiply when multiple Wilds join a win, three to five Scatters award eight to twenty Free Spins, collected Special Lions transform four animal symbols into the highest paying symbol, Scatters may retrigger Free Spins]
 gameId: "vswayssavlgnd"

@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sleeping Dragon Ultra Dark 在基本遊戲出現至少 6 個金幣，可觸發以 3 次重轉開始的獎勵；每個新金幣會重置重轉次數並留在盤面，填滿 15 個位置可獲得額外 7,000 倍獎項。3 至 5 個龍 Scatter 可觸發 8、12 或 50 次免費旋轉，期間會出現巨型符號。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能，並分別贏得8、12或50次免費旋轉。 如果出現巨人SCATTER符號，可獲得3次額外免費旋轉。"
 features: [scatter, respins, free-spins, giant-symbols, cash-collection]
 bonusFeatures: [six-plus coins trigger respins, three initial respins, sticky money symbols, full-grid 7,000x mega prize, money egg mini respin feature, 3-5 dragon Scatter, 8-50 Free Spins, giant 3x3 symbols]
 gameId: "vs10sleepdud"

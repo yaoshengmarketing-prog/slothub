@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Yeti Quest 是雪山探險主題的五軸三列老虎機。基本遊戲部分特殊符號可帶倍數；三至五個 Scatter 觸發免費旋轉，免費旋轉中的所有圖示都有倍數。
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並分別獲得10、15或20次免費旋轉。 出現3、4或5個SCATTER符號即可重新觸發免費旋轉功能， 並分別獲得10、15或20次額外免費旋轉。"
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [three to five Scatters grant up to twenty initial Free Spins, all icons have multipliers during Free Spins, Scatter can retrigger Free Spins]
 gameId: "vs20mesmult"

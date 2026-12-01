@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Rainbow Reels™ 採四軸五列、四十條賠付線。得獎符號會移除，露出下方多層符號；至少三個 Scatter 可啟動獎勵回合，第七層符號可變成 Wild。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發功能並贏得12次免費旋轉。 在遊戲回合中獲得3個或更多SCATTER符號，以重新觸發該功能並贏取6次額外免費旋轉。"
 winMechanism: paylines
 paylines: "40"
 features: [wild, free-spins, cascading]

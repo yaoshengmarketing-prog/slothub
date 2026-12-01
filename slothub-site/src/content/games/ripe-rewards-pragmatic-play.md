@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 Ripe Rewards 採五乘五盤面，三個以上相鄰的相同水果符號形成獎勵。Wild 可帶二、三或五倍隨機倍數；三個以上 Scatter 符號啟動七次免費旋轉，期間出現的 Wild 會留在盤面上。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合並贏得7次免費旋轉。 回合包含累積功能。出現的每種WILD符號會保留在屏幕中，直至回合結束。 出現的任何SCATTER符號也會被收集到記錄器中。收集到2個SCATTER後， 屏幕上的所有WILD都將獲得x2乘數以及3次額外免費旋轉。再收集3個SCATTER後， 屏幕上的所有WILD都將獲得x3乘數以及2次額外免費旋轉。再收集5個SCATTER後， 屏幕上的所有WILD都將獲得x5乘數以及1次額外免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [three or more adjacent identical symbols form a win, Wilds carry random 2x 3x or 5x multipliers, three or more Scatters award seven Free Spins, Wilds remain on screen during Free Spins and extra Scatters can add spins and Wild multipliers]
 gameId: "vs40stckwldlvl"

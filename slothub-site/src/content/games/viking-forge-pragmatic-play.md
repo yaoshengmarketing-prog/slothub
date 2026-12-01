@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Viking Forge™ 採五軸六列盤面，任意位置出現至少八個相同符號可得獎，得獎符號會消除並補入新符號。遊戲還有硬幣收集機制；至少四個 Scatter 可啟動免費旋轉。
+freeGameTrigger: "屏幕任意位置出現4、5或6個SCATTER符號可觸發免費旋轉功能，並分別獲得10、20或30次免費旋轉。 在回合期間出現3個或更多SCATTER符號將再次觸發功能並贏得5次額外免費旋轉。"
 winMechanism: pay-anywhere
 features: [free-spins, cascading, multiplier]
 bonusFeatures: [5x6 grid with eight matching symbols paying anywhere, winning symbols tumble and are replaced, attached coins can carry values or multipliers, four or more Scatters award at least ten Free Spins]

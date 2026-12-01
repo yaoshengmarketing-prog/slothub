@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Vegas Nights™ 單款頁描述 3×5、25 條賠線。金色籌碼可啟動 Extra Wilds，三次重轉期間將高牌符號變成 Wild；免費旋轉時 Wild 可提供 2 倍或 3 倍乘數，官方稱該功能的乘數最高為 81 倍。官方頁列示 RTP 96.03%。
+freeGameTrigger: "轉軸2、3和4上出現3個SCATTER符號將觸發免費旋轉回合。 您將獲得5次免費旋轉。 在免費旋轉回合中，轉軸2、3和4上出現3個SCATTER符號將觸發5次額外免費旋轉。次數不限！"
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

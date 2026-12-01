@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 Spellbinding Mystery™ 以相鄰同種符號形成群聚得獎，並設有 Mystery 符號。免費旋轉回合的 Mystery 符號會固定在盤面，每參與一次旋轉可增加 1x，另有倍率金幣。
+freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉回合並贏得10次免費旋轉。 只要之前未標記的位置出現新的神秘符號，則會隨機獎勵1次額外免費旋轉。"
 features: [free-spins, multiplier]
 bonusFeatures: [adjacent matching symbols form winning clusters, Mystery symbols, sticky Mystery symbols in Free Spins increase x1 for each participating spin, multiplier coins]
 gameId: "vs20splmystery"

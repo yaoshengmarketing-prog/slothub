@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Tropical Tiki 是 3x6 轉輪的熱帶島嶼主題遊戲。官方說明採用特殊的消除轉輪玩法，除中獎符號外其餘符號會消失；免費旋轉期間格子還會擴張。最高獎金為投注額的 3,000 倍，官方列出的 RTP 為 96.43%。
+freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉回合並贏得8次免費旋轉。 功能無法重新觸發。"
 features: [cascading, free-spins]
 bonusFeatures: [3x6 reels, Non-winning symbols disappear in tumbling feature, Expanding grid during Free Spins, 3000x maximum win]
 gameId: "vswaysjkrdrop"

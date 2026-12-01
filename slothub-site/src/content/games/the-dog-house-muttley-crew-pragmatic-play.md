@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
 summary: Pragmatic Play 官方 The Dog House Muttley Crew 是海盜狗狗主題 5×5 老虎機，五個以上相同符號相連可得獎。寶箱 Wild 最高帶有 10 倍倍數；免費旋轉期間倍數 Wild 會保持黏著。
+freeGameTrigger: "出現3、4或5個BONUS符號可觸發免費旋轉功能並分別贏得10、15或20次免費旋轉。 在免費旋轉回合中，BONUS符號會隨機出現在任意符號的頂部。 在回合期間，重疊出現2、3、4或5個BONUS符號可重新觸發功能， 並贏得5、10、20或30次額外免費旋轉。"
 features: [wild, scatter, free-spins, multiplier, sticky-symbols]
 bonusFeatures: [five or more matching symbols form a winning cluster, paw Scatters grant up to twenty Free Spins, multiplier Wilds stay sticky in Free Spins and Scatters may retrigger extra spins]
 gameId: "vs20dhcluster2"

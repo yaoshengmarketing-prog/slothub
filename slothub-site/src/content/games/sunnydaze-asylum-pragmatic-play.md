@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Sunnydaze Asylum 為 5×5 盤面，3 至 5 個相同符號得獎並觸發 Tumble。倍數 Scatter 可在連續 Tumble 中帶來銀或金倍數；銀倍數先相加，再由金倍數逐一乘上 2 至 10 倍。至少 3 個 Scatter 觸發初始 10 次免費旋轉，並可能追加最多 15 次。
+freeGameTrigger: "獲得 3 個或更多 SCATTER 符號可觸發免費旋轉回合並贏得 10 次免費旋轉。 回合期間出現2、3、4、5個或更多SCATTER符號可重新觸發功能，分別額外獲得3、5、10、15次免費旋轉。"
 features: [cascading, multiplier, scatter, free-spins]
 bonusFeatures: [5x5 grid, 3-5 matching symbols, Tumble multiplier Scatter, silver multipliers up to 100x, gold multipliers from 2x to 10x, three-plus Scatter, ten initial Free Spins, up to fifteen additional spins]
 gameId: "vswayssndzaslm"

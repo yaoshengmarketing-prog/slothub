@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Ratinho Sortudo 採三、四、三格盤面與十條賠線。每次旋轉時，盤面上方的老鼠有機會送出最多十個 Wild。Wild 可帶最高 5 倍倍數，同一條中獎賠線上多個 Wild 的倍數可累加。
+freeGameTrigger: "出現3或4個SCATTER符號可觸發免費旋轉回合並分別贏得5或8次免費旋轉。 功能無法重新觸發。"
 features: [wild, multiplier]
 bonusFeatures: [mouse may grant up to ten Wilds during any spin, Wilds can carry multipliers up to 5x, multiple Wild multipliers on one winning line accumulate]
 gameId: "vs10forwild"

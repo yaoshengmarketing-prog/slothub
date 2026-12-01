@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方目錄中由 Pragmatic Play POP 標示的 Slot。基本遊戲第三軸的 Collect 符號會收取同次旋轉出現的所有金額符號，每個金額符號最高 1,000 倍。3 個 Scatter 觸發初始 8 次免費旋轉；獎勵期間 Collect 可出現在任何軸，並將金額符號數值加入持續累積的獎池。
+freeGameTrigger: "擊中3個SCATTER符號即可觸發免費旋轉功能並贏得8次免費旋轉。 免費旋轉功能期間每當出現3個SCATTER 符號時，將獎勵8次額外免費旋轉。"
 features: [cash-collection, scatter, free-spins]
 bonusFeatures: [reel-three Collect, money symbols up to 1,000x, three Scatter, eight initial Free Spins, persistent prize pot]
 gameId: "vs10lckfshmn"
