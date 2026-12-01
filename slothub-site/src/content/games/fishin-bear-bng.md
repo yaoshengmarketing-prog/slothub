@@ -8,6 +8,7 @@ provider: bng
 primaryType: slots
 subtypes: [video-slots]
 summary: "BNG《棕熊釣客》（Fishin’ Bear）。熊 Wild 與魚形獎勵符號同時落下會觸發收集功能；免費遊戲另有黏著收集符號。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
+freeGameTrigger: "免費旋轉會隨機啟動，可獲得8次或16次免費旋轉；免費旋轉可再觸發。"
 seoTitle: "棕熊釣客老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《棕熊釣客》官方資料整理：熊 Wild 與魚形獎勵符號同時落下會觸發收集功能；免費遊戲另有黏著收集符號。"
 features: [wild, cash-collection, free-spins]
