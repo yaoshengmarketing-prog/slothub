@@ -13,6 +13,7 @@ maxWinMultiplier: 5000
 rtp: 96.5
 features: [wild, scatter]
 bonusFeatures: [5x4 reels, 40 paylines, Group-specific Wild substitution, Three Scatter symbols trigger PowerNudge, Mystery symbols and nudge-up extra spins, Win multiplier rises each spin, Maximum win 5000x]
+freeGameTrigger: "落下 3 個 Scatter 觸發 PowerNudge；每次旋轉後持續進行，直到沒有 Mystery 符號留在盤面。"
 gameId: "vs40mstrwild"
 rtpVariants: [96.50]
 image: { src: /assets/games/happy-hooves-pragmatic-play.png, alt: Pragmatic Play 官方 Happy Hooves 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/08/Happy_Hooves_EN_339x180.png", retrievedAt: 2026-11-07 }

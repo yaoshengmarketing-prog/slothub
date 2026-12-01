@@ -12,6 +12,7 @@ rtp: 96.47
 maxWinMultiplier: 1240
 features: [wild, respins]
 bonusFeatures: [three matching symbols can pay up to 60x, one or two full stacks of green dinosaur symbols trigger Respin Until You Win, triggering stacks become sticky Wilds, other reels respin until a winning combination lands]
+freeGameTrigger: "1 至 2 軸落滿綠色恐龍符號時觸發 Respin Until You Win；相關符號轉為固定 Wild，其餘軸持續重新旋轉直到中獎。"
 gameId: "vs5tdragresk"
 image: { src: /assets/games/dino-drop-pragmatic-play.png, alt: Pragmatic Play POP 官方 Dino Drop 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/08/Dino-Drop_339x180_B.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

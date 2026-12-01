@@ -14,6 +14,7 @@ winMechanism: paylines
 summary: Pragmatic Play 官方 Hot to Burn® Extreme 採 5x3 轉輪與 40 條支付線，最高獎金為投注額的 5,000 倍。任意位置出現 3、4 或 5 個 Scatter，分別可獲得 10、15 或 20 次免費旋轉，免費旋轉期間還能再次觸發。官方列出的 RTP 為 96.65%。
 features: [free-spins]
 bonusFeatures: [5x3 reels, 40 paylines, 5000x maximum win, Three to five scatters award 10 to 20 free spins, Retriggerable free spins]
+freeGameTrigger: "落下 3、4 或 5 個 Scatter，分別獲得 10、15 或 20 次免費旋轉，期間可再次觸發。"
 gameId: "vs40hotburnx"
 rtpVariants: [96.65]
 image: { src: /assets/games/hot-to-burn-extreme-pragmatic-play.png, alt: Pragmatic Play 官方 Hot to Burn® Extreme 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/08/Hot-to-Burn™_EN_339x180_04.png", retrievedAt: 2026-11-07 }

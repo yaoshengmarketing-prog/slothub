@@ -11,6 +11,7 @@ reels: "5"
 rows: 4
 features: [wild, respins, multiplier]
 bonusFeatures: [Synchronised Reels, Scarab Respins, Collect Symbols, Progressive Win Multiplier]
+freeGameTrigger: "落下至少 6 個聖甲蟲 Money 符號，觸發 respins bonus game，起始獲得 3 次 respins；若只落下 5 個，先給予 1 次 respin 爭取第 6 個。"
 gameId: "vswaysjwofra"
 rtpVariants: [96.53]
 image: { src: /assets/games/jewels-of-ra-pragmatic-play.png, alt: Pragmatic Play 官方 Jewels of Ra 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/10/Jewels-of-Ra_339x180_EN.png", retrievedAt: 2026-11-16 }

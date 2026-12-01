@@ -12,6 +12,7 @@ winMechanism: paylines
 paylines: "40"
 features: [wild, free-spins]
 bonusFeatures: [forty paylines, Wilds transform high-paying symbols into more Wilds, three or more Scatters trigger Free Spins, eight mini reels award up to three Free Spins each, bonus Wilds remain through the round]
+freeGameTrigger: "至少 3 個 Scatter 觸發免費旋轉回合；8 個迷你轉輪各可給予最多 3 次免費旋轉。"
 gameId: "vs40infwild"
 image: { src: /assets/games/infective-wild-pragmatic-play.png, alt: Pragmatic Play 官方 Infective Wild™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/09/Infective-Wild™_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false

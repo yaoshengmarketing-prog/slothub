@@ -12,6 +12,7 @@ rtp: 96.5
 maxWinMultiplier: 5000
 features: [respins, multiplier]
 bonusFeatures: [Money symbol collection, Megaways]
+freeGameTrigger: "落下至少 6 個 Money 符號觸發 bonus game，獲得 3 次 respins；每有新的 Money 符號落下，次數重設為 3 次。"
 gameId: "vswayschilheat"
 rtpVariants: [96.50]
 image: { src: /assets/games/chilli-heat-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Chilli Heat Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/08/Chilli_Heat_Megaways_339x180.png", retrievedAt: 2026-11-09 }

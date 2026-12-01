@@ -12,6 +12,7 @@ maxWinMultiplier: 20000
 releaseDate: 2026-09-10
 features: [respins, cash-collection, multiplier]
 bonusFeatures: [three coloured chip pots, three initial respins, position multipliers up to 100x, expanding respins, sticky cash symbols up to 125x, "10,000x full-grid prize"]
+freeGameTrigger: "藍、紅或綠色籌碼可隨機觸發 bonus game，起始獲得 3 次 respins；綠色籌碼每觸發 1 枚，起始次數再加 1 次。"
 gameId: "vs50tphns"
 image: { src: /assets/games/eternal-diamonds-pragmatic-play.png, alt: Pragmatic Play 官方 Eternal Diamonds 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/08/Eternal-Diamonds_339x180.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

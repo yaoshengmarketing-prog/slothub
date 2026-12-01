@@ -15,6 +15,7 @@ volatilityNormalized: high
 releaseDate: 2025-06-26
 features: [respins, multiplier, wild, cash-collection]
 bonusFeatures: [wild multipliers of two three or five times multiply when several contribute to a win, six or more money symbols trigger eight Money Respins, four three by five grids collect money super pot multiplier extra spin and bonus award symbols, filling a grid adds up to ten times multiplier, three matching bonus awards add their prize]
+freeGameTrigger: "落下至少 6 個 Money 符號觸發 Money Respin，獲得 8 次 respins。"
 gameId: "vs25goldpartya"
 image: { src: /assets/games/gold-party-2-after-hours-pragmatic-play.png, alt: Pragmatic Play 官方 Gold Party 2 After Hours 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/06/Gold-Party-2-After-Hours_339x180-1.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

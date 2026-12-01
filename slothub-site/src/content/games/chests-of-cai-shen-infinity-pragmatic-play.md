@@ -13,6 +13,7 @@ volatility: high
 volatilityNormalized: high
 features: [respins, cash-collection, multiplier]
 bonusFeatures: [collectible coloured coins, three initial respins, up to four modifiers, sticky money symbols, extra 5×3 grid, "5,000x full-grid prize"]
+freeGameTrigger: "收集金幣可隨機觸發 bonus game，起始獲得 3 次 respins；紫色金幣可再加 1 次。"
 gameId: "vs25caishen4"
 image: { src: /assets/games/chests-of-cai-shen-infinity-pragmatic-play.png, alt: Pragmatic Play 官方 Chests Of Cai Shen – Infinity 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/10/Chests-Of-Cai-Shen-Infinity_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

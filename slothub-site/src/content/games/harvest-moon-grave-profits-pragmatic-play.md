@@ -11,6 +11,7 @@ releaseDate: 2026-08-13
 rtp: 96.5
 features: [wild, multiplier, scatter, respins, cash-collection]
 bonusFeatures: [silver Wild adds 1-6 Wilds, gold Wild multiplier up to 1,000x, three Scatter, three initial respins, silver gold and diamond Collect symbols, sticky money symbols]
+freeGameTrigger: "落下 3 個 Scatter 觸發 bonus game，起始獲得 3 次 respins。"
 gameId: "vs15grprofits"
 image: { src: /assets/games/harvest-moon-grave-profits-pragmatic-play.png, alt: Pragmatic Play 官方 Harvest Moon – Grave Profits 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/07/Harvest-Moon-Grave-Profits_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
