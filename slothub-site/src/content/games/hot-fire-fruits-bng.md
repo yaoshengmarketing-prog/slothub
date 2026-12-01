@@ -12,6 +12,7 @@ rows: 3
 winMechanism: paylines
 winCount: 5
 summary: "BNG《火焰水果盤》（Hot Fire Fruits）採 3×3 盤面與 5 條線。官方介紹這是經典水果拉霸，三個相同符號在任一有效線上可得獎；沒有額外獎勵回合或特殊符號。RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 seoTitle: "火焰水果盤老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《火焰水果盤》（Hot Fire Fruits）採 3×3 盤面與 5 條線。官方介紹這是經典水果拉霸，三個相同符號在任一有效線上可得獎；沒有額外獎勵回合或特殊符號。"
 features: []
