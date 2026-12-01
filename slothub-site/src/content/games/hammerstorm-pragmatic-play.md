@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hammerstorm 的閃電符號可累積至不同寶箱，隨機觸發 5 次起始重轉；雷神符號與閃電同時出現也可觸發。重轉中收集區會收取金幣與閃電獎值，累積符號後擴大；Double、Expand、Spins 修改效果可增加收取次數、擴展格位或增加旋轉。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.5
 features: [respins, multiplier]
 bonusFeatures: [lightning symbols or Thor and lightning can trigger five initial respins, moving collection zone collects coin and lightning prizes up to 10000x, collected lightning expands the zone and adds spins, Double modifier collects gold symbols twice, Expand modifier grows grid to seven by seven, Spins modifier adds an extra spin symbol]

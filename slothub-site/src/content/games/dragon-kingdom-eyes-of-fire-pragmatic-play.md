@@ -7,7 +7,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dragon Kingdom – Eyes of Fire™ 是 3×3、五條賠付線的遊戲，單款頁提及 Progressive Feature。官方 RTP 為 96.50%；該功能的觸發與獎勵細節仍待進一步核實。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: []
 bonusFeatures: [Progressive Feature]
 gameId: "vs5drmystery"
