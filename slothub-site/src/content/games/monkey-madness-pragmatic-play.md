@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [classic-slots]
 summary: Pragmatic Play 官方 Monkey Madness™ 單款頁以 3×3、9 lines 描述盤面與賠線。猴子是 Wild，參與替代時可將得獎乘以 3 倍；兩隻猴子可達 9 倍，三隻猴子的獎勵最高可達投注額 1,000 倍。官方頁列示 RTP 96.53%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 winMechanism: paylines
 winCount: 9
 paylines: "9 lines"

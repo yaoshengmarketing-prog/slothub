@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [classic-slots]
 summary: Pragmatic Play 官方 Triple Tigers™ 單款頁將它描述為 3×3、1 line 的經典老虎機，列示 RTP 96.52%。官方文字沒有提供足以確認其他功能或整局最高倍數的資料。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 winMechanism: paylines
 winCount: 1
 paylines: "1 line"

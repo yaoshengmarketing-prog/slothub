@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Booster 是 3×5、二十條賠付線的遊戲。Wild 可隨機帶來倍數；Super Boost 免費旋轉會隨 Scatter 組合累積倍數，Mega Boost 與 Ultra Boost 也各有免費旋轉倍數規則。官方 RTP 為 96.47%。
+freeGameTrigger: "畫面任意位置出現3、4、5或6個SCATTER，分別觸發8、10、15或20次免費旋轉；開始前可選巨獎加速或額外加速模式，均從5次免費旋轉開始，起始WILD加速乘數分別為2x或3x。回合中每收集5個SCATTER可再得5次並升級乘數：巨獎加速依序升至5x、10x、100x；額外加速依序升至6x、12x、50x。達最高級後不再觸發下一批免費旋轉。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [Super Boost Free Spins, Mega Boost Free Spins, Ultra Boost Free Games]
 gameId: "vs20wildboost"

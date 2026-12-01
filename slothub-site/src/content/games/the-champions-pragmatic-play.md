@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Champions™ 是 5 軸 3 列、25 條賠線的足球主題老虎機。官方頁說明進球可提高得獎倍數，最高至 20 倍；Bonus Game 有五次獎勵逐步增加的罰球機會。官方頁列示 RTP 96.51%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 winMechanism: paylines

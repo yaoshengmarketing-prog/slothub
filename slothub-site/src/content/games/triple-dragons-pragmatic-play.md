@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Triple Dragons™ 中，當一次旋轉出現垂直排列的三個龍符號，龍會轉為 Wild，並啟動「Respin until you win」功能。官方頁列示 RTP 96.51%；基本盤面、賠線數與主要賠付機制尚未核實。
+freeGameTrigger: "觸發功能的堆疊符號會留在原位，其餘轉軸會一直重新旋轉，直到出現任何得獎組合；期間若再出現堆疊，也會留下並繼續重轉直到得獎。"
 features: [wild, respins]
 bonusFeatures: [Three vertically stacked dragon symbols transform into Wilds, Respin until you win feature follows the transformation]
 gameId: "vs5trdragons"

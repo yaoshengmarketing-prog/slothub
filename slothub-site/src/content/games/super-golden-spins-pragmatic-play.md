@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Super Golden Spins 單款頁列出 3×3 盤面與 9 條賠線。三個 Scatter 會開啟雙轉盤獎勵，兩個轉盤的現金獎與乘數依落點組合計算；官方頁列示 RTP 96.55%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: "3"
 rows: 3
 winMechanism: paylines

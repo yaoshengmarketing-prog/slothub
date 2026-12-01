@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Striking Hot 5 採 5x3 轉輪與 5 條支付線，以櫻桃、橙子及高獎額的 7 等經典水果機符號為主。美元符號出現三個以上時，可不受支付線位置限制而獲得獎項。官方列出的最高獎項為 5,000 倍，RTP 為 96.29%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: []
 bonusFeatures: [5x3 reels, 5 paylines, Three or more dollar symbols pay from any position, Maximum win 5000x]
 gameId: "vs5strh"

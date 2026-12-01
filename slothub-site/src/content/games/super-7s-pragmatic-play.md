@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [classic-slots, video-slots]
 summary: Pragmatic Play 官方 Super 7s™ 是 5 軸 3 列的經典風格老虎機，官方頁列示 RTP 96.50%。官方 Demo 的標題、作品圖與 5×3 盤面相符；賠付機制和其他功能尚未由官方文字核實。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 gameId: "vs5super7"

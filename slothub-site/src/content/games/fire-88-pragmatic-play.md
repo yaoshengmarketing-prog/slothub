@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Fire 88™ 是中國題材的 3 軸 3 列老虎機。官方單款頁指出它結合傳統實體機台外觀與獎勵功能，但未列出功能細節；官方頁列示 RTP 96.46%。
+freeGameTrigger: "只要畫面上出現兩個指定符號，就可觸發不帶 Wild 符號的轉軸免費旋轉；重新旋轉照常派獎。"
 reels: 3x3
 rows: 3
 features: []

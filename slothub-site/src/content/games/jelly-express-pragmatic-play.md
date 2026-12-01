@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方 Jelly Express 在 6×5 盤面以任意位置至少 8 個相同符號計獎，Tumble 可連續計獎。Train Wild 可帶最高 100 倍倍數。3 個 Coin Scatter 觸發獎勵選擇，可在 6 種免費旋轉和 Wild 倍數組合中選擇，最多 25 次免費旋轉；獎勵中 Scatter 可能啟動額外 5 次的 Super Free Spins。
+freeGameTrigger: "出現3個SCATTER符號觸發免費旋轉。開始前可選5種固定選項或神祕選項：5次搭配15x、25x、50x或100x WILD乘數；10次搭配10x、15x、25x或50x；15次搭配5x、10x、15x或25x；20次搭配3x、5x、10x或15x；25次搭配2x、3x、5x或10x；神祕選項隨機決定次數與WILD乘數。回合中SCATTER可隨機觸發超級免費旋轉，並額外加5次。"
 features: [cascading, wild, multiplier, scatter, free-spins]
 bonusFeatures: [6x5 grid, eight-plus anywhere matching symbols, tumbling reels, Train Wild multiplier up to 100x, three Coin Scatters trigger six bonus choices, up to 25 Free Spins, Super Free Spins may add five spins]
 gameId: "vs20payanyvol"

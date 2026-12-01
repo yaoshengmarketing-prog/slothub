@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dwarven Gold 單款頁描述 25 條賠線，Wild 黑貓與 Scatter 蝴蝶為主要特色。獎勵回合最多提供 33 次免費旋轉和 6 倍乘數。官方頁列示 RTP 96.64%。
+freeGameTrigger: "轉軸出現3個或更多蝴蝶SCATTER符號，可觸發獎勵回合，最多獲33次免費旋轉及6倍獎勵；回合中再出現3個或更多SCATTER，可按當前乘數取得額外免費旋轉，次數不限。"
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

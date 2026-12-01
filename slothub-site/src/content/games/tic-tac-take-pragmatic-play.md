@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Tic Tac Take 將井字遊戲與寶石符號結合，採 5 軸 3 行及 10 條支付線。星形百搭符號可替代其他符號，官方列出的最高獎金為投注額的 22,000 倍，RTP 為 96.63%。
+freeGameTrigger: "官方規則有 TIC TAC TAKE 重新旋轉功能。"
 rtp: 96.63
 features: [wild]
 bonusFeatures: [5x3 reels, 10 paylines, Wild substitution, 22000x maximum win]

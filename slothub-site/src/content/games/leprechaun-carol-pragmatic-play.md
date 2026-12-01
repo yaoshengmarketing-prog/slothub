@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Leprechaun Carol™ 是 5 軸 3 列的老虎機。Leprechaun 會隨機在轉軸帶來 Wild 與擴展符號；免費旋轉功能包含倍數、Wild 和逐步增加的得獎。官方頁列示 RTP 96.53%。
+freeGameTrigger: "免費旋轉選擇器回合從20次免費旋轉與3x乘數開始，可選蘑菇再取得次數、乘數或WILD；累積免費旋轉回合從15次及4x乘數開始，每集滿5點加5次並使乘數加1x，最高6x，之後集滿5點仍加5次。巨型符號功能另給3次免費旋轉。功能無法重新觸發。"
 reels: 5x3
 rows: 3
 features: [wild, free-spins, multiplier]

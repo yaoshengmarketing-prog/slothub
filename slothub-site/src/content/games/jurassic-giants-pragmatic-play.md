@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Jurassic Giants® 單款頁描述 4×6、4096 Ways。堆疊 Scatter 可帶來最多 250 次免費旋轉；免費旋轉期間暴龍與猛獁象相遇時，該次旋轉的總獎勵可獲得最高 4 倍乘數。官方頁列示 RTP 96.03%。
+freeGameTrigger: "任意轉軸出現10個或更多SCATTER符號觸發免費旋轉。每次免費旋轉獎金隨機乘以2、3或4倍；回合中仍可按基本遊戲相同規則再獲免費旋轉，次數不限。"
 winMechanism: ways-to-win
 winCount: 4096
 features: [scatter, free-spins, multiplier]

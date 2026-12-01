@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Hundreds and Thousands 使用 5×5 盤面及 Bar、X 符號。得獎線上出現 5 個 Free Spins 符號可觸發至多 100 次免費旋轉，期間所有得獎均乘以 2 倍；實際旋轉次數依符合條件的得獎線數決定。
+freeGameTrigger: "賠付線出現5個FREE SPINS符號時觸發免費旋轉；起始次數取決於含FREE SPINS符號的贏獎賠付線總數。回合獎金總乘數為2x。功能無法重新觸發。"
 features: [free-spins, multiplier]
 bonusFeatures: [five Free Spins symbols on winning lines trigger up to one hundred Free Spins, spin count follows the number of winning lines, all wins during the feature are multiplied by 2x]
 gameId: "vs100hsandks"

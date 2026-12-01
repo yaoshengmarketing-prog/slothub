@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
 summary: Pragmatic Play 官方 Mammoth Gold Megaways 採變動高度轉輪與 Megaways 玩法。得獎符號會移除並由新符號補入；免費旋轉期間倍數逐步提高，Wild 也可能帶有倍數。官方列出的 RTP 為 96.03%。
+freeGameTrigger: "任意位置出現3、4、5或6個BONUS符號觸發免費旋轉；3個隨機給5、6、7、8、10、12或14次，4個給6、7、8、10、12或14次，5個給7、8、10、12或14次，6個給8、10、12或14次。回合中再出現2、3、4、5或6個BONUS，分別加1、2、3、4或6次。WILD隨機帶2x或3x乘數，回合乘數表從1x開始，每次翻轉加1x。"
 winMechanism: megaways
 features: [wild, cascading, free-spins, multiplier]
 bonusFeatures: [Variable reel sizes, Tumble replaces winning symbols, Free Spins multiplier increases during bonus, Wild symbols may carry multipliers, Optional gamble can change initial Free Spins count]

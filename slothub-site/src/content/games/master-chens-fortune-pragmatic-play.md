@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Master Chen’s Fortune™ 是 5 軸 3 列、9 條賠線的老虎機，得獎組合可由左至右或由右至左形成。Wild Master Chen 可使得獎乘以 2 倍。官方頁列示 RTP 96.48%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 reels: 5x3
 rows: 3
 winMechanism: paylines

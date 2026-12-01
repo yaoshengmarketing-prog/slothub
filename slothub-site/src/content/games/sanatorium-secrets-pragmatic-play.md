@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Sanatorium Secrets 的基本及免費遊戲有擴張 Wild，1×4 Wild 可覆蓋第 2 至 5 軸並帶最高 8 倍倍數，2×4 Wild 可覆蓋第 3、4 軸並帶最高 64 倍倍數。第 1 與第 6 軸的 Hook 可把同列高價符號轉成 Wild。3 個 Scatter 可觸發 6 次免費旋轉；前置拼圖重轉會決定後續免費旋轉的最低 Wild 倍數。
+freeGameTrigger: "出現3個或更多SCATTER觸發免費旋轉；3個SCATTER加1個SUPER SCATTER則觸發超級免費旋轉。兩者均從6次開始，觸發時第3個之後每多1個SCATTER再加2次；先前拼圖功能每取得1片拼圖，再加1次免費旋轉。"
 features: [wild, multiplier, scatter, free-spins, respins]
 bonusFeatures: [1x4 expanding Wild up to 8x, 2x4 Wild up to 64x, hook transforms high-pay symbols, three Scatters trigger six Free Spins, each additional Scatter adds two spins, puzzle respins determine minimum Wild multiplier, Super Free Spins guarantee two hooks]
 gameId: "vswayssanator"
