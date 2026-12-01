@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the Tomb of the Scarab Queen™ 是 5 軸 3 列、25 條賠線的古埃及主題老虎機。Collect 符號可收集錢幣符號的數值，並有增加數值、倍數、擴展與重轉功能；官方頁列示 RTP 96.50%，官方 Demo 進入畫面標示最高 10,500 倍。
+freeGameTrigger: "第2、3和4轉軸上出現3個SCATTER符號將觸發8次免費旋轉。 在免費旋轉功能期間，第2、3和4轉軸上出現3個SCATTER符號即可重新觸發8次額外免費旋轉。次數無限制！"
 reels: 5x3
 rows: 3
 winMechanism: paylines

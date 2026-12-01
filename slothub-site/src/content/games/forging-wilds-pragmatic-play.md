@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Forging Wilds 是鐵匠鋪主題的 5×3 老虎機。三個 Scatter 啟動免費旋轉，迷你轉軸決定旋轉次數；獎勵中的 Wild 可黏著多次轉動，並帶有 2 至 10 倍倍數。
+freeGameTrigger: "螢幕任意位置出現 3、4 或 5 個 SCATTER 符號，觸發免費重新旋轉回合，並分別獲得 5、10 或 15 個 WILD 符號。"
 rtp: 96.52
 maxWinMultiplier: 10000
 volatility: high

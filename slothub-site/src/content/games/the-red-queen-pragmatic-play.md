@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Red Queen™ 以 5x3 盤面呈現童話人物與堆疊符號。皇后重新旋轉可能在轉輪上加入 Wild 並解鎖第六軸；三個 Scatter 可觸發五次免費旋轉，同時增加一列成為 5x4 盤面。
+freeGameTrigger: "出現3個或4個BONUS符號可觸發免費旋轉功能。 如果在第六轉軸上出現了BONUS符號，則會觸發免費旋轉功能。 回合開始之前會出現一個時鐘，上面會顯示將為回合獎勵的旋轉次數。 時鐘指針會轉動並在整點處停止，從而隨機獎勵等於對應小時數的免費旋轉次數， 或者將等於小時數的旋轉次數添加到免費旋轉總次數中。 +1旋轉 - 額外獎勵一次免費旋轉。"
 features: [free-spins, wild, scatter, respins]
 bonusFeatures: [5x3 base grid, Stacked symbols increase win ways, Queen respin can award Wilds and unlock sixth reel, Three Scatters trigger five Free Spins, Free Spins add a row to create 5x4 grid]
 gameId: "vswaysredqueen"

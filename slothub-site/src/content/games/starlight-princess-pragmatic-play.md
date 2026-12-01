@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 summary: Pragmatic Play 官方將 Starlight Princess 列為高波動 Slot；8 個以上相同符號可在任意位置得獎，Tumble 後的倍數符號最高為 500 倍。4 個以上 Scatter 觸發 15 次免費旋轉，免費旋轉期間的得獎倍數會累加。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 回合將從15次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 rtp: 96.50
 volatilityOriginal: highly-volatile
 volatilityNormalized: high

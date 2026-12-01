@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Peak Power™ 採 5x3 盤面、10 條支付線，得獎線可附帶倍數。三個 Scatter 可開啟免費旋轉，期間中獎線倍數可大幅提高；官方列出的 RTP 為 96.02%。
+freeGameTrigger: "出現3、4或5個SCATTER符號即可分別觸發10、12或14次免費旋轉。 在免費旋轉回合期間，所有賠付線上都會至少隨附最小5x乘數。 在任何免費旋轉時，更大的乘數會隨機出現並隨附在賠付線上。 可能更大的乘數包括：10x、100x、200x、300x、400x、500x或1000x。 功能無法被重新觸發。"
 features: [multiplier, scatter, free-spins]
 bonusFeatures: [5x3 grid and 10 paylines, Winning lines can carry multipliers, Three Scatters trigger Free Spins, Free Spins line multipliers can exceed 100x per winning combination]
 gameId: "vs10powerlines"

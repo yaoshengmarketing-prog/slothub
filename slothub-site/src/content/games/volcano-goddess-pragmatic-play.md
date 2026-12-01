@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Volcano Goddess 的 Wild 可隨機啟動四種獎項之一，Scatter 自帶最高 1,000 倍獎值。出現至少六個 Scatter 時可選擇 Respin 或免費旋轉：Respin 從六次開始，由固定的金色、綠色 Scatter 收集獎值，填滿盤面另得 5,000 倍 Grand；免費旋轉中金色 Scatter 同時是 Wild，三個 Scatter 可再增加三次。官方最高獎金為 20,000 倍。
+freeGameTrigger: "基本遊戲出現6個或更多SCATTER符號可觸發功能；回合開始前可在重新旋轉與免費旋轉中選擇。免費旋轉從8次開始，回合期間出現3個或更多SCATTER可再獲3次；基本遊戲畫面被SCATTER填滿時，也會自動觸發免費旋轉。"
 features: [wild, scatter, respins, free-spins, jackpot, cash-collection]
 bonusFeatures: [six or more Scatters offer Respins or Free Spins, Respins start with six and gold or green Scatters collect values, full grid awards five thousand times Grand jackpot, Free Spins remove lowest paying symbols and gold Scatters act as Wilds, three Scatters award three extra Free Spins]
 gameId: "vswaysvlcgds"

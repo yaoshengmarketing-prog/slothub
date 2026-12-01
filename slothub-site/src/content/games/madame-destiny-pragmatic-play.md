@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Madame Destiny™ 是 5 軸 3 列的老虎機。Madame Destiny Wild 參與得獎時使其乘以 2 倍；至少三個 Scatter 可觸發 15 次免費旋轉，免費旋轉中的得獎乘以 3 倍，並可再次觸發。官方頁列示 RTP 96.50%。
+freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER符號可觸發15次免費旋轉。 在免費旋轉回合中，屏幕任意位置出現3個或更多SCATTER符號都將獎勵15次額外的免費旋轉。次數無限制！"
 reels: 5x3
 rows: 3
 features: [wild, scatter, free-spins, multiplier]

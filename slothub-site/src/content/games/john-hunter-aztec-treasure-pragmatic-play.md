@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the Aztec Treasure™ 是可變 Ways 賠付的老虎機。免費旋轉中的古書功能可讓所有得獎最高乘以 10 倍；官方頁列示 RTP 96.50%。官方 Demo 以 Aztec Treasure 作為頁面標題，遊戲畫面顯示完整名稱與同一 gameSymbol。
+freeGameTrigger: "轉軸上的任意位置出現3個BONUS符號可觸發免費旋轉功能。 免費旋轉功能開始時會隨機獎勵以下可能的免費旋轉次數： 3x BONUS符號獎勵5、10、15、20或25次免費旋轉 4x BONUS符號獎勵10、15、20或25次免費旋轉 5x BONUS符號獎勵15、20或25次免費旋轉 免費旋轉功能期間出現2個或更多BONUS 符號會獎勵更多免費旋轉次數。會隨機獎勵以下可能的免費旋轉次數： 2x BONUS符號獎勵3、4、5、10或15次免費旋轉 3x BONUS符號獎勵4、5、10或15次免費旋轉 4x BONUS符號獎勵5、10或15次免費旋轉 5x BONUS符號獎勵10或15次免費旋轉。重新觸發的所有旋轉都有與重新觸發該功能的旋轉相同的乘數，並且會立即開始旋轉。"
 winMechanism: ways-to-win
 features: [free-spins, multiplier]
 bonusFeatures: [Ancient book in Free Spins multiplies all wins up to 10x]

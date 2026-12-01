@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Slot。一般 Wild 可帶最高 100 倍倍數，中央軸的 Rat King Wild 可帶最高 500 倍；多個參與同一得獎組合的 Wild 倍數會相加。Rat King Wild 每次出現還會觸發一項變化；3 至 5 個 Scatter 可觸發不同的獎勵版本，各提供初始 10 次免費旋轉。
+freeGameTrigger: "出現3、4或5個SCATTER符號即可觸發免費旋轉功能，分別對應BLOOD RITUAL、BLOOD PACT或BLOOD LUST免費旋轉變體。 在回合期間出現3個或更多SCATTER符號將再次觸發功能並贏得5次額外免費旋轉。 任一變體皆從10次免費旋轉開始。"
 features: [wild, multiplier, scatter, free-spins]
 bonusFeatures: [standard wild up to 100x, centre-reel Rat King wild up to 500x, four Rat King modifiers, 3-5 Scatter, three free-spin variants]
 gameId: "vswaysratking"

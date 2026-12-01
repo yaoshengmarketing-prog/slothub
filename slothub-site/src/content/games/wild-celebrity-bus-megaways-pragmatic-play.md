@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Celebrity Bus Megaways™ 以倫敦雙層巴士為主題，採六軸可變高度盤面與連續消除。四個 Scatter 可觸發八次免費旋轉；期間每次中獎使乘數增加 1x，兩個 Scatter 可再加五次旋轉。
+freeGameTrigger: "出現4、5或6個SCATTER符號即可分別觸發8、10或12次免費旋轉。 如果在重新旋轉功能結束時屏幕上出現4、5或6個SCATTER，則會觸發免費旋轉功能。 在回合期間出現3個或更多SCATTER符號可觸發5次額外免費旋轉。 回合從1x獎金乘數開始。在免費旋轉功能期間，每次翻轉都會讓乘數增大1x直至回合結束， 最大可達到50x乘數。在每次翻轉後，該翻轉的總獎金將乘以當前的獎金乘數。"
 features: [free-spins, wild, scatter, cascading]
 bonusFeatures: [Six variable-height reels, Cascading wins, Four Scatters trigger eight Free Spins, Bonus multiplier increases by 1x after each win, Two Scatters during bonus award five extra spins]
 gameId: "vswaysrsm"

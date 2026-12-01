@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方原作 The Dog House 採 5×3 盤面、20 條賠線；第 2 至 4 軸的 Wild 帶倍數，3 個爪印符號可觸發免費旋轉，期間有黏著 Wild。官方發布稿指出整局最高可達投注的 6,750 倍。
+freeGameTrigger: "轉軸1、3和5上出現3個BONUS符號將觸發免費旋轉回合。 3x3轉軸方格將自動旋轉，以顯示每一格的免費旋轉次數。每格隨機顯示1、2或3次免費旋轉，九格次數相加即為本回合獲得的總次數。 功能無法重新觸發。"
 rtp: 96.51
 maxWinMultiplier: 6750
 maxWinLabelOriginal: "up to 6,750x the original stake"

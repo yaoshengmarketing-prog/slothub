@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild West Duels 採 5x5 盤面、15 條支付線。Lost Relic 獎勵可取得 Wild 與倍數；Duel 提供帶倍數的擴展 Wild 軸，Beer 免費旋轉則保留帶倍數的 Wild。
+freeGameTrigger: "出現3個或更多啤酒遊戲SCATTER符號可觸發啤酒遊戲免費旋轉。回合會獎勵10次免費旋轉。 出現3個或更多決鬥SCATTER符號可觸發決鬥免費旋轉。回合會獎勵10次免費旋轉。 出現3個或更多失落遺蹟SCATTER符號可觸發失落遺蹟免費旋轉。 回合會獎勵3次免費旋轉。 回合開始之前會出現一個由25個鏟子組成的網格。挑選9個鏟子，以便收集隨機數量的保證WILD和隨機乘數，它們將適用於後續免費旋轉。可能的WILD個數包括： 1、2、3或5。可能的乘數包括：1x、2x、3x或5x。 功能無法被重新觸發。"
 features: [wild, multiplier, free-spins, sticky-symbols]
 bonusFeatures: [5x5 grid and 15 paylines, Lost Relic bonus reveals Wilds and multipliers for three spins, Duel bonus offers ten spins with expanding multiplier Wild reels, Beer bonus holds multiplier Wilds across ten Free Spins]
 gameId: "vs20pistols"

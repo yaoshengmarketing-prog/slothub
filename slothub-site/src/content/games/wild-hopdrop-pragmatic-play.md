@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: cluster-pays
 summary: Pragmatic Play 官方 Wild Hop&Drop 採 6x6 盤面，六個以上相同符號形成群組即可得獎。一般 Wild 與隨機出現的巨型青蛙 Wild 都能幫助形成群組，後者最大可達 6x6。四個以上獎勵符號開啟六次免費旋轉；期間每再收集四個獎勵符號，青蛙 Wild 會變大並增加旋轉次數，直到填滿盤面。官方列出的最高獎項為 5,000 倍，RTP 為 96.46%。
+freeGameTrigger: "4個或更多BONUS即可觸發免費旋轉回合。 回合將從6次免費旋轉開始。 免費旋轉中出現的所有BONUS符號都會被收集，直至回合結束。每收集4個BONUS 符號即可重新觸發功能，隨機獎勵1-3次免費旋轉， 並且漫遊WILD符號會逐漸遞增成2x2、3x3、4x4、5x5和6x6。最後一級時會始終添加1次免費旋轉。"
 features: [wild, free-spins, scatter]
 bonusFeatures: [6x6 grid, Six or more matching symbols form a cluster win, Random giant frog Wild can reach 6x6, Four Bonus symbols award six Free Spins, Each four additional Bonus symbols grow frog Wild and add spins, Maximum win 5000x]
 gameId: "vs20mparty"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Treasure Wild 是 20 條賠付線的尋寶主題遊戲。官方單款頁指出免費旋轉期間可收集最高 50 倍的 Money 符號值，Wild 出現時發放收集金額；頁面列出 RTP 96.53%。
+freeGameTrigger: "出現5個或更多現金符號可觸發免費旋轉回合。 回合將從9次免費旋轉開始。 免費旋轉回合不能重複觸發。"
 features: [wild, free-spins]
 bonusFeatures: [Money symbol collection]
 gameId: "vs20trsbox"

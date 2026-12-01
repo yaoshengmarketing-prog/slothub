@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Starlight Princess 1000™ 採五軸六列盤面，得獎符號會消除並由上方補入新符號。倍率符號可能在任一旋轉出現，參與得獎的倍率會在消除後合併計算；至少四個 Scatter 可啟動免費旋轉。
+freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得免費旋轉功能。 回合將從15次免費旋轉開始。 只要在免費旋轉回合期間出現3個或更多SCATTER符號，即可獲得5次額外的免費旋轉。"
 rtp: 96.50
 features: [free-spins, cascading, multiplier, scatter]
 bonusFeatures: [5x6 grid with unlimited consecutive tumbles, multiplier symbols range from x2 to x1000, four or more Scatters trigger Free Spins, bonus multipliers are collected through the round]

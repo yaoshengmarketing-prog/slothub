@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pinup Girls 採 4x5 盤面，第 2 至 4 軸的隨機位置可在十次旋轉週期中提高倍數。Wild 可代替其他符號；免費旋轉期間 Wild 也能啟用倍數。官方列出的 RTP 為 96.44%。
+freeGameTrigger: "出現3、4或5個SCATTER符號即可分別觸發10、15或20次免費旋轉。 功能無法重新觸發。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [4x5 grid, Random multiplier positions on middle three reels, Multipliers increase during a ten-spin cycle, Wilds unlock multipliers during Free Spins]
 gameId: "vs20ltng"

@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Eye of Cleopatra 採 5 軸 4 行的埃及主題畫面，以法老、蛇及鳥等符號呈現。百搭符號可替代其他符號組成獎項；官方將其描述為高波動遊戲，最高獎金為投注額的 4,000 倍，RTP 為 96.50%。
+freeGameTrigger: "畫面任意位置出現3、4或5個SCATTER符號可觸發免費旋轉。回合開始前可從四種選項中選擇：3／4／5個SCATTER分別給6／12／18次免費旋轉，回合中只出現8盞燈圖案；或給8／16／24次，只出現6盞燈圖案；或給10／20／30次，只出現4盞燈圖案；神祕選項則從上述可能次數中隨機抽取，每次免費旋轉隨機出現其中一種圖案。回合中再次出現3個或更多SCATTER，可依所選選項再次獲得相應免費旋轉次數。"
 rtp: 96.5
 maxWinMultiplier: 4000
 releaseDate: 2022-04-18

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dragon King Hot Pots 是五軸三列遊戲。三個以上 Scatter 可啟動 Dragon Mini Slots；一或兩個 Scatter 也有隨機啟動機會。獎勵中不同顏色的 8 組合會給予不同即時獎勵，直到鑽石符號出現。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [scatter, multiplier]
 bonusFeatures: [three or more Scatters trigger Dragon Mini Slots, one or two Scatters may randomly trigger it, matching eights award instant prizes until a diamond ends the feature]
 gameId: "vs10dkinghp"

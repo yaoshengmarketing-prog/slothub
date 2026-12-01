@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Jane Hunter and the Mask of Montezuma™ 採阿茲特克主題 5x3 盤面與 10 條賠付線。三個古墓 Scatter 可觸發十次免費旋轉；期間收集高獎值符號，可提升即時獎金的數值。
+freeGameTrigger: "出現3、4或5個SCATTER符號即可分別觸發10、15或20次免費旋轉。 回合期間出現3、4或5個SCATTER符號將重新觸發功能並分別獲得10、 15或20次額外免費旋轉。"
 features: [free-spins, scatter]
 bonusFeatures: [5x3 grid, 10 paylines, Three Aztec tomb Scatters trigger ten Free Spins, Collector symbol gathers instant cash prizes from high paying symbols, Progressive collection meter upgrades instant cash prizes]
 gameId: "vs10jnmntzma"
