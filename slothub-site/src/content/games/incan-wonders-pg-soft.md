@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方資料顯示 Incan Wonders 是 3 軸、3 列老虎機，RTP 96.74%、低波動度，最高可贏 4,500 倍。兩軸出現相同圖案時可獲得重轉直到中獎；全畫面中獎可觸發倍數功能，倍數最高 90 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "官方規則載明本遊戲有直到得獎為止的重新旋轉（respin until win）。"
 rtp: 96.74
 volatilityOriginal: Low
 volatilityNormalized: low

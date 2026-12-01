@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Gem Saviour Sword 是5 軸、1 列的電子遊戲，列 RTP 95.54%、Medium 波動度及最高可贏 400 倍。官方說明指出 Cat 圖示可觸發重轉，2 至 4 軸的 3 個 Sword 圖示可觸發獎勵轉盤。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "官方規則載明本遊戲有 Bonus Wheel 與 Bonus Respin。"
 volatility: medium
 rtp: 95.54
 volatilityOriginal: Medium

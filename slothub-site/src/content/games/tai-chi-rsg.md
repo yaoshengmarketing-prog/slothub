@@ -6,7 +6,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "出現太極百搭符號時，會擴展至整個轉輪並鎖定，同時啟動重轉遊戲；重轉中若再出現其他太極符號，可再次觸發重轉。"
 summary: RSG 官方單款頁確認《太極》為老虎機，標示10線及最高 200 倍。
 maxWinMultiplier: 200
 maxWinLabelOriginal: "最大倍數 200X"

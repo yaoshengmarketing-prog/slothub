@@ -4,7 +4,7 @@ originalName: "Cash Mania"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "中軸出現 Free Spin 符號，且左、右軸符號相符時，觸發免費旋轉功能，次數為中軸所示的 5、10 或 20 次；期間同樣條件可再次觸發。"
 summary: "PG SOFT 官方資料顯示 Cash Mania 是 3 軸、1 列老虎機，RTP 96.75%、高波動度，最高可贏 2,000 倍。當中間轉軸的圖案與左右轉軸圖案相同即可得獎，倍數最高 100 倍。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.75
 volatility: high

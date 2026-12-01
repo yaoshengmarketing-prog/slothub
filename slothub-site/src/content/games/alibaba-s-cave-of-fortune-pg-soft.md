@@ -4,7 +4,7 @@ originalName: "Alibaba's Cave of Fortune"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "任意位置出現 6 個或更多 Coin 符號，觸發 Bonus 功能並獲得 3 次獎勵旋轉（bonus spins）。"
 summary: "PG SOFT 官方資料顯示 Alibaba's Cave of Fortune 是 5 軸、3 列老虎機，RTP 96.77%、高波動度，最高可贏 10,000 倍。Collector 圖案可收集不同價值的 Coin；6 個以上 Coin 觸發 Bonus 並給 3 次獎勵旋轉，Collector 還可重設旋轉計數。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.77
 volatility: high

@@ -4,7 +4,7 @@ originalName: "Fortune Mouse"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "可觸發 Fortune Mouse 功能；第 1、3 軸會一直重轉，直到出現得獎組合。"
 summary: "PG SOFT 官方單款頁確認 Fortune Mouse 是3 軸、3 列的電子遊戲，列 RTP 96.96%、Medium 波動度及最高可贏 1,000 倍。官方玩法說明提及Wild 符號、重轉。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.96
 volatility: medium

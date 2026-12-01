@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: PG SOFT 官方單款頁確認 Prosperity Lanterns 是 5 軸、3 列電子遊戲，列 RTP 96.77%、High 波動度及最高可贏 10,000 倍。主遊戲出現至少 6 個 Prize 符號可觸發 3 次獎勵旋轉；獎勵功能中被 Prize 符號填滿的列，會依最右軸倍數放大，最高 x1000。官方未明列賠線或 Ways 數，本站保留缺值。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "主遊戲出現至少 6 個 Prize 符號，觸發 Bonus 功能並獲得 3 次獎勵旋轉（bonus spins）。"
 rtp: 96.77
 volatilityOriginal: High
 volatilityNormalized: high

@@ -7,7 +7,7 @@ relatedGames: []
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Rabbit 功能，並獲得 8 次 Fortune Spins；期間轉軸只會出現 Prize 符號。"
 summary: PG SOFT 的 3 軸、10 條賠線作品；官方 Game Information 記錄 3／4／3 列盤面、RTP 多版本、Medium 波動度、5,000× 上限與 Wild。
 rtp: 96.75
 rtpVariants: [94, 95, 96.75, 97, 98, 99, 100]

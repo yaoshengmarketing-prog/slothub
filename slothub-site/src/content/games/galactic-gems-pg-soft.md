@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Galactic Gems 是5 軸、5 列的電子遊戲，列 RTP 96.74%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及獎勵功能、重轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "官方規則載明本遊戲有重新旋轉，以及帶倍數的 Bonus Respins。"
 releaseDate: 2020-11-24
 volatility: medium
 rtp: 96.74

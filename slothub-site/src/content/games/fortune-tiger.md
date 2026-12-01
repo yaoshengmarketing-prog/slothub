@@ -7,7 +7,7 @@ relatedGames: []
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Tiger 功能；期間轉軸只會出現隨機選定的符號、Wild 或空白。若再出現額外符號（選定符號或 Wild），全部轉軸會再重轉，已出現的符號留在原位，直到沒有新符號才結束並派獎。"
 summary: PG SOFT 的 3×3、5 條賠線老虎機，官方規則記錄 Respins、倍數、Wild 與 Fortune Tiger Feature。
 rtp: 96.81
 rtpVariants: [94, 95, 96.81, 97, 98, 99, 100]

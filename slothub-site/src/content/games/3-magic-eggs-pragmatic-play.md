@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: 官方規則沒有免費遊戲功能
+freeGameTrigger: "收集綠、紅、藍色龍蛋後，可能隨機觸發重新旋轉功能，並依顏色新增對應的收集、Jackpot 或倍數列。"
 name: 3 Magic Eggs
 originalName: 3 Magic Eggs
 aliases: []

@@ -17,7 +17,7 @@ rtpVariants: [96.49]
 image: { src: /assets/games/day-of-dead-pragmatic-play.png, alt: Pragmatic Play 官方 Day of Dead 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/Day-of-Dead_339x180-2.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "出現 3 個 SCATTER 符號，觸發免費重新旋轉功能；SCATTER 在基本遊戲中只出現在第 1、3、5 軸。回合開始已有 2 個可收集 WILD，會變成擴展 WILD；只要畫面上還有行走擴展 WILD，就會繼續重新旋轉，沒有固定次數。"
 source: { label: Pragmatic Play 官方 Day of Dead 單款頁, url: "https://www.pragmaticplay.com/en/games/day-of-dead/", checkedAt: 2026-11-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/day-of-dead/", checkedAt: 2026-11-09 }
