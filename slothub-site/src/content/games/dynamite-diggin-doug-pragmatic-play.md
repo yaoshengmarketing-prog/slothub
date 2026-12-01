@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 SCATTER 符號可觸發重新旋轉功能並從「探礦」級別開始；觸發旋轉出現 8、9 或 10 個炸藥符號時，可從青銅、白銀或黃金級別開始；起始獲得 3 次重新旋轉。"
 name: Dynamite Diggin Doug
 displayNameZhHant: 勁爆礦工德哥
 originalName: Dynamite Diggin Doug

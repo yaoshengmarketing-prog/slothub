@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面出現至少 8 個現金符號，即觸發「幸運百寶袋」功能，起始獲得 3 次重新旋轉；每新增現金符號，次數重設為 3 次。"
 name: Pirate Gold Deluxe™
 originalName: Pirate Gold Deluxe™
 aliases: [Pirate Gold Deluxe]

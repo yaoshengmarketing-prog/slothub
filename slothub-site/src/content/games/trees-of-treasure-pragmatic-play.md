@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面任意位置出現至少 3 個 SCATTER 符號，觸發「現金重新旋轉」功能，起始獲得 3 次重新旋轉；每新增現金符號，次數重設為 3 次。"
 name: Trees of Treasure
 displayNameZhHant: 招財樹
 originalName: Trees of Treasure

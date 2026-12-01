@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 SCATTER 符號觸發重新旋轉功能，起始獲得 1 次重新旋轉；每新增 CHIP 符號再獎勵 1 次。"
 name: Lucky Dice
 displayNameZhHant: 幸運骰子
 originalName: Lucky Dice

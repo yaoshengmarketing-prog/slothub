@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現藍色、紅色或紫色獎勵硬幣並被寶箱收集時，可能隨機觸發「寶箱重新旋轉」功能；一般起始為 3 次重新旋轉，LONGEVITY 變換器啟動時為 4 次。"
 name: Chests of Cai Shen 2
 displayNameZhHant: 財神聚寶盒2
 originalName: Chests of Cai Shen 2

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現綠色、藍色或紅色獎勵硬幣並被福罐收集時，可能隨機觸發「福罐重新旋轉」功能；一般起始為 3 次重新旋轉，藍色生命福罐變換器啟動時為 4 次。"
 name: Lucky’s Wild Pub
 displayNameZhHant: 瘋狂好運酒吧
 originalName: Lucky’s Wild Pub

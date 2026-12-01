@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 BONUS 符號觸發「洗劫銀行重新旋轉」功能，起始獲得 3 次重新旋轉；每出現特殊符號，次數重設為 3 次。"
 name: Empty the Bank
 displayNameZhHant: 盜空銀行
 originalName: Empty the Bank

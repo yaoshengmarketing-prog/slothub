@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面出現至少 3 個 BONUS 符號觸發獎勵功能，起始獲得 3 次重新旋轉；每出現現金符號，次數重設為 3 次。"
 name: Mighty Munching Melons
 displayNameZhHant: 大啖甜瓜
 originalName: Mighty Munching Melons
