@@ -7,7 +7,6 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: []
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方將《皇冠5PK》列為老虎機，玩法是先取得五張牌，選擇保留後換牌，再依最終牌型計算獎勵；官方亦介紹比倍功能。官方單款頁標示最高 1000 倍，未顯示 RTP 或波動度。
 maxWinMultiplier: 1000
 maxWinLabelOriginal: "最大倍數 1000X"

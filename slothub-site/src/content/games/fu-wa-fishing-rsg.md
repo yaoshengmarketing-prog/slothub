@@ -6,7 +6,6 @@ relatedGames: []
 provider: rsg
 primaryType: fishing-games
 subtypes: []
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方將《福娃捕魚》（Game ID 3002）列為捕魚機，頁面標示最高倍數 6000X。官方介紹提到海底魚種、隨機獎勵的永生魚、寶藏道具與可發射免費子彈的巨焰龍炮；介紹中的元寶 1000 倍屬單一獎勵，與整款最高倍數分開看。
 maxWinMultiplier: 6000
 maxWinLabelOriginal: "最大倍數 6000X"

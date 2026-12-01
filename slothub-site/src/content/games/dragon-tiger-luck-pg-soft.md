@@ -4,7 +4,6 @@ originalName: "Dragon Tiger Luck"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: "PG SOFT 官方單款頁確認 Dragon Tiger Luck 是3 軸、2 列的電子遊戲，列 RTP 96.94%、Low 波動度及最高可贏 200 倍。官方玩法說明提及倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
 rtp: 96.94
 volatility: low

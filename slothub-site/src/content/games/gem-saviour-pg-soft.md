@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 Gem Saviour 是電子遊戲，列 RTP 96.82%、Medium 波動度及最高可贏 1,000 倍。官方敘述稱為 Match Four 作品，提及連續組合與重轉；未明列賠線或 Ways 數。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "官方規則載明本遊戲有連續消除與重新旋轉（re-spins）。"
 volatility: medium
 rtp: 96.82
 volatilityOriginal: Medium

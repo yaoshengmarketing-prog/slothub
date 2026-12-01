@@ -4,7 +4,7 @@ originalName: "Fortune Gods"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "Fortune Gods 現身時，可獲得充滿 Wild 的重新旋轉（respins filled with Wilds）。"
 summary: "PG SOFT 官方單款頁確認 Fortune Gods 是電子遊戲，列 RTP 95.04%、High 波動度及最高可贏 3,600 倍。官方長述明列 15 線，賠線可由左至右及由右至左計算，另有充滿 Wild 的重轉。"
 releaseDate: 2018-08-11
 volatility: high

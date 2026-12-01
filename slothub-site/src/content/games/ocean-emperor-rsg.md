@@ -6,7 +6,6 @@ relatedGames: []
 provider: rsg
 primaryType: fishing-games
 subtypes: []
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 summary: RSG 官方將《八爪天下海霸王》（Game ID 3001）列為捕魚機，頁面標示最高倍數 1800X。官方介紹提到捕捉八爪王皇帝可觸發轉盤，並有巨焰龍炮免費子彈；轉盤的 60 至 300 倍是局部獎勵範圍，與整款最高倍數不同。
 maxWinMultiplier: 1800
 maxWinLabelOriginal: "最大倍數 1800X"

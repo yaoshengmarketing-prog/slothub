@@ -17,7 +17,7 @@ releaseDate: 2021-11-04
 image: { src: /assets/games/big-juan-pragmatic-play.png, alt: "Pragmatic Play 官方 Big Juan 遊戲圖", sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/Big-Juan_339x180.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "出現 3 個或更多皮納塔，觸發嘉年華免費遊戲。"
 source: { label: "Pragmatic Play 官方 Big Juan 單款頁", url: "https://www.pragmaticplay.com/en/games/big-juan/", checkedAt: 2026-11-29 }
 sources:
   - { label: "Pragmatic Play 官方 Big Juan 單款玩法", url: "https://www.pragmaticplay.com/en/games/big-juan/", checkedAt: 2026-11-29 }

@@ -15,7 +15,7 @@ gameId: "vs10chillihmr"
 image: { src: /assets/games/chilli-heat-spicy-spins-pragmatic-play.png, alt: Pragmatic Play 官方 Chilli Heat Spicy Spins 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/07/Chilli-Heat-Spicy-Spins_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "出現 3 個 SCATTER 符號，觸發重新旋轉功能；SCATTER 出現在第 1、3、5 軸。"
 source: { label: Pragmatic Play 官方 Chilli Heat Spicy Spins 單款頁, url: "https://www.pragmaticplay.com/en/games/chilli-heat-spicy-spins/", checkedAt: 2026-11-02 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/chilli-heat-spicy-spins/", checkedAt: 2026-11-02 }

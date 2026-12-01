@@ -5,7 +5,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 summary: "PG SOFT 官方單款頁確認 The Great Icescape 是5 軸、5 列的電子遊戲，列 RTP 96.33%、Medium 波動度及最高可贏 50,000 倍。官方玩法說明提及獎勵功能、重轉、倍數。官方未明列賠線或 Ways 數，本站保留缺值。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "主遊戲每次出現得獎組合可獲得一次重新旋轉；Bonus Respin 期間若再出現得獎組合，可再獲得 Bonus Respin，獎金乘以當前倍數。"
 rtp: 96.33
 volatilityOriginal: Medium
 volatilityNormalized: medium
