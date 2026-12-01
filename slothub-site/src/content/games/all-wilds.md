@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 的 40 Paylines 作品；官方 Guide 明示固定連線規則與 Free Game 內的滿滾輪 Wild 複製，官方資料欄另保存 96.03 RTP、High 及 maximum_win 3000。
+freeGameTrigger: "第 3、4、5 轉輪出現 3 個 SCATTER 圖標，觸發 8 場免費遊戲並贏得總押注 2 倍；免費遊戲中可再獲得免費遊戲，最多 100 場。"
 rtp: 96.03
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 153 收錄 Six Candy（六顆糖），標示 RTP 96.14%、High 波動及整體最高 2,000 倍。官方遊戲說明指出收集至少六個 Scatter 有機會觸發免費遊戲，並提到獎勵倍數最高 15 倍；15 倍是玩法中的局部倍數，不取代目錄標示的整體最高倍數。
+freeGameTrigger: "任意位置出現 6 個以上糖果扭蛋機分散圖標，獲得 10 場免費遊戲；免費遊戲得分依觸發時的分散圖標數量加乘倍數（例如 7 個為 7 倍），最高 15 倍；免費遊戲中不能再觸發。"
 rtp: 96.14
 volatility: high
 volatilityOriginal: High

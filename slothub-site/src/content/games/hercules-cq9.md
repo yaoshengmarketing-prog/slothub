@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 161 收錄 Hercules（大力神），標示 RTP 95.94%、High 波動及整體最高 3,000 倍。官方敘述指出任何中獎會觸發圖示消除；Golden Fist 圖示獎勵提到總投注額的 250 倍，這是局部玩法數值，不取代目錄的整體最高倍數。
+freeGameTrigger: "任意位置出現 3、4 或 5 個金拳免費遊戲圖標，分別觸發 12、16 或 20 場免費遊戲，並贏得總押注 5、25 或 250 倍；免費遊戲圖標只出現在主遊戲，免費遊戲中無法再觸發。免費遊戲中的百搭變為雙倍百搭，每次消除另加得分倍數。"
 rtp: 95.94
 volatility: high
 volatilityOriginal: High

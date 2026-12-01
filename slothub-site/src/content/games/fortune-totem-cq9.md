@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 148 收錄 Fortune Totem（有如神柱），標示 RTP 96.10%、High 波動及整體最高 8,000 倍。官方描述稱畫面出現五個 SC 圖示可得十次免費遊戲及至多 50 倍獎勵，整列 WILD 可鎖定至免費遊戲結束。美國出口唯讀 Demo 顯示相符標題、243 WAY 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "任意位置出現 3、4 或 5 個酋長免費遊戲圖標，觸發 10 場免費遊戲，並分別贏得總押注 2、5 或 50 倍；免費遊戲中再出現 3 個以上可再獲得 5 場，最多累積 25 場，滿轉輪百搭會鎖定到免費遊戲結束。"
 rtp: 96.10
 volatility: high
 volatilityOriginal: High

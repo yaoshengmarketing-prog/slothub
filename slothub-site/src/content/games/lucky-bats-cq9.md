@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 10 收錄 Lucky Bats（五福临门），標示 RTP 96.02%、Low 波動及整體最高 3,000 倍。官方敘述指出採 243 Ways，圖示可堆疊，免費遊戲的轉輪只出現高賠付圖示。美國出口唯讀 Demo 顯示 Lucky Bats、243 WAYS、五欄三列轉輪及操作介面，未實際旋轉或投注。
+freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個財門免費遊戲圖標，觸發 10 場免費遊戲，並分別贏得總押注 5、10 或 50 倍；免費遊戲中只留大獎、百搭與免費遊戲圖標，出現免費遊戲圖標可再加場，最多 100 場。"
 rtp: 96.02
 volatility: low
 volatilityOriginal: Low

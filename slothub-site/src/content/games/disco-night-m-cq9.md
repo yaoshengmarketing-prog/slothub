@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 137 收錄 Disco Night M（直式蹦迪），標示 RTP 96.18%、High 波動及整體最高 5,000 倍。官方敘述指出這是直式畫面設計，Golden Diamond 圖示可觸發免費遊戲並決定獎勵倍數，局部最高 150 倍。美國出口唯讀 Demo 顯示 Disco Night M 標題、243 Ways、轉輪與操作介面，未實際旋轉或投注。
+freeGameTrigger: "出現 5 顆以上金鑽，進入 12 場免費遊戲；5 顆時獎勵倍數從 1 倍起、每場加 1 倍，7 顆時從 3 倍起、每場加 3 倍，最高 150 倍。免費遊戲中再出現 5 顆金鑽可再加 12 場，最多 50 場。"
 rtp: 96.18
 volatility: high
 volatilityOriginal: High

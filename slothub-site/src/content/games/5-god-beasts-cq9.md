@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 117 收錄 5 God beasts（官方中文原文「东方神起」），標示 RTP 96.04%、Low 波動及整體最高 3,000 倍。官方敘述稱遊戲採 243 Ways 與五級成就玩法：收集 Wild 可升級對應的給獎圖示；免費遊戲中五種特定圖示會向上延伸。
+freeGameTrigger: "由最左轉輪起連續出現 3 個以上八卦分散圖標，進入免費遊戲；進場前可從 5 種組合中挑選，分別為 12、10、8、6 或 4 場，各搭配不同的神獸大獎圖標與倍數。"
 rtp: 96.04
 volatility: low
 volatilityOriginal: Low

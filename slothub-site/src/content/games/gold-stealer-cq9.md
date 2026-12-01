@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 130 收錄 Gold Stealer（偷金妹子），標示 RTP 96.15%、Medium 波動及整體最高 1,000 倍。官方敘述提到 25 次免費遊戲與 25 倍局部獎勵，亦可能隨機出現整軸 Wild 圖示。美國出口唯讀 Demo 顯示 Gold Stealer、40 LINES、五欄四列轉輪與操作介面；未實際旋轉或投注。
+freeGameTrigger: "出現 3 個以上金庫圖標，進入免費遊戲，最多 25 場並贏得最多總押注 25 倍，3 個時為 7 場與 3 倍；免費遊戲中再出現 3 個以上金庫圖標可再獲得場次與得分，最多累計 100 場。"
 rtp: 96.15
 volatility: medium
 volatilityOriginal: Medium

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 8 收錄 So Sweet（甜蜜蜜），標示 RTP 96.11%、High 波動及整體最高 6,000 倍。官方敘述指出糖果主題，免費遊戲中的中獎組合可乘以三倍。美國出口唯讀 Demo 顯示 SO SWEET、243 WAYS、五欄三列轉輪及操作介面，未實際旋轉或投注。
+freeGameTrigger: "任意位置出現 3、4 或 5 個咖啡糖分散圖標，分別獲得 10、15 或 25 場免費遊戲；免費遊戲中所有連線得分乘 3 倍。"
 rtp: 96.11
 volatility: high
 volatilityOriginal: High

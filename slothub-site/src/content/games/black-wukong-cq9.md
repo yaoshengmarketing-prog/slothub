@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 158 收錄 Black Wukong（黑悟空），標示 RTP 95.97%、High 波動及最高 5,000 倍。官方單款新聞說明遊戲有 243 種得獎方式；金箍 Wild 可觸發免費遊戲，最多 10 次免費旋轉，黑悟空符號有額外獎勵與最高 50 倍的局部倍數。50 倍不是整局最高獎倍數。
+freeGameTrigger: "金箍圈百搭形成得分連線時，立即進入免費遊戲，連線分數會帶入免費遊戲；搭配再觸發功能，最多可獲得 10 場免費遊戲。免費遊戲中黑悟空圖標出現在任意位置可帶來額外免費遊戲或獎金倍數，最高 50 倍。"
 rtp: 95.97
 volatility: high
 volatilityOriginal: High

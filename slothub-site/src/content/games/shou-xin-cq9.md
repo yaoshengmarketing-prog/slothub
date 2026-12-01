@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 150 收錄 Shou-Xin（寿星大发），標示 RTP 96.14%、High 波動及整體最高 3,000 倍。官方描述提到免費遊戲中可觸發倍數輪盤，最高獎勵倍數為 64 倍；第二至第四轉輪的 FG 圖示也可帶來免費遊戲與總投注 2 倍分數。美國出口唯讀 Demo 的頁籤標題雖是 Welcome，畫布顯示 Shou-Xin、25 Lines 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "第 2、3、4 轉輪各出現 1 個分散圖標，贏得總押注 2 倍並進入免費遊戲，可選 12 場（得分倍數 2～32 倍）、8 場（3～48 倍）或 5 場（4～64 倍）；免費遊戲中再出現同樣組合，再得總押注 2 倍及一開始所選的場數。"
 rtp: 96.14
 volatility: high
 volatilityOriginal: High

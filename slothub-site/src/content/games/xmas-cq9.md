@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 141 收錄 Xmas（圣诞来啦），標示 RTP 97.50%、Medium 波動及整體最高 10,000 倍。官方描述稱採消除式關卡，消除指定圖示可得到免費遊戲及 1 至 5 倍分數機會。美國出口唯讀 Demo 顯示相符標題、Start、Auto 1、Auto 2 與投注控制；畫面不是可確認的傳統多輪轉輪，因此不推定轉輪數、線數或 Ways。
+freeGameTrigger: "盤面出現 1 個免費圖標即獲得 10 場免費遊戲，並隨機得到 1～5 倍，免費遊戲中所有得分組合乘上該倍數；免費遊戲中不能再觸發。"
 rtp: 97.50
 volatility: medium
 volatilityOriginal: Medium

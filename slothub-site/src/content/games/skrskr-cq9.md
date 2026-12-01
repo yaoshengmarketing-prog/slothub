@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 118 收錄 SkrSkr（老司機），標示 RTP 96.00%、High 波動及整體最高 12,150 倍。官方敘述指出給獎線上出現 Wild 時分數加倍、五個 SC 圖示可帶來免費遊戲與 200 倍獎勵，並提到 Turbo Wild 玩法。
+freeGameTrigger: "轉輪出現 3 個以上獎盃分散圖標進入免費遊戲，最高另得總押注 200 倍（5 個時）；可選 10 場所有得分乘 5 倍，或 10 場隨機出現 2 倍／3 倍百搭；免費遊戲中再出現 3 個以上獎盃再得 10 場，最多 100 場。"
 rtp: 96.00
 volatility: high
 volatilityOriginal: High

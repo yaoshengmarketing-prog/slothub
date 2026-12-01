@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 177 收錄 Aladdin's lamp（小伙與神燈），標示 RTP 96.19%、Medium 波動及最高 2000 倍。官方單款新聞說明收集六盞神燈可進入免費遊戲，出現更多神燈能增加免費遊戲次數；神燈也可能變成特殊 Wild。
+freeGameTrigger: "出現 6 個神燈即可獲得免費遊戲，神燈越多，獲得的免費遊戲場數越多。"
 rtp: 96.19
 volatility: medium
 volatilityOriginal: Medium

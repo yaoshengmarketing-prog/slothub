@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 124 收錄 Invincible Elephant（锁象无敌），標示 RTP 96%、High 波動及整體最高 5,000 倍。官方敘述寫明 50 條線、觸發免費遊戲時由輪盤給予 9 至 40 次免費遊戲，Wild 圖示在免費遊戲結束前會留在轉輪上。美國出口唯讀 Demo 顯示 Invincible Elephant、50 Lines、五欄四列轉輪與操作介面；未實際旋轉或投注。
+freeGameTrigger: "第 3 轉輪任意位置出現 2、3 或 4 個盾牌分散圖標，觸發免費遊戲並轉動場次輪盤：2 個可得 9、10、11 或 15 場，3 個可得 14、15、16 或 25 場，4 個可得 24、25、26 或 40 場；免費遊戲中百搭會鎖定到免費遊戲結束。"
 rtp: 96
 volatility: high
 volatilityOriginal: High

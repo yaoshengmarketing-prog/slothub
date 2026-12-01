@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 113 收錄 Flying Cai Shen（飛天財神），標示 RTP 96.04%、Medium 波動及整體最高 3,000 倍。官方敘述介紹轉輪擴展和三級升級玩法，玩家進入免費遊戲時可選擇轉輪尺寸與回合數；沒有公布各選項的實際觸發機率。
+freeGameTrigger: "主遊戲由最左起連續出現 3 個銅鑼免費遊戲圖標（百搭可代替），進入免費遊戲並贏得總押注 5 倍；可選 3×5 轉輪 15 場、4×5 轉輪 10 場、5×5 轉輪 5 場、6×5 轉輪 3 場，或隨機選擇 3 至 15 場。免費遊戲中由最左起連續出現 2 個以上銅鑼，可再獲得 3 場。"
 rtp: 96.04
 volatility: medium
 volatilityOriginal: Medium

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 146 收錄 Sky Lanterns（九连宝灯），標示 RTP 96.01%、High 波動及整體最高 3,000 倍。官方描述稱 WILD 圖示可大量覆蓋轉輪，文案另提到最高 1,600 倍獎勵。美國出口唯讀 Demo 起初為黑色載入畫面，稍後顯示相符標題、50 Lines 與五欄三列轉輪；未實際旋轉或投注。
+freeGameTrigger: "轉輪任意位置出現 3、4 或 5 個銅鑼，分別獲得 12、18 或 25 場免費遊戲；免費遊戲中另有百搭延展特色。"
 rtp: 96.01
 volatility: high
 volatilityOriginal: High

@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 的 243 Ways 老虎機，Free Game 內的獎勵倍數可隨中獎累積；官方公開資料尚未提供 RTP、波動度、盤面及整局最高倍數。
+freeGameTrigger: "5 個轉輪都出現金球時，觸發 12 場免費遊戲；5、6 或 7 顆金球時，獎勵倍數分別從 1、2 或 3 倍起，每場依序加 1、2 或 3 倍。免費遊戲中 5 個轉輪再次都出現金球，可再獲得 12 場。"
 winMechanism: ways-to-win
 winCount: 243
 paylines: 243 Ways

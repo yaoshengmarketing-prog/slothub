@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 115 收錄 Snow Queen（冰雪女王），標示 RTP 96.06%、High 波動及整體最高 6,000 倍。官方敘述稱遊戲採 3×3 轉輪與 5 條線，Wild 可堆疊出現；單一圖示填滿轉輪時可進入免費遊戲，免費遊戲中的特定圖示數量影響獎勵。
+freeGameTrigger: "盤面 9 格出現相同圖標，獲得 8 場免費遊戲，觸發的圖標在免費遊戲中變成分散圖標；轉出該圖標會被鎖定並累加倍數，最後以觸發時的連線分數乘以累加倍數給獎，滿盤最高 128 倍。"
 rtp: 96.06
 volatility: high
 volatilityOriginal: High

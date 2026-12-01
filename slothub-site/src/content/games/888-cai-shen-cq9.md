@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 227 收錄 888 Cai Shen（发发发财神），標示 RTP 96.14%、High 波動及整體最高 12,000 倍。官方敘述指出各轉輪高度隨機為 2 至 6 格，單次旋轉最高可有 7,776 種中獎路徑；免費遊戲可能出現 Wild 轉輪，敘述中的 512 倍屬局部獎勵。美國出口唯讀 Demo 顯示 888 Cai Shen、RICH WAYS、轉輪及 BUY FEATURE 按鈕，但未操作該按鈕或旋轉。
+freeGameTrigger: "出現 3 個以上相連的招財進寶免費遊戲圖標，進入免費遊戲，3 個可獲得 10 場；免費遊戲中再出現任意 2 個以上免費圖標可追加場次。也可直接購買 12 場、每場都有百搭的超級免費遊戲。"
 rtp: 96.14
 volatility: high
 volatilityOriginal: High

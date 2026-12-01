@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 29 收錄 WaterWorld（水世界），標示 RTP 96.18%、Low 波動及整體最高 3,000 倍。官方敘述以海底洞穴尋寶為題，得分組合會消除，讓後續圖示有機會再形成得分組合。美國出口唯讀 Demo 顯示 WaterWorld、243 WAYS、五欄三列轉輪與操作介面；未實際旋轉或投注。
+freeGameTrigger: "任意位置出現 3、4 或 5 個寶箱免費遊戲圖標，分別觸發 15、20 或 25 場免費遊戲，並贏得總押注 5、50 或 250 倍；免費遊戲中每次消除提高獎勵倍數，最高 10 倍，連續消除不會減少場數。"
 rtp: 96.18
 volatility: low
 volatilityOriginal: Low

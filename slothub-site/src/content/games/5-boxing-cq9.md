@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 157 收錄 5 Boxing（五形拳），標示 RTP 96.18%、Medium 波動及整體最高 5,000 倍。官方敘述介紹龍、虎、豹、蛇、鶴五種拳形；免費遊戲中師傅出拳時，高分圖示可能轉成同一種圖示，形成額外組合。文案提到的 4,000 倍獎勵與目錄標示的整體最高倍數分開記錄。
+freeGameTrigger: "由最左轉輪起相鄰出現 3、4 或 5 個銅鑼免費遊戲圖標，分別觸發 10、12 或 20 場免費遊戲，並贏得總押注 2、5 或 20 倍；免費遊戲中由左至右再出現 3、4 或 5 個銅鑼，可再獲得 10、12 或 20 場。"
 rtp: 96.18
 volatility: medium
 volatilityOriginal: Medium

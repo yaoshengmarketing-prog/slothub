@@ -8,6 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 205 收錄 DiscoNight（蹦迪），標示 RTP 96.18%、High 波動及整體最高 5,000 倍。官方敘述指出 Golden Diamond 圖示可觸發免費遊戲並決定場數，免費遊戲倍數每次旋轉會增加，局部最高 150 倍。美國出口唯讀 Demo 畫面顯示 243 Ways 與 `BUY FEATURE` 按鈕，但未操作該按鈕。
+freeGameTrigger: "5 個轉輪都出現金鑽免費遊戲圖標時，獲得 12 場免費遊戲；5、6 或 7 顆金鑽時，獎勵倍數分別從 1、2 或 3 倍起，每場依序加 1、2 或 3 倍，最高 150 倍。免費遊戲中 5 個轉輪再出現金鑽，可再獲得相同場次與倍數，最多 50 場。"
 rtp: 96.18
 volatility: high
 volatilityOriginal: High
