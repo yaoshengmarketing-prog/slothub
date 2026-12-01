@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Star Bounty™ 為 4×6、4096 種得獎方式的老虎機。Missile 符號可將指定符號轉成 Wild，轉軸具符號下落效果；免費旋轉開始時可能增加次數，官方頁亦提及 Buy Free Spins 選項。官方 RTP 為 96.61%。
+freeGameTrigger: 基本遊戲出現至少 3 個 FREE SPINS 符號可觸發免費旋轉；開始前的特殊重新旋轉中，每增加 1 個該符號，再加 1 次，最多 24 次。功能無法重新觸發。
 features: [wild, cascading, free-spins]
 bonusFeatures: [Missile Symbol targets symbols and turns them into Wilds, symbols tumble down reels, Free Spins can increase at feature start, official page mentions Buy Free Spins]
 gameId: "vswayshive"

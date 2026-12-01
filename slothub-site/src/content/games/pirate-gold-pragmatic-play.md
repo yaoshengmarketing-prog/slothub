@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pirate Gold™ 是 5 軸 4 列、40 條賠線的老虎機。集滿 8 個錢袋可進入重轉回合，取得寶藏、Jackpot 與倍數，且可重新觸發功能；免費旋轉中的船員可作為堆疊 Wild。官方頁列示 RTP 96.50%，官方 Demo 進入畫面標示最高 32,270 倍投注額。
+freeGameTrigger: 第 2、3、4 轉軸出現 3 個指定符號，觸發 10 次免費旋轉；回合中再出現 3 個，可加 10 次，次數不限。
 reels: 5x4
 rows: 4
 winMechanism: paylines

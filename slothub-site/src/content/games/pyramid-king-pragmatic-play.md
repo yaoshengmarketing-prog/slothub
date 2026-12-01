@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Pyramid King™ 為 5×3、25 條賠線的老虎機。Money 符號可觸發重轉回合，免費旋轉中會出現隨機特殊擴展符號；官方頁列示 RTP 96.50%。
+freeGameTrigger: 出現 3 個 BONUS 可觸發 10 次免費旋轉；回合中再出現至少 3 個指定符號，可加 10 次，重新觸發次數不限。
 reels: 5x3
 rows: 3
 winMechanism: paylines

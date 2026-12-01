@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Romeo and Juliet™ 單款頁描述 3×5、25 條賠線。Romeo 與 Juliet 符號皆為 Wild，會朝彼此移動，每次移動帶來一次免費重轉；兩者相遇時觸發免費旋轉，相遇轉輪在整個回合保持滿版黏著 Wild。官方頁列示 RTP 96.18%。
+freeGameTrigger: 羅密歐 Wild 在第 1 轉軸出現並右移、朱麗葉 Wild 在第 5 轉軸出現並左移，各觸發 1 次免費旋轉；兩者在同一格相遇時，給予 25 次免費旋轉。
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

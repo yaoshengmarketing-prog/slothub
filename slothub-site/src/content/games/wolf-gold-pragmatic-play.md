@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方原作 Wolf Gold 以 3 個 Scatter 觸發 5 次免費旋轉，期間第 2 至 4 軸合成大型符號；6 個以上 Money Symbols 觸發三次起始的 Money Respin。填滿 15 格可另獲 1,000 倍 Mega Jackpot，此數字是單一彩金獎項，不當成整局最高獎倍。
+freeGameTrigger: 第 1、3、5 轉軸出現 3 個指定符號，觸發 5 次免費旋轉；回合中每次再出現 3 個，加 3 次，次數不限。
 features: [scatter, free-spins, respins, cash-collection, jackpot]
 bonusFeatures: [5 Free Spins, combined reels 2-4, Money Respin, Mega Jackpot 1000x]
 gameId: "vs25wolfgold"

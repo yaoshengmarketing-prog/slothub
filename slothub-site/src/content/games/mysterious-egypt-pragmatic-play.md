@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mysterious Egypt™ 為 5×3、10 條賠付線的高波動老虎機。每次旋轉會隨機選出可垂直擴展的 Mystery Symbol；免費旋轉時有兩種擴展 Mystery Symbol，即使不相鄰也可得獎。官方 RTP 為 96.50%。
+freeGameTrigger: 畫面任意位置出現至少 3 個指定符號，觸發 10 次免費旋轉；回合中再出現至少 3 個，可加 10 次，重新觸發次數不限。
 features: [free-spins]
 bonusFeatures: [randomly chosen vertically expanding mystery symbol, two expanding mystery symbols during Free Spins, non-adjacent positions can pay in Free Spins]
 gameId: "vs10wildtut"

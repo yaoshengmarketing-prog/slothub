@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 The Ultimate 5 以非洲野生動物為主題。金錢符號可帶來獎項，三個以上 Scatter 會啟動免費旋轉，轉軸組合可逐級提升；官方列出的最高獎金為投注額的 5,000 倍，RTP 為 96.50%。
+freeGameTrigger: 基本遊戲出現 3、4 或 5 個 SCATTER，分別觸發 8、10 或 12 次免費旋轉；回合中出現 2、3、4 或 5 個指定符號，分別加 2、4、6 或 8 次。
 features: [wild, free-spins]
 bonusFeatures: [Money symbols, Three or more scatters trigger Free Spins, Leveling reel sets, 5000x maximum win]
 gameId: "vs20ultim5"

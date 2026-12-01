@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: ways-to-win
 summary: Pragmatic Play 官方 Wild West Gold Megaways 延續西部牛仔主題，以 Megaways 機制提供最高 117,649 種得獎方式。基本遊戲設有 Wild 倍數及 Double Chance 功能；獎勵回合包含黏著 Wild 與重新觸發。官方列出的 RTP 為 96.44%。
+freeGameTrigger: 畫面任意位置出現至少 3 個 SCATTER，觸發 7 次免費旋轉；回合中出現 2 至 6 個指定符號，可依序增加 2 至 6 次。
 features: [wild, multiplier, free-spins]
 bonusFeatures: [117649 ways to win, Wild multipliers, Double Chance, Sticky Wilds and retriggers]
 gameId: "vswayswildwest"

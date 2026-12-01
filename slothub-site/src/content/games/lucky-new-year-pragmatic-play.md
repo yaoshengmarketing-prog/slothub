@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lucky New Year™ 單款頁以 3×5、25 lines 描述盤面與賠線。狗符號是可在所有軸堆疊的 Wild；六個帶金額的燈籠可啟動重轉，期間最多可取得 15 個獎項及三種 Jackpot 之一。Blazing Reels 免費旋轉則有巨大符號。官方頁列示 RTP 96.00%。
+freeGameTrigger: 第 1、3、5 轉軸出現 3 個指定符號，觸發 5 次免費旋轉；回合中每次再出現 3 個，加 3 次，次數不限。
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

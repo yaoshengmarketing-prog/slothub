@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Panda’s Fortune™ 單款頁以 3×5、25 lines 描述盤面與賠線。第五軸上的金色符號若構成五個相同符號的得獎組合，同一次旋轉最多可得到 25 個 Jackpot；官方頁列示 RTP 96.17%。
+freeGameTrigger: 轉軸任意位置出現至少 3 個 BONUS 可觸發免費旋轉：3 個給 8 次、4 個給 10 次、5 個給 15 次；回合中再出現至少 3 個指定符號，可加 5 次，次數不限。
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"

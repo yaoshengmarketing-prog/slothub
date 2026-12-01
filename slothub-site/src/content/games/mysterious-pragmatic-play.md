@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
 summary: Pragmatic Play 官方 Mysterious™ 採可變盤面，最高可達 4,096 種中獎方式。遊戲中的三位角色分別帶來倍數、神祕符號及感染式 Wild；免費旋轉可選移動 Wild 或最高 12 倍功能倍數。官方頁列示 RTP 96.50%。
+freeGameTrigger: 轉軸任意位置出現至少 3 個指定符號可觸發免費旋轉；3 個給 8 次、4 個給 12 次。回合中出現 2 個指定符號，可立即增加 3 次並鎖定倍數。
 winMechanism: ways-to-win
 winCount: 4096
 paylines: up to 4096 ways

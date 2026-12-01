@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 John Hunter and the book of Tut™ 以埃及探險為主題。三個以上 Book of Tut 符號會開啟十次免費旋轉；獎勵開始前選出的特殊符號，在足以形成得獎組合時會縱向擴展。獎勵中再出現三個 Book of Tut 符號可追加十次旋轉，官方頁列示 RTP 96.50% 與最高 5,500 倍。
+freeGameTrigger: 轉軸任意位置出現至少 3 個 Scatter，可觸發 10 次免費旋轉；回合中再出現至少 3 個，可加 10 次，重新觸發次數不限。
 reels: 5x3
 rows: 3
 features: [free-spins]

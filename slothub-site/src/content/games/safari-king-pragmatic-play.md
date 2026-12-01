@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Safari King™ 是 5 軸 4 列、50 條賠線的老虎機。三個 Bonus 符號可觸發 8 次免費旋轉；免費旋轉中 Safari King 會加入轉軸，每出現 Bonus 符號還可獲得更多免費旋轉。官方頁列示 RTP 96.49%。
+freeGameTrigger: 出現 3 個 BONUS 可觸發 8 次免費旋轉；回合中每出現 1 個 BONUS 再加 1 次，次數無上限。
 reels: 5x4
 rows: 4
 winMechanism: paylines
