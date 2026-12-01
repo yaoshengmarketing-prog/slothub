@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "Wheel 符號觸發獎勵轉輪，可開出現金、乘數，或觸發標準／加強獎勵。FREE SPINS 回合以 6 次免費旋轉開始；SUPER FREE SPINS 回合以 6 或 12 次 super free spins 開始。兩種模式中，MONEY 符號都可能隨機顯示 +3 SPINS，再加 3 次。"
 name: Freya 1000
 originalName: Freya 1000
 aliases: []

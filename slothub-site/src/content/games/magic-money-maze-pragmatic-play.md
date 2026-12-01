@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 BONUS 符號，觸發 MAGIC MONEY MAZE BOARD BONUS；3／4／5 個 BONUS 分別獲得 1 Life／2 Lives／4 lives。此功能為擲骰棋盤，單位是生命，不是免費旋轉次數。"
 name: Magic Money Maze
 displayNameZhHant: 魔幻錢迷宮
 aliases: ["Magic Money Maze"]

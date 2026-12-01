@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 或 4 個 BONUS 符號，隨機觸發一種獎勵。其中 GET CLUCKY FREE SPINS 為 10 次免費旋轉；TO THE OTHER SIDE 為 9 次免費旋轉加 1 次 special free spin。兩者官方規則均寫明無法再觸發（cannot be retriggered）。勿把 5 個 BONUS 的 Big Money Bonus 寫成這兩種免費旋轉的入口。"
 name: The Great Chicken Escape™
 originalName: The Great Chicken Escape™
 aliases: [The Great Chicken Escape]

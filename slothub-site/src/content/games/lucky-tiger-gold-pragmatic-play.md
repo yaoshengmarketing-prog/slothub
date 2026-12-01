@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "RESPIN FEATURE 可在任意旋轉隨機觸發；畫面上只會出現硬幣、一個隨機選中的派彩符號與空白。每當出現新的派彩符號或 COIN 符號，再觸發 1 次 respin（無固定開場批次數）。"
 name: Lucky Tiger Gold
 displayNameZhHant: 福虎生財送黃金
 originalName: Lucky Tiger Gold

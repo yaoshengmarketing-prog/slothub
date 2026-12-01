@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在基本遊戲中填滿整條蛇的所有 11 段，或出現 3 個或更多 BONUS 符號，即可觸發 SNAKES & LADDERS BOARD BONUS。3／4／5 個 BONUS 分別擲 12／14／16 次骰子。因填滿蛇身而進入時，從 12 次擲骰開始，加上基本遊戲已獲得的額外次數，最多 17 次。再觸發遊戲的擲骰次數與最初 BONUS 遊戲相同。"
 name: Snakes and Ladders Megadice
 displayNameZhHant: 蛇梯棋超骰子
 originalName: Snakes and Ladders Megadice

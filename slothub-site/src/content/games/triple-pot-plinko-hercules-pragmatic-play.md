@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "落下藍色、紅色或綠色 scatter 時，可隨機觸發 PLINKO BONUS FEATURE，並至少帶有三種修飾符之一。每帶有一種修飾符，獲得 10 顆彈珠（balls）；EXTRA BALLS 可再給 5、10、15 或 20 顆額外彈珠。單位是彈珠，不是免費旋轉。"
 name: Triple Pot Plinko – Hercules
 displayNameZhHant: 三珠壺大力士
 originalName: Triple Pot Plinko – Hercules

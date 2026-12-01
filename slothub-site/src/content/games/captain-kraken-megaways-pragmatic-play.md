@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "若 Respins 符號與 money 符號一起出現，觸發 bonus game／RESPINS；功能以 3 次免費旋轉開始，每當出現新的 MONEY 或 MODIFIER 符號，次數重置為 3。"
 name: Captain Kraken Megaways
 displayNameZhHant: 克拉肯船長Megaways
 originalName: Captain Kraken Megaways
