@@ -22,4 +22,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/263?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+freeGameTrigger: 盤面出現 3 隻大野狼（Scatter）時，啟動幸運轉盤；轉盤會隨機給予獎池獎勵或免費遊戲。
 ---

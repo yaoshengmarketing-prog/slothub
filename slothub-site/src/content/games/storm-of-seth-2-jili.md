@@ -21,4 +21,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/705?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+freeGameTrigger: 出現 4 個或以上散佈符號時，可進入免費遊戲。
 ---

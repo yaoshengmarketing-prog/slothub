@@ -23,4 +23,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/27?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+freeGameTrigger: 777 福神出現時，進入 3 次免費遊戲，並再獲得 3 次免費遊戲。
 ---

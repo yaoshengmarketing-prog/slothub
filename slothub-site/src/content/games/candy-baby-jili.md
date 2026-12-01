@@ -22,4 +22,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/23?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+freeGameTrigger: 每次收集糖果都有機會啟動幸運轉盤，轉盤可進入免費遊戲或 Candy Popper；累積 10 顆糖果則會獲得幸運轉盤。
 ---

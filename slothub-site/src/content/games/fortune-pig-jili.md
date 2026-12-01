@@ -23,4 +23,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/33?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+freeGameTrigger: 紅豬符號出現在轉軸上時，會帶來免費遊戲，且該符號不會移動位置。
 ---
