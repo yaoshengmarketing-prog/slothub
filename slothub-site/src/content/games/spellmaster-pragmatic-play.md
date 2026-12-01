@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現金色、藍色或紅色獎勵能量球並被對應存放點收集時，可能隨機觸發重新旋轉功能，起始獲得 3 次重新旋轉；每新增現金或獎勵能量球符號，次數重設為 3 次。"
 name: Spellmaster
 displayNameZhHant: 魔咒大師
 originalName: Spellmaster

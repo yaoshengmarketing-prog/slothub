@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "第 1 軸出現雷神符號，且其他軸至少出現 1 個閃電符號時，自動觸發重新旋轉回合，起始獲得 5 次重新旋轉。"
 name: Hammerstorm
 displayNameZhHant: 錘擊風暴
 originalName: Hammerstorm

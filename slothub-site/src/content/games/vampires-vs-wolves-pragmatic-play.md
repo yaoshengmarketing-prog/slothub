@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "第 1 與第 5 軸皆由 SCATTER 符號填滿時，觸發免費旋轉功能；選擇「狼人免費旋轉」獲得 14 次，選擇「吸血鬼免費旋轉」獲得 8 次。"
 name: Vampires vs Wolves™
 originalName: Vampires vs Wolves™
 aliases: [Vampires vs Wolves]
