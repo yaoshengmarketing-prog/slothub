@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Starlight Princess Pachi 是三軸三列、27 種得獎方式的公主奇幻主題老虎機。中間轉軸出現公主 Scatter 可觸發固定符號重轉；三個 Scatter 啟動免費旋轉，收集 Scatter 後可進入 Super Free Spins。
+freeGameTrigger: "畫面任意位置出現3個SCATTER觸發免費旋轉；開始前透過重新旋轉小遊戲決定次數。回合中累計12個SCATTER，則在回合結束後啟動3次超級免費旋轉。"
 rtp: 96.04
 reels: 3x3
 rows: 3

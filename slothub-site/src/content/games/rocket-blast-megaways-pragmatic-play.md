@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: Pragmatic Play 官方 Rocket Blast Megaways 採六軸動態列數，得獎符號會消除並補入新符號。火箭事件可把命中的符號轉為 Wild，並在連續消除後逐格下移；至少四個 Scatter 可啟動免費旋轉。
+freeGameTrigger: "任意位置出現4、5、6、7、8、9個或更多SCATTER，分別觸發10、15、20、25、30、35次免費旋轉。回合中出現3個SCATTER加5次。獎金乘數從1x開始，每次翻轉加1x。"
 features: [wild, scatter, cascading, free-spins]
 bonusFeatures: [six variable-height reels, tumbling wins, rocket transforms landed symbols into Wilds, transformed Wilds remain and nudge down after each tumble while adding new Wilds, four or more Scatters trigger Free Spins]
 gameId: "vswaysrockblst"

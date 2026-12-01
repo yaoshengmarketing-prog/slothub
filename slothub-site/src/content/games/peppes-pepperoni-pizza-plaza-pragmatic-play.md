@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Peppe’s Pepperoni Pizza Plaza 採披薩主題盤面，三至五個 Scatter 可啟動十至二十次免費旋轉。免費旋轉前可能隨機加入最多五種修飾效果；Wild 收取盤面的金錢符號獎值，Golden Wild 擴大盤面。每收集四個 Wild 可再獲十次旋轉並提高獎金倍數，最高達十倍。
+freeGameTrigger: "出現3、4或5個SCATTER符號，分別觸發10、15或20次免費旋轉。回合中每收集4個WILD，再得10次；首次、第二次與第三次再次觸發時，所收集現金符號的乘數分別升至2x、3x與10x。"
 features: [wild, scatter, free-spins, multiplier, cash-collection]
 bonusFeatures: [three to five Scatters award ten to twenty Free Spins, up to five random modifiers before Free Spins, Wilds collect money symbols and Golden Wilds expand the grid, every fourth Wild adds ten spins and raises the multiplier up to ten times]
 gameId: "vswaystonypzz"

@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 North Guardians 以暴風雪中的維京戰士為主題，採 5x5 遊戲格，設有可解鎖並放置在遊戲格中的 Wild 圖案。官方列出的最高獎金為投注額的 5,000 倍，RTP 為 96.38%。
+freeGameTrigger: "出現3個或更多FREE SPINS符號觸發免費旋轉，從5次開始。從第1級升第2級加3次，第2級升第3級加2次，第3級升第4級加2次，第4級升第5級加1次。"
 features: [wild]
 bonusFeatures: [5x5 grid, Unlockable Wild patterns, 5000x maximum win]
 maxWinMultiplier: 5000

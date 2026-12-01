@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 PIZZA! PIZZA? PIZZA!™ 以披薩配料為主題。Wild 可代替除 Scatter 以外的符號；Ante Bet 選項提高進入獎勵回合的機會。三個以上 Scatter 觸發獎勵，Pizza Boy 與 Super Pizza Boy 可收集盤面上的獎金符號，最後一次旋轉還可能加入新獎金符號。官方列出的 RTP 為 96.04%。
+freeGameTrigger: "出現3、4或5個SCATTER符號即可分別觸發10、15或20次免費旋轉。 每集齊4個WILD符號即可重新觸發功能，獲得10次額外免費旋轉，而所收集現金符號的乘數會在首次重新觸發時增大為2x， 第二次重新觸發時增大為3x，而第三次重新觸發時增大為10x。"
 features: [wild, scatter, cash-collection]
 bonusFeatures: [Wild substitutes except Scatters, Optional Ante Bet raises bonus chance, Three or more Scatters trigger bonus, Pizza Boy and Super Pizza Boy collect money symbols, Final bonus spin can add money symbols]
 gameId: "vswayspizza"

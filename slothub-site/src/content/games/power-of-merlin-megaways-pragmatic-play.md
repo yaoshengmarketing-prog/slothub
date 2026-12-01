@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: Pragmatic Play 官方 Power of Merlin Megaways™ 設有連續消除，閃電事件可把隨機符號轉為 Wild。至少四個 Scatter 可啟動免費旋轉；獎勵回合每次消除會讓倍率增加 1x。
+freeGameTrigger: "出現4、5、6、7、8、9個或更多SCATTER，分別觸發10、14、18、22、26、30次免費旋轉。回合中出現3個SCATTER再加4次。回合獎金乘數由1x起，每次翻轉加1x。開始前的博一博若成功，每次加4次免費旋轉；失敗失去所有次數。"
 features: [wild, scatter, cascading, free-spins, multiplier]
 bonusFeatures: [tumbling wins, fiery Wild, Lightning Bolt transforms random symbols to Wilds, four or more Scatters trigger Free Spins, each bonus tumble raises multiplier by x1, option to gamble for more Free Spins]
 gameId: "vswayspowzeus"

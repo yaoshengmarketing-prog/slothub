@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Jelly Candy 是 3×3 盤面、五條得獎線的遊戲。從左至右的相鄰符號可構成獎項，檸檬百搭符號可協助組合；盤面上方的橫向轉軸每次旋轉都有機會將獎金乘上最高 15 倍，單次最高獎金為 375 倍。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, multiplier]
 bonusFeatures: [three by three grid with five paylines, adjacent matching symbols from left to right award prizes, lemon wild substitutes in winning lines, horizontal reel randomly multiplies wins up to fifteen times on any spin, maximum win three hundred seventy five times]
 gameId: "vs5jellyc"

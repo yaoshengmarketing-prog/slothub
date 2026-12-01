@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: megaways
 summary: Pragmatic Play 官方 Elemental Gems Megaways 以寶石與元素為主題，三個相同符號形成獎項時，第四軸的倍數可將該次獎金放大至 100 倍。官方單款頁列出 RTP 96.51%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 rtp: 96.51
 maxWinMultiplier: 5000
 releaseDate: 2022-02-10

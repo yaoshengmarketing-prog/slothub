@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Jungle Gorilla™ 為 5×3 老虎機。Scatter 符號可提高轉軸倍數，最高至 5 倍；官方頁列示 RTP 96.57%。
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [scatter, multiplier]
 bonusFeatures: [Scatter symbol increases the reel multiplier up to 5x]
 gameId: "vs20gorilla"

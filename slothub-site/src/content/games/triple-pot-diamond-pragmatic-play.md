@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Triple Pot Diamond 的基本遊戲第 1 至 4 軸可落下最高 500 倍的 Money 金幣，第 5 軸 Collect 可支付其總和。鳳凰、龍、虎 Scatter 進入對應獎罐，可能啟動 6 次免費旋轉；觸發 Scatter 的位置在獎勵中帶 5 倍，相鄰格位帶 2 倍。額外 Scatter 每個再增加 3 次旋轉。
+freeGameTrigger: "SCATTER符號被收集到轉軸上方的對應罐子時，出現1、2或3個SCATTER可隨機觸發免費旋轉並啟用對應數量的變換器。回合從6次開始；回合中鳳凰、龍或老虎SCATTER可隨機再次觸發，每個加3次，並在其位置加5x乘數、相鄰位置加2x乘數，用於後續免費旋轉中該位置的現金符號。"
 features: [scatter, free-spins, multiplier]
 bonusFeatures: [Money coins on reels one through four up to 500x, reel-five Collect payout, phoenix dragon tiger Scatter pots, six initial Free Spins, triggering Scatter positions 5x, adjacent positions 2x, each extra Scatter adds three spins]
 gameId: "vswaystrpgug"

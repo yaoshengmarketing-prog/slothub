@@ -7,6 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Zeus vs Hades – Gods of War 250 是 5×5 希臘神話老虎機，可選 Olympus 與 Hades 兩種波動設定。擴展 Wild 在組成贏獎後可覆蓋整軸，並帶有最高 250 倍隨機乘數。第 1、3、5 軸各出現一個 Scatter 可觸發 10 次免費旋轉，擴展 Wild 及其乘數會在獎勵局期間保留。
+freeGameTrigger: "出現3個SCATTER符號觸發10次免費旋轉。擴展WILD符號在基礎遊戲或免費旋轉中出現且擴展後形成贏獎時，會擴展至整個轉軸並獲得2x、3x、4x、5x、6x、7x、8x、9x、10x、20x、25x、50x、100x或250x的隨機乘數。功能無法被重新觸發。"
 features: [wild, multiplier, free-spins]
 bonusFeatures: [5x5 layout, choice of Olympus and Hades volatility settings, expanding wilds up to 250x, three scatters on reels one three and five trigger ten Free Spins, expanding wilds and multipliers stay during feature]
 gameId: "vs15zeushadseq"

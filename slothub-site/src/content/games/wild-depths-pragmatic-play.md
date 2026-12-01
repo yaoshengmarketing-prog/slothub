@@ -8,6 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wild Depths 以海底探險為主題。百搭符號有助完成得獎組合；三個 Scatter 符號可啟動 6、9 或 12 次免費旋轉，免費旋轉中再出現至少三個 Scatter 可不限次數追加 5 次。官方頁列出 RTP 96.48%。
+freeGameTrigger: "在基本遊戲中出現3、4或5個SCATTER符號即可觸發6、9或12次免費旋轉。 在回合期間出現3個或更多SCATTER符號將再次觸發功能並獲得額外5次免費旋轉。次數無限制！"
 features: [wild, free-spins]
 bonusFeatures: [Wild symbols, Scatter-triggered Free Spins, Free Spins retrigger]
 gameId: "vs40wanderw"
