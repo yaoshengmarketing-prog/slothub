@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Throw Snow!，以 3 條可補滿的生命進行；出現 4 個觸發 You Reap What You Snow 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Snow Slingers"
 originalName: "Snow Slingers"
 displayNameZhHant: "雪地投手"

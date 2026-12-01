@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Meet Your Maker 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次；出現 4 個觸發 Drop Dead（3 條生命），5 個觸發隱藏 Epic 回合 Epic Death（5 條生命）。"
 name: "Death Becomes You"
 originalName: "Death Becomes You"
 displayNameZhHant: "死神降臨"

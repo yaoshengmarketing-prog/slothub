@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Unleash the Ooze! 10 次免費旋轉；出現 4 個觸發 The Twist of the Twisted!，以 3 條可補滿的生命進行。"
 name: "Twisted Lab"
 originalName: "Twisted Lab"
 displayNameZhHant: "扭曲實驗室"

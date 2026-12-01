@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4、5 或 6 個 FS Scatter 符號，分別觸發 4 種免費旋轉，都以 3 條可補滿的生命進行；獎勵回合中不會出現 FS 符號。"
 name: "Le Viking"
 originalName: "Le Viking"
 displayNameZhHant: "維京傳奇"

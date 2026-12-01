@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 8、10 或 10 次免費旋轉（5 個為隱藏 Epic 回合）；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Red Rascal"
 originalName: "Red Rascal"
 displayNameZhHant: "紅色惡棍"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 Book Scatter 符號觸發 Book of Dawn 10 次免費旋轉，出現 4 或 5 個觸發 Triple Book of Dawn 12 次；回合中再同時出現 2 或 3 個 Book 符號，分別加 2 或 4 次，Book of Dawn 中出現 4 個會升級並加 4 次。"
 name: Dawn of Kings
 originalName: Dawn of Kings
 displayNameZhHant: 國王的黎明

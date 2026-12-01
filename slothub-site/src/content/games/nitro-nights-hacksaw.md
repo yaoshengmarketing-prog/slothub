@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，分別觸發 Seoul 或 Tokyo，各 8 次免費旋轉；5 個觸發隱藏 Epic 回合 Fukushima，1 次免費旋轉；獎勵回合中不會出現 FS 符號。"
 name: "Nitro Nights"
 originalName: "Nitro Nights"
 displayNameZhHant: "硝基之夜"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現 3 個以上 DUEL Scatter 符號觸發 Duel at Dawn 10 次免費旋轉；3 個以上 TRAIN ROBBERY Scatter 觸發 The Great Train Robbery 10 次（Wild 會黏住）；3 個以上 DEAD Scatter 觸發 Dead Man’s Hand，收集階段後進行 3 次 showdown 旋轉。"
 name: Wanted Dead or a Wild
 originalName: Wanted Dead or a Wild
 displayNameZhHant: 亡命狂野

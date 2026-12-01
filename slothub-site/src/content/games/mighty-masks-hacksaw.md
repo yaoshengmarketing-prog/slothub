@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，觸發 Serengeti Sunset 獎勵回合，分別給 10、12 或 14 次免費旋轉；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Mighty Masks"
 originalName: "Mighty Masks"
 displayNameZhHant: "強大面具"

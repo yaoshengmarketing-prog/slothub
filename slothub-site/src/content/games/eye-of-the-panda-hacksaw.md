@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，分別觸發 2 種獎勵回合，各 10 次免費旋轉。"
 name: "Eye of the Panda"
 originalName: "Eye of the Panda"
 displayNameZhHant: "熊貓之眼"

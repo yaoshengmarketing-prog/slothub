@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Sunken Empire 10 次免費旋轉，出現 4 個觸發 Pose for Poseidon 15 次；Sunken Empire 中 Trident Bar 每次升級加 8 次。"
 name: "Marlin Masters Atlantis"
 originalName: "Marlin Masters Atlantis"
 displayNameZhHant: "馬林大師：亞特蘭提斯"

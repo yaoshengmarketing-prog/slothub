@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 10、15 或 10 次免費旋轉（5 個為 Plenty of Fish in the Sea）；前兩種回合每次升級分別加 10 或 15 次。"
 name: "Marlin Masters"
 originalName: "Marlin Masters"
 displayNameZhHant: 馬林大師

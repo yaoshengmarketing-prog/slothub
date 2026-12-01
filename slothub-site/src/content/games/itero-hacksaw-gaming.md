@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現 3 個免費旋轉符號觸發 Wrath of Jupiter，出現 4 個觸發 Gift from the Gods，各 10 次免費旋轉；免費旋轉符號只會出現在主遊戲。"
 name: Itero
 displayNameZhHant: "重複"
 aliases: []

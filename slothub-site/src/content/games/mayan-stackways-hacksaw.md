@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 Skull Scatter 符號觸發 Stack Spins 10 次免費旋轉，回合中再同時出現 3 個加 4 次；出現 4 個觸發 Mayan Gold 收集金幣功能，5 個時 Mayan Gold 每軸起始值為 50。"
 name: "Mayan Stackways"
 originalName: "Mayan Stackways"
 displayNameZhHant: "瑪雅疊疊樂"

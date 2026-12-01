@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現至少 3 個 FS Scatter 符號觸發 Wicked Night，以 3 條可補滿的生命進行；至少 4 個觸發 The Graveyard 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Evil Eyes"
 originalName: "Evil Eyes"
 displayNameZhHant: "邪惡之眼"

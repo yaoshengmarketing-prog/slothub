@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，觸發 Dawn of Gods 或 Fury of Ymir，各 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次；出現 5 個觸發 Fall of Ymir，以 3 條可補滿的生命進行。"
 name: "Rise of Ymir"
 originalName: "Rise of Ymir"
 displayNameZhHant: "尤米爾的崛起"

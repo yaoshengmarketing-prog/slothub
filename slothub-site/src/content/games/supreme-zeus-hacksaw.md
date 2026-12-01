@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，觸發 Thunder Reign 或 Wrath of Olympus，各 10 次免費旋轉，回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次；同時出現 3 個 Hot 100 符號觸發 Last Ascension 100 次，回合中不會出現 FS 符號。"
 name: "Supreme Zeus"
 originalName: "Supreme Zeus"
 displayNameZhHant: "至高宙斯"

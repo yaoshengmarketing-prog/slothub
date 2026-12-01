@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號，分別觸發 8 或 10 次免費旋轉；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Sand and Ashes"
 originalName: "Sand and Ashes"
 displayNameZhHant: "沙與灰燼"

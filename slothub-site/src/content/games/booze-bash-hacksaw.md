@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現 1、2 或 3 組 FS Pair，分別觸發 3 種獎勵回合（3 組為隱藏 Epic 回合），各 10 次免費旋轉；回合中每再出現 1 組 FS Pair 加 2 次。"
 name: "Booze Bash"
 originalName: "Booze Bash"
 displayNameZhHant: 酒會狂歡

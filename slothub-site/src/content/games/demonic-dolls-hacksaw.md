@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3、4 或 5 個 FS Scatter 符號，分別觸發 3 種獎勵回合（5 個為隱藏 Epic 回合），各 10 次免費旋轉；獎勵回合中不會出現 FS 符號。"
 name: "Demonic Dolls"
 originalName: "Demonic Dolls"
 displayNameZhHant: "惡魔玩偶"

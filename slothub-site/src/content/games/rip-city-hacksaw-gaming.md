@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 個 FS Scatter 符號觸發 Ro$$ Bonus 10 次免費旋轉，出現 4 個觸發 Maxx Bonus 10 次；回合中再同時出現 3 個 FS 符號加 4 次，Ro$$ Bonus 中出現 4 個會升級為 Maxx Bonus。"
+gameId: "1233"
 name: Rip City
 displayNameZhHant: "RIP城市"
 aliases: [R.I.P. City]

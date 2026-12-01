@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲擊破 Alien Mind FS 符號的護盾觸發 Alien Attack 8 次免費旋轉，擊破 Power Core FS 符號的護盾觸發 Extermination 12 次；回合中再擊破同類 FS 護盾加 2 次。"
 name: "Fire my Laser"
 originalName: "Fire my Laser"
 displayNameZhHant: "發射我的雷射"

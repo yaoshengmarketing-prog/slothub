@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現至少 3 個 Anubis 或 Ra FS Scatter 符號，分別觸發兩種獎勵回合，3、4、5 個給 10、12、14 次免費旋轉；回合中再同時出現 2 或 3 個同類符號，加 2 或 4 次。"
 name: "Temple of Torment"
 originalName: "Temple of Torment"
 displayNameZhHant: "折磨神殿"

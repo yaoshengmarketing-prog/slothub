@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲同時出現 3 或 4 個 FS Scatter 符號觸發 Snakes & Stones，分別 10 或 12 次免費旋轉；出現 5 個觸發 Gorgon’s Gold 12 次；回合中再同時出現 2 或 3 個 FS 符號，分別加 2 或 4 次。"
 name: "Eye of Medusa"
 originalName: "Eye of Medusa"
 displayNameZhHant: "美杜莎之眼"

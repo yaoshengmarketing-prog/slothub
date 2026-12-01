@@ -1,4 +1,6 @@
 ---
+freeGameTrigger: "主遊戲出現 3 個免費旋轉符號觸發 Underworld 10 次免費旋轉，每啟動一個倍數加 3 次；出現 4 個觸發 Judgment，以 3 次可重置的旋轉進行。"
+gameId: "1164"
 name: Hand of Anubis
 displayNameZhHant: 阿努比斯之手
 aliases: ["Hand of Anubis"]

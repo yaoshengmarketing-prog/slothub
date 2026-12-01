@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方規則沒有免費遊戲功能"
 name: "Max Win Machine"
 originalName: "Max Win Machine"
 displayNameZhHant: "最大勝利機器"
