@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "任意位置出現 4 個或更多 MONEY／coins 符號，觸發 Lucky Respin Tower／RESPIN FEATURE，初始 3 次 respin（並解鎖初始三列）；出現新 MONEY 時重置為 3。"
 name: Tut’s Treasure Tower
 displayNameZhHant: 圖特寶藏之塔
 originalName: Tut’s Treasure Tower

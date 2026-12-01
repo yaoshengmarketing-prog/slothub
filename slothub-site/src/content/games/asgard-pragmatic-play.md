@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 BONUS 符號，觸發 BONUS GAME／FREE SPINS，獲得 5 次免費旋轉。四種隨機模式（ROYALS REPLACED WITH WILD SYMBOLS、STACKED WILD REELS、MYSTERY STACKED SYMBOL、RAINING WILDS）均為 5 次；官方規則寫明功能無法再觸發（Feature cannot be retriggered）。"
 name: Asgard™
 originalName: Asgard™
 aliases: [Asgard]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每當計分卡上至少一條固定派彩線被標記符號填滿時，觸發 1 次 free respin（免費重新旋轉）。"
 name: Magic Journey™
 originalName: Magic Journey™
 aliases: [Magic Journey]

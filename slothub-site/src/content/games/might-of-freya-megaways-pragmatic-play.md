@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "連續 5 次 tumble 獲勝觸發獎勵遊戲／FREE SPINS；開始前先轉輪，官方新聞寫明 awarding up to 20 free spins（最多 20 次免費旋轉）。同一旋轉內再連續 5 次 tumble，再觸發並再獲 2 次免費旋轉。"
 name: Might of Freya Megaways™
 displayNameZhHant: 女神弗蕾雅Megaways
 originalName: Might of Freya Megaways™

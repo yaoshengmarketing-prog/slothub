@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 6 個或更多硬幣符號，或 6 個框架，即可觸發該功能，獲得 3 次重新旋轉；出現新的硬幣或框架時，次數重置為 3。"
 name: Inca Queen
 displayNameZhHant: 印加女王傳說
 originalName: Inca Queen

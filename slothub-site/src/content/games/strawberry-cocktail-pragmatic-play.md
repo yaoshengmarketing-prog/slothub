@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3、4 或 5 個 BONUS 符號，觸發該功能（BONUS RESPINS）。官方未公布固定開場次數；3／4／5 個 BONUS 分別配置 4／3／1 個 EXIT，揭開 EXIT 標誌時回合結束。"
 name: Strawberry Cocktail
 displayNameZhHant: 莓果雞尾酒
 originalName: Strawberry Cocktail

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "當 wild 符號落在第 2–4 軸時，會展開並觸發 1 次 free respin；之後可再 trigger one more respin（再獲 1 次 respin）。"
 name: Three Star Fortune™
 originalName: Three Star Fortune™
 aliases: [Three Star Fortune]

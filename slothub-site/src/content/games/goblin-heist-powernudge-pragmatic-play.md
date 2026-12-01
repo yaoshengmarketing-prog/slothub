@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "只要在基本遊戲中出現 6 個或更多神秘現金符號，就會觸發現金重新旋轉功能（MONEY RESPIN）。官方未公布固定開場次數；官方新聞寫明網格會持續 nudge，直到所有 Mystery Money 從畫面上消失。"
 name: Goblin Heist PowerNudge
 displayNameZhHant: 地精時代
 originalName: Goblin Heist PowerNudge™

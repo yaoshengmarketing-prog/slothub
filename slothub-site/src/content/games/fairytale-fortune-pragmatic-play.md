@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個鑽石 Scatter，隨機觸發四種獎勵之一。其中免費旋轉為：Raining Wilds Free Spins 獲得 10 次免費旋轉；Super Wilds Free Spin 獲得 10 次免費旋轉加 1 次 Super Wild Free Spin；Progressive Free spins 獲得 20 次免費旋轉。官方規則寫明功能無法再觸發（Features cannot be retriggered）。"
 name: Fairytale Fortune™
 originalName: Fairytale Fortune™
 aliases: [Fairytale Fortune]

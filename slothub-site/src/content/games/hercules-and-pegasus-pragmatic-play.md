@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "第 1、3 軸與第 5 軸出現官方 BONUS／Hercules／Pegasus 符號時，分別觸發 HERCULES FREE SPINS、PEGASUS FREE SPINS，或 HERCULES AND PEGASUS FREE SPINS。官方規則寫明獲得不限次數旋轉（An unlimited number of spins are awarded）；對應特殊符號第 5 次出現時功能結束（When lands the 5th time, the feature ends）。"
 name: Hercules and Pegasus™
 originalName: Hercules and Pegasus™
 aliases: [Hercules and Pegasus]

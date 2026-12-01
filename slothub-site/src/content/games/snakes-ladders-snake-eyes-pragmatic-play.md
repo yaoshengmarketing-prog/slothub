@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 BONUS 符號，觸發 SNAKES & LADDERS BONUS；3／4／5 個 BONUS 分別擲 12／14／16 次骰子。"
 name: Snakes & Ladders – Snake Eyes™
 originalName: Snakes & Ladders – Snake Eyes™
 aliases: [Snakes and Ladders Snake Eyes]

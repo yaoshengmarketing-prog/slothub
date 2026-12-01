@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "中央轉軸出現 3 個或更多金錢（para／MONEY）符號，觸發 Hold & Spin／HOLD AND RESPIN BONUS，從 4 次重新旋轉開始；出現新 MONEY 時重置為 4。"
 name: Little Gem
 originalName: Little Gem
 aliases: [Little Gem™]

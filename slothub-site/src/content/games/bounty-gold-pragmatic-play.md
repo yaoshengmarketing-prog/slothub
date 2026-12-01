@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 6 個或更多 MONEY 符號，觸發 MONEY RESPIN；開始時有 3 次 respin，每當出現至少 1 個新 MONEY 符號，次數重置為 3。"
 name: Bounty Gold
 displayNameZhHant: 賞金獵人
 originalName: Bounty Gold
