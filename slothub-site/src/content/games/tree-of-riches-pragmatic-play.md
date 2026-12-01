@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Tree of Riches™ 是 3 軸單列的錢袋主題老虎機。官方頁描述 Wild 可觸發「重轉直到得獎」功能，得獎倍數可達 10 倍；官方頁列示 RTP 96.50%。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "若出現兩個 WILD 符號與一個空白，含空白的那軸會一直重新旋轉，直到出現得獎組合。"
 reels: 3x1
 rows: 1
 features: [wild, respins, multiplier]

@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Trees of Treasure 採五軸三列盤面。基本遊戲出現三個以上 Scatter 可啟動 Money Respin；獎勵回合只出現 Money 符號，落下的符號會固定，並將剩餘次數重設為三次，最後結算盤面上的 Money 總值。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [respins]
 bonusFeatures: [5x3 game grid, three or more Scatters trigger Money Respin, Money symbols remain on the bonus grid, each new Money symbol resets the counter to three respins, bonus ends when respins expire or all positions are filled]
 gameId: "vs20treesot"

@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Spellmaster 的金、紅、藍色 Bonus Orb 可為獎勵模式加入不同效果：擴充盤面及 Jackpot、替金額符號增加乘數，或在重轉時提高選定金額符號的獎值。獎勵從 3 次重轉開始，新金額或 Orb 出現便重設次數；填滿盤面可得 40,000 倍。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [respins, multiplier, jackpot, cash-collection]
 bonusFeatures: [gold orb can expand the grid to five by six for jackpot matching, red orb adds multipliers to money symbols, blue orb can multiply a selected money symbol by up to 25x on each respin, money or orb symbols reset three respins, filling the grid awards 40000x]
 gameId: "vs10spellmastr"

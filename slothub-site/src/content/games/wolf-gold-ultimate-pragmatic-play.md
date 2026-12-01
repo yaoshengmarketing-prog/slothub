@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Wolf Gold Ultimate 是 Wolf Gold 系列新作。六個以上金錢月亮符號可啟動三次 Hold and Respin，新增的金錢符號會重設次數。持續收集月亮可解鎖額外盤面，增加可出現的金錢獎勵位置。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "螢幕任意位置出現 6 個或更多現金符號，觸發重新旋轉功能；開始時有 3 次重新旋轉，每出現一個現金符號，次數會重設為 3，直到次數用完或格子填滿。"
 features: [respins, sticky-symbols]
 bonusFeatures: [six or more cash moon icons trigger three hold and respins, each new cash value resets spin counter, moon collections unlock up to three additional grids]
 gameId: "vs25ultwolgol"

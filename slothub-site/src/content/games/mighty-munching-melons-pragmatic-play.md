@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Mighty Munching Melons 採五乘三轉輪、十條賠付線，水果符號組合形成得獎。三個西瓜 Scatter 可進入獎勵回合；官方說明亦提到四次可重設的 respin、即時獎勵金幣與提升獎勵的西瓜符號。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [free-spins, scatter]
 bonusFeatures: [five by three reels with ten paylines, three watermelon Scatters trigger a bonus round, four initial respins reset after a bonus win, instant-win coins can award prizes, watermelon symbols can increase win potential]
 gameId: "vs20mmmelon"

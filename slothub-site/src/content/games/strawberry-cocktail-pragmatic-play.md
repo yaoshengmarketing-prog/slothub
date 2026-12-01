@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Strawberry Cocktail 以各種雞尾酒作為符號，透過十條賠付線形成得獎組合；Wild 可替代一般符號。三個以上 Scatter 進入獎勵回合，當中的兩個小遊戲以對應符號配對並可累加最高十倍乘數。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, scatter, multiplier]
 bonusFeatures: [ten paylines with cocktail symbols, Wilds substitute for base-game symbols, three or more Scatters trigger the bonus, bonus includes a mini slot and a surrounding border game, matching multiple bonus symbols can increase the multiplier up to x10]
 gameId: "vs10strawberry"

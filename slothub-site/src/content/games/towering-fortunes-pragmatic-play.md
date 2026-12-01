@@ -8,7 +8,6 @@ primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
 summary: Pragmatic Play 官方 Towering Fortunes™ 採 5x3 盤面與 20 條獎線。Wild 可替代一般符號，但不替代 Money 符號；三個以上 Money 符號開啟 Hold & Spin，盤面擴展至 11x5，各軸有三次再旋轉機會以取得更多 Money 符號，單軸倍數最高 100 倍。官方列出的 RTP 為 96.50%。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, hold-and-spin, respins, multiplier]
 bonusFeatures: [5x3 grid and twenty paylines, Wild substitutes except Money symbols, Three or more Money symbols trigger Hold and Spin, Bonus grid expands to 11x5, Three respins per reel, Reel multipliers up to 100x]
 gameId: "vs20theights"
