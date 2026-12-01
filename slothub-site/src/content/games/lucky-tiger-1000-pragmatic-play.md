@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play POP 官方 Lucky Tiger 1000 採 3×3 盤面及 5 條得獎線。若同一符號填滿整個盤面，所有得獎線可能獲 5 至 1,000 倍隨機乘數。重轉功能可能在任何旋轉觸發，盤面只留下選定符號、百搭及空白；選定符號或百搭再出現便增加重轉。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [respins, multiplier, wild]
 bonusFeatures: [full screen of same symbol multiplies all winning lines by a random five to thousand times, respin feature can trigger on any spin with one chosen symbol and wilds, chosen symbols or wilds retrigger respins until none land or grid fills]
 gameId: "vs5luckyt1kly"

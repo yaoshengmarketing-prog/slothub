@@ -8,7 +8,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Lucky Dice 在一般局可由第 2 軸 Wild 提供 2、3、5、8、10 倍乘數；整個盤面為同一符號時可得 5 至 25 倍加成。3 個 Scatter 觸發重轉獎勵，額外 Scatter 會增加重轉次數，最多 8 個 Scatter 可取得 500 倍獎項。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [wild, multiplier, respins]
 bonusFeatures: [middle-reel Wild can multiply base wins by 2x 3x 5x 8x or 10x, three scatters trigger a respin feature with only scatters and blanks, each additional scatter adds one respin, up to eight scatters award 500x, a retrigger icon can start another respin round]
 gameId: "vs5luckdce88"

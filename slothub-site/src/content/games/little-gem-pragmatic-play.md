@@ -7,7 +7,6 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Little Gem 以彩色寶石為主題，核心功能為 Hold & Spin 獎勵回合；觸發後提供重轉，官方列出的最高獎金為投注額的 2,460 倍，RTP 為 96.70%。
-freeGameTrigger: "官方規則沒有免費遊戲功能"
 features: [hold-and-spin, respins]
 bonusFeatures: [Hold and Spin bonus round, 2460x maximum win]
 gameId: "vs5littlegem"
