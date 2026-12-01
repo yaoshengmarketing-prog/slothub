@@ -23,4 +23,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/102?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+freeGameTrigger: 透過連續消除可獲得免費遊戲券進入免費遊戲；連續消除越多，免費遊戲回合越多。
 ---

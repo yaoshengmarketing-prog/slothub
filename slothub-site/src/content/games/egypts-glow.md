@@ -23,4 +23,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/264?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+freeGameTrigger: 出現 3、4 或 5 個散佈符號，分別獲得 8、12 或 20 次免費遊戲。
 ---

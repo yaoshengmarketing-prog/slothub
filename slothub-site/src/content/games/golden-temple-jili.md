@@ -22,4 +22,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/191?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+freeGameTrigger: 盤面擴大至最大尺寸 6×6 時，解鎖入口石機關並進入免費遊戲。
 ---

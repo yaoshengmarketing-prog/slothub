@@ -23,4 +23,5 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/171?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+freeGameTrigger: 出現 2 個 Scatter 會啟動免費旋轉及獎勵遊戲；出現 3 個或以上 Scatter 則有機會進入免費遊戲。
 ---
