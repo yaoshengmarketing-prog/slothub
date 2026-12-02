@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸上任意位置出現 3 個或更多 SCATTER 符號，贏得 PROGRESSIVE BONUS FEATURE。此功能以火車車廂呈現一系列隨機獎金。這是車廂獎金功能，官方規則沒有寫明免費旋轉次數。"
 name: Gold Train™
 originalName: Gold Train™
 aliases: [Gold Train]

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "任何一次旋轉都可能隨機觸發 RESPIN 功能。觸發後，從四枚金幣中選一枚，揭示要進行的重新旋轉（respin）次數；每次 respin 後，套用於所有獎金的倍數增加 x1。respin 結束時，再從四枚金幣中選一枚，揭示更多 respin 以繼續功能，或揭示 X 結束功能。官方未公布各金幣的 respin 次數。"
 name: Lucky Dog
 displayNameZhHant: 旺福狗
 originalName: Lucky Dog

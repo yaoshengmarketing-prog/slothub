@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面上任意位置出現 3 個或更多此符號（官方說明此符號同時是 SCATTER 與 WILD），觸發「MOST VALUABLE PLAYER」回合，官方寫明最多可贏得 10 次免費旋轉，回合期間可贏得無限次免費旋轉。回合開始前會從角色符號中隨機選出一個符號，它在免費旋轉回合中會像 SCATTER 一樣，在轉軸任何位置都能中獎。"
 name: Hockey League
 originalName: Hockey League
 aliases: []
