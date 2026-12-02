@@ -44,7 +44,7 @@ const providers = buildProviderHubIndex(providerEntries, gameEntries, {
           ? <span class="provider-logo"><img src={provider.logo.src} alt={provider.logo.alt} loading="lazy" /></span>
           : <span>{provider.name.slice(0, 2).toUpperCase()}</span>}
         <div>
-          <small>{provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' / ')}</small>
+          <small>{providerSlug === 'bng-3-oaks-catalog' ? '官方目錄交集' : provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' / ')}</small>
           <h2>{provider.name}</h2>
           <p>{provider.summary}</p>
         </div>

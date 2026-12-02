@@ -3173,7 +3173,9 @@
       "imageSha256": "cb8dce29b99a16f872452490847e2eb947653744c96b29be841a1bf60cfb7f56"
     },
     {
-      "queueIds": ["Q00226"],
+      "queueIds": [
+        "Q00226"
+      ],
       "officialName": "Coin Princess x1000",
       "officialGameId": "coin_princess_x1000",
       "officialPageUrl": "https://asia.bng.games/game/coin_princess_x1000/",
@@ -3182,13 +3184,17 @@
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": ["公主賞千金 x1000"],
+      "zhNames": [
+        "公主賞千金 x1000"
+      ],
       "matchConfidence": "high",
       "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, release date and description matched. Original banner HTTP 200 image/jpeg and SHA256 verified. Official x1000 is a coin-symbol multiplier, not a whole-game maximum. Demo not visually verified.",
       "imageSha256": "d4b0b36d9cc86bf4f6d2381f2d678a608f6c81d7fcb11438f8000774e019ae04"
     },
     {
-      "queueIds": ["Q00227"],
+      "queueIds": [
+        "Q00227"
+      ],
       "officialName": "Egypt Power x1000",
       "officialGameId": "egypt_power_x1000",
       "officialPageUrl": "https://asia.bng.games/game/egypt_power_x1000/",
@@ -3197,13 +3203,17 @@
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": ["法老之力 x1000"],
+      "zhNames": [
+        "法老之力 x1000"
+      ],
       "matchConfidence": "high",
       "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, 6x5 grid and release date matched. Original banner HTTP 200 image/jpeg and SHA256 verified. Official x1000 is a Sun Symbol multiplier, not a whole-game maximum. Demo not visually verified.",
       "imageSha256": "1f6931fe8f809cc34bc58f89139ef15b31d34e18a5b44dbdddb05a364a96f771"
     },
     {
-      "queueIds": ["Q00241"],
+      "queueIds": [
+        "Q00241"
+      ],
       "officialName": "3 Pots Riches Extra: Hold and Win",
       "officialGameId": "3pots_extra",
       "officialPageUrl": null,
@@ -3212,12 +3222,17 @@
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": ["3壺滿金:集鴻運", "3锅富翁强化: 集鸿运"],
+      "zhNames": [
+        "3壺滿金:集鴻運",
+        "3锅富翁强化: 集鸿运"
+      ],
       "matchConfidence": "medium",
       "matchNote": "BNG exact English and Asian Chinese /api/games/3pots_extra returned HTTP 200, but its English description credits Playson. Playson first-party candidate https://playson.com/game/3-pots-riches-extra-hold-and-win returned HTTP 403 on 2026-12-02 current network. Original-studio page and image cannot be checked; no BNG page created. No paid browser, IP switch or proxy used."
     },
     {
-      "queueIds": ["Q00273"],
+      "queueIds": [
+        "Q00273"
+      ],
       "officialName": "Rio Gems",
       "officialGameId": "rio_gems",
       "officialPageUrl": "https://asia.bng.games/game/rio_gems/",
@@ -3226,7 +3241,11 @@
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": ["里約嘉年華－集鴻運", "里约嘉年华 - 集鸿运", "裡約嘉年華"],
+      "zhNames": [
+        "里約嘉年華－集鴻運",
+        "里约嘉年华 - 集鸿运",
+        "裡約嘉年華"
+      ],
       "matchConfidence": "high",
       "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, 5x3 grid, 25 lines and release date matched. Original banner HTTP 200 text/plain but valid PNG signature and SHA256 verified. Jackpot values are feature-specific, not a whole-game maximum. Demo not visually verified.",
       "imageSha256": "a62970a408b078b68dd6a82e1182940220c4dbeb59876b8f18a89b73cadb9b6b"
@@ -3336,5 +3355,128 @@
     },
     "pigUpEvidence": "https://bng.games/api/games/pig_up returned HTTP 200, application/json with game name Pig Up, original banner path and feature description. No first-party Chinese title or lobby Game ID mapping to Q00266 was obtained. The launcher's rendered game was not verified; Demo stays not-verified.",
     "access": "Playson direct GET for Fire Coins returned HTTP 403 Cloudflare challenge on 2026-11-29. Indexed first-party game and release pages supplied identity and 2023-10-19 date. Built-in browser access host unavailable; no paid browser or IP switch."
+  },
+  "catalogOverlapAudit": {
+    "checkedAt": "2026-12-02",
+    "finding": "BNG provider_name=bng proves catalog inclusion only; the ten live games are also present in the 3 Oaks official single-game JSON API. Their original developer cannot be determined from these catalogs.",
+    "pages": [
+      {
+        "slug": "little-farm-bng",
+        "gameId": "little_farm",
+        "bngApi": "https://bng.games/api/games/little_farm",
+        "oaksApi": "https://3oaks.com/api/v1/games/little_farm",
+        "bngReleaseDate": "2023-08-24",
+        "oaksReleaseMonth": "Sep 2023"
+      },
+      {
+        "slug": "more-magic-apple-bng",
+        "gameId": "more_magic_apple",
+        "bngApi": "https://bng.games/api/games/more_magic_apple",
+        "oaksApi": "https://3oaks.com/api/v1/games/more_magic_apple",
+        "bngReleaseDate": "2023-04-20",
+        "oaksReleaseMonth": "May 2023"
+      },
+      {
+        "slug": "egypt-fire-bng",
+        "gameId": "egypt_fire",
+        "bngApi": "https://bng.games/api/games/egypt_fire",
+        "oaksApi": "https://3oaks.com/api/v1/games/egypt_fire",
+        "bngReleaseDate": "2023-04-06",
+        "oaksReleaseMonth": "May 2023"
+      },
+      {
+        "slug": "3-aztec-temples-bng",
+        "gameId": "3_aztec_temples",
+        "bngApi": "https://bng.games/api/games/3_aztec_temples",
+        "oaksApi": "https://3oaks.com/api/v1/games/3_aztec_temples",
+        "bngReleaseDate": "2025-02-27",
+        "oaksReleaseMonth": "Apr 2025"
+      },
+      {
+        "slug": "fortune-globe-bng",
+        "gameId": "fortune_globe",
+        "bngApi": "https://bng.games/api/games/fortune_globe",
+        "oaksApi": "https://3oaks.com/api/v1/games/fortune_globe",
+        "bngReleaseDate": "2025-05-16",
+        "oaksReleaseMonth": "Oct 2024"
+      },
+      {
+        "slug": "sunlight-princess-bng",
+        "gameId": "sunlight_princess",
+        "bngApi": "https://bng.games/api/games/sunlight_princess",
+        "oaksApi": "https://3oaks.com/api/v1/games/sunlight_princess",
+        "bngReleaseDate": "2023-02-02",
+        "oaksReleaseMonth": "Feb 2023"
+      },
+      {
+        "slug": "lucky-penny-2-bng",
+        "gameId": "lucky_penny_2",
+        "bngApi": "https://bng.games/api/games/lucky_penny_2",
+        "oaksApi": "https://3oaks.com/api/v1/games/lucky_penny_2",
+        "bngReleaseDate": "2026-01-22",
+        "oaksReleaseMonth": "Aug 2025"
+      },
+      {
+        "slug": "coin-princess-x1000-bng",
+        "gameId": "coin_princess_x1000",
+        "bngApi": "https://bng.games/api/games/coin_princess_x1000",
+        "oaksApi": "https://3oaks.com/api/v1/games/coin_princess_x1000",
+        "bngReleaseDate": "2025-09-02",
+        "oaksReleaseMonth": "Jun 2025"
+      },
+      {
+        "slug": "egypt-power-x1000-bng",
+        "gameId": "egypt_power_x1000",
+        "bngApi": "https://bng.games/api/games/egypt_power_x1000",
+        "oaksApi": "https://3oaks.com/api/v1/games/egypt_power_x1000",
+        "bngReleaseDate": "2026-03-12",
+        "oaksReleaseMonth": "Nov 2025"
+      },
+      {
+        "slug": "rio-gems-bng",
+        "gameId": "rio_gems",
+        "bngApi": "https://bng.games/api/games/rio_gems",
+        "oaksApi": "https://3oaks.com/api/v1/games/rio_gems",
+        "bngReleaseDate": "2022-12-15",
+        "oaksReleaseMonth": "Dec 2022"
+      }
+    ],
+    "blockedQueueIds": [
+      "Q00278",
+      "Q00284",
+      "Q00286",
+      "Q00287",
+      "Q00288",
+      "Q00301",
+      "Q00305",
+      "Q00308",
+      "Q00309",
+      "Q00312",
+      "Q00313",
+      "Q00315",
+      "Q00335",
+      "Q00338",
+      "Q00340",
+      "Q00344",
+      "Q00352",
+      "Q00359",
+      "Q00360",
+      "Q00365",
+      "Q00368",
+      "Q00388",
+      "Q00390",
+      "Q00397",
+      "Q00412"
+    ],
+    "skippedQueueIds": [
+      "Q00334",
+      "Q00403",
+      "Q00428",
+      "Q00430",
+      "Q00434",
+      "Q00436",
+      "Q00438"
+    ],
+    "method": "Read-only HTTP GET of exact BNG and 3 Oaks single-game JSON APIs. 3 Oaks HTML is a JavaScript shell that returns HTTP 200 for arbitrary paths; existence requires API HTTP 200 with data. No paid browser or IP switching."
   }
 }

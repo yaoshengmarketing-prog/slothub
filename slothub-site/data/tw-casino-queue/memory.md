@@ -39,3 +39,6 @@
 - 2026-11-29, manual round 29 AvatarUX batch 38: Ten first-party game pages, exact official slugs, mechanics and images verified. Official game pages supplied available win potential, variance and release dates; unpublished fields are recorded in provider-data/avatarux.json.
 - 2026-11-29, manual round 28 Hacksaw batch 35: Ten exact catalog IDs, first-party read-more pages and JPEGs confirmed; five intervening titles lacked a reliable name mapping or first-party single-game page. The blocked items were nonconsecutive, so the queue continued through Q01463.
 - 2026-11-29, round 30 AvatarUX batch 41: Q03168-Q03177 matched ten exact official catalog cards, single-game pages and first-party images. The official pages supplied RTP variants, volatility, win potential and release dates. Spinfection's Ways label conflicts with its linked cluster description, so its normalized mechanism remains unset. CherryPop Burst's description explicitly confirms the x20,000 maximum despite a unitless widget.
+# 2026-12-02 BNG／3 Oaks 目錄重疊來源修正
+
+PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料。兩份目錄不足以確認原開發商；保留原網址、改用中性 Provider 並並列兩方來源。新的 BNG 頁開工前須按 README D0 查 3 Oaks 與 Playson；同款而開發商未定則阻擋，既有頁別名則跳過。

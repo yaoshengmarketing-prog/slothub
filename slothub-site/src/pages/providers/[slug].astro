@@ -51,27 +51,28 @@ const { provider, providerSlug, games, sampleSize, hasGames, showStatistics } = 
 const explorerUrl = gamesIndexUrl({ provider: providerSlug });
 const updatedDate = provider.updatedAt.toISOString().slice(0, 10);
 const isJili = providerSlug === 'jili-games';
+const isCatalogOverlap = providerSlug === 'bng-3-oaks-catalog';
 const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
 ---
 
 <BaseLayout
-  title={entry.data.seoTitle ?? `${provider.name}｜遊戲廠商｜Slot Hub`}
+  title={entry.data.seoTitle ?? `${provider.name}｜${isCatalogOverlap ? '官方目錄資料' : '遊戲廠商'}｜Slot Hub`}
   description={entry.data.seoDescription ?? provider.summary}
   canonicalPath={providerUrl(providerSlug)}
 >
   <article class={`detail-page shell provider-detail-v2${isJili ? ' provider-jili-pilot' : ''}`}>
-    <a class="back-link" href="/providers/">← 返回遊戲廠商</a>
+    <a class="back-link" href="/providers/">← 返回 Provider 清單</a>
 
     <header class="provider-hero">
       {provider.logo
         ? <div class="provider-monogram provider-logo"><img src={provider.logo.src} alt={provider.logo.alt} /></div>
         : <div class="provider-monogram">{provider.name.slice(0, 2).toUpperCase()}</div>}
       <div>
-        <p class="eyebrow">遊戲廠商 / {provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' + ')}</p>
+        <p class="eyebrow">{isCatalogOverlap ? '官方目錄交集' : `遊戲廠商 / ${provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' + ')}`}</p>
         <h1>{provider.name}</h1>
         <p>{provider.summary}</p>
         {provider.parentOrganization && <p class="provider-parent"><strong>母組織：</strong>{provider.parentOrganization}</p>}
-        <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">官方網站 ↗</a>
+        <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '官方網站 ↗'}</a>
       </div>
     </header>
 
@@ -80,7 +81,7 @@ const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
       <h2 id="provider-sample-title">Slot Hub 收錄範圍</h2>
       {hasGames
         ? <p>以下只整理 Slot Hub 目前收錄、歸類於此 Provider 的 {sampleSize} 款遊戲，不代表該 Provider 的完整產品線。</p>
-        : <p>Slot Hub 目前尚未收錄此廠商已公開的遊戲。</p>}
+        : <p>{isCatalogOverlap ? 'Slot Hub 目前尚未收錄此目錄交集的遊戲。' : 'Slot Hub 目前尚未收錄此廠商已公開的遊戲。'}</p>}
       <p class="provider-owner-note">這是 Slot Hub 用來整理遊戲資料的廠商歸類，不必然代表唯一開發商、發行商、母公司或合作關係。</p>
     </section>
 
