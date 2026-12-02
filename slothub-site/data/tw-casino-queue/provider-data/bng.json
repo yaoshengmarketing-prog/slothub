@@ -1,12 +1,12 @@
 {
   "provider": "BNG",
-  "harvestedAt": "2026-11-29",
+  "harvestedAt": "2026-12-02",
   "catalogSources": [
     "https://bng.games/games/",
     "https://bng.games/api/games",
     "https://asia.bng.games/api/games"
   ],
-  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used.",
+  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used. 2026-12-02: seven exact BNG English and Asian Chinese APIs and single-game pages returned HTTP 200; official banners returned HTTP 200 with JPEG or valid PNG bytes. Three further bilingual BNG APIs returned HTTP 200 but credit Playson; corresponding Playson pages returned HTTP 403 on the current network. No paid browser or IP switch.",
   "publishedGameAudit": {
     "checkedAt": "2026-11-28",
     "scope": "28 published BNG queue games from PR #39, #41 and #43",
@@ -721,7 +721,9 @@
     },
     {
       "gameId": "light_clovers",
-      "queueIds": ["Q00129"],
+      "queueIds": [
+        "Q00129"
+      ],
       "originalStudioEvidenceUrl": "https://playson.com/en/game/lightning-clovers-hit-the-bonus",
       "matchNote": "2026-11-29: BNG English and Chinese exact-game APIs return HTTP 200, but Playson official exact game page identifies this as a Playson release. BNG catalog presence does not establish original studio. No BNG page published.",
       "officialName": "Lightning Clovers: Hit the Bonus",
@@ -1165,7 +1167,9 @@
     },
     {
       "gameId": "pirate_chest",
-      "queueIds": ["Q00128"],
+      "queueIds": [
+        "Q00128"
+      ],
       "originalStudioEvidenceUrl": "https://playson.com/game/pirate-chest-hold-and-win",
       "matchNote": "2026-11-29: BNG API HTTP 200 explicitly describes this as a Playson release; Playson official exact game page confirms original studio. No BNG page published.",
       "officialName": "Pirate Chest: Hold and Win",
@@ -1280,7 +1284,9 @@
     },
     {
       "gameId": "lion_gems",
-      "queueIds": ["Q00130"],
+      "queueIds": [
+        "Q00130"
+      ],
       "originalStudioEvidenceUrl": "https://playson.com/game/lion-gems-hold-and-win",
       "matchNote": "2026-11-29: BNG API HTTP 200 explicitly describes this as a Playson release; Playson official exact game page confirms original studio. No BNG page published.",
       "officialName": " Lion Gems: Hold and Win",
@@ -1719,22 +1725,106 @@
   ],
   "games": [
     {
-      "queueIds": ["Q00132"], "officialName": "Jingle Coins: Hold and Win", "officialPageUrl": "https://playson.com/en/game/jingle-coins-hold-and-win", "officialImageUrl": null, "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["金鈴滿袋: 集鴻運"], "matchConfidence": "high", "matchNote": "BNG bilingual catalog maps jingle_coins to the queue title, but Playson exact product and release pages identify Playson as original studio. BNG page blocked; no image republished."
+      "queueIds": [
+        "Q00132"
+      ],
+      "officialName": "Jingle Coins: Hold and Win",
+      "officialPageUrl": "https://playson.com/en/game/jingle-coins-hold-and-win",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "金鈴滿袋: 集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG bilingual catalog maps jingle_coins to the queue title, but Playson exact product and release pages identify Playson as original studio. BNG page blocked; no image republished."
     },
     {
-      "queueIds": ["Q00133"], "officialName": "Maya Sun", "officialPageUrl": "https://bng.games/game/maya_sun/", "officialImageUrl": "https://bng.games/media/public/maya_sun/maya_sun_banner_gizub.jpg", "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["瑪雅太陽"], "matchConfidence": "low", "matchNote": "BNG English exact-game API HTTP 200 and Asian Chinese API map maya_sun to 玛雅太阳. 3 Oaks Gaming's April 2023 Maya Sun: Hold and Win release conflicts with assigning the original studio to BNG. A current 3 Oaks game_name API search returned HTTP 200 with zero records, which does not negate the historical release. BNG image GET 200 image/jpeg, 206174 bytes; SHA256 16a6571e67743c0f2587e73a7a932f7fe34806f4bb46f171b843c6ee598d5fe0. Provider attribution unresolved; no page or Demo published."
+      "queueIds": [
+        "Q00133"
+      ],
+      "officialName": "Maya Sun",
+      "officialPageUrl": "https://bng.games/game/maya_sun/",
+      "officialImageUrl": "https://bng.games/media/public/maya_sun/maya_sun_banner_gizub.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瑪雅太陽"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "BNG English exact-game API HTTP 200 and Asian Chinese API map maya_sun to 玛雅太阳. 3 Oaks Gaming's April 2023 Maya Sun: Hold and Win release conflicts with assigning the original studio to BNG. A current 3 Oaks game_name API search returned HTTP 200 with zero records, which does not negate the historical release. BNG image GET 200 image/jpeg, 206174 bytes; SHA256 16a6571e67743c0f2587e73a7a932f7fe34806f4bb46f171b843c6ee598d5fe0. Provider attribution unresolved; no page or Demo published."
     },
     {
-      "queueIds": ["Q00134"], "officialName": "Mammoth Peak: Hold and Win", "officialPageUrl": "https://bng.games/game/mammoth_peak/", "officialImageUrl": "https://bng.games/media/public/mammoth_peak/mammoth_peak_banner_lvwxo.png", "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["猛獁大進擊: 集鴻運"], "matchConfidence": "low", "matchNote": "BNG exact-game API HTTP 200 and Asian Chinese API map mammoth_peak to 猛犸大进击: 集鸿运. A Playson-authored game rules PDF and 2023 Playson release identify Mammoth Peak: Hold and Win as a Playson game; the current Playson exact URL returned HTTP 403 Cloudflare challenge from this network. BNG image GET 200 text/plain but valid PNG signature, 593893 bytes; SHA256 3f2689b130c5ed222fbc3b7d5f201af8f34d367450ad3ac755bbe47e05851e95. Provider attribution unresolved; no page or Demo published."
+      "queueIds": [
+        "Q00134"
+      ],
+      "officialName": "Mammoth Peak: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/mammoth_peak/",
+      "officialImageUrl": "https://bng.games/media/public/mammoth_peak/mammoth_peak_banner_lvwxo.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "猛獁大進擊: 集鴻運"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "BNG exact-game API HTTP 200 and Asian Chinese API map mammoth_peak to 猛犸大进击: 集鸿运. A Playson-authored game rules PDF and 2023 Playson release identify Mammoth Peak: Hold and Win as a Playson game; the current Playson exact URL returned HTTP 403 Cloudflare challenge from this network. BNG image GET 200 text/plain but valid PNG signature, 593893 bytes; SHA256 3f2689b130c5ed222fbc3b7d5f201af8f34d367450ad3ac755bbe47e05851e95. Provider attribution unresolved; no page or Demo published."
     },
     {
-      "queueIds": ["Q00135"], "officialName": "Solar Temple", "officialPageUrl": "https://playson.com/game/solar-temple", "officialImageUrl": null, "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["瑪雅盛典"], "matchConfidence": "medium", "matchNote": "BNG catalog lists solar_temple, while Playson first-party exact page lists Solar Temple as its product. BNG original-studio attribution conflicts; exact Chinese mapping needs final verification."
+      "queueIds": [
+        "Q00135"
+      ],
+      "officialName": "Solar Temple",
+      "officialPageUrl": "https://playson.com/game/solar-temple",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瑪雅盛典"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG catalog lists solar_temple, while Playson first-party exact page lists Solar Temple as its product. BNG original-studio attribution conflicts; exact Chinese mapping needs final verification."
     },
     {
-      "queueIds": ["Q00136"], "officialName": "Wolf Power Megaways", "officialPageUrl": "https://playson.com/en/games?order=desc&sort=name", "officialImageUrl": null, "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["狼魂MegawaysTM"], "matchConfidence": "medium", "matchNote": "BNG catalog lists wolf_power_megaways, while Playson first-party games catalog lists Wolf Power Megaways. BNG original-studio attribution conflicts; exact Chinese mapping needs final verification."
+      "queueIds": [
+        "Q00136"
+      ],
+      "officialName": "Wolf Power Megaways",
+      "officialPageUrl": "https://playson.com/en/games?order=desc&sort=name",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "狼魂MegawaysTM"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG catalog lists wolf_power_megaways, while Playson first-party games catalog lists Wolf Power Megaways. BNG original-studio attribution conflicts; exact Chinese mapping needs final verification."
     },
     {
-      "queueIds": ["Q00141"], "officialName": "Crystal Scarabs", "officialPageUrl": "https://3oaks.com/game/crystal_scarabs", "officialImageUrl": null, "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "zhNames": ["水晶聖甲蟲-集鴻運"], "matchConfidence": "high", "matchNote": "BNG catalog lists crystal_scarabs, while 3 Oaks first-party exact product page identifies the title as its game. BNG original-studio attribution conflicts."
+      "queueIds": [
+        "Q00141"
+      ],
+      "officialName": "Crystal Scarabs",
+      "officialPageUrl": "https://3oaks.com/game/crystal_scarabs",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "水晶聖甲蟲-集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG catalog lists crystal_scarabs, while 3 Oaks first-party exact product page identifies the title as its game. BNG original-studio attribution conflicts."
     },
     {
       "queueIds": [
@@ -2884,14 +2974,283 @@
       ],
       "matchConfidence": "high",
       "matchNote": "2026-11-29 BNG English and Asian Chinese single-game APIs HTTP 200 and same slug confirm the bilingual game identity. However, the English official description explicitly says this game is by Playson. BNG is the catalog publisher, so do not assign a BNG Game page or use its banner as developer-owned media until Playson first-party identity and image are checked."
+    },
+    {
+      "queueIds": [
+        "Q00142"
+      ],
+      "officialName": "Little Farm Hold and Win",
+      "officialGameId": "little_farm",
+      "officialPageUrl": "https://asia.bng.games/game/little_farm/",
+      "officialImageUrl": "https://bng.games/media/public/little_farm/little_farm_banner_jbybv.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "快樂小農莊",
+        "快乐小农庄"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/little_farm HTTP 200; first-party https://asia.bng.games/game/little_farm/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "6e40e3374ea483906cab85692708a9271ec03db6905b34dcd6cc8ee65c1312f7"
+    },
+    {
+      "queueIds": [
+        "Q00143"
+      ],
+      "officialName": "More Magic Apple",
+      "officialGameId": "more_magic_apple",
+      "officialPageUrl": "https://asia.bng.games/game/more_magic_apple/",
+      "officialImageUrl": "https://bng.games/media/public/more_magic_apple/more_magic_apple_banner_qsbqe.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂致命毒蘋果-集鴻運",
+        "疯狂致命毒苹果-集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/more_magic_apple HTTP 200; first-party https://asia.bng.games/game/more_magic_apple/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "db6f41f46bcb25be903f8b127d412fbc772e6472f4a287a75a37f5bd63ef7079"
+    },
+    {
+      "queueIds": [
+        "Q00144"
+      ],
+      "officialName": "Egypt Fire: Hold and Win",
+      "officialGameId": "egypt_fire",
+      "officialPageUrl": "https://asia.bng.games/game/egypt_fire/",
+      "officialImageUrl": "https://bng.games/media/public/egypt_fire/egypt_fire_banner_lsegp.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "烈焰古埃及: 集鴻運",
+        "烈焰古埃及: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/egypt_fire HTTP 200; first-party https://asia.bng.games/game/egypt_fire/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "ed07119846eefb1ccef76e3bf3cdef9124419b497b468346a78d912d4418a4d2"
+    },
+    {
+      "queueIds": [
+        "Q00150"
+      ],
+      "officialName": "3 Aztec Temples",
+      "officialGameId": "3_aztec_temples",
+      "officialPageUrl": "https://asia.bng.games/game/3_aztec_temples/",
+      "officialImageUrl": "https://bng.games/media/public/3_aztec_temples/3_aztec_temples_banner_qtfrl.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "阿茲特克三神殿",
+        "阿兹特克三神殿"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/3_aztec_temples HTTP 200; first-party https://asia.bng.games/game/3_aztec_temples/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "153c91e41b30513ac12759c9a76edbac17e816d8a58ba41bf0a76c5bbd402a5c"
+    },
+    {
+      "queueIds": [
+        "Q00154"
+      ],
+      "officialName": "Fortune Globe: Hold and Win",
+      "officialGameId": "fortune_globe",
+      "officialPageUrl": "https://asia.bng.games/game/fortune_globe/",
+      "officialImageUrl": "https://bng.games/media/public/fortune_globe/fortune_globe_banner_onpvx.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "開運水晶球: 集鴻運",
+        "开运水晶球: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/fortune_globe HTTP 200; first-party https://asia.bng.games/game/fortune_globe/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "4b2329cce30352e55b85950b10c60717ee4978efd2d936be27e4faba46ab4838"
+    },
+    {
+      "queueIds": [
+        "Q00155"
+      ],
+      "officialName": "3 Magic Lamps: Hold & Win",
+      "officialGameId": "3_magic_lamps",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "3重奏神燈: 集鴻運",
+        "3重奏神灯: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG English and Asian Chinese /api/games/3_magic_lamps HTTP 200 identify the same game, but the English official description explicitly credits Playson. Playson first-party page https://playson.com/game/3-magic-lamps-hold-and-win returned HTTP 403 on the current network. Developer-owned image and original-studio page remain unverified; no BNG game page created. US/JP/KR exits not tested per owner restriction."
+    },
+    {
+      "queueIds": [
+        "Q00157"
+      ],
+      "officialName": "Sunlight Princess",
+      "officialGameId": "sunlight_princess",
+      "officialPageUrl": "https://asia.bng.games/game/sunlight_princess/",
+      "officialImageUrl": "https://bng.games/media/public/sunlight_princess/sunlight_princess_banner_naann.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "豔陽公主",
+        "艳阳公主"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/sunlight_princess HTTP 200; first-party https://asia.bng.games/game/sunlight_princess/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "f7f7f2e1fe877e03da95bb124eb031599df2469debf319e4954958e6669793ee"
+    },
+    {
+      "queueIds": [
+        "Q00161"
+      ],
+      "officialName": "Legend of Cleopatra Megaways",
+      "officialGameId": "legend_of_cleopatra_megaways",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "女王的傳奇 Megaways",
+        "女王的传奇 Megaways"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG English and Asian Chinese /api/games/legend_of_cleopatra_megaways HTTP 200 identify the same game, but the English official description explicitly credits Playson. Playson first-party page https://playson.com/game/legend-of-cleopatra-megaways returned HTTP 403 on the current network. Developer-owned image and original-studio page remain unverified; no BNG game page created. US/JP/KR exits not tested per owner restriction."
+    },
+    {
+      "queueIds": [
+        "Q00164"
+      ],
+      "officialName": "Buffalo Power Megaways",
+      "officialGameId": "buffalo_megaways",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "蠻牛向錢衝: Megaways",
+        "蛮牛向钱冲: Megaways"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG English and Asian Chinese /api/games/buffalo_megaways HTTP 200 identify the same game, but the English official description explicitly credits Playson. Playson first-party page https://playson.com/game/buffalo-power-megaways returned HTTP 403 on the current network. Developer-owned image and original-studio page remain unverified; no BNG game page created. US/JP/KR exits not tested per owner restriction."
+    },
+    {
+      "queueIds": [
+        "Q00224"
+      ],
+      "officialName": "Lucky Penny 2",
+      "officialGameId": "lucky_penny_2",
+      "officialPageUrl": "https://asia.bng.games/game/lucky_penny_2/",
+      "officialImageUrl": "https://bng.games/media/public/lucky_penny_2/lucky_penny_2_banner_ggoaq.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運幣大亨2",
+        "幸运币大亨2"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese /api/games/lucky_penny_2 HTTP 200; first-party https://asia.bng.games/game/lucky_penny_2/ HTTP 200 supplies Chinese title and game description; banner HTTP 200 and image bytes verified. Official zh-Hans converted with OpenCC s2twp. No exact playable Demo visually verified.",
+      "imageSha256": "cb8dce29b99a16f872452490847e2eb947653744c96b29be841a1bf60cfb7f56"
+    },
+    {
+      "queueIds": ["Q00226"],
+      "officialName": "Coin Princess x1000",
+      "officialGameId": "coin_princess_x1000",
+      "officialPageUrl": "https://asia.bng.games/game/coin_princess_x1000/",
+      "officialImageUrl": "https://bng.games/media/public/coin_princess_x1000/coin_princess_x1000_banner_npcol.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": ["公主賞千金 x1000"],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, release date and description matched. Original banner HTTP 200 image/jpeg and SHA256 verified. Official x1000 is a coin-symbol multiplier, not a whole-game maximum. Demo not visually verified.",
+      "imageSha256": "d4b0b36d9cc86bf4f6d2381f2d678a608f6c81d7fcb11438f8000774e019ae04"
+    },
+    {
+      "queueIds": ["Q00227"],
+      "officialName": "Egypt Power x1000",
+      "officialGameId": "egypt_power_x1000",
+      "officialPageUrl": "https://asia.bng.games/game/egypt_power_x1000/",
+      "officialImageUrl": "https://bng.games/media/public/egypt_power_x1000/egypt_power_x1000_banner_ovknw.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": ["法老之力 x1000"],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, 6x5 grid and release date matched. Original banner HTTP 200 image/jpeg and SHA256 verified. Official x1000 is a Sun Symbol multiplier, not a whole-game maximum. Demo not visually verified.",
+      "imageSha256": "1f6931fe8f809cc34bc58f89139ef15b31d34e18a5b44dbdddb05a364a96f771"
+    },
+    {
+      "queueIds": ["Q00241"],
+      "officialName": "3 Pots Riches Extra: Hold and Win",
+      "officialGameId": "3pots_extra",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": ["3壺滿金:集鴻運", "3锅富翁强化: 集鸿运"],
+      "matchConfidence": "medium",
+      "matchNote": "BNG exact English and Asian Chinese /api/games/3pots_extra returned HTTP 200, but its English description credits Playson. Playson first-party candidate https://playson.com/game/3-pots-riches-extra-hold-and-win returned HTTP 403 on 2026-12-02 current network. Original-studio page and image cannot be checked; no BNG page created. No paid browser, IP switch or proxy used."
+    },
+    {
+      "queueIds": ["Q00273"],
+      "officialName": "Rio Gems",
+      "officialGameId": "rio_gems",
+      "officialPageUrl": "https://asia.bng.games/game/rio_gems/",
+      "officialImageUrl": "https://bng.games/media/public/rio_gems/rio_gems_banner_gkiok.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": ["里約嘉年華－集鴻運", "里约嘉年华 - 集鸿运", "裡約嘉年華"],
+      "matchConfidence": "high",
+      "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, 5x3 grid, 25 lines and release date matched. Original banner HTTP 200 text/plain but valid PNG signature and SHA256 verified. Jackpot values are feature-specific, not a whole-game maximum. Demo not visually verified.",
+      "imageSha256": "a62970a408b078b68dd6a82e1182940220c4dbeb59876b8f18a89b73cadb9b6b"
     }
   ],
   "batch22Audit": {
     "checkedAt": "2026-11-29",
-    "queueIds": ["Q00132", "Q00133", "Q00134", "Q00135", "Q00136", "Q00141"],
+    "queueIds": [
+      "Q00132",
+      "Q00133",
+      "Q00134",
+      "Q00135",
+      "Q00136",
+      "Q00141"
+    ],
     "bngApi": "https://bng.games/api/games",
     "bngChineseApi": "https://asia.bng.games/api/games",
-    "otherFirstPartySources": ["https://playson.com/en/game/jingle-coins-hold-and-win", "https://playson.com/game/solar-temple", "https://playson.com/en/games?order=desc&sort=name", "https://3oaks.com/game/crystal_scarabs", "https://3oaks.com/api/v1/games/"],
+    "otherFirstPartySources": [
+      "https://playson.com/en/game/jingle-coins-hold-and-win",
+      "https://playson.com/game/solar-temple",
+      "https://playson.com/en/games?order=desc&sort=name",
+      "https://3oaks.com/game/crystal_scarabs",
+      "https://3oaks.com/api/v1/games/"
+    ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
   "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.",
@@ -2936,7 +3295,11 @@
   },
   "nextIdentityAudit": {
     "checkedAt": "2026-11-29",
-    "queueIds": ["Q00124", "Q00125", "Q00126"],
+    "queueIds": [
+      "Q00124",
+      "Q00125",
+      "Q00126"
+    ],
     "result": "Three consecutive new-page provider-unconfirmed blockers; switch from BNG under README C. The BNG exact-game API endpoints returned HTTP 200 application/json, but BNG catalog membership alone does not establish original studio identity. No page was published. Playson direct GET returned HTTP 403 Cloudflare challenge; indexed first-party pages supplied identity evidence. The 3 Oaks news URL returned HTTP 200 as a JavaScript app shell, while its indexed first-party text names Hawaii Riches. No paid browser or IP change.",
     "games": {
       "Q00124": {
@@ -2958,7 +3321,13 @@
   },
   "postMergeIdentityAudit": {
     "checkedAt": "2026-11-29",
-    "queueIds": ["Q00119", "Q00120", "Q00122", "Q00131", "Q00266"],
+    "queueIds": [
+      "Q00119",
+      "Q00120",
+      "Q00122",
+      "Q00131",
+      "Q00266"
+    ],
     "firstPartyStudioEvidence": {
       "Q00119": "https://playson.com/article/embark-on-a-quest-for-treasures-in-playsons-3-pirate-barrels-hold-and-win",
       "Q00120": "https://playson.com/game/fire-coins-hold-and-win",
