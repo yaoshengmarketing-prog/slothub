@@ -62,6 +62,13 @@
 
 ## D. 發布品質門檻
 
+### D0. BNG 與其他官方目錄重疊時先查原開發商
+
+- 建立**任何**新的 BNG 遊戲頁前，先查 3 Oaks 與 Playson 的官方單款頁、單款 API、遊戲目錄與新聞，確認是否收錄同一款。BNG API 的 `provider_name=bng` 只能證明 BNG 目錄收錄，**絕不能**單獨當作原開發商證據。
+- 若 3 Oaks 或 Playson 也收錄同款，而工作室自有來源能明確確認原開發商，就使用正確 Provider；例如 Fire Coins 應歸 Playson。若原開發商無法確認，不建立新的 BNG 頁，將佇列列標為 `blocked`，在 `blocker` 寫 `provider-unconfirmed: <具體官方來源衝突原因>`。
+- 3 Oaks 的遊戲 HTML 頁是 JavaScript 外殼，任意路徑都可能回 HTTP 200；必須以 3 Oaks 官方 JSON API 的 `/api/v1/games/<gameId>` 回 HTTP 200 **且含單款資料**作為存在證據。官方網址記在 `provider-data/` 或 PR，不寫入 `queue.csv`。
+- 若佇列列只是已發布遊戲頁的另一譯名，依 D1 標為 `skipped`，在 `note` 寫 `duplicate-of:<slug>`。既有上線頁若同時出現在 BNG 與 3 Oaks 目錄，使用 `bng-3-oaks-catalog` 的中性來源措辭，不把任一目錄方當作已確認原開發商。
+
 1. **先去重**：用 provider＋中文名／英文原名／別名／原廠 Game ID 搜尋 `src/content/games`。命中就補既有頁。佇列另一列若只是同款的不同譯名，標 `skipped`，在 `note` 寫 `duplicate-of:<queue_id 或 slug>`。
 2. **確認原廠身分與內容**：以官方單款頁、官方遊戲規則或 Paytable 確認身分，並至少取得原廠遊戲介紹或功能說明。娛樂城、聚合商與第三方頁面不得作為身分或數值來源。
 3. **官方數字與圖片**：RTP、波動度、最高倍數、輪軸／線數與功能數值只用原廠公布的資料。未公布的數字留空並標「原廠未公布」。使用原廠官方圖片並存入 `public/assets/games/`。

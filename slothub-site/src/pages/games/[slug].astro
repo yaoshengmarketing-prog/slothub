@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
@@ -26,6 +26,8 @@ const providers = await getCollection('providers');
 const gameEntries = await getCollection('games');
 const allGames = gameEntries.filter((game) => game.data.status === 'published');
 const provider = providers.find((item) => item.id === entry.data.provider);
+const isCatalogOverlap = entry.data.provider === 'bng-3-oaks-catalog';
+const catalogOverlapBody = isCatalogOverlap ? await render(entry) : null;
 const providerNames = new Map(providers.map((item) => [item.id, item.data.name]));
 const relationshipIndex = await loadGuideRelationshipIndex();
 const dataMethodology = await loadPublishedDataMethodologyEntry();
@@ -185,6 +187,7 @@ const isProviderOfficialLink = (url: string) => {
   try {
     const target = new URL(url);
     const official = new URL(provider.data.officialUrl);
+    if (isCatalogOverlap && (target.hostname === 'bng.games' || target.hostname === 'asia.bng.games')) return true;
     const host = official.hostname.replace(/^www\./, '');
     if (host === 'stake.com') return target.origin === official.origin && target.pathname === official.pathname;
     return target.hostname.replace(/^www\./, '') === host || target.hostname.endsWith(`.${host}`);
@@ -208,7 +211,7 @@ const schema = {
   alternateName: displayName !== originalName ? originalName : undefined,
   description: entry.data.summary, url: absoluteUrl(gameUrl(entry.id)),
   image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
-  publisher: provider ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
+  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
   gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
   datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
   dateModified: formatDate(entry.data.updatedAt),
@@ -231,14 +234,14 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         {entry.data.displayNameZhHant && originalName !== displayName && <p class="game-file-original">{originalName}</p>}
         <div class="game-file-meta">
           {provider && <>
-            <a class="game-provider-hub-link" href={providerUrl(entry.data.provider)}>廠商資料：{provider.data.name}</a>
+            <a class="game-provider-hub-link" href={providerUrl(entry.data.provider)}>{isCatalogOverlap ? '目錄資料' : '廠商資料'}：{provider.data.name}</a>
             <a
               class="game-provider-official-link"
               href={provider.data.officialUrl}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              aria-label={`前往 ${provider.data.name} 官方網站（新分頁）`}
-            >廠商官網 ↗</a>
+              aria-label={isCatalogOverlap ? '前往 3 Oaks 官方遊戲目錄（新分頁）' : `前往 ${provider.data.name} 官方網站（新分頁）`}
+            >{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '廠商官網 ↗'}</a>
           </>}
           {entry.data.seriesNameZhHant && <span>{entry.data.seriesNameZhHant}{entry.data.installment ? ` · 第 ${entry.data.installment} 代` : ''}</span>}
           {entry.data.lastVerifiedAt && <span>最後核對 {formatDate(entry.data.lastVerifiedAt)}</span>}
@@ -251,7 +254,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
             <div><dt>最高倍數</dt><dd>{entry.data.maxWinMultiplier !== undefined ? formatMultiplier(entry.data.maxWinMultiplier) : entry.data.maxWinLabelOriginal ?? unknown}</dd></div>
           </dl>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
-          <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? '原廠未公布免費遊戲規則。'}</p>
+          <p><strong>免費遊戲：</strong>{entry.data.freeGameTrigger ?? (isCatalogOverlap ? '官方目錄未列出免費遊戲規則。' : '原廠未公布免費遊戲規則。')}</p>
           <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : unknown}</p>
         </section>
         <p class="game-file-summary">{entry.data.summary}</p>
@@ -275,6 +278,8 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         <h2 id="game-access-title">{isPlatformGamePage ? '同款遊戲平台頁' : '官方 Demo'}</h2>
         <p>{isPlatformGamePage
           ? `已核對 ${demo.platformName} 上的同款 ${displayName} 遊戲頁；此頁不是 ${provider?.data.name ?? entry.data.provider} 官網，將在新分頁開啟。`
+          : isCatalogOverlap
+          ? `已核對此遊戲的官方${demo.accessType === 'direct-demo' ? ' Demo' : '單款'}入口，將在新分頁開啟。`
           : demo.accessType === 'direct-demo'
           ? `由 ${provider?.data.name ?? entry.data.provider} 提供的官方 Demo 頁，將在新分頁開啟。`
           : `由 ${provider?.data.name ?? entry.data.provider} 提供的官方遊戲頁，頁面內含 Demo 或測試入口。`}</p>
@@ -378,6 +383,8 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         {featureGuideOverflow.length > 0 && <details class="game-guide-overflow"><summary>查看更多相關教學（{featureGuideOverflow.length}）</summary><nav aria-label="更多相關遊戲功能教學">{featureGuideOverflow.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-overflow"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav></details>}
       </div>
     </section>}
+
+    {catalogOverlapBody && <section class="game-provenance" aria-label="遊戲說明與來源歸屬"><catalogOverlapBody.Content /></section>}
 
     {(sources.length > 0 || entry.data.lastVerifiedAt || entry.data.image) && <section class="game-sources" aria-labelledby="source-title">
       <div><p class="eyebrow">資料來源</p><h2 id="source-title">資料來源與可信度</h2>{entry.data.lastVerifiedAt && <p>最後核對日期 <strong>{formatDate(entry.data.lastVerifiedAt)}</strong></p>}{dataMethodology && <a class="data-methodology-link" href={dataMethodology.url} data-methodology-entry="game-detail">資料說明 →</a>}</div>
