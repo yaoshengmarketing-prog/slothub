@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "兩個 SCATTER 符號在畫面上相對出現時，會合併成一張 SCATTER 鈔票。1 張 SCATTER 鈔票獎勵 8 次免費遊戲；2 張獎勵 8 次免費遊戲，並在回合期間從軸帶移除最低賠付符號；3 張獎勵 8 次免費遊戲，並移除最低的兩個賠付符號。官方規則寫明功能無法再觸發（The feature can not be retriggered.）。"
 name: Piggy Bank Bills
 displayNameZhHant: 百萬$小豬
 originalName: Piggy Bank Bills
