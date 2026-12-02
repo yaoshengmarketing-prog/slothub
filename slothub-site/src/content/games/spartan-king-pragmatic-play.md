@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 BONUS 符號，觸發 FREE SPINS FEATURE。3、4 或 5 個 BONUS 分別獲得 8、10 或 12 次免費旋轉。功能期間再出現 3 個或更多 BONUS 可再觸發。"
 name: Spartan King™
 originalName: Spartan King™
 aliases: [Spartan King]
