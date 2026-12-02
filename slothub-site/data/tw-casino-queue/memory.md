@@ -42,3 +42,5 @@
 # 2026-12-02 BNG／3 Oaks 目錄重疊來源修正
 
 PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料。兩份目錄不足以確認原開發商；保留原網址、改用中性 Provider 並並列兩方來源。新的 BNG 頁開工前須按 README D0 查 3 Oaks 與 Playson；同款而開發商未定則阻擋，既有頁別名則跳過。
+
+- 2026-12-02, BNG／3 Oaks overlapping live pages batch 1: rechecked 13 exact game IDs in both official JSON APIs (HTTP 200 with data); kept all slugs, moved attribution to the neutral catalog provider, cited both official single-game sources, and omitted conflicting release dates.
