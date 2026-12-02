@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "解鎖轉軸即可進入 Unlimited Free Spins（無限免費旋轉）：這個模式固定為 3 次旋轉，每次旋轉只要獲勝，計數就重設回 3；計數歸零時結束。免費旋轉從 x2 乘數開始。"
 name: "ReefPop™"
 originalName: "ReefPop™"
 displayNameZhHant: "礁石 Pop"

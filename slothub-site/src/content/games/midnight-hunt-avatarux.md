@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發免費旋轉（Free Spins）。免費旋轉分三個等級，依觸發的 Bonus 符號數量分別為 7、11 或 15 次旋轉；免費旋轉中完全解鎖轉軸，官方寫明可再獲得最多 4 次額外旋轉。進入前可玩賭輪（Gamble Wheel）升級到下一級，輸了則回到基本遊戲。"
 name: "Midnight Hunt"
 originalName: "Midnight Hunt"
 displayNameZhHant: "午夜狩獵"

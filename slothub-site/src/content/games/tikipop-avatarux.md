@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Scatter 符號，觸發免費旋轉（Free Spin）功能；免費旋轉轉軸最高可到 7 格高，分三個等級。免費旋轉從每次獲勝 x1 乘數開始，每次獲勝的 pop 回合後增加 x1；免費旋轉中解鎖全部轉軸，獲得 2–4 次額外旋轉，並讓乘數增加 x2。進入前可選擇賭輪嘗試升級到下一級，輸了會失去該次免費旋轉。官方頁未列出固定的免費旋轉次數。"
 name: "TikiPop"
 originalName: "TikiPop"
 displayNameZhHant: "提基Pop"
