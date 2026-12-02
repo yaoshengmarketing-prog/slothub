@@ -3701,6 +3701,14 @@
     ],
     "method": "Read-only HTTP GET of exact BNG and 3 Oaks single-game JSON APIs. 3 Oaks HTML is a JavaScript shell that returns HTTP 200 for arbitrary paths; existence requires API HTTP 200 with data. No paid browser or IP switching."
   },
+  "d0Audit20261203": {
+    "checkedAt": "2026-12-03",
+    "method": "Exact BNG and Asia BNG single-game APIs returned HTTP 200 with data; 3 Oaks exact APIs returned HTTP 404. Playson official sitemap and games catalog had no matching titles.",
+    "games": [
+      { "queueIds": ["Q00341"], "gameId": "3_fortune_trees", "officialName": "3 Fortune Trees", "officialNameZh": "3金发财树-集鸿运", "officialPageUrl": "https://bng.games/game/3_fortune_trees/", "asiaPageUrl": "https://asia.bng.games/game/3_fortune_trees/", "officialImageUrl": "https://bng.games/media/public/3_fortune_trees/3_fortune_trees_banner_diimc.jpg", "releaseDate": "2025-08-12", "outcome": "Already published as 3-fortune-trees; queue skipped as duplicate." },
+      { "queueIds": ["Q00396", "Q00411"], "gameId": "hot_chilli_joker", "officialName": "Hot Chilli Joker", "officialNameZh": "火辣小丑 : 擊紅利", "officialPageUrl": "https://bng.games/game/hot_chilli_joker/", "asiaPageUrl": "https://asia.bng.games/game/hot_chilli_joker/", "officialImageUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "releaseDate": "2025-08-19", "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "outcome": "Q00396 new BNG page; Q00411 duplicate." }
+    ]
+  },
   "d0AuditFiveRows": {
     "checkedAt": "2026-12-02",
     "rows": [

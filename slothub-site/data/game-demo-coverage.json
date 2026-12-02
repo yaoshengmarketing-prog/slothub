@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-02T02:40:01.671Z",
-  "checkedAt": "2026-12-02",
-  "gameCount": 1922,
+  "generatedAt": "2026-12-02T16:22:33.070Z",
+  "checkedAt": "2026-12-03",
+  "gameCount": 1923,
   "providerCount": 372,
-  "sourcePageCount": 4895,
+  "sourcePageCount": 4900,
   "counts": {
-    "not-verified": 704,
+    "not-verified": 705,
     "available": 1214,
     "access-restricted": 4
   },
@@ -17,6 +17,23 @@
     "unknownLabel": "尚未核實精確入口"
   },
   "entries": [
+    {
+      "slug": "hot-chilli-joker-bng",
+      "name": "Hot Chilli Joker",
+      "provider": "bng",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-03",
+      "evidence": "Exact BNG game page and API, Asian Chinese page and API, and official banner verified. Official /play/ GET redirects to HTTP 200 HTML; actual game load was not visually confirmed.",
+      "inspectedUrls": [
+        { "requestedUrl": "https://bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
+        { "requestedUrl": "https://bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
+        { "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
+        { "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
+        { "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "httpStatus": 200 },
+        { "requestedUrl": "https://bng.games/play/hot_chilli_joker/", "httpStatus": 200 }
+      ]
+    },
     {
       "slug": "3-magic-lamps-hold-and-win",
       "name": "3 Magic Lamps: Hold and Win",

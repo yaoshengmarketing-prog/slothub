@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), gameSlug === '3-fortune-trees' ? '2026-12-03' : '2026-09-19');
   assert.ok(game.sources.length >= 2, `${gameSlug}: page and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
