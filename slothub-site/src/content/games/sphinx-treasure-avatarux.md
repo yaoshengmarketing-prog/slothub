@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "收集 3 個或更多 Bonus 符號即可進入免費旋轉（Free Spins）。免費旋轉開始時第 6 列立即解鎖，倍數與已展開的格子（連線方式）在整個回合中持續保留。官方頁未列出免費旋轉的固定次數。"
 name: "Sphinx Treasure"
 originalName: "Sphinx Treasure"
 displayNameZhHant: "斯芬克斯秘寶"

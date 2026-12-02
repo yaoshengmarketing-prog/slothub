@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 scatter 符號，進入免費旋轉模式：3 個 scatter 獲得 9 次、4 個獲得 12 次、5 個獲得 15 次免費旋轉；盤面完全解鎖時再獲得 +2 次免費旋轉。進入前可選擇賭輪（Gamble wheel），官方寫明最多可把免費旋轉次數提高到 17 次。"
 name: "JuicyPop"
 originalName: "JuicyPop"
 displayNameZhHant: "多汁糖果"

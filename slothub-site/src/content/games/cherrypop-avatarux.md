@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "5 條轉軸全部擴展到 6 列高時，獲得 5 次免費旋轉。官方寫明可用賭輪（Gamble Wheel）冒險換取最多 16 次免費旋轉；免費旋轉從 x2 獲勝乘數開始，每次 PopWin 後增加 +1。"
 name: "CherryPop™"
 originalName: "CherryPop™"
 displayNameZhHant: "櫻桃Pop"
