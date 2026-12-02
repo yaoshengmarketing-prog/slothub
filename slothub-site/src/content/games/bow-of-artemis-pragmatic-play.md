@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每次旋轉會統計翻滾中爆開的獲勝符號，THE HUNT 計量條隨之累積；單次旋轉累積至少 105 點，即觸發 THE HUNT 第 1 層（官方稱 THE HUNT PROGRESSIVE FEATURE），起始無乘數；若累積 130、155 或 185 點，起始乘數分別為 x2、x3 或 x5，乘數適用於功能期間的所有獎金。功能共 5 層，每層累積足夠的獲勝符號即可晉級並增加總乘數，官方介紹寫明最高 25x 獲勝乘數。注意：Pragmatic Play 官方遊戲頁列出的是 Gold Fever、集滿 114 個符號進入第 1 層並套用 2 倍乘數，與遊戲內規則的數字不同，本頁以遊戲內官方規則為準。"
 name: Bow of Artemis
 displayNameZhHant: 狩獵女神之弓
 originalName: Bow of Artemis
