@@ -76,6 +76,11 @@ for (const text of ['統一波動度</dt><dd class="is-unknown">原廠未公布'
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
 
+const catalogHtml = await readFile(join(distGamesDirectory, 'little-farm-bng', 'index.html'), 'utf8');
+assert.ok(catalogHtml.includes('官方目錄未公布'), 'catalog-overlap Game must use the official catalog missing-value label');
+assert.ok(!catalogHtml.includes('原廠未公布'), 'catalog-overlap Game must not use the manufacturer missing-value label');
+assert.ok(bigBassHtml.includes('原廠未公布'), 'non-catalog Game must retain the manufacturer missing-value label');
+
 const pageSource = await readFile(new URL('../src/pages/games/[slug].astro', import.meta.url), 'utf8');
 assert.match(pageSource, /buildGameDetailPresentation\(entry\.data\)/, 'shared presentation must project from the current Game record');
 assert.doesNotMatch(pageSource, /GAME_DNA_PILOT_SLUG|buildGameDnaPilot|data-game-dna-pilot/, 'single-game Pilot code must be removed');
