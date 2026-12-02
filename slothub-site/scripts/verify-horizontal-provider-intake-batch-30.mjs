@@ -7,7 +7,7 @@ const batch = [
   ['fugaso', 'almighty-hot-wins'],
   ['mobilots', 'voodoo-elixir'],
   ['godzislots', 'golden-sun-aztec'],
-  ['bng', '3-fortune-trees'],
+  ['kendoo', '3-fortune-trees'], // Current attribution; batch-30 provider map below remains historical.
 ];
 
 async function readEntry(collection, slug) {

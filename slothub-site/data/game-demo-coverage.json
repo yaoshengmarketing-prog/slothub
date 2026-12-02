@@ -6,8 +6,8 @@
   "providerCount": 372,
   "sourcePageCount": 4900,
   "counts": {
-    "not-verified": 705,
-    "available": 1214,
+    "not-verified": 704,
+    "available": 1215,
     "access-restricted": 4
   },
   "rules": {
@@ -20,12 +20,17 @@
     {
       "slug": "hot-chilli-joker-bng",
       "name": "Hot Chilli Joker",
-      "provider": "bng",
-      "status": "not-verified",
+      "provider": "kendoo",
+      "status": "available",
+      "url": "https://kendoo.com/games/hot-chilli-joker",
+      "accessType": "official-game-page",
+      "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-03",
-      "evidence": "Exact BNG game page and API, Asian Chinese page and API, and official banner verified. Official /play/ GET redirects to HTTP 200 HTML; actual game load was not visually confirmed.",
+      "evidence": "Kendoo's exact Hot Chilli Joker game page returned HTTP 200 and matches the stored 3x3, Joker's Madness, Chilli Bonus, Sticky Coin, Mystery and Collect features. Its official release news returned HTTP 200 and claims the game. BNG entries are catalog evidence only.",
       "inspectedUrls": [
+        { "requestedUrl": "https://kendoo.com/games/hot-chilli-joker", "httpStatus": 200 },
+        { "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo", "httpStatus": 200 },
         { "requestedUrl": "https://bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
         { "requestedUrl": "https://bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
         { "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
@@ -843,14 +848,16 @@
     {
       "slug": "3-fortune-trees",
       "name": "3 Fortune Trees",
-      "provider": "bng",
+      "provider": "kendoo",
       "status": "available",
       "url": "https://kendoo.com/games/3-fortune-trees",
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-03",
       "inspectedUrls": [
+        { "requestedUrl": "https://kendoo.com/games/3-fortune-trees", "httpStatus": 200 },
+        { "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo", "httpStatus": 200 },
         {
           "requestedUrl": "https://bng.games/game/3_fortune_trees/",
           "finalUrl": "https://bng.games/game/3_fortune_trees/",
