@@ -3686,5 +3686,60 @@
       "Q00438"
     ],
     "method": "Read-only HTTP GET of exact BNG and 3 Oaks single-game JSON APIs. 3 Oaks HTML is a JavaScript shell that returns HTTP 200 for arbitrary paths; existence requires API HTTP 200 with data. No paid browser or IP switching."
+  },
+  "d0AuditFiveRows": {
+    "checkedAt": "2026-12-02",
+    "rows": [
+      {
+        "queueId": "Q00341",
+        "bngGameId": "3_fortune_trees",
+        "bngApiUrl": "https://bng.games/api/games/3_fortune_trees",
+        "asiaApiUrl": "https://asia.bng.games/api/games/3_fortune_trees",
+        "threeOaksApiUrl": "https://3oaks.com/api/v1/games/3_fortune_trees",
+        "threeOaksHttpStatus": 404,
+        "playsonPageUrl": null,
+        "outcome": "BNG-only match; no Playson official game page; remain todo with D0 note."
+      },
+      {
+        "queueId": "Q00396",
+        "bngGameId": "hot_chilli_joker",
+        "bngApiUrl": "https://bng.games/api/games/hot_chilli_joker",
+        "asiaApiUrl": "https://asia.bng.games/api/games/hot_chilli_joker",
+        "threeOaksApiUrl": "https://3oaks.com/api/v1/games/hot_chilli_joker",
+        "threeOaksHttpStatus": 404,
+        "playsonPageUrl": null,
+        "outcome": "BNG-only match; no Playson official game page; remain todo with Chinese-title variant noted."
+      },
+      {
+        "queueId": "Q00402",
+        "bngGameId": "luxor_gold",
+        "bngApiUrl": "https://bng.games/api/games/luxor_gold",
+        "asiaApiUrl": "https://asia.bng.games/api/games/luxor_gold",
+        "threeOaksApiUrl": "https://3oaks.com/api/v1/games/luxor_gold",
+        "threeOaksHttpStatus": 404,
+        "playsonPageUrl": "https://playson.com/game/luxor-gold-hold-and-win",
+        "outcome": "Blocked: BNG and Playson official sources both list the game; original developer unconfirmed."
+      },
+      {
+        "queueId": "Q00432",
+        "bngGameId": null,
+        "bngApiUrl": null,
+        "asiaApiUrl": null,
+        "threeOaksApiUrl": null,
+        "threeOaksHttpStatus": null,
+        "playsonPageUrl": null,
+        "outcome": "Blocked: no matching title in the 213-game BNG English and zh-Hans catalogs; exact-ID D0 check cannot run."
+      },
+      {
+        "queueId": "Q00437",
+        "bngGameId": "buffalo_megaways",
+        "bngApiUrl": "https://bng.games/api/games/buffalo_megaways",
+        "asiaApiUrl": "https://asia.bng.games/api/games/buffalo_megaways",
+        "threeOaksApiUrl": "https://3oaks.com/api/v1/games/buffalo_megaways",
+        "threeOaksHttpStatus": 404,
+        "playsonPageUrl": "https://playson.com/game/buffalo-power-megaways",
+        "outcome": "Same game as Q00164; Playson official page exists; remain todo until Q00164 page is built, then skip as duplicate."
+      }
+    ]
   }
 }
