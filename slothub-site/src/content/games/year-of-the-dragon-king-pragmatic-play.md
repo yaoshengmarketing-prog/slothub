@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每次旋轉時，隨機幾個轉軸的背景可能變成綠色、藍色或紅色；5 個轉軸全部變成同一種顏色時，觸發 MINI SLOT MACHINE BONUS。回合開始時隨機出現 1 至 5 台迷你老虎機；每台機器出現中獎組合時可獲得額外旋轉，出現未中獎結果時該機器鎖定，全部鎖定後回合結束。5 軸綠色、藍色、紅色觸發時，迷你老虎機乘數分別從 x1、x2、x5 開始，每次連續中獎旋轉再各增加 x1、x2、x5。"
 name: Year of the Dragon King
 displayNameZhHant: 龍王年
 originalName: Year of the Dragon King
