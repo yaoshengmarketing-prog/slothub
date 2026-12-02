@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Scatter 符號，解鎖 Bonus Game，最多可獲得 8 次免費旋轉。"
 name: "Spinxiety"
 originalName: "Spinxiety"
 displayNameZhHant: "旋轉焦慮"

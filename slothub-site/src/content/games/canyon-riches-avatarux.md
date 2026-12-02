@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發 Free Spins，回合中有累進倍數。官方頁未列出固定次數。"
 name: "Canyon Riches"
 originalName: "Canyon Riches"
 displayNameZhHant: "峽谷財富"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 Bonus 符號，觸發 Free Spins Bonus；也可由 Jackpot Wheel 直接贈送。啟動後每次免費旋轉結束都會轉動輪盤，反覆有機會贏得 jackpot、額外旋轉或提升倍數。官方頁未列出起始次數。"
 name: "Carioca Vibes"
 originalName: "Carioca Vibes"
 displayNameZhHant: "卡裡奧卡風情"

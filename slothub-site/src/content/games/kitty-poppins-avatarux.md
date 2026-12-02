@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 scatter 符號，啟動 Bonus Round，盤面高度增加到至少 7 列高。官方頁未列出固定次數。"
 name: "Kitty POPpins™"
 originalName: "Kitty POPpins™"
 displayNameZhHant: "貓咪Pop"

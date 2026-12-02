@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 bonus 符號，觸發 Free Spins，依符號數量獲得 6 至 15 次免費旋轉。官方頁未列出各數量對應的次數。"
 name: "Prince of Purrwood"
 originalName: "Prince of Purrwood"
 displayNameZhHant: "貓林王子"

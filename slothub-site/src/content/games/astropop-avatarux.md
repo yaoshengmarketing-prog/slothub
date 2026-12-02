@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "收集 3 個 BONUS 符號進入 5 次免費旋轉（5×5 整盤），4 個為 8 次，5 個為 12 次。回合中隨機出現的 Star 所在格形成獲勝時，Star 會被消耗並立即再獲得 1 次免費旋轉。"
 name: "AstroPop"
 originalName: "AstroPop"
 displayNameZhHant: "星際泡泡"

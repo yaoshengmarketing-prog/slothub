@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "所有轉軸都達到 6 個符號高時，觸發 Hold and Win 式 Bonus，帶有固定符號與倍數。官方寫明回合中最多可出現 6 種 Booster，可重設 respins、倍增獎金或為 Gold Piggies 增加持續價值。官方頁未列出起始 respin 次數。"
 name: "PiggyPop Grand Affair"
 originalName: "PiggyPop Grand Affair"
 displayNameZhHant: "金豬派對：盛大慶典"

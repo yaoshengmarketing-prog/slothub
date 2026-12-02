@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在基本遊戲收集 3 個或更多 Bonus 符號，觸發 Free Spins Mode，最多可獲得 12 次免費旋轉。"
 name: "KokeshiPop™"
 originalName: "KokeshiPop™"
 displayNameZhHant: "木芥子Pop"

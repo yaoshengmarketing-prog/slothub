@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Scatter 符號，觸發 Free Spins，獲得 6、8 或 10 次免費旋轉。基本遊戲中的 Wild 與倍數會帶入並鎖定在盤面上，回合中再觸發可增加次數。"
 name: "Crazy Mart Bonanza"
 originalName: "Crazy Mart Bonanza"
 displayNameZhHant: "瘋狂超市大放送"

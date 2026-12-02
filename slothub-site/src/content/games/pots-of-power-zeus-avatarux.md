@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "只需 1 個 Bonus 符號即可隨機觸發開啟 bonus 大門的雷擊。bonus 觸發時由 3 圈 Pre-Bonus Wheel 決定組合，共 27 種：旋轉次數 3、4 或 5 次，盤面 5×4、5×5 或 5×6，Lightning Frames 為 2、3 或 4 個移動格。bonus 為搭配 Lightning Frames 的 Hold & Win。"
 name: "Pots of Power: Zeus"
 originalName: "Pots of Power: Zeus"
 displayNameZhHant: "力量之罐：宙斯"

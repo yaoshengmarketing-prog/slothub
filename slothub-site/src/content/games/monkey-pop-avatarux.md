@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Scatter 符號，進入 Free spins 回合。進入前有 Reward Reel（賞金轉輪），可讓玩家以額外免費旋轉、不同的起始倍數或 ways、以及額外的倍數增幅進入回合。官方頁未列出固定次數。"
 name: "MonkeyPop™"
 originalName: "MonkeyPop™"
 displayNameZhHant: "猴子Pop"

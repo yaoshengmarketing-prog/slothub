@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 bonus 符號，觸發 bonus game。依落下的 bonus 符號數量，從 6、9、12 或 15 次免費旋轉開始；盤面完全解鎖時再獲得 2 次免費旋轉。官方頁未列出各符號數量對應的次數。"
 name: "Animals Strike"
 originalName: "Animals Strike"
 displayNameZhHant: "動物攻擊"

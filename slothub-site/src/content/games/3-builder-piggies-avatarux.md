@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每隻小豬代表一種獨特的 Hold ‘n’ Win bonus，其 bonus 符號落在轉軸上就會觸發；官方寫明可能單一、雙重甚至三重同時觸發。"
 name: "3 Builder Piggies"
 originalName: "3 Builder Piggies"
 displayNameZhHant: "3個建造小豬"

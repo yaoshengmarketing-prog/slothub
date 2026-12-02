@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 scatter 符號，啟動 Free Spins mode，轉軸最高可成長到 8 列，起始至少 2,048 paylines。進入前有 Reward Reel，可能提供更多次數、更高起始倍數、mega 符號（2×2 或 3×3）、隨機 Wild 或更大的倍數等。官方頁未列出固定次數。"
 name: "CritterPop™"
 originalName: "CritterPop™"
 displayNameZhHant: "小動物Pop"

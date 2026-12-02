@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 南瓜，啟動 Free Spins；開始前會隨機選出一個「pay anywhere」符號。官方頁未列出固定次數。"
 name: "WitchyPoppins™"
 originalName: "WitchyPoppins™"
 displayNameZhHant: "女巫POPpins"

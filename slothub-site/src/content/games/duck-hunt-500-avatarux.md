@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發 Free Spins；每多一個 Bonus 符號，射擊範圍增大並追加 +1 次免費旋轉。官方頁未列出起始次數。"
 name: "Duck Hunt 500"
 originalName: "Duck Hunt 500"
 displayNameZhHant: "獵鴨行動500"
