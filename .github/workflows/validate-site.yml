@@ -6,17 +6,39 @@ on:
     paths:
       - 'slothub-site/**'
       - '.github/workflows/validate-site.yml'
+      - '.github/scripts/decide-site-validation.py'
   pull_request:
     paths:
       - 'slothub-site/**'
       - '.github/workflows/validate-site.yml'
+      - '.github/scripts/decide-site-validation.py'
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('validate-site-pr-{0}', github.event.pull_request.number) || format('validate-site-run-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
+  decide:
+    runs-on: ubuntu-latest
+    outputs:
+      should_validate: ${{ steps.check.outputs.should_validate }}
+    steps:
+      - name: Checkout pushed commit
+        uses: actions/checkout@v4
+      - name: Check for a previously validated tree
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/decide-site-validation.py
+
   build:
+    needs: decide
+    if: ${{ needs.decide.outputs.should_validate == 'true' }}
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -40,6 +62,8 @@ jobs:
           ASTRO_TELEMETRY_DISABLED: 1
           PUBLIC_SITE_ENV: preview
   production-readiness:
+    needs: decide
+    if: ${{ needs.decide.outputs.should_validate == 'true' }}
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -60,3 +84,31 @@ jobs:
         env:
           ASTRO_TELEMETRY_DISABLED: 1
           PUBLIC_SITE_ENV: production
+
+  validation-result:
+    name: Validate Slot Hub site result
+    needs: [decide, build, production-readiness]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check validation outcome
+        env:
+          DECIDE_RESULT: ${{ needs.decide.result }}
+          SHOULD_VALIDATE: ${{ needs.decide.outputs.should_validate }}
+          BUILD_RESULT: ${{ needs.build.result }}
+          PRODUCTION_RESULT: ${{ needs.production-readiness.result }}
+        run: |
+          if [[ "$DECIDE_RESULT" != success ]]; then
+            echo "Decision job did not succeed: $DECIDE_RESULT"
+            exit 1
+          fi
+          if [[ "$SHOULD_VALIDATE" == false ]]; then
+            echo 'Previously validated tree; heavy jobs were skipped.'
+            exit 0
+          fi
+          if [[ "$SHOULD_VALIDATE" == true && "$BUILD_RESULT" == success && "$PRODUCTION_RESULT" == success ]]; then
+            echo 'Both validation jobs succeeded.'
+            exit 0
+          fi
+          echo "Validation required or decision missing; build=$BUILD_RESULT production-readiness=$PRODUCTION_RESULT should_validate=$SHOULD_VALIDATE"
+          exit 1
