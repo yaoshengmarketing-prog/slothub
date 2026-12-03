@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "藍、紅、綠三種龍魂 Scatter 符號出現時有機會觸發免費遊戲，依觸發的符號進入對應的龍魂遊戲；免費遊戲固定 8 次免費旋轉，過程中不會再獲得額外次數。藍龍魂每轉隨機贏得 0 到 100 倍押注，紅龍魂讓贏分乘以 X2、X5 或 X10，綠龍魂每轉在轉輪加入大量 WILD。"
 name: 3 Pot Dragons
 aliases: []
 relatedGames: []
