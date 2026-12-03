@@ -19,6 +19,7 @@ bonusFeatures: [Official description says any eight identical symbols trigger el
 image: { src: /assets/games/sweet-pop-cq9.jpg, alt: CQ9 Sweet POP 官方糖果彩虹背景, sourceUrl: https://images.hfyali.com/cherry/background/qy1DQK2l.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 4、5、6 或 7 個以上 Free Game 糖罐，分別觸發 8、12、16 或 30 場免費遊戲，最多 100 場；免費遊戲中的彩虹棒棒糖倍數為 2 至 100 倍。
 source: { label: CQ9 Gaming 官方 Sweet POP 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（206、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

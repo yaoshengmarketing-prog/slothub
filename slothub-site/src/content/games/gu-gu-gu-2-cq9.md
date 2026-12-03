@@ -21,6 +21,7 @@ bonusFeatures: [Official description says WILD has an extra 5x payout and the th
 image: { src: /assets/games/gu-gu-gu-2-cq9.jpg, alt: CQ9 Gu Gu Gu 2 官方金色古城背景, sourceUrl: https://images.hfyali.com/cherry/background/QwvpOpr4.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 第 1、2、3 轉輪由左至右相鄰出現 3 隻公雞，觸發免費遊戲，可選 25 場全贏 3 倍、15 場全贏 5 倍或 10 場全贏 8 倍；免費遊戲中每出現 1 隻公雞再加 1 場，可反覆觸發，最多 100 場。
 source: { label: CQ9 Gaming 官方 Gu Gu Gu 2 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（58、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

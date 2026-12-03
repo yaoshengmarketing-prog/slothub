@@ -19,6 +19,7 @@ bonusFeatures: [Player can choose a reel to respin, Golden Ball count determines
 image: { src: /assets/games/fly-out-cq9.jpg, alt: CQ9 Fly Out 官方舞台燈光橫式背景, sourceUrl: https://images.hfyali.com/cherry/background/hZDNRBVe.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 所有轉輪都出現 Scatter 時，觸發 13 場免費遊戲，得分組合乘以 3 至 72 倍；免費遊戲中同樣條件可再得 13 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Fly Out 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（111、Respin、免費遊戲、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

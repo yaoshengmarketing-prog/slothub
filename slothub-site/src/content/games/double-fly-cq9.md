@@ -19,6 +19,7 @@ bonusFeatures: [More than four Free Game icons produce a random multiplier up to
 image: { src: /assets/games/double-fly-cq9.jpg, alt: CQ9 Double Fly 官方彩色橫式背景, sourceUrl: https://images.hfyali.com/cherry/background/JRIZWiDR.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 第 2、3、4 轉輪出現蓮花 Scatter，觸發 8 場免費遊戲；以 4 個以上 Scatter 觸發時，得分組合最高乘以 12 倍。免費遊戲中以相同條件可反覆再得 8 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Double Fly 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（152、免費遊戲倍數、Swap、RTP、波動與最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

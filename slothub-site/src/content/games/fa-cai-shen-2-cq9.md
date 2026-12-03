@@ -19,6 +19,7 @@ bonusFeatures: [Reel extension, Official description relates reel size upgrade c
 image: { src: /assets/games/fa-cai-shen-2-cq9.jpg, alt: CQ9 發財神2 官方紅色橫式背景, sourceUrl: https://images.hfyali.com/cherry/background/6Qz2B4Pb.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 3、4 或 5 個錢幣 Scatter，分別觸發 8、15 或 20 場免費遊戲，並贏得總押注 5、10 或 20 倍；免費遊戲中出現 2、3、4 或 5 個 Scatter，可反覆再得 5、8、15 或 20 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Fa Cai Shen2 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（160、轉輪擴展、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

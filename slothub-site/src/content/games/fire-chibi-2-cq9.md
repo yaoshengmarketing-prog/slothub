@@ -21,6 +21,7 @@ bonusFeatures: [Official description says WILD symbols lock on reels during free
 image: { src: /assets/games/fire-chibi-2-cq9.jpg, alt: CQ9 Fire Chibi 2 官方戰船背景, sourceUrl: https://images.hfyali.com/cherry/background/v8Afdru0.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 3、4 或 5 個 Scatter，分別觸發 10、15 或 25 場免費遊戲，並贏得總遊戲金額 2、5 或 20 倍；免費遊戲不能再觸發。
 source: { label: CQ9 Gaming 官方 Fire Chibi 2 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（140、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

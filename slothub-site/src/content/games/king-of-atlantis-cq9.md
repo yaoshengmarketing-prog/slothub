@@ -19,6 +19,7 @@ bonusFeatures: [Six-reel layout, Free Games Buy option, Random multiplier or ext
 image: { src: /assets/games/king-of-atlantis-cq9.jpg, alt: CQ9 King of Atlantis 官方橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/cdYQlKaE.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 轉輪上出現 3、4、5 或 6 個 FREEGAME，分別獲得 8、15、25 或 100 場免費遊戲；免費遊戲中出現 2、3、4、5 或 6 個，可再得 5、8、15、25 或 100 場，最多 200 場。
 source: { label: CQ9 Gaming 官方 King of Atlantis 單款新聞, url: https://www.cq9gaming.com/pt-BR/news/detail/184, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方 King of Atlantis 單款新聞（六軸與免費遊戲）", url: https://www.cq9gaming.com/pt-BR/news/detail/184, checkedAt: 2026-10-30 }

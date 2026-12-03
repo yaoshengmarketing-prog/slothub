@@ -20,6 +20,7 @@ bonusFeatures: [Official description says portrait design and an Extra Random Mu
 image: { src: /assets/games/jumping-mobile-cq9.jpg, alt: CQ9 Jumping Mobile 官方磚牆手機背景, sourceUrl: https://images.hfyali.com/cherry/background/SrsBNYRk.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 所有轉輪都出現迪斯可球時，觸發 12 場免費遊戲；5、6 或 7 顆球的獎勵倍數分別從 1、2 或 3 倍起，每場分別加 1、2 或 3 倍，上限為 50、100 或 150 倍；同樣條件可再得 12 場，免費遊戲最多 50 場。
 source: { label: CQ9 Gaming 官方 Jumping Mobile 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（105、直向設計、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

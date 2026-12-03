@@ -21,6 +21,7 @@ bonusFeatures: [Golden Egg icon bonus multiplier up to 200x per official catalog
 image: { src: /assets/games/gu-gu-gu-3-cq9.jpg, alt: CQ9 Gu Gu Gu 3 官方池畔天色橫式背景, sourceUrl: https://images.hfyali.com/cherry/background/LGpFkoBP.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 3、4 或 5 隻公雞，分別觸發 10、15 或 20 場免費遊戲，並贏得總遊戲金額 5 倍；免費遊戲中同樣條件可反覆再得對應場數及 5 倍獎勵，最多 100 場。
 source: { label: CQ9 Gaming 官方 Gu Gu Gu 3 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（180、金蛋、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

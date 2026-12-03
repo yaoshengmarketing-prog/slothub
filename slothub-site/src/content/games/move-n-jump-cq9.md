@@ -21,6 +21,7 @@ bonusFeatures: [Official description says reels may exchange position for a high
 image: { src: /assets/games/move-n-jump-cq9.jpg, alt: CQ9 Move n' Jump 官方藍色舞台背景, sourceUrl: https://images.hfyali.com/cherry/background/MN36xTTs.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 所有轉輪都出現迪斯可球時，觸發 9 場免費遊戲，得分組合乘以 2 至 48 倍；免費遊戲中由左至右再出現 5 顆球可反覆再得 9 場，但轉輪交換時不能獲得免費場數，最多 100 場。
 source: { label: CQ9 Gaming 官方 Move n' Jump 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（138、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

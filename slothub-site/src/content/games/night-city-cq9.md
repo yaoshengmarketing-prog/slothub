@@ -22,6 +22,7 @@ bonusBuy: true
 image: { src: /assets/games/night-city-cq9.jpg, alt: CQ9 Night City 官方霓虹都市橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/IPlhyTgF.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 4、5 或 6 個 Free Game 圖標，觸發 10 場免費遊戲，並贏得總遊戲金額（不含額外投注）2、5 或 100 倍；免費遊戲中同樣條件可反覆再得 5 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Night City 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（229、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
