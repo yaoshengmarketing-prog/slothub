@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在基本遊戲中集滿 Hit Collector 頂端，解鎖 Bonus Game（免費旋轉回合），回合中獎勵會持續保留。進入前可用賭輪（Gamble Wheel）提高起始免費旋轉次數。官方頁未列出固定次數與集滿門檻。"
 name: "Reel Warriors"
 originalName: "Reel Warriors"
 displayNameZhHant: "轉軸勇士"

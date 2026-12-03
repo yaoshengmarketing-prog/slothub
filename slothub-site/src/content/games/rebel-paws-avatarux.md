@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發 Bonus Game，依符號數量解鎖 5、8 或 10 次免費旋轉（符號越多次數越多）；觸發的 Bonus 符號會轉為固定的 Mystery 符號。官方頁未列出各數量對應的次數。"
 name: "Rebel Paws"
 originalName: "Rebel Paws"
 displayNameZhHant: "叛逆爪爪"

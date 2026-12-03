@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每條轉軸同時出現 1 個或更多 golden ball（金球），即可觸發 Free Game。官方攻略頁寫明 5 個 golden ball 時，Free Game 的賠付乘以 3 倍；數量超過 5 個時倍數再提高，最高 72 倍。"
 name: Rave Jump
 originalName: Rave Jump
 displayNameZhHant: 跳起來

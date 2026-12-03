@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 bonus 符號，啟動 Free Spins；每出現一個新的 bonus 符號，漁網就升級一階。官方頁未列出固定次數。"
 name: "Big Catch Craze"
 originalName: "Big Catch Craze"
 displayNameZhHant: "瘋狂大捕撈"

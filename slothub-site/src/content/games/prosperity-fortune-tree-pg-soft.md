@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發 Bonus Feature。開始時獲得 3 次 bonus spins，每出現新的 Prize Multiplier、Angpau 或 Golden Angpau 符號，次數就重設回 3；次數歸零時結束。"
 name: "Prosperity Fortune Tree"
 originalName: "Prosperity Fortune Tree"
 displayNameZhHant: 黃金搖錢樹

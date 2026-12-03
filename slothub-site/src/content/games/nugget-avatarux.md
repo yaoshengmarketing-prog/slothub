@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Scatter 符號，啟動免費旋轉回合，並出現 TAKE Wheel 與 GAMBLE Wheel 兩個淘金輪盤：TAKE Wheel 隨機決定免費旋轉次數與起始 payways；GAMBLE Wheel 有機會獲得更多 ways 與次數，但也可能完全失去這個 bonus。官方頁未列出固定次數。"
 name: "Nugget"
 originalName: "Nugget"
 displayNameZhHant: "金塊"

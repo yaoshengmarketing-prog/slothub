@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "基本遊戲中轉軸增加到 6 個符號高時，觸發 Free Spins。起始為 6 次免費旋轉；進入前可轉賭輪（Gamble Wheel），贏得賭輪增加到 9 次，再贏增加到 12 次；賭輪上的 Golden Field 官方寫明第一次賭最多可得 12 次、第二次最多可得 18 次。輸掉賭輪則回到基本遊戲，不進入免費旋轉。"
 name: "LooneyPop"
 originalName: "LooneyPop"
 displayNameZhHant: "魯尼Pop"

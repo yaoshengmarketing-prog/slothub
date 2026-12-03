@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "只要盤面上出現至少 1 個 Bonus 符號，bonus 就可能隨機觸發。Hold & Win 回合開始前，由 3 圈 Pre-Bonus Wheel 從 27 種組合決定設定：respins 次數 3、4 或 5 次，盤面 5×4、5×5 或 5×6，以及回合中啟用的 Power Frames 數量（2、3 或 4 個）。"
 name: "Pots of Power: Mummy’s Treasure"
 originalName: "Pots of Power: Mummy’s Treasure"
 displayNameZhHant: "能量魔罐：木乃伊寶藏"

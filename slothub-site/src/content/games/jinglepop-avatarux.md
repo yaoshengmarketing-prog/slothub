@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個、4 個或更多 scatter 符號，觸發免費旋轉模式，進入 Rewards Reel 模式：沿用觸發時的轉軸版面，贈送數項獎勵，可能包含 Free Spins、額外倍數、倍數成長、2×2 符號、3×3 符號、隨機 Wild 與高分符號倍數。官方頁未列出固定次數。"
 name: "JinglePop"
 originalName: "JinglePop"
 displayNameZhHant: "叮噹 Pop"

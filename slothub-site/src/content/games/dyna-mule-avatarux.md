@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 bonus 符號，觸發 Free Spins，次數依收集的符號數量而定，最多 15 次。官方頁未列出各數量對應的次數。"
 name: "Dyna Mule"
 originalName: "Dyna Mule"
 displayNameZhHant: "動力騾子"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 Wild，觸發 Bonus Game；回合中所有倍數與 Wild 會持續保留。官方頁未列出固定次數。"
 name: "Spinfection"
 originalName: "Spinfection"
 displayNameZhHant: "旋轉感染"

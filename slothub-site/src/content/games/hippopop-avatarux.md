@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "基本遊戲中轉軸增加到 6 個符號高後，觸發 HippoPop Free Spins；回合中轉軸最多可擴展到 8 個符號高。官方寫明最多可獲得 14 次免費旋轉，每次獲勝的免費旋轉後還有機會疊加倍數。"
 name: "HippoPop™"
 originalName: "HippoPop™"
 displayNameZhHant: "河馬Pop"
