@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3、4 或 5 個 Scatter 符號，觸發 Free Spins Feature。官方規則對次數的記載不一致，故不寫次數。"
 name: "Mr. Hallow-Jackpot!"
 originalName: "Mr. Hallow-Jackpot!"
 provider: pg-soft
