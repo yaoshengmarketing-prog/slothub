@@ -18,7 +18,7 @@ features: [hold-and-spin, multiplier, cash-collection, bonus-buy, jackpot]
 bonusFeatures: [Bonus Game, Multiplier Feature, Collect Feature, Mystery Feature, Additional Feature Unlocks, Buy Feature, Gamble Feature]
 bonusBuy: true
 jackpotType: multiple
-releaseDate: 2025-08-12
+releaseDate: 2025-02-27
 gameId: 3_fortune_trees
 image: { src: /assets/games/3-fortune-trees-bng.jpg, alt: 3 Fortune Trees 官方遊戲圖片, sourceUrl: https://bng.games/media/public/3_fortune_trees/3_fortune_trees_banner_diimc.jpg, retrievedAt: 2026-09-19 }
 editorialFeatured: false

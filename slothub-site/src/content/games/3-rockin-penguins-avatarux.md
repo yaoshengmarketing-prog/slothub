@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "基本遊戲中，彩色 Bonus 符號會分別進入三個收集鍋；盤面上只要出現 Bonus 符號，對應的鍋就有機會隨機觸發 Hold & Win。觸發後依哪個鍋啟動而有不同模式：Extra Life 把起始 respins 從 3 次加到 4 次；Extra Rows 把盤面從 5×3 擴大為 5×6；Boosters 則提供 0.5x 至 10x 的硬幣升值。獎勵中有 Mini（100x）、Minor（500x）、Major（5,000x）三層彩金。"
 name: "3 Rockin’ Penguins"
 originalName: "3 Rockin’ Penguins"
 displayNameZhHant: "搖滾三企鵝"

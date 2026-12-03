@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個 Jackpot 符號，觸發 Jackpot Mini-Game（彩金小遊戲）；玩家從 18 顆隱藏的球中揭開 Mini、Minor、Mega 或 Grand 彩金，Upgrade 符號可把已對到的彩金提升一級。"
 name: "20 Power Joker"
 originalName: "20 Power Joker"
 displayNameZhHant: "20 強力小丑"

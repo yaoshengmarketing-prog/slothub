@@ -14,7 +14,7 @@ seoTitle: "火辣小丑 : 擊紅利老虎機｜Kendoo 官方玩法資料｜Slot 
 seoDescription: "Kendoo《火辣小丑 : 擊紅利》採 3×3 盤面，介紹 Joker's Madness Bonus、Chilli Bonus、黏著硬幣、神秘符號、收集符號及小丑升級。"
 features: [respins, sticky-symbols, cash-collection, bonus-buy, jackpot]
 bonusFeatures: ["Joker's Madness Bonus", "Chilli Bonus", "Sticky Coin", "Mystery", "Mystery Jackpot", "Collect", "Joker Upgrade", "Buy Feature"]
-releaseDate: 2025-08-19
+releaseDate: 2025-02-13
 gameId: hot_chilli_joker
 image: { src: /assets/games/hot-chilli-joker-bng.jpg, alt: "Hot Chilli Joker 官方遊戲圖片", sourceUrl: https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg, retrievedAt: 2026-12-03 }
 editorialFeatured: false

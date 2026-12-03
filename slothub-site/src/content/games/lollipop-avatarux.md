@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Free Spins。免費旋轉中只會出現 Scatter Reward 與 Heart 兩種符號；Scatter Reward 獲勝會讓該軸加高 1 格，Heart 落下可再得 +1 或 +2 次 Lives。進入前可用賭輪（Gamble Wheel），贏了可得到更多 Lives 與更大盤面，輸了則取消本次免費旋轉。官方頁沒有清楚列出自然進入的條件與起始 Lives。"
 name: "Lollipop™"
 originalName: "Lollipop™"
 displayNameZhHant: "棒棒糖"

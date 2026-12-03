@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認可進入 Bonus Round／Free Spins，並寫明最多可獲得 30 次免費旋轉。進入前可轉賭輪（Gamble Wheel）多次提高次數。官方頁沒有清楚列出自然進入的條件與起始次數。"
 name: "RagingPop™"
 originalName: "RagingPop™"
 displayNameZhHant: "憤怒Pop"

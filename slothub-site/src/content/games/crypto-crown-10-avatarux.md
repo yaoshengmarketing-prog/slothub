@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "任意一次旋轉都可能觸發 Jackpot Mini-Game（彩金小遊戲），玩家從 18 顆球中揭開 Mini、Minor、Mega 或 Grand 四種彩金之一。"
 name: "Crypto Crown 10"
 originalName: "Crypto Crown 10"
 displayNameZhHant: "加密皇冠 10"

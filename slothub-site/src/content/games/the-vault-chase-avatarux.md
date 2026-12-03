@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 5 個或更多 Key 符號，並出現 Safe 時，觸發 Vault Break：會出現 Standard Safe 或 XXtra Big Safe，給予隱藏現金或帶倍數的贏分。"
 name: "The Vault Chase"
 originalName: "The Vault Chase"
 displayNameZhHant: "金庫追擊戰"

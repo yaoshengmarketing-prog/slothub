@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Bonus Game／Free Spins。免費旋轉中轉軸最高可到 9 格；開始時隨機倍數為 2x、3x 或 5x。獎勵期間可能隨機再得到 +1、+2、+3 或 +4 次免費旋轉，而不是倍數提升。官方頁沒有清楚列出自然進入的條件與起始次數。"
 name: "CherryPop Burst"
 originalName: "CherryPop Burst"
 displayNameZhHant: "櫻桃pop爆發"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每次旋轉都有機會解鎖 1 至 3 種 Bonus Game；Bonus 符號落下時，可能啟動獎勵。Green Lamp Bonus Collector 可觸發 Green Lamp Bonus Game，把 lives 從 3 次加到 4 次；Purple Lamp Bonus Collector 把盤面從 3×5 擴大為 6×5；Blue Lamp Bonus Collector 則帶入 Row、Reel 與 Full Board Booster。三種獎勵可以同時觸發。官方頁沒有清楚列出固定的進入顆數。"
 name: "3 Power Genies"
 originalName: "3 Power Genies"
 displayNameZhHant: "三大能量精靈"

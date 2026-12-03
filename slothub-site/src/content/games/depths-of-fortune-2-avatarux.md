@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方稱為 Loaded Hold & Win Bonus：硬幣落下後會鎖定在已擴大的 5×7 盤面上，每出現一枚新硬幣就會啟動 Loaded Reel 給予額外強化，Collector 符號會收集盤上現金。獎勵中有五層彩金，填滿 35 格可得到 Grand Jackpot。官方頁沒有清楚列出進入所需的硬幣數量或起始 respins 次數。"
 name: "Depths of Fortune 2"
 originalName: "Depths of Fortune 2"
 displayNameZhHant: "財富之淵2"

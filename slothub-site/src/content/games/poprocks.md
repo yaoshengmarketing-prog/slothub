@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "當轉軸達到 7 格高時，啟動 Bonus Mode，並同時帶來三項效果：立刻隨機送出 1 個 Wild；之後每收集 7 次 Pop，倍數改為增加 x2（而不是 x1）；每次 Pop 只補進 1 個新符號。"
 name: PopRocks
 displayNameZhHant: 搖滾Pop
 originalName: PopRocks™

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每次出現 Roaming Wild，就會在它移到新位置時獲得 1 次免費重轉（free respin），倒數到 0 為止；重轉中若再出現新的 Roaming Wild，可延續。進入 Bonus Game 後，若免費旋轉次數歸零但盤上仍有 Roaming Wild，會把其中最高倒數加回免費旋轉次數（HODL Spins）。官方頁沒有清楚列出進入 Bonus Game 的條件。"
 name: "Crypto Bro"
 originalName: "Crypto Bro"
 displayNameZhHant: "加密兄弟"

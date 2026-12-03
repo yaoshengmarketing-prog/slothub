@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "以五個階段的收集鍋累積進度，最後進入 bonus round。收集辣椒可解鎖可疊加的三種獎勵模式：COLLECT Mode、MULTIPLIER Mode 與 DOUBLE BOARD Mode。官方頁沒有清楚列出進入所需的辣椒數量或起始次數。"
 name: "3 Chili Charms"
 originalName: "3 Chili Charms"
 displayNameZhHant: "3 辣椒符文"

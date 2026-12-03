@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "進入 SuperSpins Mode 後，贏分進入 SuperSpins Wallet，玩家可選擇兌現或繼續旋轉。Global Multiplier 起始為 1x 至 4x 的隨機值，之後可能升到 200x。官方頁沒有清楚列出進入條件。"
 name: "Cosmic Jokers"
 originalName: "Cosmic Jokers"
 displayNameZhHant: "宇宙小丑"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 Scatter 符號有助於觸發 Bonus Game（免費旋轉）。獎勵中，Bonus 符號每出現一次可再加 2 次免費旋轉；Cash Jail 會在整個免費旋轉期間固定。官方頁沒有清楚列出進入所需的符號數量或起始次數。"
 name: "Coyote Gold"
 originalName: "Coyote Gold"
 displayNameZhHant: "郊狼黃金"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "未中獎的旋轉可觸發 Jackpot Mini-Game（彩金小遊戲）：玩家在 18 顆球的盤面上點選，對到 Mini、Minor、Mega 或 Grand 四種彩金；Upgrade 符號可提升獎勵級別。"
 name: "Crypto Crown 5"
 originalName: "Crypto Crown 5"
 displayNameZhHant: "加密皇冠 5"

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現任何 Wild，就觸發 Wild Nudge Respin：有 Wild 的轉軸下移一格，其餘轉軸重新旋轉；期間若再出現 Wild，連鎖會繼續。整段 respin 的贏分在結束時一次結算。"
 name: "Blessings of Caishen"
 originalName: "Blessings of Caishen"
 displayNameZhHant: "財神賜福"

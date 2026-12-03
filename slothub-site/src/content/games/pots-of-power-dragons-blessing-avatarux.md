@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 dragon scatters，觸發 8×7 盤面的 Hold and Win 獎勵。獎勵中有三個 Dragon Impact Areas：紅龍提升硬幣面值，黃龍最多以 5x 倍數放大獎金，藍龍可把硬幣翻成 Mini、Minor 或 Major 彩金。官方頁沒有清楚列出進入所需的 scatter 數量或起始次數。"
 name: "Pots of Power: Dragon’s Blessing"
 originalName: "Pots of Power: Dragon’s Blessing"
 displayNameZhHant: "能量魔罐：巨龍賜福"
