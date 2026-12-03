@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "Tiger、Dragon、Koi 三種幸運金幣出現時有機會觸發特殊免費遊戲，依觸發的金幣進入對應的特殊免費遊戲，可單一也可組合；每場特殊免費遊戲給 3 次免費旋轉，期間再出現額外金幣會把剩餘次數重設為 3 次。"
 name: 3 Coin Treasures
 aliases: []
 relatedGames: []

@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "主遊戲出現 3 個以上 SCATTER 符號給 10 次免費旋轉，3、4、5、6 個以上 SCATTER 的起始倍數分別為 X8、X16、X32、X64，之後倍數每階段乘以 2，最高 X4096；免費遊戲中出現 2 個 SCATTER 追加 3 次免費旋轉，3 個以上追加 10 次。"
 name: Circus Joker 4096
 aliases: []
 relatedGames: []
