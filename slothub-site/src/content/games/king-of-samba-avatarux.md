@@ -5,6 +5,7 @@ displayNameZhHant: "桑巴之王"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能；行走WILD可帶 1x、2x、5x、10x 或 20x 倍數，同一支付線上的倍數相加，WILD狂潮可隨機出現 9 個行走WILD，每個保證至少 2 倍。"
 summary: "AvatarUX 官方介紹：Walking Wild 中獎後向下移動，並可能攜帶倍率。"
 rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Low"

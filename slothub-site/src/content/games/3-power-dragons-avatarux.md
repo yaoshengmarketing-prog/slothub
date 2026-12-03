@@ -5,6 +5,7 @@ displayNameZhHant: "威力三龍"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能；綠龍、黃龍、紅龍功能各保證至少出現 1 個乘數百搭，倍率依序為最高 x20、x50 至 x200、x200 至 x1000。"
 summary: "AvatarUX 官方介紹：翡翠、黃色與紅色龍主題，官方介紹列出 Wild 符號。"
 rtpVariants: [95.99, 94.05, 90.48]
 volatilityOriginal: "High Medium"
