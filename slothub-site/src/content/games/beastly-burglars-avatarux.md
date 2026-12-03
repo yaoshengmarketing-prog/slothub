@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "收集 3 個 Bonus 符號進入 Free Spins；每出現一個 Bonus 符號，就在 respins 之間收進 Bonus Collector；若 respins 期間沒有收集滿 3 個，收集進度會重設。官方頁未列出起始次數。"
 name: "Beastly Burglars"
 originalName: "Beastly Burglars"
 displayNameZhHant: "兇猛的竊賊"

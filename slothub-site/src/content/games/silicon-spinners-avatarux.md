@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 2 個 Bonus 符號，觸發 Free Spins。進入前可轉賭輪（Gamble Wheel）：起始為 8 次免費旋轉，贏第一次賭輪增加到 10 次（每次旋轉保證 1 個 WILD），贏第二次增加到 12 次（每次旋轉保證 2 個 WILD）；輪盤上的 Special Golden Slices 可給 12 或 15 次免費旋轉，同樣保證 2 個 WILD。"
 name: "Silicon Spinners"
 originalName: "Silicon Spinners"
 displayNameZhHant: "矽谷旋轉者"

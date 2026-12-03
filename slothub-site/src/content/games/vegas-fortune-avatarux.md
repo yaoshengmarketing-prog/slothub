@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸任何位置出現 3 個或更多 Scatter 符號，bonus game 開始，觸發 Free Spins，獎勵依收集的 Scatter 數量而定。官方頁未列出各數量對應的次數。"
 name: "Vegas Fortune"
 originalName: "Vegas Fortune"
 displayNameZhHant: "拉斯維加斯財富"

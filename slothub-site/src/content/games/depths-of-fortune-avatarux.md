@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "畫面任何位置出現 5 個 coin，觸發 Hold & Win 模式。模式含 Respins 與 Cascades，起始有 3 條 lives；每次 respin 若沒有新 coin 落下，lives 減 1，只要有至少 1 個新 coin 落下，lives 就回到 3。"
 name: "Depths of Fortune"
 originalName: "Depths of Fortune"
 displayNameZhHant: "財富之淵"

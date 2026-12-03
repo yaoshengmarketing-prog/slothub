@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "在基本遊戲中解鎖轉軸，觸發 Free Spins Mode，最多可獲得 8 次免費旋轉，並有機會獲得 synced reels 或隨機 Wild。"
 name: "HipHopPop™"
 originalName: "HipHopPop™"
 displayNameZhHant: "嘻哈Pop"

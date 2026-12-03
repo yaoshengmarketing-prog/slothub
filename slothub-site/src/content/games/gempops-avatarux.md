@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多鑽石 Bonus 符號，觸發免費旋轉模式；進入前可使用賭輪（Gamble Wheel），爭取更多次數與更高的起始倍數。回合中 Xpops 可讓符號隨機消除 1 至 4 次，特殊炸彈落下時最多可再解鎖 3 次旋轉。官方頁未列出起始次數。"
 name: "GemPops™"
 originalName: "GemPops™"
 displayNameZhHant: "寶石Pops"

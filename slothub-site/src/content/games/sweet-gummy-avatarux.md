@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 2 個或更多 scatter 符號，觸發 bonus game（免費旋轉）。觸發的 scatter 會留在畫面上並轉為 1x 倍數的 Wild；每多出現一個 scatter，追加 +1 次免費旋轉。官方頁未列出起始次數。"
 name: "Sweet Gummy"
 originalName: "Sweet Gummy"
 displayNameZhHant: "甜蜜軟糖"

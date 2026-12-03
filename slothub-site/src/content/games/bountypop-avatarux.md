@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 至 5 個以上 scatter 符號，分別觸發 6、9 或 12 次免費旋轉；轉軸最多擴展到 9 列高，官方寫明最高可達 59,049 ways。"
 name: "BountyPop™"
 originalName: "BountyPop™"
 displayNameZhHant: "賞金Pop"

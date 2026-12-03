@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "至少出現 3 個 bonus 符號，觸發免費旋轉模式；回合中轉軸高度不會在每次旋轉間完全重設，完全解鎖整組轉軸時額外獲得 2 次旋轉，並把每次獲勝的倍數由 2x 提高到 4x。官方頁未列出起始次數。"
 name: "Worms of Valor"
 originalName: "Worms of Valor"
 displayNameZhHant: "勇氣之蟲"

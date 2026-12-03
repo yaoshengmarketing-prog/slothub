@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "出現 3 個或更多 Bonus 符號，觸發 Free Spins Bonus Game。官方頁未列出固定次數。"
 name: "Captain More’Gain"
 originalName: "Captain More’Gain"
 displayNameZhHant: "莫爾根船長"

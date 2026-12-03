@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "基本遊戲中出現 3、4 或 5 個 Scatter 符號，觸發 Free Spins Mode；盤面擴大為 5×5，並在免費旋轉期間鎖定。官方頁未列出起始次數。"
 name: "Zombie aPOPalypse"
 originalName: "Zombie aPOPalypse"
 displayNameZhHant: "僵屍啟示錄"
