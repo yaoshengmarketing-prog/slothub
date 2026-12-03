@@ -19,6 +19,7 @@ bonusFeatures: [Winning icons eliminate until no new win, Wild multipliers in Fr
 image: { src: /assets/games/floating-market-cq9.jpg, alt: CQ9 Floating Market 官方水上市集橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/enZOqksZ.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 轉輪上出現 3、4、5 或 6 個 Scatter，分別獲得 10、15、20 或 25 場免費遊戲；免費遊戲不能再觸發。
 source: { label: CQ9 Gaming 官方 Floating Market 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（220、消除玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

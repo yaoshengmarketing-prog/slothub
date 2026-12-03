@@ -20,6 +20,7 @@ bonusFeatures: [Official description says blessing symbols double scores, lanter
 image: { src: /assets/games/happy-rich-year-cq9.jpg, alt: CQ9 Happy Rich Year 官方新年燈籠背景, sourceUrl: https://images.hfyali.com/cherry/background/ETNkVGQl.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 任意位置出現 3、4 或 5 個燈籠，分別觸發 10、12 或 16 場免費遊戲，並贏得總遊戲金額 3、10 或 100 倍；免費遊戲中得分組合乘以 3 倍，同樣條件可再得對應場數，最多 100 場。
 source: { label: CQ9 Gaming 官方 Happy Rich Year 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（72、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

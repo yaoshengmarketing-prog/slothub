@@ -21,6 +21,7 @@ bonusFeatures: [Official description says symbols may stack on reels and multipl
 image: { src: /assets/games/fire-queen-2-cq9.jpg, alt: CQ9 Fire Queen 2 官方火焰背景, sourceUrl: https://images.hfyali.com/cherry/background/FulPiR5e.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 轉輪上出現 9 個相同圖標，觸發 5 場免費遊戲；不能再觸發，最多 5 場。
 source: { label: CQ9 Gaming 官方 Fire Queen 2 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（186、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

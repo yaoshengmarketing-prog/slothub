@@ -21,6 +21,7 @@ bonusFeatures: [Official description says firecracker effects lead to Free Games
 image: { src: /assets/games/good-fortune-m-cq9.jpg, alt: CQ9 Good Fortune M 官方紅色財神圖案背景, sourceUrl: https://images.hfyali.com/cherry/background/mK4Mq44T.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 由最左轉輪起相鄰出現 3、4 或 5 個 Scatter，觸發 10 場免費遊戲，並贏得總遊戲金額 5、10 或 50 倍；免費遊戲中由左至右再出現 3 個以上 Scatter，可追加 10 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Good Fortune M 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（133、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

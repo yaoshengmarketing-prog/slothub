@@ -21,6 +21,7 @@ bonusFeatures: [Player chooses a Free Game option and big-prize icons, Big-prize
 image: { src: /assets/games/muaythai-cq9.jpg, alt: CQ9 MuayThai 官方金色光芒橫式背景, sourceUrl: https://images.hfyali.com/cherry/background/pOO2rrfE.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 由最左轉輪起由左至右出現 3、4 或 5 個 BONUS，分別贏得總押注 5、10 或 50 倍並觸發免費遊戲功能；免費遊戲中由最左轉輪起相鄰再出現 3 個以上 BONUS 可再觸發，最多 10 次。
 source: { label: CQ9 Gaming 官方 MuayThai 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（201、免費遊戲選擇、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

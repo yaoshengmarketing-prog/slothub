@@ -21,6 +21,7 @@ bonusFeatures: [Official description says collecting three Dragon Balls upgrades
 image: { src: /assets/games/dragon-ball-cq9.jpg, alt: CQ9 Dragon Ball 官方綠色龍珠光芒背景, sourceUrl: https://images.hfyali.com/cherry/background/o1wEKe6Q.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 第 2、3、4 轉輪由左至右出現 3 個 Scatter，觸發免費遊戲並贏得總遊戲金額 2 倍；逐顆點擊 CLICK 球可揭示 2、5 或 10 場，合計為免費遊戲場數；免費遊戲中同樣條件可再觸發並贏得 2 倍，最多 100 場。
 source: { label: CQ9 Gaming 官方 Dragon Ball 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（185、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }

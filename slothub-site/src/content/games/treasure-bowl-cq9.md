@@ -20,6 +20,7 @@ bonusFeatures: [Official description mentions 8 free games and a 50x local rewar
 image: { src: /assets/games/treasure-bowl-cq9.jpg, alt: CQ9 Treasure Bowl 官方紅色傳統紋樣背景, sourceUrl: https://images.hfyali.com/cherry/background/pcl6XiVe.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
+freeGameTrigger: 由最左轉輪起相鄰出現 3、4 或 5 朵花，觸發 8 場免費遊戲，並贏得總遊戲金額 5、10 或 50 倍；免費遊戲中同樣位置再出現 3 朵以上可反覆再得 8 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Treasure Bowl 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
   - { label: "CQ9 Gaming 官方遊戲目錄（74、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
