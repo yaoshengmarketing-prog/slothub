@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "Unlimited Free Spins（無限免費旋轉）固定從 3 次免費旋轉與 x2 乘數開始，每次獲勝就把計數重設回 3，計數歸零時結束。官方頁沒有清楚列出進入條件。"
 name: "PiggyPop™"
 originalName: "PiggyPop™"
 displayNameZhHant: "小豬Pop"
