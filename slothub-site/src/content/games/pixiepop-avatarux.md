@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Bonus 回合（免費旋轉）。基本遊戲中，Nudge 若把 Scatter 推入盤面，可觸發 Bonus；獎勵中同樣可用 Nudge 再得到額外免費旋轉。進入前的 Pre-Bonus Game 會隨機賦予一個 Pay Anywhere 符號。官方頁沒有清楚列出固定次數或其他進入條件。"
 name: "PixiePop™"
 originalName: "PixiePop™"
 displayNameZhHant: "精靈Pop"

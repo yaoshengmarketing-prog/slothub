@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "進入 Free Spins 時，盤面擴大為 5×5，並出現 Synced Reels 與 Symbol Selectors。官方頁沒有清楚列出進入條件與起始次數。"
 name: "Corpse Cart"
 originalName: "Corpse Cart"
 displayNameZhHant: "運屍車：無限堆疊"

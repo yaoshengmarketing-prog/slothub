@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Bonus Game／Free Spins。免費旋轉開始時，之後新落下的 Bonus 符號會提升漁網階段，並再加 1 次免費旋轉。基本遊戲中若盤面有 5 個或更多 fish 符號，會觸發 sticky fish respins。官方頁沒有清楚列出進入 Free Spins 的條件與起始次數。"
 name: "Big Catch Xmas"
 originalName: "Big Catch Xmas"
 displayNameZhHant: "聖誕大漁獲"

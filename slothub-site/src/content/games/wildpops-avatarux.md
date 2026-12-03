@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "當轉軸擴展到 7 格高時，啟動 Bonus Mode，獲得 3 次 Extra Lives；其中 1 次會在沒有獲勝時用來延續這段遊玩。"
 name: "WildPops™"
 originalName: "WildPops™"
 displayNameZhHant: "百搭Pop"

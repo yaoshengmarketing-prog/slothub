@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Free Spins（免費旋轉）與進入前的賭輪（Gamble）。賭輪的特殊 Golden Slice，第一次最多可給 12 次免費旋轉，第二次最多可給 16 次。免費旋轉中每次獲勝倍數 +x1；完全解鎖轉軸時立刻獲得 x4 倍數。官方頁沒有清楚列出自然進入的條件與起始次數。"
 name: "CherryPop Deluxe"
 originalName: "CherryPop Deluxe"
 displayNameZhHant: "櫻桃豪華Pop"

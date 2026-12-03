@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "每次旋轉都有機會解鎖 1 種 Bonus Game；Bonus 符號落下時，可能啟動獎勵。Green Bonus Collector 可觸發 Green Bonus Game，把 lives 從 3 次加到 4 次；Purple Bonus Collector 把盤面從 3×5 擴大為 6×5；Yellow Bonus Collector 則帶入 Row、Reel 與 Full Board Booster 等特殊符號。三種獎勵可以同時觸發。官方頁沒有清楚列出固定的進入顆數。"
 name: "Fruitillionaire"
 originalName: "Fruitillionaire"
 displayNameZhHant: "水果億萬富翁"

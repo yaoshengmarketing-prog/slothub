@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "即使沒中獎的旋轉，也可能隨機觸發 jackpot game。玩家在 18 格盤面上選球，贏取 Mini、Minor、Mega 或 Grand 四種彩金之一；倍數從 x50 到 x5000。"
 name: "Crypto Crown 40"
 originalName: "Crypto Crown 40"
 displayNameZhHant: "加密皇冠 40"

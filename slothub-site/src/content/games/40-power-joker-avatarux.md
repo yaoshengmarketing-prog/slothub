@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁介紹 Jackpot Mini-Game（彩金小遊戲）：玩家逐一揭開球，對到 Mini、Minor、Mega 或 Grand 四種彩金，Upgrade 符號可把已對到的彩金提升一級。官方頁沒有清楚列出進入條件。"
 name: "40 Power Joker"
 originalName: "40 Power Joker"
 displayNameZhHant: "40高能小丑"

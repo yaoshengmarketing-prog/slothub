@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "基本遊戲進行中可觸發 Jackpot Mini-Game（彩金小遊戲）：玩家在 18 顆球的盤面上揭開 Mini、Minor、Mega 或 Grand 彩金，直到對成 3 個相同符號；Upgrade 符號可提升級別，3 個 Bomb 則結束且沒有獎勵。官方頁沒有清楚列出更具體的進入條件。"
 name: "5 Power Joker"
 originalName: "5 Power Joker"
 displayNameZhHant: "5 強力小丑"

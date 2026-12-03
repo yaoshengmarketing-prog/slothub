@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "官方頁確認有 Bonus Game／Free Spins。進入時（落地觸發或購買）會隨機顯示起始 Ways、免費旋轉次數與倍數，玩家可以再賭一次爭取升級。獎勵中每新出現一個 Bonus 符號，Bonus Collector Flames 加 1，滿 3 就再給 1 次免費旋轉並歸零。官方頁沒有清楚列出自然進入的符號條件。"
 name: "MonkeyPop 2"
 originalName: "MonkeyPop 2"
 displayNameZhHant: "猴子爆爆 2"
