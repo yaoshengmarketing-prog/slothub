@@ -5,6 +5,7 @@ displayNameZhHant: "七福神傳說"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能；行走WILD可帶 1x、2x、5x、10x 或 20x 倍數，同一支付線上的倍數相加，WILD狂潮可隨機出現 9 個行走WILD，每個保證至少 2 倍。"
 summary: "AvatarUX 官方介紹：Walking Wilds 出現在第一或第二行，得獎後向下移一格，直到離開第三行；Wild Spree 可在單次旋轉帶入多個 Walking Wilds。"
 rtpVariants: [96, 94, 90.5]
 volatilityOriginal: "Low"

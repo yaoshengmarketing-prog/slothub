@@ -11,6 +11,7 @@ reels: "3"
 rows: 3
 winMechanism: paylines
 winCount: 5
+freeGameTrigger: "官方規則沒有免費遊戲功能；每個捲軸上至少有 1 個獎金圖案時啟動獎金遊戲，初始給 3 次重新旋轉，每獲得 1 個新圖案便重設為 3 次。"
 summary: "Playson《火爆金幣》（Fire Coins: Hold and Win）採 3×3 盤面與 5 條固定線。Fire Bonus 符號會收集盤面獎勵價值；獎勵符號可在接下來三轉保持黏著。官方另介紹 Hold and Win 獎勵回合與彩金功能。RTP、波動度與整款最高倍數在已核對的官方公開資料中未列出。"
 seoTitle: "火爆金幣老虎機｜Playson 官方玩法資料｜Slot Hub"
 seoDescription: "Playson《火爆金幣》（Fire Coins: Hold and Win）採 3×3 盤面與 5 條固定線。Fire Bonus 符號會收集盤面獎勵價值；獎勵符號可在接下來三轉保持黏著。"

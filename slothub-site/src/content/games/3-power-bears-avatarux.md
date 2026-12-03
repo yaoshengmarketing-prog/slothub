@@ -5,6 +5,7 @@ displayNameZhHant: "3只力量熊"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "官方規則沒有免費遊戲功能；熊的功能旋轉可隨機啟動三隻熊之一，添加至少 1 個帶最高 x1000 倍率的 Wild。"
 summary: "AvatarUX 官方介紹：3×3、5 條支付線的遊戲；熊與熊貓百搭符號帶不同倍率，對應的 Feature Spin 保證出現指定熊的百搭符號。"
 rtpVariants: [95.99, 94.05, 90.48]
 volatilityOriginal: "High"
