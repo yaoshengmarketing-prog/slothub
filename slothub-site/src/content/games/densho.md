@@ -23,7 +23,13 @@ winMechanism: paylines
 winCount: 10
 paylines: 10 Paylines
 features: [free-spins, wild, multiplier, bonus-buy]
-bonusFeatures: [Wild Multiplier Reels, Progression Trackers, Free Spins, Super Free Spins, BonusHunt FeatureSpins]
+bonusFeatures:
+  - "Wild Multiplier Reels"
+  - "Progression Trackers"
+  - "Free Spins"
+  - "Super Free Spins"
+  - "BonusHunt FeatureSpins"
+  - "Densho 符號有 Common、Rare 與 Legendary 三種。原廠列出的倍數依序為 2–10 倍、5–50 倍與最高 100 倍。同一條得獎賠線經過多個 Densho 符號時，先將它們的倍數相加。Super Free Spins 的輪軸進度從第 2 級起算，因此出現的 Densho 符號至少為 Rare。"
 bonusBuy: true
 metricEvidenceIds: [densho-bonushunt-20261015, densho-symbol-guarantee-20261015]
 releaseDate: 2023-09-07
@@ -37,6 +43,6 @@ sources:
   - { label: "Hacksaw Gaming 官方桌機作品圖（未裁切、未加字）", url: https://www-live.hacksawgaming.com/casino_thumbnails/1348_hero_Device_Desktop.png, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.hacksawgaming.com/games/densho","accessType":"official-game-page","presentation":"external"}
 mediaIds: [densho-board, densho-free-spins-video]
-lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+lastVerifiedAt: 2026-12-04
+updatedAt: 2026-12-04
 ---
