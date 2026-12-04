@@ -7,7 +7,8 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots, paylines]
-freeGameTrigger: "Free Spins 最多可得 12 次，期間 Mystery Symbols 會留在盤面；第 3 轉輪出現 Mystery Symbol 且同時出現 3 個 Bonus 符號時，觸發 Super Free Spins。"
+playSummary: "基本遊戲在第 3 軸出現 Mystery Symbol 時，可觸發一次重轉並在盤面配置更多神祕符號。免費旋轉期間，神祕符號會保留在原位。"
+freeGameTrigger: "Free Spins 最多可得 12 次，期間 Mystery Symbols 會留在盤面；第 3 轉輪出現 Mystery Symbol 且同時出現 3 個 Bonus 符號時，觸發 Super Free Spins，首轉會加入 4 至 19 個黏性 Mystery Symbols。"
 summary: Slotmill 的 5×4、40 betlines 作品；兩個官方 RTP 版本分開保存，Fast Track 只代表可直接進入 Bonus Feature 的入口。
 rtp: 96.14
 rtpVariants: [96.14, 94.3]
@@ -39,5 +40,5 @@ sources:
   - { label: "Slotmill CMS 官方作品圖（未裁切、未加字）", url: https://cms.slotmill.com/uploads/drunken_sailors_870x688_1_6e38c62d11.png, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://drunken-sailors.slotmill.com/","accessType":"direct-demo","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+updatedAt: 2026-12-04
 ---

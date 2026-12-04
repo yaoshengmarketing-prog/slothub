@@ -49,3 +49,5 @@ PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料�
 
 - 2026-12-02, Playson three-page batch: Q00155, Q00161 and Q00164 matched studio-owned single-game text, release dates and CDN JPEG hashes; BNG supplied the Chinese names as a distribution catalog. Q00429 and Q00437 are duplicate names. Q00241 remains blocked because the BNG/3 Oaks overlap does not identify the original developer.
 - 2026-12-03, BNG D0 recheck: Q00341 is the already-published 3 Fortune Trees page and was closed as a duplicate; Q00396 became the Hot Chilli Joker BNG page, with Q00411 skipped as its official Chinese-name duplicate. Exact BNG and Asia APIs returned data, 3 Oaks APIs returned 404, and Playson catalog titles did not match.
+
+- 2026-12-04, Slotmill manual batch: harvested 69 queue rows, enriched three pages and added seven; logged the Wildhalla payline conflict and kept seven new Demos unverified.
