@@ -157,11 +157,15 @@ for (const { slug, data } of published) {
   }
   assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
   assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
-  assert.equal(html.includes('class="game-demo-access"'), directDemo || intro, slug + ': unexpected demo module');
+  assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
   if (directDemo || intro) {
     const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
     assert.ok(hero.includes(label), slug + ': missing official entry label');
     assert.ok(hero.includes('href="' + demo.url.replaceAll('&', '&amp;') + '"'), slug + ': wrong official entry URL');
+  }
+  if (data.pilotLayout) {
+    const entryLinks = html.match(/<a\b[^>]*>\s*(?:前往原廠免費試玩|前往原廠遊戲介紹頁)(?:\s*↗)?\s*<\/a>/g) ?? [];
+    assert.equal(entryLinks.length, directDemo || intro ? 1 : 0, slug + ': official entry must appear only in the hero');
   }
   for (const [, url] of html.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"/g)) {
     assert.ok(!platformEntries.has(gameLinkKey(url)), slug + ': platform entry leaked');
