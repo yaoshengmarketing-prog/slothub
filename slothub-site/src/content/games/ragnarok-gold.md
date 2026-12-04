@@ -1,11 +1,11 @@
 ---
 name: Ragnarök Gold
-displayNameZhHant: 仙境傳說 黃金版
-aliases: ["Ragnarök Gold"]
+displayNameZhHant: "拉格納羅克 黃金"
+aliases: ["仙境傳說 黃金版","Ragnarök Gold"]
 provider: slotmill
 primaryType: slots
 subtypes: [cluster-pays, video-slots]
-summary: 5×5 Cluster Pays 老虎機，可用來比較多版本 RTP 與極高波動資料。
+summary: "5×5 盤面的相連符號成群派彩，消除後由新符號補位。連續派彩會推進倍數表；Golden Relic 可加入 1 至 3 個 Wild。"
 rtp: 96.1
 rtpVariants: [96.1, 94.07]
 volatility: very-high
@@ -27,8 +27,8 @@ releaseDate: 2026-08-04
 editorialFeatured: true
 status: published
 source: { label: Slotmill 官方遊戲資料表, url: https://developer.slotmill.com/gamelist/, checkedAt: 2026-08-28 }
-sources: [{ label: Slotmill 官方遊戲資料表, url: https://developer.slotmill.com/gamelist/, checkedAt: 2026-08-28 }]
+sources: [{"label":"Slotmill 官方單款頁","url":"https://slotmill.com/games/ragnarok-gold","checkedAt":"2026-12-04"},{"label":"Slotmill 官方開發者遊戲資料表","url":"https://developer.slotmill.com/gamelist/assets/game-info.js","checkedAt":"2026-12-04"}]
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://ragnarok-gold.slotmill.com/","accessType":"direct-demo","presentation":"external"}
-lastVerifiedAt: 2026-08-28
-updatedAt: 2026-08-28
+lastVerifiedAt: 2026-12-04
+updatedAt: 2026-12-04
 ---
