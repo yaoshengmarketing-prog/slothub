@@ -5,6 +5,7 @@ aliases: [Bounty 98 Hot 1]
 provider: hot-rise-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "同一轉輪出現 4 個 Bonus 符號即觸發免費旋轉，主遊戲已解鎖的符號位置會保留；最後一次 Hot 1 旋轉會在頂部與底部放置 2 倍 Sticky Wild。"
 summary: Hot Rise Games 的可變盤面老虎機，最高形成 1,112 Ways；蒐集 Bonus symbols 會逐步解鎖符號位置，並可進入 Free Spins 與最後一回合 Hot 1 功能。
 reels: Variable reel set
 winMechanism: ways-to-win

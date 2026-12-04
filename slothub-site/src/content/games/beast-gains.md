@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
+freeGameTrigger: "出現 3 至 5 個 Scatter 觸發免費旋轉，可選擇 Mystery Symbols、Multiplier Ladder 或 Coin Collection。"
 summary: Relax Gaming 的 6×4 Ways 連鎖消除老虎機；官方產品頁確認 Feature Trail、Free Spins 三種選擇、Enhanced Bet、Bonus Reels 與 Buy Feature，最高獎勵為 25,000×。原廠頁未列 RTP 與波動度，故保留缺值。
 maxWinMultiplier: 25000
 maxWinLabelOriginal: "max potential of 25,000x"

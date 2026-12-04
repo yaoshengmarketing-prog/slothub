@@ -6,6 +6,7 @@ aliases: [变色龙]
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "從最左轉輪起連續出現 3、4 或 5 個免費遊戲符號，分別觸發 10、12 或 20 次免費旋轉；期間相同條件可反覆追加對應次數，最多 100 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 79 收錄 Chameleon（变色龙），標示 RTP 96.13%、Medium 波動及整體最高 5,000 倍。官方描述稱免費遊戲中高分圖示會變成相同圖示，增加得分組合。美國出口唯讀 Demo 畫布顯示 CHAMELEON、243 WAYS 與五欄三列轉輪；未實際旋轉或投注。
 rtp: 96.13
 volatility: medium

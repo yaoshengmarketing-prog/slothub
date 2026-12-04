@@ -6,6 +6,7 @@ relatedGames: [bng-lucky-penny]
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 4 個以上 Scatter 觸發 Free Spins；得分旋轉中的倍數會持續加入 Total Multiplier。"
 summary: "《幸運幣大亨2》沿用相同符號任意位置組合的設計，結合連鎖消除、便士硬幣倍率及免費旋轉。官方公開介紹未列出 RTP、波動度或整款最高倍數。"
 gameId: lucky_penny_2
 image: { src: /assets/games/lucky-penny-2-bng.jpg, alt: "Lucky Penny 2 BNG 官方目錄圖片", sourceUrl: "https://bng.games/media/public/lucky_penny_2/lucky_penny_2_banner_ggoaq.jpg", retrievedAt: 2026-12-02 }

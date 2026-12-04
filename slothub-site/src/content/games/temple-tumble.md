@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "打碎盤面上所有石塊即觸發免費旋轉，可選擇得分倍數、額外旋轉或兩者兼有的模式。"
 summary: Relax Gaming 的 6×6 Megaways 作品，官方記錄 46,656 ways、Cascading、Free Spins 與可選 Multiplier 路徑；公開 RTP 僅確認德國版 90%。
 rtpVariants: [90]
 volatilityOriginal: "Official launch release: highly volatile"

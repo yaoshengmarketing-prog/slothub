@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Games 期間，精靈數量決定得分機會，阿拉丁 Wild 的數量決定得分倍數。"
 summary: JILI 官方將 Magic Lamp 列為 Slot，標示 15,625 Ways、最高 2,000 倍，並介紹免費遊戲與倍數。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000

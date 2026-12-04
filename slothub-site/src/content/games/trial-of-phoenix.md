@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，每局結束時會隨機將一種得分符號升級，該符號有機會再次消除。"
 summary: JILI 官方將 Trial of Phoenix 列為 Slot，標示 729 至 15,625 Ways、最高 10,000 倍，並介紹盤面擴張與免費遊戲。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000

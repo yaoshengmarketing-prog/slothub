@@ -5,6 +5,7 @@ displayNameZhHant: "瘋狂致命毒蘋果-集鴻運"
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間有 Multiplier Wilds。"
 summary: "《瘋狂致命毒蘋果-集鴻運》以童話故事為背景，採 5×4 盤面與 25 條賠付線。Hold and Win 額外一列可出現 Plus、Multiplier 與 Gold Booster 符號；官方亦列出免費旋轉與 Wild 倍率。RTP、波動度及整款最高倍數未見兩份官方目錄公布。"
 reels: "5x4"
 rows: 4

@@ -6,6 +6,7 @@ relatedGames: []
 provider: cg-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3、4 或 5 個 Scatter，分別觸發 10、15 或 20 次免費旋轉。"
 summary: CG Games 的釣魚主題 5×3 老虎機；官方單款頁標示 10 條固定賠線，免費旋轉中有 Collect 符號、逐級乘數及隨機 Hook、Dynamite 事件。
 rtp: 96
 rtpVariants: [96, 94, 92]

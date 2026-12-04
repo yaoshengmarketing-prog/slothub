@@ -5,6 +5,7 @@ displayNameZhHant: 古神巴風特
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
+freeGameTrigger: "主遊戲出現 3、4 或 5 個免費遊戲符號，分別觸發 8、10 或 12 回合真理之門免費遊戲；期間連線可累積倍數，相同符號條件可再加對應回合，最多 48 回合。"
 summary: ATG Games 官方單款頁確認 Elder God Baphomet 是 5×5 Cluster Pays 老虎機，五個相連符號即可得分並消除。遊戲有隨機倍數、巨型符號、免費遊戲、特殊功能購買及 JP 小遊戲；原廠標示 RTP 96.35%、Advanced 波動度與 Winning ratio 65,536 倍。
 rtp: 96.35
 volatilityOriginal: Advanced

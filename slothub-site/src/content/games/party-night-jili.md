@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "調酒小遊戲會決定免費遊戲回合數及倍數，最多可觸發 250 回合。"
 summary: JILI 官方將 Party Night 列為 Slot，標示 243 Ways、最高 1,000 倍，並介紹免費遊戲與倍數。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000

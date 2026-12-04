@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Games 期間收集辣椒可解鎖盤面，最多同時開啟 4 個盤面。"
 summary: JILI 官方將 Hot Chilli 列為 Slot，標示 25 條線、最高 2,000 倍，並介紹收集辣椒擴盤、Wild 與免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000

@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Games 期間，Wild 有機會隨機附加倍數。"
 summary: JILI 官方將 Fortune Hook Boom 列為 Slot，標示 10 條線、最高 20,000 倍，並介紹 Wild 與 Cash 同時出現時的收集效果、Boom 功能和 Free Game 倍率。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 20000

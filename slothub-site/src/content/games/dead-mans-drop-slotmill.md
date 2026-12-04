@@ -6,6 +6,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間會鎖定 Wild；Super Free Spins 開始時盤面已有 Wild。"
 summary: "Slotmill 官方開發者資料表列《Dead Man's Drop》（亡靈祕寶）為 6x6 老虎機，理論 RTP 96.07%／94.09%、Very High 波動及最高 20,000 倍。"
 rtp: 96.07
 rtpVariants: [96.07, 94.09]

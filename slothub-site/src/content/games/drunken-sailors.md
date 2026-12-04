@@ -7,6 +7,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots, paylines]
+freeGameTrigger: "Free Spins 最多可得 12 次，期間 Mystery Symbols 會留在盤面；第 3 轉輪出現 Mystery Symbol 且同時出現 3 個 Bonus 符號時，觸發 Super Free Spins。"
 summary: Slotmill 的 5×4、40 betlines 作品；兩個官方 RTP 版本分開保存，Fast Track 只代表可直接進入 Bonus Feature 的入口。
 rtp: 96.14
 rtpVariants: [96.14, 94.3]

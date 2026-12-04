@@ -7,6 +7,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "重轉解鎖的 6 個轉輪中出現 2 個 Scatter，觸發免費旋轉，次數由 Wheel of Free Spins 決定；倍數從 2 倍起算，每次新旋轉加 1 倍。"
 summary: Slotmill 的 3×3 至 5×3 動態盤面作品，以三個以上相同符號啟動 re-spin；官方明示此版本 Bonus Buy 為 NO。
 rtp: 96.36
 volatility: high

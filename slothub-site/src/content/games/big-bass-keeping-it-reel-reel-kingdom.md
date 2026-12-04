@@ -7,6 +7,7 @@ provider: reel-kingdom
 primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
+freeGameTrigger: "單次旋轉最多可獲得 20 次免費旋轉；獎勵模式中可透過 Golden Wild 與升級機制取得倍數。"
 summary: Reel Kingdom 製作、Pragmatic Play 官方展示的 Big Bass – Keeping it Reel 採 5x3 盤面與 10 條獎線。單次觸發最多可獲 20 次免費旋轉；獎勵模式中的 Golden Wilds 有助於收集獎勵，玩家可提升層級以解鎖較高倍數。官方列出的最高獎項為 10,000 倍，RTP 為 96.07%。
 features: [free-spins, wild, multiplier]
 bonusFeatures: [5x3 grid and ten paylines, Up to twenty Free Spins from one trigger, Golden Wilds in bonus mode, Bonus levels unlock larger multipliers, Maximum win 10000x]

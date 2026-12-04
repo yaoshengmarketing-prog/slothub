@@ -9,6 +9,7 @@ relatedGames: []
 provider: 3-oaks-gaming
 primaryType: slots
 subtypes: [video-slots, hold-and-win, jackpot-slots]
+freeGameTrigger: "Free Spins 期間會出現更多 Bonus 與 Boost 符號，Bonus Accum 機制也會持續運作。"
 summary: 3 Oaks Gaming 的 5×4、25 賠線老虎機。Boost 可收集同盤的 Bonus 符號數值，Bonus Accum 則在基本遊戲與 Free Spins 中累積太陽符號進度。量表填滿或符合符號觸發條件，都可進入 Hold & Win Bonus。
 reels: 5x4
 rows: 4

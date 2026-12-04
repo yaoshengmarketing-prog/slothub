@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 起始倍數為 3 倍，每次得分都會獲得倍數。"
 summary: JILI 官方將 Master Tiger 列為 Slot，標示 243 Ways、最高 1,500 倍，並介紹 Mystery Symbol、免費遊戲與倍數累積。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 1500

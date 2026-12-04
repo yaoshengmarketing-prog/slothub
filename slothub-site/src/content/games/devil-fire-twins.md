@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，Wild 會持續收集金幣。"
 summary: JILI 官方將 Devil Fire Twins 列為 Slot，標示 40 條線與最高 15,000 倍，並介紹 Cash Collect 與 Free Game。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 15000

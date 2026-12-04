@@ -5,6 +5,7 @@ displayNameZhHant: 金蓮三缺一
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+freeGameTrigger: "盤面任意位置出現 3 個以上 Scatter 可觸發免費遊戲，3 個給 10 次；期間再出現 3 個可加 10 次，最多 20 次。"
 summary: ATG Games 官方單款頁確認《金蓮三缺一》（Jinlian）是五軸、40 條由左至右賠線的老虎機，列 RTP 96.38%、Advanced 波動度及 Winning ratio 20,000 倍。三個以上 Scatter 可觸發免費遊戲；其中 Wild 可擴展，四個 Stacked Wild 可鎖定至功能結束，另有 JP Jackpot 與隨機 Lucky Moment。
 rtp: 96.38
 volatilityOriginal: Advanced

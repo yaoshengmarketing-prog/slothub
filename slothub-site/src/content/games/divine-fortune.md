@@ -8,6 +8,7 @@ relatedGames: [divine-fortune-megaways]
 provider: netent
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪出現 3、4 或 5 個 Free Spins Scatter，分別觸發 5、8 或 12 次免費旋轉；期間出現的 Wild 會擴展至整個轉輪。"
 summary: NetEnt 的 5×3、20 Paylines 老虎機；官方列出 Wild Respins、Free Spins、Wild on Wild 與三個 Jackpot。
 rtp: 96.59
 volatility: medium

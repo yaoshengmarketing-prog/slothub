@@ -6,6 +6,7 @@ aliases: [万饱龙, WanBaoDino]
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪任意位置出現 3、4 或 5 個免費遊戲符號即可觸發 Free Game，點選可揭示 2、5 或 10 次免費旋轉。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 70 收錄 Wanbao Dino（万饱龙），標示 RTP 96.07%、High 波動及整體最高 3,000 倍。官方描述稱火山可帶來免費遊戲及最高 300 倍的局部獎勵；免費遊戲中，暴龍張嘴時高分圖示會轉為 WILD，得分翻倍。美國出口唯讀 Demo 的畫布顯示 WANBAO DINO、25 LINES 與五欄三列轉輪；未實際旋轉或投注。
 rtp: 96.07
 volatility: high

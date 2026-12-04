@@ -8,6 +8,7 @@ relatedGames: []
 provider: greentube
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "Free Games 期間有 Special Expanding 符號，並有機會再觸發額外免費遊戲。"
 summary: Greentube 的 6 軸動態 Win Ways 老虎機；官方發布稿說明主盤面另有 4 符號頂列，最高可形成 117,649 種贏法，並包含 Free Games、Special Expanding Symbol，以及僅在部分牌照版本提供的 Ante Bet／Buy Bonus。最高 Ways 是動態上限，不寫成固定 winCount；未取得同一版本可安全比較的 RTP、波動度與整局最高倍數，維持缺值。
 reels: "6 main reels plus a 4-symbol top reel"
 winMechanism: ways-to-win

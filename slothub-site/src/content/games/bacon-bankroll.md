@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上 Scatter 觸發 Free Spins，5 個 Scatter 給 18 次；免費旋轉期間所有得分乘以 3 倍。"
 summary: Relax Gaming 的華爾街題材 Lines 老虎機；官方產品頁確認疊加圖示、靜態 Jackpot、Free Spins、3× Free Spins 乘數與隨機 Wheel Bonus。官方頁僅稱「over 5,000x」，未作精確最高倍數，RTP 與波動度也保留缺值。
 winMechanism: paylines
 paylines: Lines

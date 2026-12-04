@@ -6,6 +6,7 @@ relatedGames: []
 provider: big-time-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "主遊戲僅出現 2 個 Scatter 時收集 1 顆心，集滿 40 顆觸發 Heartstopper 強化免費旋轉；Be My Angel 起始 7 次，整輪 Sticky Wild 再加 3 次，Dynamite Lover 起始 12 次，出現 3 個 Scatter 再加 6 次，每多 1 個再加 6 次。"
 summary: Big Time Gaming 的 4096 Ways Feature Choice 作品；官方以 `extremely volatile` 描述波動度，並提供兩種不同的 Free Spins 選擇。
 volatilityOriginal: Extremely volatile
 maxWinMultiplier: 100504

@@ -6,6 +6,7 @@ aliases: ["裡約嘉年華", "里约嘉年华 - 集鸿运"]
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間只會出現高價符號。"
 summary: "《里約嘉年華－集鴻運》採 5×3 盤面與 25 條賠付線。寶石可啟動 Hold and Win 重轉，鼓 Scatter 可觸發免費旋轉；RTP、波動度與整款最高倍數未見兩份官方目錄公布。"
 reels: "5x3"
 rows: 3

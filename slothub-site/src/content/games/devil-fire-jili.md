@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Games 期間，每個落下的 Little Devil 都有機會擴展並增加 Little Devil，擴展時也可能帶來倍數加成。"
 summary: JILI 官方將 Devil Fire 列為 Slot，標示 20 條線、最高 10,000 倍，並介紹小惡魔 Jackpot Bonus 與免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 10000

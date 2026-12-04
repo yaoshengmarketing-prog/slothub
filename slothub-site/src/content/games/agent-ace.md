@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "免費遊戲必定啟動 Ace Agent，增加 Wild 數量；收集指定數量的 Wild，可將指定符號換成 Golden Wild 並追加回合。"
 summary: JILI 官方將 Agent Ace 列為 Slot，標示 25 條線、最高 1,000 倍，並介紹 Ace Agent、Wild 與免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000

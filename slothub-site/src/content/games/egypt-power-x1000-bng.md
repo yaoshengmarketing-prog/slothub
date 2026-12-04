@@ -5,6 +5,7 @@ displayNameZhHant: "法老之力 x1000"
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 4 個以上 Scatter 觸發 Free Spins；得分旋轉中的倍數會持續加入 Total Multiplier。"
 summary: "《法老之力 x1000》以古埃及法老為主題，採 6×5 盤面。官方介紹提及太陽符號倍數與免費旋轉；RTP、波動度及整款最高倍數未見兩份官方目錄公布。"
 reels: "6x5"
 rows: 5

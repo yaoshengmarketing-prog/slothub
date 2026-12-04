@@ -9,6 +9,7 @@ relatedGames: []
 provider: netent
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上 Scatter 觸發 12 次免費旋轉；Old Saloon 出現 2 個 Sticky Wild、High Noon 每輪都有 Sticky Wild，或 Train Heist 倍數進度達 16 格時，對應模式各加 5 次。"
 summary: NetEnt 的 5×3、9 條賠線續作；官方頁同時出現整體 1,600× stat 與 Train Heist Free Spins 最高 100,000× original bet，Slot Hub 保留衝突而不建立統一最高倍數。
 rtp: 96.8
 volatilityOriginal: "Official game copy: high / extreme volatility; no common structured scale"

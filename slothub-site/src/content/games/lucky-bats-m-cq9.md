@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "從最左轉輪起連續出現 3、4 或 5 個免費遊戲符號，可觸發 10 次免費旋轉；期間同樣條件可反覆再加 10 次，最多 100 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 123 收錄 Lucky Bats M（直式五福临门），標示 RTP 96.02%、Low 波動及整體最高 3,000 倍。官方敘述將它稱為 Lucky Bats 的直式版本，提到金龍門環、10 次免費遊戲、50 倍獎勵及堆疊高獎圖示；50 倍屬局部獎勵敘述。美國出口唯讀 Demo 顯示 Lucky Bats M、243 Ways、五欄三列轉輪與操作介面；未實際旋轉或投注。
 rtp: 96.02
 volatility: low

@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪由最左側依序出現 3、4 或 5 個免費遊戲符號，即可從 5 種 Featured Free Games 中選擇；期間相同條件可再次觸發，最多 10 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 98 收錄 All Star Team（世界杯全明星），標示 RTP 96.09%、Medium 波動及整體最高 3,000 倍。官方敘述為 243 Ways，可選擇隊友、免費遊戲場數及獎勵倍數；免費遊戲中，中獎線可隨機套用最高 30 倍的局部倍數。美國出口唯讀 Demo 顯示對應標題及轉輪，未實際操作選擇或旋轉。
 rtp: 96.09
 volatility: medium

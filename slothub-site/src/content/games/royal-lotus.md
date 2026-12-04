@@ -6,6 +6,7 @@ relatedGames: []
 provider: platipus-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win, jackpot-slots]
+freeGameTrigger: "每個轉輪同時出現 Bonus 符號，連成一條含 5 個 Bonus 的得分路徑，可得 8 次免費旋轉；單次旋轉可觸發多組 Free Spins Feature。"
 summary: Platipus Gaming 的 5 軸、720 Ways Jackpot 老虎機；官方 overview 公開 95% 預設 RTP、Medium/High 波動度，以及 Wild、Scatter、Free Spins 與三種固定 Jackpot。
 rtp: 95
 rtpVariants: [95]
