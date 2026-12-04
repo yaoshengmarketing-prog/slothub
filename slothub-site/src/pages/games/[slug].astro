@@ -206,6 +206,7 @@ const freeGame = buildFreeGameDisplay(
   featureStatements,
   isCatalogOverlap ? entry.body : undefined,
 );
+const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
 const schema = {
   '@context': 'https://schema.org', '@type': 'VideoGame', name: displayName,
   alternateName: displayName !== originalName ? originalName : undefined,
@@ -254,7 +255,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
             <div><dt>最高倍數</dt><dd>{maxWin ?? unknown}</dd></div>
           </dl>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
-          <p><strong>免費遊戲：</strong>{freeGame.text}{freeGame.rulesSource && <> <a href={freeGame.rulesSource.url} target="_blank" rel="nofollow noopener noreferrer">官方規則 ↗</a></>}</p>
+          <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
           <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : unknown}</p>
         </section>
         <p class="game-file-summary">{entry.data.summary}</p>

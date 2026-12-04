@@ -22,21 +22,56 @@ assert.deepEqual(GAME_DETAIL_QUICK_KEYS, ['mechanism', 'rtp', 'volatility', 'max
 
 const rulesPdf = { label: '繁中規則', url: 'https://studio.example/game-rules.pdf' };
 const unknownSource = { label: '官方主圖', url: 'https://studio.example/images/game.pdf' };
+const noRecord = '尚未記入免費遊戲規則。';
+const pending = '此款有免費遊戲功能，詳細觸發條件仍在對照官方規則確認中。';
+const summaryPending = '觸發方式見上方摘要；其他細節仍在對照官方規則確認中。';
 const recordedTrigger = '官方規則沒有免費遊戲功能；這是已記錄的原文。';
-const exactTrigger = buildFreeGameDisplay({ freeGameTrigger: recordedTrigger, features: ['free-spins'] }, [rulesPdf]);
+const exactTrigger = buildFreeGameDisplay({ freeGameTrigger: recordedTrigger }, [rulesPdf]);
 assert.equal(exactTrigger.text, recordedTrigger);
+assert.equal(exactTrigger.evidence, false);
 assert.equal(exactTrigger.rulesSource, undefined);
-assert.equal(buildFreeGameDisplay({ freeGameTrigger: '  ' }, [unknownSource]).text, '尚未記入免費遊戲規則。');
+const positiveTrigger = '  出現 Scatter 時，觸發免費旋轉。  ';
+assert.equal(buildFreeGameDisplay({ freeGameTrigger: positiveTrigger }).text, positiveTrigger);
+assert.equal(buildFreeGameDisplay({ freeGameTrigger: '  ' }, [unknownSource]).text, noRecord);
 for (const game of [
-  { features: ['free-spins'] }, { tags: ['Free Game'] }, { subtypes: ['免費旋轉'] },
+  { features: ['free-spins'] }, { tags: ['Free Game'] }, { features: ['Feature Spin'] },
   { bonusFeatures: ['Free Spins Feature'] }, { playSummary: '此款提供免費遊戲。' },
-  { summary: '聖甲蟲可觸發免費旋轉。' }, { paylines: '免費旋轉時增加賠線。' },
-]) assert.equal(buildFreeGameDisplay(game).evidence, true);
+  { summary: '免費旋轉期間會增加倍數。' }, { summary: '這款有免費回合。' },
+  { paylines: '免費旋轉時增加賠線。' },
+]) {
+  assert.equal(buildFreeGameDisplay(game).evidence, true);
+  assert.equal(buildFreeGameDisplay(game).text, pending);
+}
+assert.equal(buildFreeGameDisplay({ summary: '4 個 Scarab（聖甲蟲）符號觸發免費遊戲。' }).text, summaryPending);
+assert.equal(buildFreeGameDisplay({ playSummary: 'Scatter 符號啟動免費回合。' }).text, summaryPending);
+assert.equal(buildFreeGameDisplay({ summary: '有機會觸發免費遊戲。' }).text, pending);
+assert.equal(buildFreeGameDisplay({ summary: '這個符號無法觸發免費遊戲。' }).text, pending);
+assert.equal(buildFreeGameDisplay({ features: ['Hold & Spin', 'Hold the Spin', 'respins', 'sticky symbols', 'Jackpot Poker', 'Expanding Wild', 'Multiplier'] }).evidence, false);
 assert.equal(buildFreeGameDisplay({ summary: '官方規則沒有免費遊戲功能。' }).evidence, false);
 assert.equal(buildFreeGameDisplay({}, [], [{ originalValue: { mode: 'Free Spin' } }]).evidence, true);
 assert.equal(buildFreeGameDisplay({}, [], [], '備註：遊戲具備免費旋轉。').evidence, true);
-assert.equal(buildFreeGameDisplay({}, [unknownSource, rulesPdf]).rulesSource, rulesPdf);
-assert.equal(buildFreeGameDisplay({}, [{ label: '官方入口', url: 'https://help.studio.example/game' }]).evidence, true);
+const rulesOnly = buildFreeGameDisplay({}, [unknownSource, rulesPdf]);
+assert.equal(rulesOnly.rulesSource, rulesPdf);
+assert.equal(rulesOnly.evidence, false);
+const helpHostOnly = buildFreeGameDisplay({}, [{ label: '官方入口', url: 'https://help.studio.example/game' }]);
+assert.equal(helpHostOnly.evidence, false);
+assert.equal(helpHostOnly.rulesSource, undefined);
+const paytable = { label: '官方賠付表', url: 'https://studio.example/games/fruit/paytable' };
+assert.equal(buildFreeGameDisplay({ features: ['free-spins'] }, [paytable]).rulesSource, paytable);
+for (const product of [
+  { label: 'JILI 官方 Game Info（類型與欄位）', url: 'https://studio.example/PlusIntro/123' },
+  { label: 'RSG 官方單款頁（遊戲規則）', url: 'https://studio.example/game/fruit' },
+  { label: '原廠產品頁（免費遊戲與功能規則）', url: 'https://studio.example/game/fruit' },
+]) {
+  const display = buildFreeGameDisplay({}, [product]);
+  assert.equal(display.evidence, false);
+  assert.equal(display.text, noRecord);
+  assert.equal(display.rulesSource, undefined);
+  assert.equal(display.gameSource, product);
+}
+const directory = { label: '工作室目錄（遊戲說明）', url: 'https://studio.example/studios/example' };
+assert.equal(buildFreeGameDisplay({}, [directory]).rulesSource, undefined);
+assert.equal(buildFreeGameDisplay({}, [directory]).gameSource, undefined);
 
 assert.equal(formatCatalogWinDescription('Official field label: Paylines; value: 1024 ways'), '1,024 路');
 assert.equal(formatCatalogWinDescription('OFFICIAL FIELD LABEL Paylines; VALUE 50 LINES'), '50 條賠線');
@@ -83,7 +118,8 @@ for (const { slug, data } of published) {
   assert.ok(freeGameRow, `${slug}: missing free-game row`);
   if (!data.freeGameTrigger?.trim()) {
     assert.doesNotMatch(freeGameRow, /官方規則沒有免費遊戲功能/, `${slug}: invented explicit absence`);
-    if (buildFreeGameDisplay(data).evidence) assert.match(freeGameRow, /詳細觸發條件仍在對照官方規則確認中/, `${slug}: free-game evidence was ignored`);
+    const expected = buildFreeGameDisplay(data);
+    if (expected.evidence) assert.ok(freeGameRow.startsWith(expected.text), `${slug}: free-game evidence was ignored`);
   }
   const positions = [
     html.indexOf('class="game-file-hero"'),
@@ -126,6 +162,15 @@ for (const text of ['統一波動度</dt><dd class="is-unknown">原廠未公布'
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
 assert.match(mahjongHtml, /詳細觸發條件仍在對照官方規則確認中。\s*<a href="[^"]+_ZH\.pdf" target="_blank" rel="nofollow noopener noreferrer">官方規則/);
+for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5-joker-hold-the-spin', 'fire-spin-rsg']) {
+  const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
+  const row = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
+  assert.ok(row?.startsWith(noRecord), `${slug}: unsupported free-game feature`);
+  assert.match(row, />原廠遊戲頁 ↗<\/a>/);
+  assert.doesNotMatch(row, />官方規則 ↗<\/a>/);
+}
+const stormHtml = await readFile(join(distGamesDirectory, 'storm-of-seth', 'index.html'), 'utf8');
+assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${summaryPending}`));
 const gatesHtml = await readFile(join(distGamesDirectory, 'gates-of-olympus', 'index.html'), 'utf8');
 assert.match(gatesHtml, />高波動<\/dd>/);
 assert.match(gatesHtml, /<li>累進全域倍數<\/li>/);

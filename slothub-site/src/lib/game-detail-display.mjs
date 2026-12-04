@@ -1,34 +1,60 @@
 ﻿const han = /\p{Script=Han}/u;
-const freeGame = /\bfree[\s_\u2010-\u2014-]*(?:games?|spins?)\b|免費(?:遊戲|旋轉|轉動|轉輪|轉數|轉(?!蛋|換))|免轉(?:次數|功能)?/iu;
-const noFreeGame = /(?:沒有|不含|未提供|不提供|不設有?|並無|無)(?:任何)?免費(?:遊戲|旋轉|轉動|轉輪)|\b(?:no|without)\s+free[\s-]+(?:games?|spins?)\b/giu;
-const rulesLabel = /規則|玩法說明|遊戲說明|幫助|說明書|賠付表|\b(?:help|rules?|rulebook|paytable|game\s*info(?:rmation)?|how to play)\b/i;
-const rulesPath = /(?:^|[\/_.-])(?:help|(?:game[_-]?)?rules?|rulebook|paytable|game[_-]?info(?:rmation)?)(?=$|[\/_.-])/i;
+const freeGame = /\b(?:free[\s_\u2010-\u2014-]*(?:games?|spins?)|feature[\s_\u2010-\u2014-]+spins?)\b|免費(?:遊戲|旋轉|回合|轉動|轉輪|轉數|轉(?!蛋|換))|免轉(?:次數|功能)?/iu;
+const noFreeGame = /(?:沒有|不含|未提供|不提供|不設有?|並無|無)(?:任何)?免費(?:遊戲|旋轉|回合|轉動|轉輪)|\b(?:no|without)\s+free[\s_-]+(?:games?|spins?)\b/giu;
+const rulesPath = /\/(?:help|(?:game[_-]?)?rules?|rulebook|paytable)(?=\/|\.|$)/i;
+const documentLabel = /規則\s*PDF|說明書|賠付表|幫助(?:文件|頁)|\b(?:help(?: page| document)?|(?:game )?rules?|rulebook|paytable)(?:\s+PDF)?$/i;
+const gamePageLabel = /遊戲頁(?:面)?|單款頁|產品頁|\b(?:game info(?:rmation)?|game page|product page)\b/i;
+const catalogLabel = /目錄|型錄|\b(?:catalog(?:ue)?|directory)\b/i;
+const summaryTrigger = /(?:符號|圖案|\bscatter(?:ed|s)?\b|\d+\s*[個顆枚]|[一二三四五六七八九十]+[個顆枚])[^，、；。！？\n]{0,36}?(?<!再|無法|不能|不會|未能)(?:觸發|啟動)\s*(?:\d+\s*次\s*)?免費(?:遊戲|旋轉|回合)/iu;
 
 export function hasFreeGameEvidence(text) {
   return typeof text === 'string' && freeGame.test(text.replace(noFreeGame, ''));
 }
 
 export function buildFreeGameDisplay(game, officialSources = [], featureStatements = [], gameText = '') {
-  const rulesSources = officialSources.filter(({ label, url }) => {
-    const { pathname, hostname } = new URL(url);
-    return rulesLabel.test(label) || rulesPath.test(pathname) || /^help\./i.test(hostname);
-  });
-  const rulesSource = rulesSources.find(({ label }) => /中文|繁中|繁體|zh-hant/i.test(label)) ?? rulesSources[0];
-  const evidence = Boolean(rulesSource) || [
+  const evidence = [
     ...(game.features ?? []), ...(game.tags ?? []), ...(game.subtypes ?? []),
-    ...(game.bonusFeatures ?? []), game.playSummary, game.summary, game.paylines, gameText,
-    ...officialSources.map(({ label }) => label),
+    ...(game.bonusFeatures ?? []), game.playSummary, game.summary, game.paylines, game.freeGameTrigger, gameText,
     ...featureStatements.flatMap(({ label, value, originalLabel, originalValue, limitation, scopeNote }) => [
       label, value, originalLabel, limitation, scopeNote,
       ...(typeof originalValue === 'object' && originalValue ? Object.values(originalValue) : [originalValue]),
     ]),
   ].some(hasFreeGameEvidence);
 
-  if (game.freeGameTrigger?.trim()) return { text: game.freeGameTrigger, evidence, rulesSource: undefined };
+  if (game.freeGameTrigger?.trim()) {
+    return { text: game.freeGameTrigger, evidence, rulesSource: undefined, gameSource: undefined };
+  }
+
+  const rulesSources = officialSources.filter(({ label, url }) => {
+    const { pathname } = new URL(url);
+    const title = label.split(/[（(]/, 1)[0].trim();
+    if (/\.pdf$/i.test(pathname)) {
+      return /規則|玩法說明|遊戲說明|\bgame[_\s-]*info(?:rmation)?\b/i.test(title)
+        || documentLabel.test(title)
+        || /(?:^|[\/_.-])(?:rules?|rulebook|paytable)(?=[_.-])/i.test(pathname);
+    }
+    if (/^\/plusintro\//i.test(pathname) || gamePageLabel.test(title) || catalogLabel.test(title)) return false;
+    return rulesPath.test(pathname) || documentLabel.test(title);
+  });
+  const rulesSource = rulesSources.find(({ label }) => /中文|繁中|繁體|zh-hant/i.test(label)) ?? rulesSources[0];
+  const gameSource = rulesSource ? undefined : officialSources.find(({ label, url }) => {
+    const { pathname } = new URL(url);
+    const title = label.split(/[（(]/, 1)[0].trim();
+    return /^\/plusintro\/[^/]+/i.test(pathname)
+      || (pathname !== '/' && !/\.(?:pdf|png|jpe?g|webp|gif|svg)$/i.test(pathname)
+        && gamePageLabel.test(title) && !catalogLabel.test(title));
+  });
+  let text = '尚未記入免費遊戲規則。';
+  if (evidence) {
+    text = summaryTrigger.test(game.playSummary ?? game.summary ?? '')
+      ? '觸發方式見上方摘要；其他細節仍在對照官方規則確認中。'
+      : '此款有免費遊戲功能，詳細觸發條件仍在對照官方規則確認中。';
+  }
   return {
     evidence,
     rulesSource,
-    text: evidence ? '此款有免費遊戲功能，詳細觸發條件仍在對照官方規則確認中。' : '尚未記入免費遊戲規則。',
+    gameSource,
+    text,
   };
 }
 
