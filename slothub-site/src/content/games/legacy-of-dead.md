@@ -8,6 +8,7 @@ relatedGames: [rich-wilde-and-the-book-of-dead]
 provider: play-n-go
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上 Tomb Scatter 觸發免費旋轉，期間隨機選定一種 Special Expanding Symbol，Tomb Scatter 還可再觸發免費旋轉。"
 summary: Play’n GO 官方 Dead Series 的 5×3、10 條賠線作品，也是 Book of Dead 的 follow-up；官方最高獎項描述存在不同單位與條件，本筆不選取單一倍數。
 rtp: 96.58
 reels: 5x3

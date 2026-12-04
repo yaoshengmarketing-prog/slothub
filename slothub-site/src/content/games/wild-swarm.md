@@ -8,6 +8,7 @@ relatedGames: []
 provider: push-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上蜂巢符號可觸發最多 15 次免費旋轉，期間 Wild 會留在盤面；寶箱選擇功能也有機會給予免費旋轉。"
 summary: Push Gaming 的 5×4、20 條賠線作品；官方列出兩個可能依 casino 不同的 RTP、Mid-High 波動度、Free Games、Sticky Wild 與 Swarm Mode。
 rtpVariants: [94.67, 97.03]
 volatilityOriginal: Mid-High

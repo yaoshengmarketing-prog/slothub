@@ -5,6 +5,7 @@ displayNameZhHant: 赤三國
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
+freeGameTrigger: "轉輪出現 4 至 6 個龍王符號，觸發 15 場免費遊戲；期間連續消除會使特殊倍數球升級，最高 500 倍。"
 summary: ATG Games 官方單款頁以 Flaming Three Kingdoms 為名，標示 RTP 96.89%、Advanced 波動度及最高 51,000 倍。四至六個 Dragon King 符號可觸發 15 次免費遊戲；免費遊戲中的連續消除可提升倍數球，官方描述其局部倍數最高 500 倍。
 rtp: 96.89
 volatilityOriginal: Advanced

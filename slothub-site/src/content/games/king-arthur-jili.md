@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 中出現 VS 符號時，該符號會擴展並附帶由 Duel 結果決定的倍數。"
 summary: JILI 官方將 King Arthur 列為 Slot，標示最高 10,000 倍，並介紹擴展 Wild、隨機倍數與免費遊戲。官方 Paylines 欄位與玩法文字不一致，暫不收錄精確線數。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000

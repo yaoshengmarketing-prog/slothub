@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "免費回合中可能出現 Mystery Symbols 與倍數；消除符號會累積倍數。"
 summary: JILI 官方將 Aztec Priestess 列為 Slot，標示最高 3,000 倍，並介紹 Mystery Symbols、消除與免費回合。官方 Paylines 欄位留白，未推測線數。
 volatilityOriginal: MED
 maxWinMultiplier: 3000

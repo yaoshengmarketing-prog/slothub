@@ -7,6 +7,7 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個 Scatter 觸發 Free Spins，期間只出現高價符號；再次出現 3 個 Scatter 可再加 10 次免費旋轉。"
 summary: "BNG 目錄中英文頁顯示《太陽神殿－集鴻運》（Sun of Egypt Hold and Win）為老虎機。六個太陽觸發 Hold and Win，三個 Scatter 觸發免費旋轉；Grand Jackpot 1,000 倍。"
 reels: 5x3
 rows: 3

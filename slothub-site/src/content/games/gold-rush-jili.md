@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "免費遊戲期間，Wild 可鎖定在盤面，並持續參與連線得分。"
 summary: JILI 官方將 Gold Rush 列為 Slot，標示 50 條線、最高 1,000 倍，並介紹免費遊戲、Bonus Game 與 Sticky Wild。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000

@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪出現巨型免費遊戲符號即觸發 8 回合 Free Games；可再次觸發，最多 100 回合。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID GB15 收錄 Hero of the 3 Kingdoms - Cao Cao（三國英雄－曹操），標示 RTP 96.20%、High 波動及最高 2,000 倍。官方單款新聞說明主遊戲中第 2、3、4 軸可出現巨型符號，免費遊戲也有巨型符號玩法；官網沒有列出觸發機率或保證獎勵。
 rtp: 96.20
 volatility: high

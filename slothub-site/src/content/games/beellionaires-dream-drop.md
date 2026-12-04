@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "轉輪出現 3 個以上 Scatter 即觸發免費旋轉。"
 summary: Relax Gaming 的蜂巢題材 Ways 老虎機；官方產品頁確認 Dream Drop Jackpot、Coin Collection、Free Spins、Royal Re-spins 與最高 10,000×。RTP、波動度與精確 Ways 數未在原廠頁列出，故保留缺值。
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "a 10,000x bet max win"

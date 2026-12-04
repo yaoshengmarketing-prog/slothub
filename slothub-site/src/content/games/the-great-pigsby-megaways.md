@@ -7,6 +7,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "Wild 落下時會收入 Piggy Bank，有機會觸發 10 次免費旋轉；期間有 Expanding Wild，每隔一次旋轉會將低價符號換成同一種中價或高價符號。"
 summary: Relax Gaming 的 Megaways 系列作品；官方現行產品頁與發布稿對盤面及波動度描述不同，Slot Hub 保留 6×7／5×3、Medium／High 原文衝突，不建立統一波動度。
 rtpVariants: [90, 94]
 volatilityOriginal: "Official source conflict: current product page medium volatility; launch release high-volatility"

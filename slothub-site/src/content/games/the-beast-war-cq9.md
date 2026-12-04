@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "第 2、3、4 轉輪出現共 9 個免費遊戲符號即可觸發，可從 5 種符號選項中選擇；期間這 3 個轉輪出現巨型免費遊戲符號可再觸發，最多累積 10 組。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 57 收錄 The Beast War（神兽争霸），標示 RTP 95.99%、Medium 波動及整體最高 1,000 倍。官方描述稱可選擇免費遊戲輪數及守護神，並提及巨大圖示和堆疊圖示。美國出口唯讀 Demo 的頁籤標題雖是 Welcome，畫布顯示 The Beast War、40 Lines 與五欄三列轉輪；未實際旋轉或投注。
 rtp: 95.99
 volatility: medium

@@ -6,6 +6,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上 Bonus 符號可獲得最多 18 次免費旋轉，期間有 Progressive Win Multiplier。"
 summary: "Slotmill 官方開發者資料表列《Sands of Eternity》（永恆之沙）為 6x3 -> 6x6 老虎機，理論 RTP 96.16%、High 波動及最高 7,500 倍。"
 rtp: 96.16
 volatilityOriginal: High

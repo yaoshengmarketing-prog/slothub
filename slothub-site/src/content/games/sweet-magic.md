@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，連消累積的倍數會保留，每次配對還會隨機生成新的 Wild。"
 summary: JILI 官方將 Sweet Magic 列為 Slot，標示 Cluster Pays、最高 10,000 倍，並介紹糖果消除、Wild 與免費遊戲倍數。
 volatilityOriginal: MED
 maxWinMultiplier: 10000

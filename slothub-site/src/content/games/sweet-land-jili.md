@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，消除糖果累積的倍數會保留。"
 summary: JILI 官方將 Sweet land 列為 Slot，標示 Cluster Pay、最高 3,000 倍，並介紹 7×7 消除盤面、Multiplier 與免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 3000

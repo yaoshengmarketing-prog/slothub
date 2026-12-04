@@ -6,6 +6,7 @@ aliases: [Winter Hunter]
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+freeGameTrigger: "主遊戲盤面任意位置出現 3 個 SCATTER，觸發 10 次免費遊戲；期間同樣條件再加 10 次，雪怪冰球擊中指定位置時可鎖定 Wild。"
 summary: ATG Games 官方單款頁確認 Froststorm Hunter（暴風獵手）是五軸、50 條由左至右賠線的老虎機，列 RTP 96.6%、Medium 波動度及 Winning ratio 10,000 倍。三個 Scatter 可觸發 10 次免費遊戲，免費遊戲中可再觸發；雪怪投擲的冰球會啟動鎖定 Wild，另有隨機 Lucky Moment 與 JP Jackpot。官方目錄卡片曾以 Winter Hunter 記錄，本站依正式單款頁與標題圖使用 Froststorm Hunter。
 rtp: 96.6
 volatilityOriginal: Medium

@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "免費遊戲中會出現 Sticky Wild；每出現 3 台車就追加 3 回合，最多追加 9 回合。"
 summary: JILI 官方將 WILD RACER 列為 Slot，標示 20 條線、最高 2,000 倍，並介紹賽車 Wild、Multiplier 和免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000

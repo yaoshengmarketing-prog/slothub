@@ -6,6 +6,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，累積的得分倍數會保留。"
 summary: "Slotmill 官方開發者資料表列《Emberfall》（灰燼使者）為 6x6 老虎機，理論 RTP 96.1%／94.1%、Very High 波動及最高 15,000 倍。"
 rtp: 96.1
 rtpVariants: [96.1, 94.1]

@@ -9,6 +9,7 @@ relatedGames: [gates-of-olympus]
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
+freeGameTrigger: "出現 4 個以上宙斯 Scatter，觸發 15 次免費旋轉；期間每次出現 3 個以上 Scatter 再加 5 次，得分旋轉出現的倍數符號會累加至總倍數並套用於該次得分。"
 summary: Pragmatic Play 官方確認的 Gates of Olympus 續作，採 6×5 任意位置賠付、Tumble 與累積倍數玩法；1000 是正式名稱，不作系列代數。
 rtp: 96.5
 maxWinMultiplier: 15000

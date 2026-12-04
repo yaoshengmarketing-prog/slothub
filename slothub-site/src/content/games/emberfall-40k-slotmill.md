@@ -6,6 +6,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 中倍數會保留至下一次旋轉；Super Bonus 每次旋轉都有 Giant Symbol 落下。"
 summary: "Slotmill 官方開發者資料表列《Emberfall 40K》（灰燼使者40K）為 6x6 老虎機，理論 RTP 96.09%／94.26%、Very High 波動及最高 40,000 倍。"
 rtp: 96.09
 rtpVariants: [96.09, 94.26]

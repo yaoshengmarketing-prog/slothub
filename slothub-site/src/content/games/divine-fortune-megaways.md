@@ -8,6 +8,7 @@ relatedGames: [divine-fortune]
 provider: netent
 primaryType: slots
 subtypes: [megaways, video-slots]
+freeGameTrigger: "主遊戲轉輪任意位置出現 4 個 Free Spins 符號，觸發 10 次免費旋轉，每多 1 個再加 5 次；期間出現的 Wild 會擴展至整個轉輪。"
 summary: NetEnt 的動態 6 軸 Megaways 作品；官方列出最多 117,649 種 Ways、Falling Wilds Respins、Free Spins 與 Bonus Wins。
 rtp: 96.09
 maxWinMultiplier: 4500

@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 15、20 或 25 次免費旋轉；期間每個額外旋轉符號加 1 次，最多 100 次，得分組合乘以 5 倍。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 135 收錄 Gu Gu Gu M（直式金鸡报喜），標示 RTP 96.13%、High 波動及整體最高 6,000 倍。官方敘述將它稱為 Gu Gu Gu 的直式版本，提到最多 100 次免費遊戲，以及免費遊戲中出現金蛋時的局部 5 倍線獎。美國出口唯讀 Demo 顯示 Gu Gu Gu M、15 Lines、五欄三列轉輪與操作介面；首次連線短暫顯示錯誤，重試同一入口後載入，未實際旋轉或投注。
 rtp: 96.13
 volatility: high

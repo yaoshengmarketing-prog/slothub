@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，消除連擊依序套用 2、4、6、8 倍，最高 10 倍。"
 summary: JILI 官方將 Mega Ace 列為 Slot，標示 46,656 Ways、最高 1,500 倍，並介紹消除倍數與免費遊戲。
 volatilityOriginal: MED
 maxWinMultiplier: 1500

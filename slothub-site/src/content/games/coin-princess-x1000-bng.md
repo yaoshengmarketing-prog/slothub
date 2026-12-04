@@ -5,6 +5,7 @@ displayNameZhHant: "公主賞千金 x1000"
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，成功消除時落下的倍數會加入 Total Multiplier，累積總倍數套用於含倍數符號的消除。"
 summary: "《公主賞千金 x1000》採 Scatter Pays 與連鎖消除玩法。相同符號在盤面任意位置形成組合後消除，硬幣倍數符號可作用於當次旋轉；免費旋轉期間則累積倍數。RTP、波動度與整款最高倍數未見兩份官方目錄公布。"
 winMechanism: pay-anywhere
 gameId: coin_princess_x1000

@@ -5,6 +5,7 @@ aliases: []
 provider: apparat-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3、4 或 5 顆星星，分別觸發 10、15 或 50 次免費遊戲；期間 Wild 會額外堆疊。"
 summary: Apparat Gaming 的 5×4、1,024 Ways 老虎機；官方頁同時列出 96.20% 顯示值與 84.21%–96.20% RTP 範圍，兩個配置值分開保存，不合併成單一平均值。
 rtp: 96.2
 rtpVariants: [96.2, 84.21]

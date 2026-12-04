@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "主遊戲轉輪任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 3、4 或 5 次免費旋轉；免費旋轉期間無法再觸發。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 66 收錄 Fire 777（火爆777），標示 RTP 97.02%、Medium 波動及整體最高 3,000 倍。官方描述提到免費遊戲中的高分獎勵與超過 500 倍派彩。美國出口唯讀 Demo 的頁籤標題雖是 Welcome，畫布顯示 FIRE777、20 LINES、五欄三列轉輪及 Lucky Game 區塊；未實際旋轉或投注，也未推定區塊的玩法。
 rtp: 97.02
 volatility: medium

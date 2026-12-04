@@ -5,6 +5,7 @@ relatedGames: [ragnarok-gold]
 provider: slotmill
 primaryType: slots
 subtypes: [cluster-pays, video-slots]
+freeGameTrigger: "Free Spins 期間，累積的倍數會保留。"
 summary: Slotmill 的 5×5 群集賠付作品；官方列出 96.07% 與 94.00% 兩種 RTP、極高波動和最高 40,000 倍，並介紹雪崩消除、累進乘數及巨型符號。
 rtp: 96.07
 rtpVariants: [96.07, 94.00]

@@ -7,6 +7,7 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，落下的倍數符號會加入 Progressive Total Multiplier，消除結束時仍保留累積值。"
 summary: "BNG 目錄中英文頁顯示《天宮聖女》（Lady Fortune）為老虎機。Scatter Pays 與連鎖消除；乘數最高 500 倍，免費旋轉中累積。"
 reels: 6x5
 rows: 5

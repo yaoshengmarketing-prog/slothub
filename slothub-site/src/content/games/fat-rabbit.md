@@ -6,6 +6,7 @@ relatedGames: []
 provider: push-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現兔子與 Wild 胡蘿蔔符號時觸發免費旋轉；兔子會收集轉輪上的 Wild 胡蘿蔔，累積後可追加免費旋轉。"
 summary: Push Gaming 的 5×5、50 條賠線作品；官方列出兩個可能依 casino 不同的 RTP、High 波動度、Free Games、成長 Wild 與 Bonus Buy。
 rtpVariants: [94.15, 96.45]
 volatility: high

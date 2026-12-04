@@ -5,6 +5,7 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，倍數會持續保留。"
 summary: "Slotmill 官方開發者資料表列《Ragnarok》為 5x5 老虎機，理論 RTP 96.12%／94.05%、High 波動及最高 10,000 倍。"
 rtp: 96.12
 rtpVariants: [96.12, 94.05]

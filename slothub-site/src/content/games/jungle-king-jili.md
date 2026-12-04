@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間可擊落飛機提高倍數，並有機會獲得額外免費遊戲。"
 summary: JILI 官方將 Jungle King 列為 Slot，標示 50 條線、最高 2,000 倍，並介紹免費遊戲與倍數。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000

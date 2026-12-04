@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "可從 2 種免費遊戲中選擇；免費遊戲期間會出現提高得分的特殊 Medusa 符號。"
 summary: JILI 官方將 MEDUSA 列為 Slot，標示 243 Ways、最高 2,000 倍，並介紹免費遊戲、倍數與 Step by Step。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000

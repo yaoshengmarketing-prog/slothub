@@ -7,6 +7,7 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，每個落下的倍數都會加到 Total Multiplier，並持續累積至回合結束；Super Free Spins 的倍數至少為 10 倍。"
 summary: "BNG 目錄中英文頁顯示《幸運幣大亨》（Lucky Penny）為老虎機。八個相同符號任意位置支付，連鎖消除；幸運幣乘數最高 1,000 倍。"
 reels: 6x5
 rows: 5

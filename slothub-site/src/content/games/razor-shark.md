@@ -6,6 +6,7 @@ relatedGames: []
 provider: push-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪出現 3 個以上 Scatter 觸發免費遊戲；超過 3 個會讓 Mystery Symbols 堆疊上移，並增加免費旋轉次數。"
 summary: Push Gaming 的 5×4、20 條賠線作品；官方 Razor Reveal 的 2,500× 是特定功能中的 original stake 倍率，不被當成整局 Max Win。
 rtpVariants: [94.06, 96.7]
 volatility: high
