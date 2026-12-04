@@ -1,3 +1,5 @@
+import { formatCatalogFeature, formatCatalogGrid, formatCatalogMaxWin, formatCatalogVolatility, formatCatalogWinDescription } from './game-detail-display.mjs';
+
 const unique = (values = []) => [...new Set(values.filter((value) => value !== undefined && value !== null && value !== ''))];
 
 const isRtpNumber = (value) => typeof value === 'number' && Number.isFinite(value);
@@ -40,6 +42,10 @@ export function buildGameDetailPresentation(game) {
   const rtp = buildRecordedRtpPresentation(game);
   const sources = game.sources?.length ? game.sources : game.source ? [game.source] : [];
   const mechanismKnown = Boolean(game.winMechanism && game.winMechanism !== 'other');
+  const volatilityOriginal = formatCatalogVolatility(game.volatilityOriginal);
+  const maxWinOriginal = formatCatalogMaxWin(game.maxWinLabelOriginal);
+  const reels = formatCatalogGrid(game.reels);
+  const originalWinDescription = formatCatalogWinDescription(game.paylines);
 
   return {
     quick: {
@@ -47,40 +53,40 @@ export function buildGameDetailPresentation(game) {
         known: mechanismKnown,
         value: mechanismKnown ? game.winMechanism : undefined,
         winCount: mechanismKnown ? game.winCount : undefined,
-        reels: mechanismKnown ? game.reels : undefined,
+        reels: mechanismKnown ? reels : undefined,
       },
       rtp,
       volatility: {
         known: Boolean(normalizedVolatility),
         value: normalizedVolatility,
-        original: game.volatilityOriginal,
+        original: volatilityOriginal,
       },
       maxWin: {
         known: game.maxWinMultiplier !== undefined,
         value: game.maxWinMultiplier,
-        original: game.maxWinLabelOriginal,
+        original: maxWinOriginal,
       },
     },
     operation: {
       mechanism: mechanismKnown ? game.winMechanism : undefined,
       winCount: mechanismKnown ? game.winCount : undefined,
-      reels: game.reels,
+      reels,
       rows: game.rows,
-      originalWinDescription: game.paylines,
+      originalWinDescription,
       features: unique(game.features),
-      ruleNotes: unique(game.bonusFeatures),
+      ruleNotes: unique(game.bonusFeatures?.map(formatCatalogFeature)),
     },
     full: {
       rtpValues: rtp.values,
-      volatilityOriginal: game.volatilityOriginal,
+      volatilityOriginal,
       volatilityNormalized: normalizedVolatility,
-      reels: game.reels,
+      reels,
       rows: game.rows,
       winMechanism: mechanismKnown ? game.winMechanism : undefined,
       winCount: mechanismKnown ? game.winCount : undefined,
-      originalWinDescription: game.paylines,
+      originalWinDescription,
       maxWinMultiplier: game.maxWinMultiplier,
-      maxWinOriginal: game.maxWinLabelOriginal,
+      maxWinOriginal,
       bonusBuy: game.bonusBuy,
       jackpotType: game.jackpotType,
       minBet: game.minBet,
