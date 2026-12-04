@@ -20,8 +20,8 @@ source: { label: JILI 官方 Pirate Queen 2 遊戲頁, url: "https://jiligames.c
 sources:
   - { label: JILI 官方 Pirate Queen 2 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/461?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/kUhttyFF62N0mKDTzj6CDMCNTWOA5VcXnfTYEzEh.png", checkedAt: 2026-10-29 }
-  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/461?lang=en-US", checkedAt: 2026-12-04 }
-  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/461?lang=zh-CN", checkedAt: 2026-12-04 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/461?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/461?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/461?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-12-04

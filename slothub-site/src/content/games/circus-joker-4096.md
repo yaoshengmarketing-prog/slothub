@@ -23,8 +23,8 @@ source: { label: JILI 官方 Circus Joker 4096 遊戲頁, url: "https://jiligame
 sources:
   - { label: JILI 官方 Circus Joker 4096 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/518?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/oJAgaXCtjUIuf1J9sYSQuJcu7FpIzmUuZwHL40Gc.png", checkedAt: 2026-10-29 }
-  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/518?lang=en-US", checkedAt: 2026-12-04 }
-  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/518?lang=zh-CN", checkedAt: 2026-12-04 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/518?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/518?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/518?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-12-04

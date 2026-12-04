@@ -1,6 +1,6 @@
 ---
 name: Winning Mask
-aliases: []
+aliases: [變臉, 变脸]
 relatedGames: []
 provider: jdb-gaming
 primaryType: slots
@@ -12,7 +12,7 @@ maxWinMultiplier: 5500
 maxWinLabelOriginal: "Maximum Win 5500X"
 paylines: 1024 Ways
 bonusFeatures: [Free Spins, Mask Reel Bonus]
-image: { src: /assets/games/winning-mask-jdb.jpg, alt: Winning Mask 遊戲圖片, sourceUrl: "https://raw.githubusercontent.com/yaoshengmarketing-prog/slothub/97b5f0c1c9e98ce1d46f59e0ee0c407ce59d9f35/slothub-site/public/assets/games/winning-mask-jdb.jpg", retrievedAt: 2026-10-30 }
+image: { src: /assets/games/winning-mask-jdb.jpg, alt: Winning Mask 遊戲圖片, sourceUrl: "https://www.jdbgaming.com/en/games/slot/winning-mask", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
 source: { label: JDB Gaming 官方 Winning Mask 單款頁, url: "https://www.jdbgaming.com/en/games/slot/winning-mask", checkedAt: 2026-10-30 }

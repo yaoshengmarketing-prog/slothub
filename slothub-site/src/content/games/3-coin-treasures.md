@@ -21,8 +21,8 @@ source: { label: JILI 官方 3 Coin Treasures 遊戲頁, url: "https://jiligames
 sources:
   - { label: JILI 官方 3 Coin Treasures Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/399?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/zsD94pEK7R7XJQgPzcjECGgpnJ0D80LudxkmlqKy.png", checkedAt: 2026-10-29 }
-  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/399?lang=en-US", checkedAt: 2026-12-04 }
-  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/399?lang=zh-CN", checkedAt: 2026-12-04 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/399?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/399?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/399?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-12-04

@@ -20,8 +20,8 @@ source: { label: JILI 官方 Speed 777 遊戲頁, url: "https://jiligames.com/Pl
 sources:
   - { label: JILI 官方 Speed 777 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/27?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/NCZbvwZLfx57PHKRckx5dIaHNmMGcYOcYFNXvYYT.png", checkedAt: 2026-10-30 }
-  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/27?lang=en-US", checkedAt: 2026-12-04 }
-  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/27?lang=zh-CN", checkedAt: 2026-12-04 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/27?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/27?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/27?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-12-04

@@ -20,8 +20,8 @@ source: { label: JILI 官方 Night City 遊戲頁, url: "https://jiligames.com/P
 sources:
   - { label: JILI 官方 Night City Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/37?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/l9tglMO9cITw8GJGwWjGKfyGmMDFW3Y9muWnNsH8.png", checkedAt: 2026-10-30 }
-  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/37?lang=en-US", checkedAt: 2026-12-04 }
-  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/37?lang=zh-CN", checkedAt: 2026-12-04 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/37?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/37?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/37?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-12-04

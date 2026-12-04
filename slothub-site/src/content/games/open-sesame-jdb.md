@@ -13,7 +13,7 @@ maxWinMultiplier: 1200
 maxWinLabelOriginal: "Maximum Win 1200X"
 paylines: 243 Ways
 bonusFeatures: [Free Spins]
-image: { src: /assets/games/open-sesame-jdb.jpg, alt: Open Sesame 遊戲圖片, sourceUrl: "https://raw.githubusercontent.com/yaoshengmarketing-prog/slothub/97b5f0c1c9e98ce1d46f59e0ee0c407ce59d9f35/slothub-site/public/assets/games/open-sesame-jdb.jpg", retrievedAt: 2026-10-30 }
+image: { src: /assets/games/open-sesame-jdb.jpg, alt: Open Sesame 遊戲圖片, sourceUrl: "https://www.jdbgaming.com/en/games/slot/open-sesame", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
 source: { label: JDB Gaming 官方 Open Sesame 單款頁, url: "https://www.jdbgaming.com/en/games/slot/open-sesame", checkedAt: 2026-10-30 }
