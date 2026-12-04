@@ -12,7 +12,7 @@ primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
 summary: Mahjong Ways 的正式續作；官方規則記錄 5 軸、4 個基礎列且第 2 至第 4 軸各有額外一列，並採 2,000 ways。
 rtp: 96.95
-rtpVariants: [94, 95, 96.95, 97, 98, 99, 100]
+rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
 volatilityNormalized: medium

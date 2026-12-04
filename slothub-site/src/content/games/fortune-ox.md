@@ -10,7 +10,7 @@ subtypes: [video-slots]
 freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Ox 功能；第 1、3 軸會共用同一符號，所有轉軸會一直重轉，直到出現得獎組合。"
 summary: PG SOFT 的三軸十條賠線老虎機，採 3／4／3 不規則盤面，包含連續重轉、全軸得獎倍數與 Fortune Ox Feature；不與 Fortune Tiger 建立正式系列或代數。
 rtp: 96.75
-rtpVariants: [94, 95, 96.75, 97, 98, 99, 100]
+rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
 volatilityNormalized: medium

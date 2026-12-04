@@ -12,7 +12,7 @@ primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
 summary: PG SOFT 的 5×4 多路贏法老虎機，官方規則列出 1,024 ways、金色麻將牌轉換、連鎖落下及免費旋轉等玩法。
 rtp: 96.92
-rtpVariants: [94, 95, 96.92, 97, 98, 99, 100]
+rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
 volatilityNormalized: medium
