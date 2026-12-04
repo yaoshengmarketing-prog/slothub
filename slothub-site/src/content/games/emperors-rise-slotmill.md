@@ -1,0 +1,30 @@
+---
+name: "Emperor's Rise"
+originalName: "Emperor's Rise"
+displayNameZhHant: "帝皇崛起"
+aliases: ["皇帝崛起"]
+provider: "slotmill"
+primaryType: "slots"
+subtypes: ["video-slots"]
+summary: "古羅馬主題的 5×3 盤面有 20 條派彩線，隨機倍數 Wild 最高可帶出 20 倍。"
+playSummary: "免費旋轉共分五個階段。累積 Bonus 符號可推進階段，進度越後，可出現的倍數 Wild 倍率越高。"
+freeGameTrigger: "3 個以上 Bonus 符號觸發免費旋轉。"
+rtp: 96.08
+rtpVariants: [96.08, 94.14]
+maxWinMultiplier: 6000
+reels: "5x3"
+winMechanism: "paylines"
+paylines: "20 條派彩線"
+features: ["free-spins", "wild", "multiplier", "bonus-buy"]
+bonusFeatures: ["Free Spins Bonus", "Super Free Spins Bonus"]
+bonusBuy: true
+gameId: "19040"
+releaseDate: "2024-07-09"
+image: {"src": "/assets/games/emperors-rise-slotmill.png", "alt": "Emperor's Rise 官方遊戲主圖", "sourceUrl": "https://cms.slotmill.com/uploads/game_Logo_hires_af9bf977a2.png", "retrievedAt": "2026-12-04"}
+status: "published"
+source: {"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2026-12-04"}
+sources: [{"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2026-12-04"}, {"label": "Slotmill 官方開發者遊戲資料表", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-04"}]
+demo: {"status": "not-verified", "checkedAt": "2026-12-04", "iframeStatus": "not-tested"}
+lastVerifiedAt: "2026-12-04"
+updatedAt: "2026-12-04"
+---
