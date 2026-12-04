@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { parse } from 'yaml';
 import { compareGridLabel } from '../src/lib/compare-presentation.mjs';
+import { formatCatalogGrid } from '../src/lib/game-detail-display.mjs';
 
 const root = new URL('../dist/games/', import.meta.url);
 const failures = [];
@@ -19,8 +20,8 @@ const representativeSlugs = [
 ];
 const representativePages = Object.fromEntries(await Promise.all(representativeSlugs.map(async (slug) => [slug, await load(slug)])));
 
-requireText(seth, ['戰神賽特', 'Storm of Seth', '第 1 代', '51,000×', '最高倍數原文</dt><dd>Max Win'], 'Storm of Seth');
-requireText(seth2, ['戰神賽特2－覺醒之力', 'Storm of Seth 2: Awakening', '第 2 代', '81,000×', '最高倍數原文</dt><dd>Winning ratio', 'href="/games/storm-of-seth/"', '原廠賠付說明</dt><dd>Ways to Win'], 'Storm of Seth 2');
+requireText(seth, ['戰神賽特', 'Storm of Seth', '第 1 代', '51,000×', '最高倍數標示</dt><dd>最高獎額'], 'Storm of Seth');
+requireText(seth2, ['戰神賽特2－覺醒之力', 'Storm of Seth 2: Awakening', '第 2 代', '81,000×', '最高倍數標示</dt><dd>最高倍數', 'href="/games/storm-of-seth/"', '原廠賠付說明</dt><dd>多路贏法'], 'Storm of Seth 2');
 requireText(chaos, ['已收錄 RTP', '個已收錄數值', '96.30%', '92.40%', '88.40%'], 'Chaos Crew');
 requireText(sparse, ['Fortune Paw', '最高倍數', '盤面', '發行日期'], 'Fortune Paw');
 if (seth2.includes('賠線／Ways 數量')) failures.push('Storm of Seth 2: mechanism text must not render as win count');
@@ -31,7 +32,7 @@ for (const slug of gridSlugs) {
   const raw = await readFile(new URL(`../src/content/games/${slug}.md`, import.meta.url), 'utf8');
   const game = parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1]);
   const hasGrid = Boolean(game.reels || game.rows);
-  const expected = hasGrid ? compareGridLabel(game.reels, game.rows) : '原廠未公布';
+  const expected = hasGrid ? compareGridLabel(formatCatalogGrid(game.reels), game.rows) : '原廠未公布';
   const html = await load(slug);
   const summary = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0];
   const mechanism = summary?.match(/<dt>主要玩法<\/dt>[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1];
@@ -40,7 +41,7 @@ for (const slug of gridSlugs) {
   assert.ok(mechanism, `${slug}: quick mechanism note missing`);
   if (hasGrid) assert.ok(mechanism.includes(expected), `${slug}: quick mechanism note must use the shared grid label`);
   else assert.ok(!mechanism.includes(expected), `${slug}: absent grid must not insert Compare missing text into the quick note`);
-  assert.equal(fullGrid, expected, `${slug}: full grid must agree with Compare`);
+  assert.equal(fullGrid, expected, `${slug}: full grid must use the localized grid label`);
 }
 
 const template = await readFile(new URL('../src/pages/games/[slug].astro', import.meta.url), 'utf8');
