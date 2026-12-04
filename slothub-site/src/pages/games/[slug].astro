@@ -45,7 +45,7 @@ const knowledgePresentation = buildGameDetailKnowledgePresentation(
   },
 );
 const displayName = entry.data.displayNameZhHant ?? entry.data.originalName ?? entry.data.name;
-const originalName = (pilotLayout ? entry.data.pilotOriginalName : undefined) ?? entry.data.originalName ?? entry.data.name;
+const originalName = entry.data.originalName ?? entry.data.name;
 const presentation = buildGameDetailPresentation(entry.data);
 const mediaItems = projectGameMedia(entry.id, entry.data.mediaIds, undefined, { localTest: import.meta.env.DEV && import.meta.env.SLOTHUB_MEDIA_LOCAL_TEST === '1' });
 const metricEvidence = projectGameEvidence(entry.id, entry.data.metricEvidenceIds);
@@ -283,7 +283,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
 
-    {officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
+    {!pilotLayout && officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
         <p class="eyebrow">官方入口</p>
         <h2 id="game-access-title">{demoAccessLabel}</h2>
@@ -391,7 +391,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         {metricEvidence.map((evidence) => <li><MetricEvidenceSummary evidence={evidence} record /></li>)}
         {officialSources.map((source) => <li><a href={source.url} rel="nofollow">{source.label} ↗</a><small>核對 {formatDate(source.checkedAt)}</small></li>)}
         {entry.data.image && isProviderOfficialLink(entry.data.image.sourceUrl) && <li><a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a><small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
-        {officialDemo && <li><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoAccessLabel} ↗</a><small>核對 {formatDate(officialDemo.checkedAt)}</small></li>}
+        {!pilotLayout && officialDemo && <li><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoAccessLabel} ↗</a><small>核對 {formatDate(officialDemo.checkedAt)}</small></li>}
       </ul>
     </section>}
   </article>

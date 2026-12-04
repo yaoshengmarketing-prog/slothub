@@ -113,8 +113,7 @@ export function projectPublishedGames(
         winCount: game.data.winCount,
         paylines: game.data.paylines,
         features: game.data.features,
-        // The pilot detail copy can differ from the existing shared catalog payload.
-        bonusFeatures: (game.data.pilotLayout ? game.data.pilotCatalogBonusFeatures : undefined) ?? game.data.bonusFeatures,
+        bonusFeatures: game.data.bonusFeatures,
         bonusBuy: game.data.bonusBuy,
         releaseDate: game.data.releaseDate?.toISOString().slice(0, 10),
         releasePeriod: game.data.releasePeriod,

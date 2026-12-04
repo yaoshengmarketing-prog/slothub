@@ -1,7 +1,7 @@
 ---
 pilotLayout: true
 name: 雷神之錘
-pilotOriginalName: Power of Thor
+originalName: Power of Thor
 displayNameZhHant: 雷神之錘
 aliases: [雷神之鎚]
 relatedGames: [thunder-hammer-2-thunderstorm-rsg]
@@ -9,6 +9,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門推薦的老虎機；原廠單款頁標示隨處支付、最高 51,000 倍與免費遊戲，並說明連鎖消除後的倍數符號會累積。
+playSummary: 雷神之錘採用隨處支付，符合條件的贏分組合可以連續消除，並透過倍數符號增加贏分。出現 4 個英靈殿免費遊戲符號時，會進入免費遊戲模式，其中的倍數可以持續累積至模式結束。
 freeGameTrigger: 出現 4 個英靈殿免費遊戲符號時，進入免費遊戲。
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
@@ -36,20 +37,6 @@ seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌�
 常見搜尋名稱：雷神之鎚、雷神之槌。
 
 本頁介紹的是 RSG 推出的初代雷神之錘，採用隨處支付、連續消除與倍數符號機制。若要查詢續作，請參考[雷神之錘 II 雷霆風暴](https://www.slothub.com.tw/games/thunder-hammer-2-thunderstorm-rsg/)。
-
-## 原廠免費試玩
-
-點擊下方按鈕可直接開啟 RSG 原廠網頁遊戲客戶端。
-
-[前往原廠免費試玩](https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=112)
-
-## 30 秒看懂雷神之錘怎麼玩
-
-雷神之錘採用隨處支付，符合條件的贏分組合可以連續消除，並透過倍數符號增加贏分。出現 4 個英靈殿免費遊戲符號時，會進入免費遊戲模式，其中的倍數可以持續累積至模式結束。
-
-| 中獎方式 | 免費遊戲觸發 | 倍數符號 | 最高倍數 |
-| --- | --- | --- | --- |
-| 隨處支付＋連續消除 | 4 個英靈殿符號 | 2～500 倍 | 原廠標示最高 51,000 倍 |
 
 ## 雷神之錘的隨處支付與連續消除
 

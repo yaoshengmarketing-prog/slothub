@@ -13,6 +13,7 @@ primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "轉輪集滿 4 隻聖甲蟲觸發免費遊戲；期間每次出現靈魂之火，倍數都會持續疊加。"
 summary: ATG Games《戰神賽特》原作採無賠付線的 Scatter Pays 說法：盤面任意位置出現 8 個以上相同符號可構成得獎；4 個 Scarab（聖甲蟲）符號觸發免費遊戲。原廠另說明靈魂之火的贏分加乘、免費遊戲中的倍數累積，以及購買免費遊戲功能。
+playSummary: 戰神賽特採用無賠付線機制，盤面任意位置出現 8 個以上相同符號即可消除贏分。集滿 4 隻聖甲蟲會觸發免費遊戲，期間出現的靈魂之火具有倍數累積效果。
 seoTitle: "戰神賽特老虎機｜ATG 免費遊戲、96.89% RTP 與二代差別｜Slot Hub"
 seoDescription: "ATG 戰神賽特怎麼玩？無賠付線玩法下，盤面任意位置出現 8 個以上相同符號即可消除贏分。整理 4 隻聖甲蟲的免費遊戲觸發條件、靈魂之火最高 500 倍、96.89% RTP 與戰神賽特2差異。"
 rtp: 96.89
@@ -31,13 +32,6 @@ bonusFeatures:
   - "Accumulative Multipliers（倍數累積）：免費遊戲中每次出現靈魂之火，倍數可持續累積；相加或相乘、保存與重置、完整結算條件未說明。"
   - "Buy Free Games（購買免費遊戲）：原廠列有此功能。"
   - "原廠標示差異：英文頁資料格列 Ways to Win，同頁正文稱 No-Payline／Scatter Pays；繁中頁資料格與正文均稱無賠付線。本頁保留原文差異，不自行改判機制。"
-pilotCatalogBonusFeatures:
-  - "Scatter Pays（無賠付線）：原廠說明盤面任意位置出現 8 個以上相同符號，可消除並得分；不依固定賠線判定。"
-  - "免費遊戲入口：轉軸上集滿 4 個 Scarab（聖甲蟲）符號可觸發免費遊戲；起始次數及再觸發條件未核實。"
-  - "Soul Fire（靈魂之火）：原廠描述戰局中會隨機出現，對贏分提供最高 500 倍加乘；一般戰局是否累積或每轉歸零未說明。"
-  - "Accumulative Multipliers（倍數累積）：免費遊戲中每次出現靈魂之火，倍數可持續累積；相加或相乘、保存與重置、完整結算條件未說明。"
-  - "Buy Free Games（購買免費遊戲）：原廠列有此功能；購買成本、操作條件與市場適用範圍未核實。"
-  - "原廠標示差異：英文頁資料格列 Ways to Win，同頁正文稱 No-Payline／Scatter Pays；繁中頁資料格與正文均稱無賠付線。本頁保留原文差異，不自行改判機制。"
 bonusBuy: true
 image: { src: /assets/games/storm-of-seth.webp, alt: Storm of Seth 官方遊戲圖示, sourceUrl: https://www.atg-games.com/_ipx/f_webp/storm-of-seth/en/game_icon.png, retrievedAt: 2026-08-28 }
 status: published
@@ -53,18 +47,6 @@ updatedAt: 2026-11-10
 遊戲商：ATG Games（Agile Titan Games）
 
 戰神賽特是以古埃及神話為題材的老虎機，主要機制為無賠付線消除、靈魂之火倍數及免費遊戲。本頁介紹初代作品，續作資料請參考[戰神賽特2－覺醒之力](https://www.slothub.com.tw/games/storm-of-seth-2-awakening/)。
-
-## 原廠遊戲介紹
-
-[前往原廠遊戲介紹頁](https://atg-games.com/zh-tw/games/slot/storm-of-seth)
-
-## 30 秒看懂戰神賽特怎麼玩
-
-戰神賽特採用無賠付線機制，盤面任意位置出現 8 個以上相同符號即可消除贏分。集滿 4 隻聖甲蟲會觸發免費遊戲，期間出現的靈魂之火具有倍數累積效果。
-
-| 中獎方式 | 免費遊戲觸發 | RTP | 波動度 |
-| --- | --- | --- | --- |
-| 8 個以上相同符號 | 4 隻聖甲蟲 | 96.89% | 高 |
 
 ## 戰神賽特怎麼玩？8 個相同符號消除
 
