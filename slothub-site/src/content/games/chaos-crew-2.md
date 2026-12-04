@@ -46,6 +46,6 @@ sources:
   - { label: "Hacksaw Gaming 官方桌機作品圖（未裁切、未加字）", url: https://www-live.hacksawgaming.com/casino_thumbnails/1352_hero_Device_Desktop16x9.png, checkedAt: 2026-09-03 }
   - { label: "Hacksaw Gaming 官方 2023 年 9 月發布回顧（發行日）", url: "https://www.hacksawgaming.com/news/september-game-release-round-up", checkedAt: 2026-12-04 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.hacksawgaming.com/games/chaos-crew-2","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-12-04
+lastVerifiedAt: 2026-09-03
 updatedAt: 2026-12-04
 ---
