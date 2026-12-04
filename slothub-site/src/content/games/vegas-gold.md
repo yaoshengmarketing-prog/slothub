@@ -7,6 +7,8 @@ relatedGames: []
 provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
+playSummary: "三個相同符號可啟動重轉。免費旋轉由轉盤決定次數，全部 15 個位置都會啟用，倍數由 2 倍開始，每次新旋轉提高 1 倍。"
+freeGameTrigger: "重轉時解鎖的六個位置上出現兩個 Scatter，即觸發免費旋轉獎勵。"
 summary: Slotmill 的 3×3 至 5×3 動態盤面作品，以三個以上相同符號啟動 re-spin；官方明示此版本 Bonus Buy 為 NO。
 rtp: 96.36
 volatility: high
@@ -36,5 +38,5 @@ sources:
   - { label: "Slotmill CMS 官方作品圖（未裁切、未加字）", url: https://cms.slotmill.com/uploads/Vegas_Gold_Main_b51bd980f9.png, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://vegas-gold.slotmill.com/","accessType":"direct-demo","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+updatedAt: 2026-12-04
 ---
