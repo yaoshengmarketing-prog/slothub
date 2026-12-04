@@ -2,11 +2,11 @@
   "version": 2,
   "generatedAt": "2026-12-02T16:22:33.070Z",
   "checkedAt": "2026-12-04",
-  "gameCount": 1968,
+  "gameCount": 1972,
   "providerCount": 372,
-  "sourcePageCount": 4980,
+  "sourcePageCount": 4988,
   "counts": {
-    "not-verified": 749,
+    "not-verified": 753,
     "available": 1215,
     "access-restricted": 4
   },
@@ -54726,6 +54726,82 @@
         }
       ],
       "evidence": "The exact Slotmill product page and candidate client returned HTTP 200. The client HTML title matches the game. Terminal GET did not verify the playable game screen."
+    },
+    {
+      "slug": "brew-brothers-slotmill",
+      "name": "Brew Brothers",
+      "provider": "slotmill",
+      "status": "not-verified",
+      "checkedAt": "2026-12-04",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://slotmill.com/games/brew-brothers",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://brew-brothers.slotmill.com/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Exact Slotmill product and client HTML returned HTTP 200. The client title matches. The playable screen was not verified by terminal GET."
+    },
+    {
+      "slug": "money-jar-slotmill",
+      "name": "Money Jar",
+      "provider": "slotmill",
+      "status": "not-verified",
+      "checkedAt": "2026-12-04",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://slotmill.com/games/money-jar",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://money-jar.slotmill.com/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Exact Slotmill product and client HTML returned HTTP 200. The client title matches. The playable screen was not verified by terminal GET."
+    },
+    {
+      "slug": "thunder-wheel-slotmill",
+      "name": "Thunder Wheel",
+      "provider": "slotmill",
+      "status": "not-verified",
+      "checkedAt": "2026-12-04",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://slotmill.com/games/thunder-wheel",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://thunder-wheel.slotmill.com/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Exact Slotmill product and client HTML returned HTTP 200. The client title matches. The playable screen was not verified by terminal GET."
+    },
+    {
+      "slug": "neon-dreams-slotmill",
+      "name": "Neon Dreams",
+      "provider": "slotmill",
+      "status": "not-verified",
+      "checkedAt": "2026-12-04",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://slotmill.com/games/neon-dreams",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://neon-dreams.slotmill.com/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Exact Slotmill product and client HTML returned HTTP 200. The client title matches. The playable screen was not verified by terminal GET."
     }
   ]
 }

@@ -10,8 +10,6 @@ summary: "這款西部主題遊戲採 5 軸、各軸 3－4－4－4－3 列的盤
 playSummary: "辣椒 Wild 若只落在部分可見位置，會移動並擴展至整軸。獎勵包含免費旋轉，以及免費旋轉的挑戰選項。"
 rtp: 96.11
 rtpVariants: [96.11]
-volatilityOriginal: "High"
-volatilityNormalized: "high"
 maxWinMultiplier: 15000
 reels: "5x3-4-4-4-3"
 winMechanism: "ways-to-win"

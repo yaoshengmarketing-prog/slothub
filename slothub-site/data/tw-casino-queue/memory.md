@@ -58,3 +58,4 @@ PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料�
 
 - 2026-12-04, Slotmill manual batch 3: added six verified games, skipped four duplicate lobby names, closed ten #227 rows, and logged the StarSpell release-date conflict.
 - 2026-12-04, Slotmill manual batch 4: verified nine new games and one Cash Pandas duplicate, blocked the unconfirmed Vikings Creed alias, omitted conflicting Emperor’s Rise volatility, and closed six #228 rows.
+- 2026-12-04, Slotmill manual batch 5: added four verified games, blocked two uncertain lobby-name mappings, closed nine #230 rows, and corrected the Chilli Bandits and Coin Quest records.
