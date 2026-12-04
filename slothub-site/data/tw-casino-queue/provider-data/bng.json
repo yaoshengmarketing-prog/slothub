@@ -1726,6 +1726,57 @@
   "games": [
     {
       "queueIds": [
+        "Q00274"
+      ],
+      "officialName": "4 Pots Riches: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/4_pots_riches/",
+      "officialImageUrl": "https://bng.games/media/public/4_pots_riches/4_pots_riches_banner_qvrkl.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4鍋富翁:集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-04 BNG English and Asia exact APIs HTTP 200 share 4_pots_riches; Asia title 4锅富翁:集鸿运; catalog release 2025-11-18. Official catalog JPEG HTTP 200, SHA256 885832fbc269d933904f639e33a0b8b16e592d897eef17efae0dc84a802f2506. 3 Oaks exact API HTTP 404, catalog name query HTTP 200 with zero results. Playson official catalog, sitemap and candidate https://playson.com/en/game/4-pots-riches-hold-and-win returned HTTP 403. Original developer cross-check incomplete; no page or Demo verified."
+    },
+    {
+      "queueIds": [
+        "Q00275"
+      ],
+      "officialName": "Golden Penny x1000",
+      "officialPageUrl": "https://bng.games/game/golden_penny/",
+      "officialImageUrl": "https://bng.games/media/public/golden_penny/golden_penny_banner_znhfs.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "愛爾蘭大亨 x1000"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-04 BNG English and Asia exact APIs HTTP 200 share golden_penny; Asia title 爱尔兰大亨 x1000; catalog release 2026-03-26. Official catalog JPEG HTTP 200, SHA256 5bd27a27138ab7bc51125a1b69c06faa89c1678b8498473e51d06c217ebfc577. 3 Oaks exact API HTTP 404, catalog name query HTTP 200 with zero results. Playson official catalog, sitemap and candidate https://playson.com/en/game/golden-penny-x1000 returned HTTP 403. Original developer cross-check incomplete; no page or Demo verified."
+    },
+    {
+      "queueIds": [
+        "Q00282"
+      ],
+      "officialName": "King of the Sky: Hit the Bonus",
+      "officialPageUrl": "https://bng.games/game/king_of_the_sky/",
+      "officialImageUrl": "https://bng.games/media/public/king_of_the_sky/king_of_the_sky_banner_cjoff.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "天鷹傳說: 擊紅利"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-04 BNG English and Asia exact APIs HTTP 200 share king_of_the_sky; Asia title 天鹰传说: 击红利; catalog release 2025-08-05. Official catalog JPEG HTTP 200, SHA256 43ba3be2821b75d6b7be75efb4811398dc2ad346eb723eaac5533a01b749b162. 3 Oaks exact API HTTP 404, catalog name query HTTP 200 with zero results. Playson official catalog, sitemap and candidate https://playson.com/en/game/king-of-the-sky-hit-the-bonus returned HTTP 403. Original developer cross-check incomplete; no page or Demo verified."
+    },
+    {
+      "queueIds": [
         "Q00132"
       ],
       "officialName": "Jingle Coins: Hold and Win",
@@ -3286,7 +3337,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.",
+  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.\n2026-12-04 Q00274、Q00275、Q00282 連續三款遇 Playson 官方來源 HTTP 403，無法完成 D0 原開發商交叉核對。依 README C 切換下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
