@@ -1,6 +1,7 @@
 ---
+pilotLayout: true
 name: 雷神之錘
-originalName: Power of Thor
+pilotOriginalName: Power of Thor
 displayNameZhHant: 雷神之錘
 aliases: [雷神之鎚]
 relatedGames: [thunder-hammer-2-thunderstorm-rsg]

@@ -27,6 +27,9 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
   officialUrl: z.string().url(), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source, updatedAt: z.coerce.date(),
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
+  pilotLayout: z.boolean().optional(),
+  pilotOriginalName: z.string().min(1).optional(),
+  pilotCatalogBonusFeatures: z.array(z.string()).optional(),
   name: z.string(), originalName: z.string().optional(), displayNameZhHant: z.string().optional(), aliases: z.array(z.string()).default([]), playSummary: z.string().optional(), freeGameTrigger: z.string().optional(),
   seriesId: z.string().optional(), seriesNameZhHant: z.string().optional(), installment: z.number().int().positive().optional(), relatedGames: z.array(z.string()).default([]),
   provider: z.string(), primaryType: z.enum(['slots','fishing-games','other']), subtypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),

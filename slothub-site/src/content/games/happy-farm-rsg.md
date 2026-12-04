@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: 開心農場
 displayNameZhHant: 開心農場
 aliases: []

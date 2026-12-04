@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: Mahjong Ways
 originalName: Mahjong Ways
 displayNameZhHant: 麻將胡了

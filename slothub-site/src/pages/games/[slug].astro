@@ -29,6 +29,8 @@ const allGames = gameEntries.filter((game) => game.data.status === 'published');
 const provider = providers.find((item) => item.id === entry.data.provider);
 const isCatalogOverlap = entry.data.provider === 'bng-3-oaks-catalog';
 const catalogOverlapBody = isCatalogOverlap ? await render(entry) : null;
+const pilotLayout = entry.data.pilotLayout === true;
+const pilotBody = pilotLayout ? await render(entry) : null;
 const providerNames = new Map(providers.map((item) => [item.id, item.data.name]));
 const relationshipIndex = await loadGuideRelationshipIndex();
 const dataMethodology = await loadPublishedDataMethodologyEntry();
@@ -43,7 +45,7 @@ const knowledgePresentation = buildGameDetailKnowledgePresentation(
   },
 );
 const displayName = entry.data.displayNameZhHant ?? entry.data.originalName ?? entry.data.name;
-const originalName = entry.data.originalName ?? entry.data.name;
+const originalName = (pilotLayout ? entry.data.pilotOriginalName : undefined) ?? entry.data.originalName ?? entry.data.name;
 const presentation = buildGameDetailPresentation(entry.data);
 const mediaItems = projectGameMedia(entry.id, entry.data.mediaIds, undefined, { localTest: import.meta.env.DEV && import.meta.env.SLOTHUB_MEDIA_LOCAL_TEST === '1' });
 const metricEvidence = projectGameEvidence(entry.id, entry.data.metricEvidenceIds);
@@ -221,7 +223,7 @@ const schema = {
 };
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
-<BaseLayout title={pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
+<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
   <article class="game-file-page shell">
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
 
@@ -255,13 +257,24 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
           <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
           {officialDemo && <p class="game-thirty-demo"><strong>遊戲入口：</strong><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoLinkText} ↗</a></p>}
         </section>
-        <p class="game-file-summary">{entry.data.summary}</p>
+        {!pilotLayout && <p class="game-file-summary">{entry.data.summary}</p>}
         <div class="action-row">
           <AddCompareButton game={{ slug: entry.id }} allSlugs={allGames.map((item) => item.id)} client:load />
           <a class="button secondary" href="/compare/">查看比較頁</a>
         </div>
       </div>
-    </header>
+    </header>{pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
+      <style is:inline>
+        .game-pilot-body { max-width: 76ch; min-width: 0; margin-block: 2.5rem; line-height: 1.75; overflow-wrap: anywhere; }
+        .game-pilot-body h2 { margin-block: 2rem .5rem; font-size: clamp(1.25rem, 3vw, 1.65rem); }
+        .game-pilot-body h3 { margin-block: 1.25rem .4rem; font-size: 1.1rem; }
+        .game-pilot-body :is(ol, ul) { padding-inline-start: 1.5rem; }
+        .game-pilot-body table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+        .game-pilot-body :is(th, td) { min-width: 5rem; padding: .5rem .65rem; border: 1px solid #d5dae3; vertical-align: top; }
+        .game-pilot-body th { background: var(--soft); text-align: start; }
+      </style>
+      <pilotBody.Content />
+    </section>}
 
     {recordedQuickStats.length > 0 && <section class="game-quick-read" aria-labelledby="quick-read-title">
       <div class="game-quick-heading"><p class="eyebrow">資料一覽</p><h2 id="quick-read-title">玩法與數值</h2></div>
@@ -297,14 +310,14 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
           {presentation.operation.originalWinDescription && <p>{presentation.operation.originalWinDescription}</p>}
           {(gridDisplay || winCountDisplay) && <dl>{gridDisplay && <div><dt>盤面</dt><dd>{gridDisplay}</dd></div>}{winCountDisplay && <div><dt>賠線／路數</dt><dd>{winCountDisplay}</dd></div>}</dl>}
         </section>}
-        <section aria-labelledby="features-title">
+        {(!pilotLayout || operationFeatures.length > 0 || presentation.operation.ruleNotes.length > 0) && <section aria-labelledby="features-title">
           <p class="eyebrow">已確認功能</p>
           <h3 id="features-title">功能各有自己的規則</h3>
           {operationFeatures.length > 0
             ? <ul class="game-operation-features">{operationFeatures.map((feature) => <li>{feature}</li>)}</ul>
-            : <p class="game-operation-unknown">目前尚未核實可列出的功能標籤。</p>}
+            : !pilotLayout && <p class="game-operation-unknown">目前尚未核實可列出的功能標籤。</p>}
           {presentation.operation.ruleNotes.length > 0 && <details class="game-rule-notes"><summary>查看已記錄的功能規則（{presentation.operation.ruleNotes.length}）</summary><ul>{presentation.operation.ruleNotes.map((note: string) => <li>{note}</li>)}</ul></details>}
-        </section>
+        </section>}
       </div>
       <DenshoMultiplierStoryboard gameSlug={entry.id} status={entry.data.status} primaryType={entry.data.primaryType} />
       <GameDiagramLinks game={entry.data} />
