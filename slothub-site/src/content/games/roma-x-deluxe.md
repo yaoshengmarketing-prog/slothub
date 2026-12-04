@@ -20,8 +20,10 @@ source: { label: JILI 官方 Roma X Deluxe 遊戲頁, url: "https://jiligames.co
 sources:
   - { label: JILI 官方 Roma X Deluxe Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/517?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/EbNM99zkfknQcpCD5FIlQfzAypKupsytcoSZLw2N.png", checkedAt: 2026-10-29 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/517?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/517?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/517?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-04
 freeGameTrigger: 連續完成 4 次消除時，進入免費遊戲。
 ---

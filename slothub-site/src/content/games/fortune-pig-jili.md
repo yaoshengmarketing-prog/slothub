@@ -20,8 +20,10 @@ source: { label: JILI 官方 Fortune Pig 遊戲頁, url: "https://jiligames.com/
 sources:
   - { label: JILI 官方 Fortune Pig Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/33?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/qcHiZHhXxf3sS8tjqBIQmleM0dZP6Zd8aRoTTiRm.png", checkedAt: 2026-10-30 }
+  - { label: JILI 官方英文單款資料, url: "https://jiligames.com/api/games/33?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/33?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/33?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-04
 freeGameTrigger: 紅豬符號出現在轉軸上時，會帶來免費遊戲，且該符號不會移動位置。
 ---
