@@ -6,7 +6,7 @@ relatedGames: []
 provider: knockout-labs
 primaryType: slots
 subtypes: [video-slots]
-summary: Knockout Labs 官方單款頁列出 Tree of Fortune 為 2026 年 4 月 25 日發行的 5×5 老虎機，各模式理論 RTP 96.00%、最高倍數 5,000x，並說明擴展 Wild、Multiplier Gems 與可購買的 Free Spins 模式。官方頁尚未提供可核實的免費試玩入口；Stake 目的頁於本次檢查回傳 403，因此本站不提供猜測的試玩連結。
+summary: Knockout Labs 官方單款頁列出 Tree of Fortune 為 2026 年 4 月 25 日發行的 5×5 老虎機，各模式理論 RTP 96.00%、最高倍數 5,000x，並說明擴展 Wild、Multiplier Gems 與可購買的 Free Spins 模式。官方頁尚未提供可核實的遊戲入口；Stake 目的頁於本次檢查回傳 403，因此本站不提供猜測的遊戲連結。
 rtp: 96
 maxWinMultiplier: 5000
 maxWinLabelOriginal: 5,000x

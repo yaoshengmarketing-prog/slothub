@@ -6,7 +6,7 @@ relatedGames: []
 provider: vantareel-studios
 primaryType: slots
 subtypes: [video-slots]
-summary: Vantareel Studios 的 5×5 老虎機，官方提供使用模擬器與遊戲幣的試玩版本。
+summary: Vantareel Studios 的 5×5 老虎機，官方提供使用模擬器與遊戲幣的示範版本。
 rtpVariants: []
 volatilityOriginal: High
 volatilityNormalized: high

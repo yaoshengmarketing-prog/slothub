@@ -32,7 +32,7 @@ for (const slug of gridSlugs) {
   const raw = await readFile(new URL(`../src/content/games/${slug}.md`, import.meta.url), 'utf8');
   const game = parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1]);
   const hasGrid = Boolean(game.reels || game.rows);
-  const expected = hasGrid ? compareGridLabel(formatCatalogGrid(game.reels), game.rows) : '原廠未公布';
+  const expected = hasGrid ? compareGridLabel(formatCatalogGrid(game.reels), game.rows) : undefined;
   const html = await load(slug);
   const summary = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0];
   const mechanism = summary?.match(/<dt>主要玩法<\/dt>[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1];
@@ -40,7 +40,7 @@ for (const slug of gridSlugs) {
   const fullGrid = ledger?.match(/<dt>盤面<\/dt><dd[^>]*>([\s\S]*?)<\/dd>/)?.[1];
   assert.ok(mechanism, `${slug}: quick mechanism note missing`);
   if (hasGrid) assert.ok(mechanism.includes(expected), `${slug}: quick mechanism note must use the shared grid label`);
-  else assert.ok(!mechanism.includes(expected), `${slug}: absent grid must not insert Compare missing text into the quick note`);
+  else assert.ok(!mechanism.includes('原廠未公布'), `${slug}: absent grid must not insert missing text into the quick note`);
   assert.equal(fullGrid, expected, `${slug}: full grid must use the localized grid label`);
 }
 

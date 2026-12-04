@@ -6,7 +6,7 @@ import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
 import { buildSimilarPlayPresentation } from '../../lib/similar-play.mjs';
-import { buildGameDetailPresentation, formatRecordedRtp, RTP_MISSING, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../../lib/game-detail-presentation.mjs';
+import { buildGameDetailPresentation, formatRecordedRtp, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../../lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature } from '../../lib/game-detail-display.mjs';
 import { compareGridLabel } from '../../lib/compare-presentation.mjs';
 import { loadPublishedDataMethodologyEntry } from '../../lib/data-methodology';
@@ -87,13 +87,17 @@ const sameSeries = entry.data.seriesId
   : [];
 const seriesGames = [...explicitRelated, ...sameSeries]
   .filter((game, index, games) => game && games.findIndex((item) => item?.id === game.id) === index);
+const heroStats = [
+  { label: 'RTP', value: presentation.quick.rtp.values.map(formatRecordedRtp).join('／') },
+  { label: '波動度', value: volatility ?? originalVolatility },
+  { label: '最高倍數', value: maxWin },
+].filter((stat) => stat.value?.trim());
+
 const quickStats = [
   {
     label: '主要玩法',
     value: mechanism,
-    note: mechanism
-      ? [gridDisplay, winCountDisplay].filter(Boolean).join(' · ') || (isCatalogOverlap ? '依官方目錄與已核實資料標示。' : '依原廠與已核實資料標示。')
-      : '未用盤面、主題或功能反推主要賠付機制。',
+    note: [gridDisplay, winCountDisplay].filter(Boolean).join(' · ') || (isCatalogOverlap ? '依官方目錄與已核實資料標示。' : '依原廠與已核實資料標示。'),
     guidePlacement: 'core-mechanism' as const,
   },
   {
@@ -102,10 +106,9 @@ const quickStats = [
       ? presentation.quick.rtp.valueCount <= 2
         ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／')
         : `${presentation.quick.rtp.valueCount} 個已收錄數值`
-      : isCatalogOverlap ? '官方目錄未公布' : RTP_MISSING,
-    isUnknown: !presentation.quick.rtp.hasRecordedValues,
+      : undefined,
     fullDataHref: presentation.quick.rtp.valueCount > 2 ? '#full-data-title' : undefined,
-    note: presentation.quick.rtp.hasRecordedValues ? RTP_USAGE_NOTE : '不以其他資訊補猜數值。',
+    note: RTP_USAGE_NOTE,
     guidePlacement: 'core-rtp' as const,
   },
   {
@@ -119,39 +122,26 @@ const quickStats = [
   {
     label: '最高倍數',
     value: maxWin,
-    note: maxWin !== undefined
-      ? (isCatalogOverlap ? '需連同官方目錄所列基準、範圍與成立條件閱讀。' : '需連同原廠基準、範圍與成立條件閱讀。')
-      : '不以單一符號或 Feature 的局部倍數替代整局上限。',
+    note: isCatalogOverlap ? '需連同官方目錄所列基準、範圍與成立條件閱讀。' : '需連同原廠基準、範圍與成立條件閱讀。',
     guidePlacement: 'core-max-win' as const,
   },
-] as { label: string; value?: string; badge?: string; isUnknown?: boolean; fullDataHref?: string; note: string; guidePlacement: GameDetailFieldPlacement }[];
+] satisfies { label: string; value?: string; fullDataHref?: string; note: string; guidePlacement: GameDetailFieldPlacement }[];
+const recordedQuickStats = quickStats.filter((stat) => stat.value?.trim());
 
-const unknown = isCatalogOverlap ? '官方目錄未公布' : '原廠未公布';
 const demo = entry.data.demo;
-const availableDemo = demo?.status === 'available' && !!demo.url;
-const officialDemo = availableDemo && demo.accessType !== 'platform-game-page';
-const isPlatformGamePage = demo?.accessType === 'platform-game-page';
-const demoAccessLabel = demo?.accessType === 'direct-demo'
-  ? '官方 Demo 頁'
-  : demo?.accessType === 'official-game-page'
-    ? '官方遊戲頁（含 Demo 入口）'
-    : demo?.accessType === 'platform-game-page'
-      ? '外部平台同款遊戲頁'
-      : undefined;
-const demoDisplay = availableDemo
-  ? isPlatformGamePage ? '已核實同款平台頁' : '已核實官方入口'
-  : demo?.status === 'login-required'
-    ? (isCatalogOverlap ? '需登入來源頁面' : '需登入廠商頁面')
-    : demo?.status === 'access-restricted'
-      ? '目前無法公開存取'
-      : '尚未核實精確入口';
-const demoNote = availableDemo
-  ? `${demoAccessLabel}；核對 ${formatDate(demo.checkedAt)}。`
-  : demo
-    ? `核對 ${formatDate(demo.checkedAt)}；找不到精確入口不代表遊戲沒有 Demo。`
-    : '尚未完成 Demo 覆蓋核對。';
-const betRange = presentation.full.minBet !== undefined || presentation.full.maxBet !== undefined
-  ? `${presentation.full.minBet !== undefined ? formatNumber(presentation.full.minBet) : unknown} ～ ${presentation.full.maxBet !== undefined ? formatNumber(presentation.full.maxBet) : unknown}`
+const officialDemo = demo?.status === 'available' && demo.url
+  && (demo.accessType === 'direct-demo' || demo.accessType === 'official-game-page')
+  ? demo
+  : undefined;
+const isDirectDemo = officialDemo?.accessType === 'direct-demo';
+const demoLinkText = isDirectDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
+const demoAccessLabel = isDirectDemo ? '原廠免費試玩' : '原廠遊戲介紹頁';
+const minBet = presentation.full.minBet;
+const maxBet = presentation.full.maxBet;
+const betRange = minBet !== undefined && maxBet !== undefined
+  ? `${formatNumber(minBet)} ～ ${formatNumber(maxBet)}`
+  : minBet !== undefined ? `最低 ${formatNumber(minBet)}`
+  : maxBet !== undefined ? `最高 ${formatNumber(maxBet)}`
   : undefined;
 const fullSpecs = [
   { label: isCatalogOverlap ? '官方目錄波動度' : '原廠波動度', value: presentation.full.volatilityOriginal, guidePlacement: 'full-volatility' as const },
@@ -159,15 +149,20 @@ const fullSpecs = [
   { label: '盤面', value: gridDisplay },
   { label: isCatalogOverlap ? '官方目錄賠付說明' : '原廠賠付說明', value: presentation.full.originalWinDescription ?? winCountDisplay },
   { label: '最高倍數標示', value: presentation.full.maxWinOriginal ?? maxWin },
-  { label: '購買功能', value: presentation.full.bonusBuy === undefined ? undefined : presentation.full.bonusBuy ? '支援' : '不支援', note: presentation.full.bonusBuy === undefined ? '缺值不等於不支援。' : undefined },
+  { label: '購買功能', value: presentation.full.bonusBuy === undefined ? undefined : presentation.full.bonusBuy ? '支援' : '不支援' },
   { label: '彩金類型', value: presentation.full.jackpotType ? jackpotTypeLabels[presentation.full.jackpotType] : undefined },
   { label: '投注範圍', value: betRange },
   { label: '發行日期', value: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : presentation.full.releasePeriod ? presentation.full.releasePeriod.replace('-', ' 年 ') + (presentation.full.releasePeriod.includes('-') ? ' 月' : ' 年') : undefined },
   { label: 'Game ID', value: presentation.full.gameId },
-  { label: '試玩／遊戲入口', value: demoDisplay, note: demoNote },
-] as { label: string; value?: string; note?: string; guidePlacement?: GameDetailFieldPlacement }[];
+  { label: '遊戲入口', value: officialDemo ? demoAccessLabel : undefined, note: officialDemo && `核對 ${formatDate(officialDemo.checkedAt)}。` },
+] satisfies { label: string; value?: string; note?: string; guidePlacement?: GameDetailFieldPlacement }[];
+const recordedFullSpecs = fullSpecs.filter((spec) => spec.value?.trim());
 
-const featureGuideDirect = knowledgePresentation.featureGuides.direct;
+const volatilityGuides = originalVolatility ? [] : (knowledgePresentation.fieldGuides['full-volatility'] ?? []);
+const relatedGuides = [
+  ...knowledgePresentation.featureGuides.direct.map((match) => ({ match, placement: 'feature-direct' })),
+  ...volatilityGuides.map((match) => ({ match, placement: 'related-volatility' })),
+];
 const featureGuideOverflow = knowledgePresentation.featureGuides.overflow;
 const similarPlay = buildSimilarPlayPresentation(entry.id, gameEntries.map((item) => ({
   slug: item.id,
@@ -192,6 +187,12 @@ const isProviderOfficialLink = (url: string) => {
   if (!provider?.data.officialUrl) return false;
   try {
     const target = new URL(url);
+    if (demo?.accessType === 'platform-game-page' && demo.url) {
+      const platformEntry = new URL(demo.url);
+      const hostname = (link: URL) => link.hostname.replace(/^www\./, '');
+      const pathname = (link: URL) => link.pathname.replace(/\/$/, '');
+      if (hostname(target) === hostname(platformEntry) && pathname(target) === pathname(platformEntry)) return false;
+    }
     const official = new URL(provider.data.officialUrl);
     if (isCatalogOverlap && (target.hostname === 'bng.games' || target.hostname === 'asia.bng.games')) return true;
     const host = official.hostname.replace(/^www\./, '');
@@ -207,18 +208,18 @@ const freeGame = buildFreeGameDisplay(
   isCatalogOverlap ? entry.body : undefined,
 );
 const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
+const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 const schema = {
   '@context': 'https://schema.org', '@type': 'VideoGame', name: displayName,
   alternateName: displayName !== originalName ? originalName : undefined,
-  description: entry.data.summary, url: absoluteUrl(gameUrl(entry.id)),
+  description: pageDescription, url: absoluteUrl(gameUrl(entry.id)),
   image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
   publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
   gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
   datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
   dateModified: formatDate(entry.data.updatedAt),
 };
-const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}｜Slot Hub`;
-const pageDescription = entry.data.seoDescription ?? entry.data.summary;
+const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
 <BaseLayout title={pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
   <article class="game-file-page shell">
@@ -249,14 +250,10 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         </div>
         <section class="game-thirty-read" aria-labelledby="thirty-read-title">
           <h2 id="thirty-read-title">30 秒看懂</h2>
-          <dl>
-            <div><dt>RTP</dt><dd>{presentation.quick.rtp.hasRecordedValues ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／') : unknown}</dd></div>
-            <div><dt>波動度</dt><dd>{volatility ?? originalVolatility ?? unknown}</dd></div>
-            <div><dt>最高倍數</dt><dd>{maxWin ?? unknown}</dd></div>
-          </dl>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
+          {heroStats.length > 0 && <dl>{heroStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
           <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
-          <p class="game-thirty-demo"><strong>遊戲入口：</strong>{availableDemo ? <a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">{isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}</a> : unknown}</p>
+          {officialDemo && <p class="game-thirty-demo"><strong>遊戲入口：</strong><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoLinkText} ↗</a></p>}
         </section>
         <p class="game-file-summary">{entry.data.summary}</p>
         <div class="action-row">
@@ -266,41 +263,27 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
       </div>
     </header>
 
-    <section class="game-quick-read" aria-labelledby="quick-read-title">
+    {recordedQuickStats.length > 0 && <section class="game-quick-read" aria-labelledby="quick-read-title">
       <div class="game-quick-heading"><p class="eyebrow">資料一覽</p><h2 id="quick-read-title">玩法與數值</h2></div>
-      <dl>{quickStats.map((stat) => <div><dt>{stat.label}</dt><dd class={(stat.isUnknown ?? !stat.value) ? 'is-unknown' : undefined}>{stat.value ?? unknown}{stat.badge && <small>{stat.badge}</small>}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整 RTP 清單 →</a>}{!stat.isUnknown && stat.value && knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
-    </section>
+      <dl>{recordedQuickStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整 RTP 清單 →</a>}{knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
+    </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
 
-    {availableDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
+    {officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
         <p class="eyebrow">官方入口</p>
-        <h2 id="game-access-title">{isPlatformGamePage ? '同款遊戲平台頁' : '官方 Demo'}</h2>
-        <p>{isPlatformGamePage
-          ? isCatalogOverlap
-            ? `已核對 ${demo.platformName} 上的同款 ${displayName} 遊戲頁；此頁不是官方目錄，將在新分頁開啟。`
-            : `已核對 ${demo.platformName} 上的同款 ${displayName} 遊戲頁；此頁不是 ${provider?.data.name ?? entry.data.provider} 官網，將在新分頁開啟。`
-          : isCatalogOverlap
-          ? `已核對此遊戲的官方${demo.accessType === 'direct-demo' ? ' Demo' : '單款'}入口，將在新分頁開啟。`
-          : demo.accessType === 'direct-demo'
-          ? `由 ${provider?.data.name ?? entry.data.provider} 提供的官方 Demo 頁，將在新分頁開啟。`
-          : `由 ${provider?.data.name ?? entry.data.provider} 提供的官方遊戲頁，頁面內含 Demo 或測試入口。`}</p>
+        <h2 id="game-access-title">{demoAccessLabel}</h2>
         <dl>
           <div><dt>入口類型</dt><dd>{demoAccessLabel}</dd></div>
-          <div><dt>最後核對</dt><dd>{formatDate(demo.checkedAt)}</dd></div>
+          <div><dt>最後核對</dt><dd>{formatDate(officialDemo.checkedAt)}</dd></div>
         </dl>
       </div>
       <div class="game-demo-external">
-        <span>{isPlatformGamePage ? '已核實的同款平台入口' : '已核實的官方來源'}</span>
+        <span>已核實的官方來源</span>
         <strong>{displayName}</strong>
-        <p>{isPlatformGamePage
-          ? '連結會前往第三方平台上的同款遊戲頁；是否提供免費 Demo、是否需登入及可用地區，以該平台實際顯示為準。'
-          : demo.accessType === 'direct-demo'
-          ? (isCatalogOverlap ? '連結會前往已核實的官方 Demo 頁；實際可用範圍依該頁設定。' : '連結會前往廠商維運的正式 Demo 頁；實際可用範圍仍依廠商設定。')
-          : (isCatalogOverlap ? '連結會前往已核實的官方遊戲頁，再由頁面內的 Demo 或測試入口繼續。' : '連結會前往廠商的正式遊戲頁，再由頁面內的 Demo 或測試入口繼續。')}</p>
-        <a class="button primary" href={demo.url} target="_blank" rel="nofollow noopener noreferrer">
-          {isPlatformGamePage ? '前往平台遊戲頁 ↗' : demo.accessType === 'direct-demo' ? '前往官方 Demo 頁 ↗' : '前往官方遊戲頁 ↗'}
+        <a class="button primary" href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">
+          {demoLinkText} ↗
         </a>
       </div>
     </section>}
@@ -308,12 +291,12 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
     <section class="game-operation" aria-labelledby="operation-title">
       <div class="game-section-heading"><p class="eyebrow">玩法</p><div><h2 id="operation-title">這款怎麼運作</h2><p>先看一般得獎如何成立，再把盤面流程與各項功能分開閱讀。</p></div></div>
       <div class="game-operation-band">
-        <section aria-labelledby="mechanism-title">
+        {(mechanism || presentation.operation.originalWinDescription || gridDisplay || winCountDisplay) && <section aria-label="主要賠付機制">
           <p class="eyebrow">主要賠付機制</p>
-          <h3 id="mechanism-title">{mechanism ?? unknown}</h3>
+          {mechanism && <h3>{mechanism}</h3>}
           {presentation.operation.originalWinDescription && <p>{presentation.operation.originalWinDescription}</p>}
-          {(gridDisplay || winCountDisplay) && <dl><div><dt>盤面</dt><dd>{gridDisplay ?? unknown}</dd></div><div><dt>賠線／路數</dt><dd>{winCountDisplay ?? unknown}</dd></div></dl>}
-        </section>
+          {(gridDisplay || winCountDisplay) && <dl>{gridDisplay && <div><dt>盤面</dt><dd>{gridDisplay}</dd></div>}{winCountDisplay && <div><dt>賠線／路數</dt><dd>{winCountDisplay}</dd></div>}</dl>}
+        </section>}
         <section aria-labelledby="features-title">
           <p class="eyebrow">已確認功能</p>
           <h3 id="features-title">功能各有自己的規則</h3>
@@ -335,23 +318,23 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
       </div>}
     </section>
 
-    <section class="game-data-section" aria-labelledby="full-data-title">
+    {(presentation.full.rtpValues.length > 0 || recordedFullSpecs.length > 0) && <section class="game-data-section" aria-labelledby="full-data-title">
       <div class="game-section-heading"><p class="eyebrow">詳細資料</p><div><h2 id="full-data-title">完整資料與版本</h2><p>數值與說明以頁面列出的來源為準。</p></div></div>
       <dl class="game-data-ledger">
-        <div>
+        {presentation.full.rtpValues.length > 0 && <div>
           <dt>已收錄 RTP 數值</dt>
-          <dd class={presentation.full.rtpValues.length === 0 ? 'is-unknown' : undefined}>
+          <dd>
             {presentation.full.rtpValues.length > 1
               ? <details><summary>查看 {presentation.full.rtpValues.length} 個已收錄數值</summary><ul class="recorded-rtp-list">{presentation.full.rtpValues.map((value: number) => <li>{formatRecordedRtp(value)}{presentation.quick.rtp.hasPrimary && value === presentation.quick.rtp.primary && <small>本站記錄的主要值</small>}</li>)}</ul><small>不同數值不代表每個市場都可自由選擇。</small></details>
-              : presentation.full.rtpValues.length === 1 ? <p>{formatRecordedRtp(presentation.full.rtpValues[0])}{presentation.quick.rtp.hasPrimary && <small>本站記錄的主要值</small>}</p> : isCatalogOverlap ? unknown : RTP_MISSING}
-            {presentation.quick.rtp.hasRecordedValues && <small>{RTP_USAGE_NOTE}</small>}
+              : <p>{formatRecordedRtp(presentation.full.rtpValues[0])}{presentation.quick.rtp.hasPrimary && <small>本站記錄的主要值</small>}</p>}
+            <small>{RTP_USAGE_NOTE}</small>
             {presentation.quick.rtp.hasPrimary && <small>{isCatalogOverlap ? '本站記錄的主要值用於 RTP 篩選／排序，不代表官方目錄預設設定。' : RTP_PRIMARY_NOTE}</small>}
           </dd>
           {knowledgePresentation.fieldGuides['full-rtp-variants']?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解 RTP 版本：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement="full-rtp-variants">了解這項資料 →</a>)}
-        </div>
-        {fullSpecs.map((spec) => <div><dt>{spec.label}</dt><dd class={!spec.value ? 'is-unknown' : undefined}>{spec.value ?? unknown}{spec.note && <small>{spec.note}</small>}</dd>{spec.guidePlacement && knowledgePresentation.fieldGuides[spec.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${spec.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={spec.guidePlacement}>了解這項資料 →</a>)}</div>)}
+        </div>}
+        {recordedFullSpecs.map((spec) => <div><dt>{spec.label}</dt><dd>{spec.value}{spec.note && <small>{spec.note}</small>}</dd>{spec.guidePlacement && knowledgePresentation.fieldGuides[spec.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${spec.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={spec.guidePlacement}>了解這項資料 →</a>)}</div>)}
       </dl>
-    </section>
+    </section>}
 
     {(seriesGames.length > 0 || similarPlay.items.length > 0 || provider || similarExploreUrl) && <section class="game-next-explore" aria-labelledby="next-explore-title">
       <div class="game-section-heading"><p class="eyebrow">接著看</p><div><h2 id="next-explore-title">接著探索</h2><p>{isCatalogOverlap ? '從已確認的系列、主要玩法、玩法相近或目錄來源繼續找。' : '從已確認的系列、主要玩法、玩法相近或遊戲廠商繼續找。'}</p></div></div>
@@ -379,10 +362,10 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
       </nav>
     </section>}
 
-    {featureGuideDirect.length > 0 && <section class="game-guide-rail" aria-labelledby="game-guide-title">
+    {relatedGuides.length > 0 && <section class="game-guide-rail" aria-labelledby="game-guide-title">
       <div><p class="eyebrow">相關教學</p><h2 id="game-guide-title">看懂相關概念</h2><p>依這款遊戲已確認的資料與功能，前往對應教學。</p></div>
       <div class="game-guide-list">
-        <nav aria-label="相關遊戲功能教學">{featureGuideDirect.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-direct"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav>
+        <nav aria-label="看懂遊戲相關概念">{relatedGuides.map(({ match, placement }) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement={placement}><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav>
         {featureGuideOverflow.length > 0 && <details class="game-guide-overflow"><summary>查看更多相關教學（{featureGuideOverflow.length}）</summary><nav aria-label="更多相關遊戲功能教學">{featureGuideOverflow.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-overflow"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav></details>}
       </div>
     </section>}
@@ -395,7 +378,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
         {metricEvidence.map((evidence) => <li><MetricEvidenceSummary evidence={evidence} record /></li>)}
         {officialSources.map((source) => <li><a href={source.url} rel="nofollow">{source.label} ↗</a><small>核對 {formatDate(source.checkedAt)}</small></li>)}
         {entry.data.image && isProviderOfficialLink(entry.data.image.sourceUrl) && <li><a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a><small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
-        {officialDemo && <li><a href={demo.url} target="_blank" rel="nofollow noopener noreferrer">官方 Demo／測試頁 ↗</a><small>核對 {formatDate(demo.checkedAt)}</small></li>}
+        {officialDemo && <li><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoAccessLabel} ↗</a><small>核對 {formatDate(officialDemo.checkedAt)}</small></li>}
       </ul>
     </section>}
   </article>

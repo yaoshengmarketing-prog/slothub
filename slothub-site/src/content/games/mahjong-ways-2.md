@@ -13,7 +13,7 @@ subtypes: [video-slots, ways-to-win, cascading-reels]
 freeGameTrigger: "轉輪任意位置出現 3 個奪寶符號，觸發 10 次免費旋轉，每多 1 個再加 2 次；免費旋轉可再觸發，轉輪上方倍數依序為 2、4、6、10 倍。"
 summary: Mahjong Ways 的正式續作；官方規則記錄 5 軸、4 個基礎列且第 2 至第 4 軸各有額外一列，並採 2,000 ways。
 rtp: 96.95
-rtpVariants: [94, 95, 96.95, 97, 98, 99, 100]
+rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
 volatilityNormalized: medium
