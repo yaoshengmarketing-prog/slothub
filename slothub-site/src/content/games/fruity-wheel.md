@@ -20,8 +20,10 @@ source: { label: JILI 官方 Fruity Wheel 遊戲頁, url: "https://jiligames.com
 sources:
   - { label: JILI 官方 Fruity Wheel Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/422?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/02gSg1dMQ165QkWrNyJaclTRB0LJdkJ5siwtRlEf.png", checkedAt: 2026-10-29 }
+  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/422?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/422?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/422?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-04
 freeGameTrigger: 盤面出現 3 個 Wild 符號時，啟動幸運轉盤；轉盤會給予倍數效果或免費遊戲。
 ---

@@ -20,8 +20,10 @@ source: { label: JILI 官方 Egypt's Glow 遊戲頁, url: "https://jiligames.com
 sources:
   - { label: JILI 官方 Egypt's Glow Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/264?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/dDM1q1Fm2pWayR6pyYIz4NbPXnKI9vJceTkDSQXL.png", checkedAt: 2026-10-29 }
+  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/264?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/264?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/264?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-04
 freeGameTrigger: 出現 3、4 或 5 個散佈符號，分別獲得 8、12 或 20 次免費遊戲。
 ---

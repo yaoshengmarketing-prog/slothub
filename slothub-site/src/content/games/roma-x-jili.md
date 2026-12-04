@@ -20,8 +20,10 @@ source: { label: JILI 官方 ROMA X 遊戲頁, url: "https://jiligames.com/PlusI
 sources:
   - { label: JILI 官方 ROMA X Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/102?showGame=false", checkedAt: 2026-10-30 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/BpFXjfHC5tyw1VgLnaD0ndSQR5HCTPL1t7g7Mpjj.png", checkedAt: 2026-10-30 }
+  - { label: JILI 官方英文單款資料（本次抽查）, url: "https://jiligames.com/api/games/102?lang=en-US", checkedAt: 2026-12-04 }
+  - { label: JILI 官方中文單款資料（本次抽查）, url: "https://jiligames.com/api/games/102?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/102?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-04
 freeGameTrigger: 透過連續消除可獲得免費遊戲券進入免費遊戲；連續消除越多，免費遊戲回合越多。
 ---
