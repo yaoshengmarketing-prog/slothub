@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeHTML, decodeHTMLAttribute } from 'entities';
 import { parse } from 'yaml';
 import { buildGameDetailPresentation, formatRecordedRtp, GAME_DETAIL_QUICK_KEYS } from '../src/lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature, formatCatalogGrid, formatCatalogMaxWin, formatCatalogVolatility, formatCatalogWinDescription } from '../src/lib/game-detail-display.mjs';
@@ -131,14 +132,30 @@ for (const { slug, data } of published) {
   }
   for (const pattern of [
     /<title>([^<]*)<\/title>/,
-    /<meta name="description" content="([^"]*)"/,
     /<meta property="og:title" content="([^"]*)"/,
+  ]) {
+    const value = html.match(pattern)?.[1];
+    assert.ok(value, slug + ': missing title metadata');
+    assert.equal(decodeHTML(value).includes('試玩'), directDemo, slug + ': title must follow the official direct entry');
+  }
+  const storedDescription = data.seoDescription ?? data.summary;
+  for (const pattern of [
+    /<meta name="description" content="([^"]*)"/,
     /<meta property="og:description" content="([^"]*)"/,
   ]) {
     const value = html.match(pattern)?.[1];
-    assert.ok(value, slug + ': missing metadata');
-    assert.equal(value.includes('試玩'), directDemo, slug + ': metadata must follow the official direct entry');
+    assert.ok(value, slug + ': missing description metadata');
+    assert.equal(decodeHTMLAttribute(value), storedDescription, slug + ': description must match the Game record');
   }
+  const schemas = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+    .map(([, json]) => JSON.parse(json));
+  const gameSchema = schemas.find((schema) => schema['@type'] === 'VideoGame');
+  assert.equal(gameSchema?.description, storedDescription, slug + ': JSON-LD description must match the Game record');
+  if (!directDemo) {
+    assert.doesNotMatch(storedDescription, /試玩/, slug + ': description mentions an unverified direct demo');
+    assert.doesNotMatch(JSON.stringify(schemas), /試玩/, slug + ': JSON-LD mentions an unverified direct demo');
+  }
+  assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
   assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
   assert.equal(html.includes('class="game-demo-access"'), directDemo || intro, slug + ': unexpected demo module');
   if (directDemo || intro) {

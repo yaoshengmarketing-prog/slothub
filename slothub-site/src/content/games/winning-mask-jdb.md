@@ -5,7 +5,7 @@ relatedGames: []
 provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: JDB Gaming 官方單款頁確認 Winning Mask（變臉）最高獎勵 5,500 倍，免費遊戲可達 150 次，臉譜轉輪另有最高 200 倍獎勵。官方規格列 RTP 96.04%、MEDIUM 波動、1024 Ways 和 2016 年發行。CasinoRating 的試玩入口未能獨立核實，且其免費遊戲敘述不同，本站只採官方機制。
+summary: JDB Gaming 官方單款頁確認 Winning Mask（變臉）最高獎勵 5,500 倍，免費遊戲可達 150 次，臉譜轉輪另有最高 200 倍獎勵。官方規格列 RTP 96.04%、MEDIUM 波動、1024 Ways 和 2016 年發行。CasinoRating 的遊戲入口未能獨立核實，且其免費遊戲敘述不同，本站只採官方機制。
 rtp: 96.04
 volatilityOriginal: MEDIUM
 maxWinMultiplier: 5500

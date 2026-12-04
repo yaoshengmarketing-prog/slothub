@@ -158,7 +158,11 @@ const fullSpecs = [
 ] satisfies { label: string; value?: string; note?: string; guidePlacement?: GameDetailFieldPlacement }[];
 const recordedFullSpecs = fullSpecs.filter((spec) => spec.value?.trim());
 
-const featureGuideDirect = knowledgePresentation.featureGuides.direct;
+const volatilityGuides = originalVolatility ? [] : (knowledgePresentation.fieldGuides['full-volatility'] ?? []);
+const relatedGuides = [
+  ...knowledgePresentation.featureGuides.direct.map((match) => ({ match, placement: 'feature-direct' })),
+  ...volatilityGuides.map((match) => ({ match, placement: 'related-volatility' })),
+];
 const featureGuideOverflow = knowledgePresentation.featureGuides.overflow;
 const similarPlay = buildSimilarPlayPresentation(entry.id, gameEntries.map((item) => ({
   slug: item.id,
@@ -204,10 +208,11 @@ const freeGame = buildFreeGameDisplay(
   isCatalogOverlap ? entry.body : undefined,
 );
 const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
+const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 const schema = {
   '@context': 'https://schema.org', '@type': 'VideoGame', name: displayName,
   alternateName: displayName !== originalName ? originalName : undefined,
-  description: entry.data.summary, url: absoluteUrl(gameUrl(entry.id)),
+  description: pageDescription, url: absoluteUrl(gameUrl(entry.id)),
   image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
   publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
   gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
@@ -215,10 +220,6 @@ const schema = {
   dateModified: formatDate(entry.data.updatedAt),
 };
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
-const description = entry.data.seoDescription ?? entry.data.summary;
-const pageDescription = isDirectDemo
-  ? description.includes('試玩') ? description : `${description} 本頁附原廠免費試玩入口。`
-  : description.replaceAll('／試玩入口', '').replaceAll('免費試玩入口', '遊戲入口').replaceAll('試玩入口', '遊戲入口').replaceAll('試玩', '展示');
 ---
 <BaseLayout title={pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
   <article class="game-file-page shell">
@@ -361,10 +362,10 @@ const pageDescription = isDirectDemo
       </nav>
     </section>}
 
-    {featureGuideDirect.length > 0 && <section class="game-guide-rail" aria-labelledby="game-guide-title">
+    {relatedGuides.length > 0 && <section class="game-guide-rail" aria-labelledby="game-guide-title">
       <div><p class="eyebrow">相關教學</p><h2 id="game-guide-title">看懂相關概念</h2><p>依這款遊戲已確認的資料與功能，前往對應教學。</p></div>
       <div class="game-guide-list">
-        <nav aria-label="相關遊戲功能教學">{featureGuideDirect.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-direct"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav>
+        <nav aria-label="看懂遊戲相關概念">{relatedGuides.map(({ match, placement }) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement={placement}><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav>
         {featureGuideOverflow.length > 0 && <details class="game-guide-overflow"><summary>查看更多相關教學（{featureGuideOverflow.length}）</summary><nav aria-label="更多相關遊戲功能教學">{featureGuideOverflow.map((match) => <a href={match.guide.url} data-guide-slug={match.guide.slug} data-guide-placement="feature-overflow"><span>{match.displayReasons.map((reason) => relationshipLabel(reason.type, reason.value)).join('、')}</span><strong>{match.guide.title}</strong><b>閱讀 →</b></a>)}</nav></details>}
       </div>
     </section>}

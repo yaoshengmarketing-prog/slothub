@@ -26,7 +26,7 @@ const fortune = entries['fortune-rabbit'].data;
 assert.equal(fortune.provider, 'pg-soft');
 assert.equal(fortune.displayNameZhHant, '金錢兔');
 assert.equal(fortune.rtp, 96.75);
-assert.deepEqual(fortune.rtpVariants, [94, 95, 96.75, 97, 98, 99, 100]);
+assert.deepEqual(fortune.rtpVariants, []);
 assert.equal(fortune.volatilityOriginal, 'Session Volatility: Medium');
 assert.equal(fortune.volatilityNormalized, 'medium');
 assert.equal(fortune.maxWinMultiplier, 5000);

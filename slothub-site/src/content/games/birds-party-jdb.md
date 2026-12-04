@@ -5,7 +5,7 @@ relatedGames: []
 provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: JDB Gaming 官方中英單款頁確認 Birds Party（飞鸟派对）有連續消除、Feature Buy，免費遊戲提供最高 5 倍增益，最高獎勵可達 50,000 倍。官方規格列 RTP 96.99%、高波動及 243 Ways，發行年 2018。第三方同名頁稱 2024 年、25 Lines 與不同功能，版本尚未釐清，本站只採官方數據，試玩入口保留未驗證。
+summary: JDB Gaming 官方中英單款頁確認 Birds Party（飞鸟派对）有連續消除、Feature Buy，免費遊戲提供最高 5 倍增益，最高獎勵可達 50,000 倍。官方規格列 RTP 96.99%、高波動及 243 Ways，發行年 2018。第三方同名頁稱 2024 年、25 Lines 與不同功能，版本尚未釐清，本站只採官方數據，遊戲入口保留未驗證。
 rtp: 96.99
 volatilityOriginal: HIGH
 maxWinMultiplier: 50000
