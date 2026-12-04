@@ -7,7 +7,7 @@ provider: "slotmill"
 primaryType: "slots"
 subtypes: ["video-slots"]
 summary: "阿茲特克神廟主題採 5×5 群組派彩盤面。一般群組派彩可在隨機位置生成 Wild，含硬幣符號的群組可合成一枚帶合計倍數的新硬幣。"
-playSummary: "遊戲有三種免費旋轉模式，可重新觸發或升級。依模式不同，會加入硬幣累積、持續保留的收集計量表或累進派彩倍數。開發者清單僅為 96.12% 版本列出 Fast Track。"
+playSummary: "遊戲有三種免費旋轉模式，可重新觸發或升級。依模式不同，會加入硬幣累積、持續保留的收集計量表或累進派彩倍數。"
 relatedGames: ["coin-quest-2-slotmill"]
 rtp: 96.12
 rtpVariants: [96.12, 94.36]

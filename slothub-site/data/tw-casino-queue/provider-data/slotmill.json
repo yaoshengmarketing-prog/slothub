@@ -1019,7 +1019,7 @@
         "拉格納羅克 黃金"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Q01325 is a localized lobby alias for the published ragnarok-gold page.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Q01325 lobby name 仙境傳說黃金紀元 is a medium-confidence candidate alias only. No official Golden Era title or evidence links the lobby name to Ragnarök Gold. The queue row is blocked.",
       "gameId": "9005",
       "releaseDate": "2026-08-04",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1038,7 +1038,14 @@
           "releaseDate": "2026-08-04"
         }
       ],
-      "officialGameKey": "ragnarok-gold"
+      "officialGameKey": "ragnarok-gold",
+      "queueMatches": {
+        "Q01325": {
+          "status": "blocked",
+          "gameId": "9005",
+          "matchConfidence": "medium"
+        }
+      }
     },
     {
       "queueIds": [
@@ -1946,14 +1953,14 @@
       "officialPageUrl": "https://slotmill.com/games/chilli-bandits",
       "officialImageUrl": "https://cms.slotmill.com/uploads/game_Logo_chilli_bandits_80fd6fee35.webp",
       "rtp": 96.11,
-      "volatility": "High",
+      "volatility": null,
       "maxWin": 15000.0,
       "demoUrl": null,
       "zhNames": [
         "辣椒大盜"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Chilli Bandits; the playable screen was not verified.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Chilli Bandits; the playable screen was not verified. The public product specifications say Very High, while the product introduction and developer list say High. Volatility is omitted from the game page.",
       "gameId": "19026",
       "releaseDate": "2023-01-31",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1971,7 +1978,12 @@
       "officialGameKey": "chilli-bandits",
       "demoStatus": "not-verified",
       "demoCandidateUrl": "https://chilli-bandits.slotmill.com/",
-      "featureBuy": "Fast Track"
+      "featureBuy": "Fast Track",
+      "volatilityConflict": {
+        "officialProductPage": "Very High",
+        "officialProductIntro": "High",
+        "developerList": "High"
+      }
     },
     {
       "queueIds": [
@@ -1988,7 +2000,7 @@
         "自釀兄弟"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The public product table labels 40 as Betways while the developer list puts 40 in lines. The payout method needs reconciliation before publication. Candidate client GET returned HTTP 200 with the title Brew Brothers; the playable screen was not verified.",
+      "matchNote": "Rechecked the exact Slotmill product page, CN/EN developer entry and first-party logo on 2026-12-04. The product key links the developer Game ID and titles. CMS PNG bytes match the saved SHA-256. The candidate client returned HTTP 200 with the matching HTML title. The playable screen was not verified. The base game 19036 and Xmas Brew 19051/19052 have different keys, titles and artwork. The payout classification and count are omitted from the published record because the product table calls 40 Betways and the developer list places 40 in the lines field.",
       "gameId": "19036",
       "releaseDate": "2024-01-30",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2007,7 +2019,11 @@
       "demoStatus": "not-verified",
       "demoCandidateUrl": "https://brew-brothers.slotmill.com/",
       "officialNewsUrl": "https://slotmill.com/news/brew-brothers-out-now",
-      "featureBuy": "Fast Track"
+      "featureBuy": "Fast Track",
+      "payoutConflict": {
+        "officialProductPage": "40 Betways",
+        "developerList": "40 in lines field"
+      }
     },
     {
       "queueIds": [
@@ -2024,7 +2040,7 @@
         "小錢罐"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Money Jar (19022) and Money Jar 2 (19030) have different official developer IDs, titles and product pages. Candidate client GET returned HTTP 200 with the title Money Jar; the playable screen was not verified.",
+      "matchNote": "Rechecked the exact Slotmill product page, CN/EN developer entry and first-party logo on 2026-12-04. The product key links the developer Game ID and titles. CMS PNG bytes match the saved SHA-256. The candidate client returned HTTP 200 with the matching HTML title. The playable screen was not verified. Money Jar 19022 and its published sequel Money Jar 2 19030 are distinct.",
       "gameId": "19022",
       "releaseDate": "2022-08-09",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2059,7 +2075,7 @@
         "雷霆巨輪"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Thunder Wheel; the playable screen was not verified.",
+      "matchNote": "Rechecked the exact Slotmill product page, CN/EN developer entry and first-party logo on 2026-12-04. The product key links the developer Game ID and titles. CMS PNG bytes match the saved SHA-256. The candidate client returned HTTP 200 with the matching HTML title. The playable screen was not verified. Thunder Wheel 19013 is distinct from Tiki Thunder 19083/19084. The 9,999x wheel prize is distinct from the 10,000x whole-game maximum.",
       "gameId": "19013",
       "releaseDate": "2021-10-19",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2094,7 +2110,7 @@
         "霓虹夢"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Neon Dreams; the playable screen was not verified.",
+      "matchNote": "Rechecked the exact Slotmill product page, CN/EN developer entry and first-party logo on 2026-12-04. The product key links the developer Game ID and titles. CMS PNG bytes match the saved SHA-256. The candidate client returned HTTP 200 with the matching HTML title. The playable screen was not verified. No other provider has an exact English or Chinese name match among current Game records.",
       "gameId": "19009",
       "releaseDate": "2021-02-22",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2128,8 +2144,8 @@
       "zhNames": [
         "黃金狂鯊"
       ],
-      "matchConfidence": "high",
-      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Shark Frenzy; the playable screen was not verified.",
+      "matchConfidence": "medium",
+      "matchNote": "Slotmill product page and CMS logo returned HTTP 200. The logo names Shark Frenzy and its PNG SHA-256 matches the catalog record. The product key shark-frenzy joins the developer Game ID 19027 and official name 黄金狂鲨 (黃金狂鯊). Shark Frenzy is the closest English title to 鯊魚狂潮, but the first-party name, image and Game ID do not link the exact lobby title to this game. The queue mapping is medium confidence and blocked. Candidate client HTML returned HTTP 200 with the title Shark Frenzy. The playable screen was not verified.",
       "gameId": "19027",
       "releaseDate": "2023-04-04",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2147,7 +2163,14 @@
       "officialGameKey": "shark-frenzy",
       "demoStatus": "not-verified",
       "demoCandidateUrl": "https://shark-frenzy.slotmill.com/",
-      "featureBuy": "Fast Track"
+      "featureBuy": "Fast Track",
+      "queueMatches": {
+        "Q02520": {
+          "status": "blocked",
+          "gameId": "19027",
+          "matchConfidence": "medium"
+        }
+      }
     }
   ]
 }
