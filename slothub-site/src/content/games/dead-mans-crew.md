@@ -1,0 +1,33 @@
+---
+name: "Dead Man's Crew"
+originalName: "Dead Man's Crew"
+displayNameZhHant: "亡靈船團"
+aliases: []
+provider: "slotmill"
+primaryType: "slots"
+subtypes: ["video-slots"]
+summary: "以海盜船員登岸後的酒館為場景，結合 6×6 群集消除、Wild Scatter 倍數與船員熱點功能。"
+playSummary: "五個以上相同符號形成群集，得獎符號移除後會補入新符號。Wild Scatter 參與得獎時會提高自身倍數。得獎符號落在熱點上時，船員功能可改變或移除符號，也可能新增 Wild Scatter 或熱點。"
+rtp: 96.07
+rtpVariants: [96.07, 94.09]
+volatilityOriginal: "Very High"
+volatilityNormalized: "very-high"
+maxWinMultiplier: 10000.0
+reels: "6x6"
+rows: 6
+winMechanism: "cluster-pays"
+paylines: "5+ cluster pays"
+features: ["cascading", "wild", "multiplier", "free-spins"]
+bonusFeatures: ["Free Spins Bonus", "Super Free Spins Bonus", "Wild Multiplier"]
+bonusBuy: true
+releaseDate: 2026-09-29
+gameId: "19095"
+image: {"src": "/assets/games/dead-mans-crew.png", "alt": "Slotmill 官方 Dead Man's Crew 遊戲標誌", "sourceUrl": "https://cms.slotmill.com/uploads/Dead_Man_s_Crew_Horisontal_fd2ac52dea.png", "retrievedAt": "2026-12-04"}
+status: "published"
+source: {"label": "Slotmill 官方 Dead Man's Crew 單款頁", "url": "https://slotmill.com/games/dead-mans-crew", "checkedAt": "2026-12-04"}
+sources: [{"label": "Slotmill 官方開發者遊戲清單（版本 Game ID、中文名與發行日期）", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-04"}]
+demo: {"status": "not-verified", "checkedAt": "2026-12-04", "iframeStatus": "not-tested"}
+lastVerifiedAt: 2026-12-04
+updatedAt: 2026-12-04
+freeGameTrigger: "三個以上 Wild Scatter 觸發 8 次免費旋轉，期間 Wild 倍數會延續至下一轉。"
+---
