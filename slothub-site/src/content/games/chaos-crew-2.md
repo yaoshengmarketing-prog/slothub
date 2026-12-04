@@ -34,6 +34,7 @@ bonusFeatures:
   - BonusHunt FeatureSpins 是提高旋轉中 Bonus 觸發機會的加價選項，不保證當次觸發；Bonus Buy 則是付費直接進入所選 Bonus 的入口。費用與可用性須核對當前版本及市場，歷史公告價格不作現行報價。
   - 規則來源差異：2023-09-28 公告將 Sketchy Skull 列為加值、Cranky Cat 列為乘值；現行產品頁重複寫 Sketchy 並稱 lives 重置為零，與公告的說明不同。現行細分算法、重置與結算仍須核對該版本規則。
 bonusBuy: true
+releaseDate: 2023-09-28
 image: { src: /assets/games/chaos-crew-2.png, alt: Chaos Crew 2 官方桌機作品圖, sourceUrl: https://www-live.hacksawgaming.com/casino_thumbnails/1352_hero_Device_Desktop16x9.png, retrievedAt: 2026-09-03 }
 editorialFeatured: false
 status: published
@@ -43,7 +44,8 @@ sources:
   - { label: "Hacksaw Gaming 2023-09-28 同款發布稿（各功能段落交叉核對；歷史符號／lives 說明，BONUS BUY 受市場條件限制）", url: https://www.hacksawgaming.com/news/the-crew-is-back-for-the-sequel-of-the-year, checkedAt: 2026-11-07 }
   - { label: "Hacksaw Gaming 官方 Chaos Crew 2 遊戲頁（5×5、19 Paylines、RTP、5/5、20,000× 與功能）", url: https://www.hacksawgaming.com/games/chaos-crew-2, checkedAt: 2026-09-03 }
   - { label: "Hacksaw Gaming 官方桌機作品圖（未裁切、未加字）", url: https://www-live.hacksawgaming.com/casino_thumbnails/1352_hero_Device_Desktop16x9.png, checkedAt: 2026-09-03 }
+  - { label: "Hacksaw Gaming 官方 2023 年 9 月發布回顧（發行日）", url: "https://www.hacksawgaming.com/news/september-game-release-round-up", checkedAt: 2026-12-04 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.hacksawgaming.com/games/chaos-crew-2","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-11-07
+updatedAt: 2026-12-04
 ---
