@@ -1309,8 +1309,8 @@
       "zhNames": [
         "現金浣熊"
       ],
-      "matchConfidence": "medium",
-      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. The lobby label maps by translation of the distinctive English title; the official localized title differs. Q01326 and Q02521 are alternate lobby translations of Cash Pandas (19028), distinct from Fortune Pandas (19059). Demo client GET: HTTP 200 https://cash-pandas.slotmill.com/ with matching HTML title. The playable screen was not verified.",
+      "matchConfidence": "high",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The existing published cash-pandas-slotmill page lists 現金熊貓 as an alias and stores Game ID 19028, the same official product URL and the same official PNG. The downloaded PNG is byte-identical to the published asset. This is the verified duplicate of Q01326. Candidate client GET returned HTTP 200 with the title Cash Pandas; the playable screen was not verified.",
       "gameId": "19028",
       "releaseDate": "2023-05-09",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1320,10 +1320,23 @@
           "gameId": "19028",
           "rtp": 96.16,
           "maxWin": 10000.0,
-          "releaseDate": "2023-05-09"
+          "releaseDate": "2023-05-09",
+          "featureBuy": "Fast Track"
         }
       ],
-      "officialGameKey": "cash-pandas"
+      "officialGameKey": "cash-pandas",
+      "nameZhOriginal": "现金浣熊",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://cash-pandas.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/cash-pandas-out-now",
+      "featureBuy": "Fast Track",
+      "queueMatches": {
+        "Q02521": {
+          "status": "duplicate",
+          "gameId": "19028",
+          "duplicateOf": "cash-pandas-slotmill"
+        }
+      }
     },
     {
       "queueIds": [
@@ -1589,7 +1602,7 @@
         "爆汁水果"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Fruit Smash; the playable screen was not verified.",
       "gameId": "19016",
       "releaseDate": "2022-02-15",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1599,9 +1612,16 @@
           "gameId": "19016",
           "rtp": 96.19,
           "maxWin": 6000.0,
-          "releaseDate": "2022-02-15"
+          "releaseDate": "2022-02-15",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "爆汁水果",
+      "officialGameKey": "fruit-smash",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://fruit-smash.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/slotmill-set-to-release-fruit-smash",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1618,7 +1638,7 @@
         "永恆之沙2"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The official product page explicitly identifies this as the sequel to Sands of Eternity (developer game key sands-of-eternity). The 2025-01-06 date is for the 94.09% variant only. Candidate client GET returned HTTP 200 with the title Sands of Eternity 2; the playable screen was not verified.",
       "gameId": "19041",
       "releaseDate": "2024-06-18",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1628,15 +1648,22 @@
           "gameId": "19041",
           "rtp": 96.1,
           "maxWin": 15000.0,
-          "releaseDate": "2024-06-18"
+          "releaseDate": "2024-06-18",
+          "featureBuy": "Fast Track"
         },
         {
           "gameId": "19044",
           "rtp": 94.09,
           "maxWin": 15000.0,
-          "releaseDate": "2025-01-06"
+          "releaseDate": "2025-01-06",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "永恒之沙2",
+      "officialGameKey": "sands-of-eternity-2",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://sands-of-eternity-2.slotmill.com/",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1653,7 +1680,7 @@
         "野火"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Wildfire; the playable screen was not verified.",
       "gameId": "19005",
       "releaseDate": "2020-11-23",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1663,9 +1690,15 @@
           "gameId": "19005",
           "rtp": 96.11,
           "maxWin": 1875.0,
-          "releaseDate": "2020-11-23"
+          "releaseDate": "2020-11-23",
+          "featureBuy": "NO"
         }
-      ]
+      ],
+      "nameZhOriginal": "野火",
+      "officialGameKey": "wildfire",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://wildfire.slotmill.com/",
+      "featureBuy": "NO"
     },
     {
       "queueIds": [
@@ -1682,7 +1715,7 @@
         "點點甜"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The product description explicitly lists the Free Spin Bonus triggered by three or more cupcakes. The developer bonus_features field lists the named mechanics only. Candidate client GET returned HTTP 200 with the title Sweet Spotz; the playable screen was not verified.",
       "gameId": "19029",
       "releaseDate": "2023-06-20",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1692,9 +1725,16 @@
           "gameId": "19029",
           "rtp": 95.48,
           "maxWin": 10000.0,
-          "releaseDate": "2023-06-20"
+          "releaseDate": "2023-06-20",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "点点甜",
+      "officialGameKey": "sweet-spotz",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://sweet-spotz.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/sweet-spotz-experience-the-sugar-high",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1704,14 +1744,14 @@
       "officialPageUrl": "https://slotmill.com/games/emperors-rise",
       "officialImageUrl": "https://cms.slotmill.com/uploads/game_Logo_hires_af9bf977a2.png",
       "rtp": 96.08,
-      "volatility": "Very High",
+      "volatility": null,
       "maxWin": 6000.0,
       "demoUrl": null,
       "zhNames": [
         "帝皇崛起"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Volatility conflict: the official product page lists Medium-High, while the Developer Game List lists Very High for IDs 19040 and 19043. Volatility is omitted from the game page. The 2025-01-06 date is for the 94.14% variant only. Candidate client GET returned HTTP 200 with the title Emperor's Rise; the playable screen was not verified.",
       "gameId": "19040",
       "releaseDate": "2024-07-09",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1721,15 +1761,26 @@
           "gameId": "19040",
           "rtp": 96.08,
           "maxWin": 6000.0,
-          "releaseDate": "2024-07-09"
+          "releaseDate": "2024-07-09",
+          "featureBuy": "Fast Track"
         },
         {
           "gameId": "19043",
           "rtp": 94.14,
           "maxWin": 6000.0,
-          "releaseDate": "2025-01-06"
+          "releaseDate": "2025-01-06",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "帝皇崛起",
+      "officialGameKey": "emperors-rise",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://emperors-rise.slotmill.com/",
+      "featureBuy": "Fast Track",
+      "volatilityConflict": {
+        "officialProductPage": "Medium-High",
+        "developerList": "Very High"
+      }
     },
     {
       "queueIds": [
@@ -1746,7 +1797,7 @@
         "尋金記"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The Developer Game List lists Fast Track on 19019 (96.12% RTP) and NO on 19020 (94.36% RTP). Candidate client GET returned HTTP 200 with the title Coin Quest; the playable screen was not verified.",
       "gameId": "19019",
       "releaseDate": "2022-04-27",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1756,15 +1807,23 @@
           "gameId": "19019",
           "rtp": 96.12,
           "maxWin": 10000.0,
-          "releaseDate": "2022-04-27"
+          "releaseDate": "2022-04-27",
+          "featureBuy": "Fast Track"
         },
         {
           "gameId": "19020",
           "rtp": 94.36,
           "maxWin": 10000.0,
-          "releaseDate": "2022-04-27"
+          "releaseDate": "2022-04-27",
+          "featureBuy": "NO"
         }
-      ]
+      ],
+      "nameZhOriginal": "寻金記",
+      "officialGameKey": "coin-quest",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://coin-quest.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/coin-quest-out-now",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1781,7 +1840,7 @@
         "尋金記2"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Coin Quest 2; the playable screen was not verified.",
       "gameId": "19025",
       "releaseDate": "2022-12-14",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1791,9 +1850,16 @@
           "gameId": "19025",
           "rtp": 96.18,
           "maxWin": 15000.0,
-          "releaseDate": "2022-12-14"
+          "releaseDate": "2022-12-14",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "寻金記2",
+      "officialGameKey": "coin-quest-2",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://coin-quest-2.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/coin-quest-2-the-new-blockbuster-game-from-slotmill",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1810,7 +1876,7 @@
         "維京人信條"
       ],
       "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The product page, launch news, CDN artwork and developer row verify Vikings Creed (19007; 維京人信條), but none ties the lobby name 維京刺客 to that ID or image. Q02513 remains blocked for an unverified name mapping. Candidate client GET returned HTTP 200 with the title Vikings Creed; the playable screen was not verified.",
       "gameId": "19007",
       "releaseDate": "2020-10-19",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1820,9 +1886,22 @@
           "gameId": "19007",
           "rtp": 96.03,
           "maxWin": 5000.0,
-          "releaseDate": "2020-10-19"
+          "releaseDate": "2020-10-19",
+          "featureBuy": "NO"
         }
-      ]
+      ],
+      "nameZhOriginal": "维京人信条",
+      "officialGameKey": "vikings-creed",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://vikings-creed.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/set-sail-aboard-the-vikings-creed-warship",
+      "featureBuy": "NO",
+      "queueMatches": {
+        "Q02513": {
+          "status": "blocked",
+          "gameId": "19007"
+        }
+      }
     },
     {
       "queueIds": [
@@ -1839,7 +1918,7 @@
         "超級水果"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The product page identifies this as the sequel to Fruit Smash and shows Ultra Fruit Smash as another related game; each has a distinct developer Game ID. Candidate client GET returned HTTP 200 with the title Super Fruit Smash; the playable screen was not verified.",
       "gameId": "19023",
       "releaseDate": "2022-09-27",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1849,9 +1928,15 @@
           "gameId": "19023",
           "rtp": 96.08,
           "maxWin": 12000.0,
-          "releaseDate": "2022-09-27"
+          "releaseDate": "2022-09-27",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "超级水果",
+      "officialGameKey": "super-fruit-smash",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://super-fruit-smash.slotmill.com/",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1868,7 +1953,7 @@
         "辣椒大盜"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Chilli Bandits; the playable screen was not verified.",
       "gameId": "19026",
       "releaseDate": "2023-01-31",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1878,9 +1963,15 @@
           "gameId": "19026",
           "rtp": 96.11,
           "maxWin": 15000.0,
-          "releaseDate": "2023-01-31"
+          "releaseDate": "2023-01-31",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "辣椒大盗",
+      "officialGameKey": "chilli-bandits",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://chilli-bandits.slotmill.com/",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1897,7 +1988,7 @@
         "自釀兄弟"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. The public product table labels 40 as Betways while the developer list puts 40 in lines. The payout method needs reconciliation before publication. Candidate client GET returned HTTP 200 with the title Brew Brothers; the playable screen was not verified.",
       "gameId": "19036",
       "releaseDate": "2024-01-30",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1907,9 +1998,16 @@
           "gameId": "19036",
           "rtp": 96.09,
           "maxWin": 12000.0,
-          "releaseDate": "2024-01-30"
+          "releaseDate": "2024-01-30",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "自酿兄弟",
+      "officialGameKey": "brew-brothers",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://brew-brothers.slotmill.com/",
+      "officialNewsUrl": "https://slotmill.com/news/brew-brothers-out-now",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1926,7 +2024,7 @@
         "小錢罐"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Money Jar (19022) and Money Jar 2 (19030) have different official developer IDs, titles and product pages. Candidate client GET returned HTTP 200 with the title Money Jar; the playable screen was not verified.",
       "gameId": "19022",
       "releaseDate": "2022-08-09",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1936,9 +2034,15 @@
           "gameId": "19022",
           "rtp": 96.09,
           "maxWin": 20000.0,
-          "releaseDate": "2022-08-09"
+          "releaseDate": "2022-08-09",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "小钱罐",
+      "officialGameKey": "money-jar",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://money-jar.slotmill.com/",
+      "featureBuy": "Fast Track"
     },
     {
       "queueIds": [
@@ -1955,7 +2059,7 @@
         "雷霆巨輪"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Thunder Wheel; the playable screen was not verified.",
       "gameId": "19013",
       "releaseDate": "2021-10-19",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1965,9 +2069,15 @@
           "gameId": "19013",
           "rtp": 96.08,
           "maxWin": 10000.0,
-          "releaseDate": "2021-10-19"
+          "releaseDate": "2021-10-19",
+          "featureBuy": "Bonus Buy"
         }
-      ]
+      ],
+      "nameZhOriginal": "雷霆巨轮",
+      "officialGameKey": "thunder-wheel",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://thunder-wheel.slotmill.com/",
+      "featureBuy": "Bonus Buy"
     },
     {
       "queueIds": [
@@ -1984,7 +2094,7 @@
         "霓虹夢"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Neon Dreams; the playable screen was not verified.",
       "gameId": "19009",
       "releaseDate": "2021-02-22",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1994,9 +2104,15 @@
           "gameId": "19009",
           "rtp": 96.2,
           "maxWin": 5000.0,
-          "releaseDate": "2021-02-22"
+          "releaseDate": "2021-02-22",
+          "featureBuy": "NO"
         }
-      ]
+      ],
+      "nameZhOriginal": "霓虹夢",
+      "officialGameKey": "neon-dreams",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://neon-dreams.slotmill.com/",
+      "featureBuy": "NO"
     },
     {
       "queueIds": [
@@ -2013,7 +2129,7 @@
         "黃金狂鯊"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact Slotmill product page and matched first-party CDN artwork returned HTTP 200. The product game key joins the developer rows for the original Chinese name, game IDs and RTP variants. Candidate client GET returned HTTP 200 with the title Shark Frenzy; the playable screen was not verified.",
       "gameId": "19027",
       "releaseDate": "2023-04-04",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -2023,9 +2139,15 @@
           "gameId": "19027",
           "rtp": 96.13,
           "maxWin": 7777.0,
-          "releaseDate": "2023-04-04"
+          "releaseDate": "2023-04-04",
+          "featureBuy": "Fast Track"
         }
-      ]
+      ],
+      "nameZhOriginal": "黄金狂鲨",
+      "officialGameKey": "shark-frenzy",
+      "demoStatus": "not-verified",
+      "demoCandidateUrl": "https://shark-frenzy.slotmill.com/",
+      "featureBuy": "Fast Track"
     }
   ]
 }
