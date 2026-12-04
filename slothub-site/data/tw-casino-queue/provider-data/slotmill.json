@@ -1018,8 +1018,8 @@
       "zhNames": [
         "拉格納羅克 黃金"
       ],
-      "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchConfidence": "high",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Q01325 is a localized lobby alias for the published ragnarok-gold page.",
       "gameId": "9005",
       "releaseDate": "2026-08-04",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1037,7 +1037,8 @@
           "maxWin": 40000.0,
           "releaseDate": "2026-08-04"
         }
-      ]
+      ],
+      "officialGameKey": "ragnarok-gold"
     },
     {
       "queueIds": [
@@ -1161,8 +1162,8 @@
       "zhNames": [
         "彩虹衝刺"
       ],
-      "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchConfidence": "high",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Q01356 is a localized lobby alias for the published rainbow-rush-slotmill page.",
       "gameId": "19085",
       "releaseDate": "2026-03-12",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1180,7 +1181,8 @@
           "maxWin": 12000.0,
           "releaseDate": "2026-03-12"
         }
-      ]
+      ],
+      "officialGameKey": "rainbow-rush"
     },
     {
       "queueIds": [
@@ -1198,7 +1200,7 @@
         "黃金爆發"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. 2026-12-04 source conflict: 官方單款頁列為 High，開發者資料表列為 Medium-High；第二版本 RTP 分別列 94.04% 與 94.02%。波動度及第二版本 RTP 暫缺。",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Volatility: product page High, Developer Game List Medium-High. Variant 2 RTP: product page 94.04%, Developer Game List 94.02% (ID 19048). Both conflicting fields are unset in the harvest. Q01327 is a localized lobby alias for the published coins-and-cannons-slotmill page.",
       "gameId": "19047",
       "releaseDate": "2024-09-17",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1212,11 +1214,12 @@
         },
         {
           "gameId": "19048",
-          "rtp": 94.02,
+          "rtp": null,
           "maxWin": 15000.0,
           "releaseDate": "2024-09-17"
         }
-      ]
+      ],
+      "officialGameKey": "coins-and-cannons"
     },
     {
       "queueIds": [
@@ -1270,7 +1273,7 @@
         "黃金古卷"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Q01328 is a localized lobby alias for the published golden-scrolls-slotmill page.",
       "gameId": "19032",
       "releaseDate": "2023-11-14",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1288,7 +1291,8 @@
           "maxWin": 12000.0,
           "releaseDate": "2025-01-06"
         }
-      ]
+      ],
+      "officialGameKey": "golden-scrolls"
     },
     {
       "queueIds": [
@@ -1306,7 +1310,7 @@
         "現金浣熊"
       ],
       "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. The lobby label maps by translation of the distinctive English title; the official localized title differs. Q01326 and Q02521 are alternate lobby translations of Cash Pandas (19028), distinct from Fortune Pandas (19059). Demo client GET: HTTP 200 https://cash-pandas.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19028",
       "releaseDate": "2023-05-09",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1318,7 +1322,8 @@
           "maxWin": 10000.0,
           "releaseDate": "2023-05-09"
         }
-      ]
+      ],
+      "officialGameKey": "cash-pandas"
     },
     {
       "queueIds": [
@@ -1335,7 +1340,7 @@
         "黃金秘藏"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Demo client GET: HTTP 200 https://ribs-golden-crypt.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19097",
       "releaseDate": "2026-10-20",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1353,7 +1358,8 @@
           "maxWin": 10000.0,
           "releaseDate": "2026-10-20"
         }
-      ]
+      ],
+      "officialGameKey": "ribs-golden-crypt"
     },
     {
       "queueIds": [
@@ -1370,7 +1376,7 @@
         "三個武士"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Demo client GET: HTTP 200 https://three-samurai.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19012",
       "releaseDate": "2021-06-28",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1382,7 +1388,8 @@
           "maxWin": 10000.0,
           "releaseDate": "2021-06-28"
         }
-      ]
+      ],
+      "officialGameKey": "three-samurai"
     },
     {
       "queueIds": [
@@ -1428,7 +1435,7 @@
         "大鈔劫"
       ],
       "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. The lobby label maps by translation of the distinctive English title; the official localized title differs. Demo client GET: HTTP 200 https://big-hit.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19021",
       "releaseDate": "2022-06-14",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1440,7 +1447,8 @@
           "maxWin": 20000.0,
           "releaseDate": "2022-06-14"
         }
-      ]
+      ],
+      "officialGameKey": "big-hit"
     },
     {
       "queueIds": [
@@ -1486,9 +1494,9 @@
         "星拼"
       ],
       "matchConfidence": "medium",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game. One or more queue aliases differ from the official localized title; mapping is a candidate based on title, theme or related queue wording.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Release date: product page lists July 2020, Developer Game List lists 2020-06-30 (ID 19003). Conflicting release date is unset. The lobby label maps by translation of the distinctive English title; the official localized title differs. Demo client GET: HTTP 200 https://starspell.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19003",
-      "releaseDate": "2020-06-30",
+      "releaseDate": null,
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
       "imageSha256": "0b5970db5198523aefd5a324cf439a88ef45cc28490ff9c9ddaefe9329c88f6e",
       "variants": [
@@ -1496,9 +1504,10 @@
           "gameId": "19003",
           "rtp": 96.17,
           "maxWin": 1200.0,
-          "releaseDate": "2020-06-30"
+          "releaseDate": null
         }
-      ]
+      ],
+      "officialGameKey": "starspell"
     },
     {
       "queueIds": [
@@ -1515,7 +1524,7 @@
         "羅馬暴君"
       ],
       "matchConfidence": "high",
-      "matchNote": "Exact first-party game page and first-party CDN image returned HTTP 200. Developer Game List links the localized title, variant IDs and release date to the same game.",
+      "matchNote": "Exact official product page and official CDN image returned HTTP 200. The product page game key matches the Developer Game List, which provides the numeric IDs and official Chinese title. Demo client GET: HTTP 200 https://tyrants-fall.slotmill.com/ with matching HTML title. The playable screen was not verified.",
       "gameId": "19039",
       "releaseDate": "2024-04-16",
       "officialChineseNameSourceUrl": "https://developer.slotmill.com/gamelist/assets/game-info.js",
@@ -1533,7 +1542,8 @@
           "maxWin": 10000.0,
           "releaseDate": "2025-01-06"
         }
-      ]
+      ],
+      "officialGameKey": "tyrants-fall"
     },
     {
       "queueIds": [

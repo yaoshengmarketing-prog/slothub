@@ -55,3 +55,5 @@ PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料�
 - 2026-12-04, manual Hacksaw batch: verified ten games against official sources, reconciled merged PR #221, and recorded conflicting values and uncertain names in the harvest.
 
 - 2026-12-04, Slotmill manual batch 2: checked catalog IDs for all 46 todos, published nine pages and enriched Shadow of Dominion, recorded conflicting fields, and closed ten merged Hacksaw queue rows.
+
+- 2026-12-04, Slotmill manual batch 3: added six verified games, skipped four duplicate lobby names, closed ten #227 rows, and logged the StarSpell release-date conflict.
