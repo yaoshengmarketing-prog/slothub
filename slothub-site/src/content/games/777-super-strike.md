@@ -8,6 +8,7 @@ relatedGames: []
 provider: red-tiger-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "第 1、3、5 轉輪各出現 1 個 Scatter，觸發 7 次 7th Heaven 免費旋轉；之後有機會進入各加 7 次的 Win Spins 和 Wild Spins。"
 summary: Red Tiger 的 5 軸 3 列、243 Ways 老虎機；現行官方頁顯示 95.72% RTP、2,649x Max Payout 與 Feature Buy。官方 Factsheet 另列多個非 Jackpot／含 Jackpot RTP options，本站不把不同設定混成單一版本清單。
 rtp: 95.72
 volatilityOriginal: 5/5 (High)

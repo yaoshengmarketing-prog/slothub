@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，持續消除符號可獲得更多免費回合。"
 summary: JILI 官方將 Thor X 列為 Slot，標示 15 條線、最高 500 倍，並介紹消除獎勵、免費遊戲與 Bonus Game。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 500

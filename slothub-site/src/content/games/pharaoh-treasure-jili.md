@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 中，Scarab 可追加免費遊戲並保證最低連線數。"
 summary: JILI 官方將 Pharaoh Treasure 列為 Slot，標示 117,649 Ways、最高 5,000 倍，並介紹可變轉輪、免費遊戲與消除倍數。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000

@@ -5,6 +5,7 @@ displayNameZhHant: 虎小妹
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
+freeGameTrigger: "出現 4 個以上酒桶觸發免費遊戲；其中若有黃金酒桶，還會觸發特殊機制。"
 summary: ATG Games 官方單款頁確認 Tiger Girl 是 6×5、消除補位與 Pay Anywhere 玩法的老虎機。四個以上 Wine Barrel 符號可開啟免費遊戲；官方列 RTP 96.89%、Advanced 波動度及 Winning ratio 81,000 倍，並介紹倍數球分割與鎖定機制。
 rtp: 96.89
 volatilityOriginal: Advanced

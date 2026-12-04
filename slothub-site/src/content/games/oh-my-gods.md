@@ -5,6 +5,7 @@ aliases: [OH MY GODS]
 provider: delulu-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 有 2 條路線，各有不同的小遊戲與會逐步提高的倍數。"
 summary: DELULU Gaming 的神話題材老虎機，提供 Zeus 與 Thor 兩條 Free Spins 路線、迷你遊戲、倍率與三種 Bonus Buy 選項。
 features: [free-spins, multiplier, bonus-buy]
 bonusFeatures: [Zeus Free Spins, Thor Free Spins, Gods Clash, Three Buy Bonus Options]

@@ -5,6 +5,7 @@ relatedGames: []
 provider: wonwon-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3、4 或 5 個棒棒糖符號，可觸發不同層級的 Free Game。"
 summary: WonWon Games 的糖果主題老虎機，採用連鎖消除並設有免費遊戲。
 volatilityOriginal: High
 volatilityNormalized: high

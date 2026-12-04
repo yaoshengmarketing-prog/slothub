@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "免費旋轉可選擇 Mystery Symbols、Multiplier Ladders 或 Expanding Wilds。"
 summary: Relax Gaming 與 CasinoGrounds 合作的 4096+ Ways 老虎機；官方產品頁確認三種 Free Spins 選擇，以及 Mystery Symbols、Multiplier Ladders 與 Expanding Wilds。頁面僅列 German 90.00% 與 Alternative UK 92% 版本，故不推定通用 RTP；波動度與最高倍數保留缺值。
 rtpVariants: [90, 92]
 rtpVariantNotes: "German RTP: 90.00%；Alternative UK GameID: beastmode_92"

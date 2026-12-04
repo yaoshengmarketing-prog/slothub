@@ -6,6 +6,7 @@ relatedGames: []
 provider: big-time-gaming
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "出現 3 個 Scatter 觸發 15 次免費旋轉並啟動 Extending Reels；單軸達 12 個符號時，White Rabbit Clock 可再給最多 12 次，總計最多 75 次。"
 summary: Big Time Gaming 的 Megaways 與 Feature Drop 作品；官方將 Feature Drop 定義為可直接購買入口，RTP 則以有無 Feature Drop 的範圍呈現。
 maxWinMultiplier: 17420
 maxWinLabelOriginal: "Max Win: 17,420x Stake"

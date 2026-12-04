@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，得分以 2 倍計算。"
 summary: JILI 官方將 WILD ACE 列為 Slot，標示 1,024 Ways、最高 1,000 倍，並介紹連續消除、Wild 轉換和免費遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 1000

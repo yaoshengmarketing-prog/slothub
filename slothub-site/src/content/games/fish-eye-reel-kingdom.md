@@ -6,6 +6,7 @@ relatedGames: []
 provider: reel-kingdom
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 4 個法老符號可獲得 10 次免費旋轉；後續出現的法老會收集魚符號獎勵，Cleopatra 則移除價值最低的魚符號並追加 1 次。"
 summary: Reel Kingdom 官方 Fish Eye 以 10 條支付線與帶有即時獎金的魚符號為主題。四個法老符號可開啟十次免費旋轉，之後的法老符號會收集魚符號獎金；Cleopatra 可移除最低獎值魚並增加一次免費旋轉。官方列出的 RTP 為 96.07%。
 winMechanism: paylines
 paylines: "10"

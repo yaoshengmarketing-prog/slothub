@@ -6,6 +6,7 @@ aliases: ["Vampire: Curse and Rebirth"]
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+freeGameTrigger: "任意位置出現 3、4 或 5 個奪寶符號，分別獲得 5、10 或 15 次免費遊戲；進入時可開啟寶藏棺材決定倍數。"
 summary: ATG Games《惡魔血域》（Vampire）採五軸、40 條由左至右計算的賠線。原廠列出 RTP 96.1%、Medium 波動度與中獎倍率 60,000 倍；三、四或五個 Scatter 分別觸發 5、10 或 15 次免費遊戲。官方另介紹隨機幸運時刻、免費遊戲進場時的棺材倍數選擇，以及隨機觸發的 JP 彩金功能。
 seoTitle: "惡魔血域老虎機｜Vampire 40 線、免費遊戲與官方資料｜Slot Hub"
 seoDescription: "ATG Games《惡魔血域》Vampire 的官方資料整理：五軸 40 線、RTP 96.1%、中波動度、Scatter 免費遊戲與原廠遊戲頁。"

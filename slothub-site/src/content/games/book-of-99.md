@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "主遊戲集滿 99 本書可觸發 10 次免費旋轉，也可由 3 個書本符號觸發；獎勵回合中出現 3 個以上書本符號再加 10 次。"
 summary: Relax Gaming 的 Book of 題材老虎機；官方產品頁以「99RTP」描述此版本，並確認收集 99 本書或 3 個 Book symbols 可觸發 10 次 Free Spins、擴展符號與最高 5,000×。原廠頁未列可安全採用的數值 RTP、波動度與盤面規格，故保留缺值。
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "win potential up to 5000x one’s bet"

@@ -6,6 +6,7 @@ relatedGames: []
 provider: push-gaming
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
+freeGameTrigger: "轉輪任意位置出現 3 個以上果醬罐符號，觸發免費遊戲。"
 summary: Push Gaming 的 8×8 Cascading Cluster Pays 作品；官方列出兩個可能依 casino 不同的 RTP，並將 19,998.5× 標為 Highest Observed Win，而非理論整局上限。
 rtpVariants: [94.25, 96.83]
 volatility: high

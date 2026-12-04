@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "所有轉輪都有免費遊戲符號即可觸發 12 次免費旋轉；期間相同條件可反覆再加 12 次，最多 50 次，得分套用 Bonus Multiplier。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 99 收錄 Jump Higher（跳更高），標示 RTP 96.18%、High 波動及整體最高 5,000 倍。官方敘述指出 Respin 可選擇轉輪重新旋轉，免費遊戲中的額外隨機倍數會隨回合提高。美國出口唯讀 Demo 顯示 JUMP HIGHER、243 WAYS、轉輪與「TRY THE RESPIN FEATURE」教學視窗，未點擊視窗或實際遊玩。
 rtp: 96.18
 volatility: high

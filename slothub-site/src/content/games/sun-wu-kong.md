@@ -4,6 +4,7 @@ displayNameZhHant: 孫行者
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "收集 3 個「南天門」符號，觸發免費遊戲。"
 summary: ATG Games 官方產品頁收錄的老虎機作品。
 rtp: 96.7
 volatility: high

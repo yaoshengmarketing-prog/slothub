@@ -5,6 +5,7 @@ aliases: [Lucky 8 Golden Dragon]
 provider: pixiu-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins Bonus 期間有擴展並鎖定在轉輪上的 Wild。"
 summary: Pixiu Gaming 的 5×3、20 賠線老虎機；一般模式與 Ante Bet 使用不同 RTP，Free Spins、擴張鎖定 Wild 與 8x 乘數按原廠條件分開理解。
 rtp: 95.63
 rtpVariants: [95.63, 94.71]

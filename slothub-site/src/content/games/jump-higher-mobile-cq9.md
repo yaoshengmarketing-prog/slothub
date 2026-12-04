@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "所有轉輪都有免費遊戲符號即可觸發 12 次免費旋轉；期間相同條件可反覆再加 12 次，最多 50 次，得分套用 Bonus Multiplier。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 108 收錄 Jump Higher Mobile（直式跳更高），標示 RTP 96.18%、High 波動及整體最高 5,000 倍。官方敘述指出直式畫面設計、可選轉輪的 Respin，以及免費遊戲倍數逐局翻倍，局部獎勵可達 150 倍。美國出口唯讀 Demo 顯示相同標題、243 Ways、轉輪與「TRY THE RESPIN FEATURE」教學視窗，未點擊視窗或實際遊玩。
 rtp: 96.18
 volatility: high

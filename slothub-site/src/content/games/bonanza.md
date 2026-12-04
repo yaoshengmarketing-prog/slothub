@@ -6,6 +6,7 @@ relatedGames: []
 provider: big-time-gaming
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "以 4 個 Scatter 拼出 GOLD 觸發 12 次免費旋轉，每多 1 個 Scatter 加 5 次；期間出現 3 個堆疊 Free Spins Scatter 可再加 5 次，每次得分引發連鎖時倍數加 1。"
 summary: Big Time Gaming 的 Megaways 原作，使用六軸動態盤面，每軸可出現 2～7 個符號，最多 117,649 種動態贏法；此上限不作固定 Ways 數量。
 rtp: 96.11
 volatilityOriginal: "Official marketing copy: volatile / high-volatility thrill ride; no structured volatility stat"

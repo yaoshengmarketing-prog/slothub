@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Games 期間，每觸發一整輪 Wild，得分倍數加 1。"
 summary: JILI 官方將 Bao boon chin 列為 Slot，標示 25 條線、最高 2,000 倍，並介紹整軸 Wild 和免費遊戲倍數。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 2000

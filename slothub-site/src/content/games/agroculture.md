@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "出現 4 個 Bonus 符號觸發 Mothership Bonus Decider；第 4 個以後每多 1 個 Bonus 符號可增加 2 次免費旋轉，最多 32 次。"
 summary: Relax Gaming 的 6 軸不規則盤面、1,024 Ways 作品；官方資料確認兩種 Bonus 路徑、最高 32 次 Free Spins、五級功能入口與 10,000× 上限。RTP 96.1% 僅由多個二級資料來源交叉支持，原廠頁列出的其他 Game ID 未直接當成 RTP 數值。
 rtpVariants: [96.1]
 volatilityOriginal: "Secondary sources conflict: Medium-High (AboutSlots / SlotArk); High (Bonkku)"

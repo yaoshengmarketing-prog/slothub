@@ -9,6 +9,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 沿用連續消除累積倍數的機制，倍率為主遊戲的 2 倍。"
 summary: JILI Games 的 1,024 Ways 老虎機；官方欄位標題寫 Paylines、數值則為 1024 ways，本筆保留兩者差異。官方發行資訊只有月份精度 2020.08，不虛構成單一日期。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000

@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 中有機會進入特殊遊戲；在特殊遊戲中湊滿全盤即可重玩，持續湊滿全盤可再得免費旋轉。"
 summary: JILI 官方將 Mayan Empire 列為 Slot，標示 50 條線、最高 500 倍，並介紹免費遊戲與特殊遊戲。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 500

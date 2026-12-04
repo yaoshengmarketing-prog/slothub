@@ -10,6 +10,7 @@ relatedGames: [storm-of-seth]
 provider: atg-games
 primaryType: slots
 subtypes: [ways-to-win, cascading-reels]
+freeGameTrigger: "主遊戲出現 4 個以上 SCATTER 得 15 回合，若其中有黃金 SCATTER 則進入覺醒之力；兩種模式再出現 3 個以上 SCATTER 均可加 5 回合，一般免費遊戲最多 100 回合。"
 summary: 具鎖定與分割倍數、Pay Anywhere Cascading Wins 機制的 ATG 老虎機。
 rtp: 96.89
 volatility: high

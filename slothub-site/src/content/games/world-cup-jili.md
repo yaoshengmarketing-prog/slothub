@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Game 期間，每局都可能隨機獲得得分倍數。"
 summary: JILI 官方將 World Cup 列為 Slot，標示 20 條線、最高 5,000 倍，並介紹大符號、Bonus 與免費遊戲倍數。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 5000

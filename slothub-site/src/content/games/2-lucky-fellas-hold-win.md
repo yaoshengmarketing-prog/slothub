@@ -6,6 +6,7 @@ relatedGames: []
 provider: octoplay
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "觸發 Free Spins 後獲得 10 次免費旋轉；期間落下 Green Clover Wild 有機會啟動額外的鍋。"
 summary: Octoplay 的 5×3 老虎機；官方頁公開 3,810× Max Win，並說明 Free Spins、Hold & Win、五種 Jackpot、Collector、Wild Reels 與逐軸累積倍數。
 maxWinMultiplier: 3810
 maxWinLabelOriginal: 3810x Max Win

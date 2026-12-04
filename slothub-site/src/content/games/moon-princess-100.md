@@ -8,6 +8,7 @@ relatedGames: []
 provider: play-n-go
 primaryType: slots
 subtypes: [video-slots, cluster-pays]
+freeGameTrigger: "Trinity 期間清空盤面即觸發 Free Spins；選擇公主會決定旋轉次數與未得分時的能力，免費旋轉與得分倍數上限皆為 100。"
 summary: Play’n GO 的 5×5 Grid Slot；群集清除會讓新符號補位，Free Spins、Girl Power、Multiplier 與 Clear the Grid Prize 分別保留原廠語意。
 reels: 5x5
 rows: 5

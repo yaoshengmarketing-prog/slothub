@@ -5,6 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+freeGameTrigger: "出現 3 個 Bonus 符號進入免費旋轉，可選擇 Sticky Mystery Symbols、Expanding Re-Spin Wilds 或 Progressive Multiplier Wilds。"
 summary: Relax Gaming 與 CasinoGrounds 合作的 6×4、4,096 Ways 高波動作品。原廠說明 3 個 Bonus 符號可進入 Free Spins 並選擇三種模式；4／5／6 個 Bonus 符號另對應不同投注倍數獎項，Buy Feature 可直接進入功能階段。最高派彩上限標為 49,998.9× bet；產品頁的 90% RTP 僅標示為德國版。
 rtpVariants: [90]
 volatilityOriginal: high-volatility

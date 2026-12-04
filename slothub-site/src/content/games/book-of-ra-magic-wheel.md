@@ -6,6 +6,7 @@ relatedGames: []
 provider: novomatic-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個以上 Book 符號觸發 Free Game Feature，免費遊戲次數由 Ra’s Magic Wheel 決定。"
 summary: NOVOMATIC 的 5 軸、10 賠線老虎機；官方單款頁將波動度標為 5，並說明 3 枚以上 Book 符號會觸發由 Magic Wheel 決定次數的 Free Games 與隨機 Special Expanding Symbol。
 volatilityOriginal: "5"
 reels: "5"

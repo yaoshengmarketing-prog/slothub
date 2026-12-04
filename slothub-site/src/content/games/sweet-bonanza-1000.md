@@ -9,6 +9,7 @@ relatedGames: [sweet-bonanza]
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
+freeGameTrigger: "主遊戲出現 4 個以上棒棒糖 Scatter，觸發 10 次免費旋轉；期間同一轉出現 3 個以上 Scatter，再加 5 次，倍數相加後套用於該次消除總得分。"
 summary: Pragmatic Play 官方確認的 Sweet Bonanza 續作，採英文產品頁與發布稿一致的 6×5 任意位置賠付結構；官方中文頁另寫 5×5，該來源衝突保留於 sources，不將 1000 當作系列代數。
 rtp: 96.53
 maxWinMultiplier: 25000

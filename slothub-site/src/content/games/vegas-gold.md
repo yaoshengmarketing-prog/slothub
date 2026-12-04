@@ -8,7 +8,7 @@ provider: slotmill
 primaryType: slots
 subtypes: [video-slots]
 playSummary: "三個相同符號可啟動重轉。免費旋轉由轉盤決定次數，全部 15 個位置都會啟用，倍數由 2 倍開始，每次新旋轉提高 1 倍。"
-freeGameTrigger: "重轉時解鎖的六個位置上出現兩個 Scatter，即觸發免費旋轉獎勵。"
+freeGameTrigger: "重轉解鎖的 6 個轉輪中出現 2 個 Scatter，觸發免費旋轉，次數由 Wheel of Free Spins 決定；倍數從 2 倍起算，每次新旋轉加 1 倍。"
 summary: Slotmill 的 3×3 至 5×3 動態盤面作品，以三個以上相同符號啟動 re-spin；官方明示此版本 Bonus Buy 為 NO。
 rtp: 96.36
 volatility: high

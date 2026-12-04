@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "轉輪任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 8、15 或 20 次免費旋轉；期間出現 2、3、4 或 5 個可再加 5、8、15 或 20 次，最多 100 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 131 收錄 Fa Cai Shen M（直式发财神），標示 RTP 96.07%、High 波動及整體最高 3,000 倍。官方敘述指出免費遊戲中指定圖示可給予額外免費遊戲，「聚寶盆」Wild 圖示可帶有隨機倍數，局部最高 27 倍。美國出口唯讀 Demo 顯示 Fa Cai Shen M、243 Ways、五欄三列轉輪與操作介面；未實際旋轉或投注。
 rtp: 96.07
 volatility: high

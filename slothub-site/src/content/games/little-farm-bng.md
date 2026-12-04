@@ -5,6 +5,7 @@ displayNameZhHant: "快樂小農莊"
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "Free Spins 期間，Dog Wild 每次旋轉會移動；狐狸出現時，狗會變成 Walking Wild 追逐狐狸並留下 Wild。"
 summary: "《快樂小農莊》以農場動物為主題，採 25 條賠付線。狗狗 Wild、農夫 Boost、免費旋轉中的移動 Wild，以及 Hold and Win 獎勵是官方介紹的主要功能。RTP、波動度與整款最高倍數未見兩份官方目錄公布。"
 winMechanism: paylines
 winCount: 25

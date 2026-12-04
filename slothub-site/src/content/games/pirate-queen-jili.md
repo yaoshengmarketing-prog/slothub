@@ -5,6 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "骷髏海盜可將玩家帶入免費遊戲；Free Game 期間，盤面有機會出現炸彈符號，炸彈可為該回合得分加乘。"
 summary: JILI 官方將 Pirate Queen 列為 Slot，標示 40 條線、最高 10,000 倍，並介紹 Free Game、Multiplier、Respin 與 Symbol Change。
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000

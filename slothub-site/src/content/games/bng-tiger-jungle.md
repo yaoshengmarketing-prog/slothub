@@ -7,6 +7,7 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "出現 3 個神廟 Scatter，觸發 8 次免費旋轉，Tiger Wild 會鎖定；每個轉輪至少有 1 個 Sticky Wild 時，可再得 5 次。"
 summary: "BNG 目錄中英文頁顯示《叢林之王－集鴻運》（Tiger Jungle Hold and Win）為老虎機。六朵蓮花觸發紅利，三個 Scatter 觸發免費旋轉；Grand Jackpot 5,000 倍。"
 reels: 5x3
 rows: 3

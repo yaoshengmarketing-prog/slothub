@@ -161,7 +161,10 @@ for (const text of ['統一波動度</dt><dd class="is-unknown">原廠未公布'
   assert.ok(bigBassHtml.includes(text), `Big Bass Bonanza: missing honest unknown state ${text}`);
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
-assert.match(mahjongHtml, /詳細觸發條件仍在對照官方規則確認中。\s*<a href="[^"]+_ZH\.pdf" target="_blank" rel="nofollow noopener noreferrer">官方規則/);
+const mahjongTrigger = published.find((record) => record.slug === 'mahjong-ways')?.data.freeGameTrigger?.trim();
+assert.ok(mahjongTrigger, 'Mahjong Ways must carry the recorded official free-game rule');
+assert.ok(mahjongHtml.includes(`<strong>免費遊戲：</strong>${mahjongTrigger}</p>`), 'Mahjong Ways: recorded free-game rule not rendered');
+assert.doesNotMatch(mahjongHtml, /詳細觸發條件仍在對照官方規則確認中。/);
 for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5-joker-hold-the-spin', 'fire-spin-rsg']) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
   const row = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
@@ -170,7 +173,10 @@ for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5
   assert.doesNotMatch(row, />官方規則 ↗<\/a>/);
 }
 const stormHtml = await readFile(join(distGamesDirectory, 'storm-of-seth', 'index.html'), 'utf8');
-assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${summaryPending}`));
+const stormTrigger = published.find((record) => record.slug === 'storm-of-seth')?.data.freeGameTrigger?.trim();
+assert.ok(stormTrigger, 'Storm of Seth must carry the recorded official free-game rule');
+assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${stormTrigger}</p>`), 'Storm of Seth: recorded free-game rule not rendered');
+assert.ok(!stormHtml.includes(summaryPending), 'Storm of Seth: summary pending line still rendered');
 const gatesHtml = await readFile(join(distGamesDirectory, 'gates-of-olympus', 'index.html'), 'utf8');
 assert.match(gatesHtml, />高波動<\/dd>/);
 assert.match(gatesHtml, /<li>累進全域倍數<\/li>/);

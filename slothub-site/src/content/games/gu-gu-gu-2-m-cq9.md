@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "第 1、2、3 轉輪依序出現免費遊戲符號即觸發，可選 25 次乘 3 倍、15 次乘 5 倍或 10 次乘 8 倍；期間每個額外旋轉符號加 1 次，最多 100 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 129 收錄 Gu Gu Gu 2 M（直式金鸡报囍2），標示 RTP 95.97%、High 波動及整體最高 8,000 倍。官方敘述以金雞為題，提到 Wild 圖示可帶來額外 5 倍局部獎勵；若前兩軸出現免費遊戲圖示，第三軸可能再次轉動，增加進入免費遊戲的機會。美國出口唯讀 Demo 顯示 Gu Gu Gu 2 M、15 Lines、五欄三列轉輪與操作介面；未實際旋轉或投注。
 rtp: 95.97
 volatility: high

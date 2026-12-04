@@ -5,6 +5,7 @@ displayNameZhHant: 武俠
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "出現 4 個 SCATTER 即可觸發最多 100 次免費遊戲；期間即使沒有得分也會自動累積倍數。"
 summary: ATG Games 官方單款頁確認《武俠》是 MegaWays 老虎機，列 RTP 97%、Advanced 波動度與 Winning ratio 100,000 倍。銀框符號參與得分後轉為金框，金框再次消除後轉為 Wild；四個 Scatter 可觸發最多 100 次免費遊戲，另有巨型 Wild 與免費遊戲累積倍數。官方介紹與規格對連線方式數量的敘述互相矛盾，本站暫不採用該數值。
 rtp: 97
 volatilityOriginal: Advanced

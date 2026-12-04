@@ -7,6 +7,7 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
+freeGameTrigger: "主遊戲任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 6、8 或 12 回合；期間出現 10 個指定 Wild 可再加 2 回合，限 1 次。"
 summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID GB12 收錄 Myeong-ryang（鳴梁），標示 RTP 96.08%、High 波動及最高 2,000 倍。官方單款新聞說明免費遊戲中的士兵符號有機會轉為 Wild，轉換後會保留至該次免費遊戲結束；官網沒有提供轉換機率。
 rtp: 96.08
 volatility: high

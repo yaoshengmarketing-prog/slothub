@@ -6,6 +6,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots, megaways]
+freeGameTrigger: "Free Games 期間，消除符號會累積倍數，倍數可持續疊加。"
 summary: JILI Games 的 32,400 Megaways 作品；官方 Game Info 保存 LOW-MED、2,000×、動態盤面、消除補位、Free Game 與累積 Multiplier，未把月份精度的 Publish Time 虛構成單一日期。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
