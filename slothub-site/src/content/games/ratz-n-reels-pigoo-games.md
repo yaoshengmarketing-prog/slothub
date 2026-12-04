@@ -6,7 +6,7 @@ relatedGames: []
 provider: pigoo-games
 primaryType: slots
 subtypes: [video-slots]
-summary: Pigoo Games 的 6×5 連鎖消除老虎機，官方展示試玩使用範例回合。
+summary: Pigoo Games 的 6×5 連鎖消除老虎機，官方示範使用範例回合。
 rtpVariants: []
 reels: "6"
 rows: 5

@@ -13,7 +13,7 @@ subtypes: [video-slots, ways-to-win, cascading-reels]
 freeGameTrigger: "轉輪任意位置出現 3 個奪寶符號，觸發 12 次免費旋轉，每多 1 個奪寶符號再加 2 次；免費旋轉可再觸發，轉輪上方倍數依序為 2、4、6、10 倍。"
 summary: PG SOFT 的 5×4 多路贏法老虎機，官方規則列出 1,024 ways、金色麻將牌轉換、連鎖落下及免費旋轉等玩法。
 rtp: 96.92
-rtpVariants: [94, 95, 96.92, 97, 98, 99, 100]
+rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
 volatilityNormalized: medium

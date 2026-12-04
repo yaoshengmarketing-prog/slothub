@@ -10,8 +10,8 @@ summary: RSG 官方單款頁確認《戰神呂布》為老虎機，標示隨處�
 freeGameTrigger: 出現 4 個呂布免費遊戲符號時，進入免費遊戲。
 winMechanism: pay-anywhere
 paylines: 隨處支付
-seoTitle: "戰神呂布老虎機｜RSG 隨處支付與試玩｜Slot Hub"
-seoDescription: "RSG 官方單款頁確認《戰神呂布》為老虎機，標示隨處支付及最高 51000 倍。本頁整理已核對的遊戲資料與來源，並附官方遊戲頁／試玩入口。"
+seoTitle: "戰神呂布老虎機｜RSG 隨處支付｜Slot Hub"
+seoDescription: "RSG 官方單款頁確認《戰神呂布》為老虎機，標示隨處支付及最高 51000 倍。本頁整理已核對的遊戲資料與來源，並附官方遊戲頁。"
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 gameId: "121"

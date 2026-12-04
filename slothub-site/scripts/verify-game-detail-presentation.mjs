@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeHTML, decodeHTMLAttribute } from 'entities';
 import { parse } from 'yaml';
-import { buildGameDetailPresentation, GAME_DETAIL_QUICK_KEYS } from '../src/lib/game-detail-presentation.mjs';
+import { buildGameDetailPresentation, formatRecordedRtp, GAME_DETAIL_QUICK_KEYS } from '../src/lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature, formatCatalogGrid, formatCatalogMaxWin, formatCatalogVolatility, formatCatalogWinDescription } from '../src/lib/game-detail-display.mjs';
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
@@ -16,6 +17,13 @@ const records = await Promise.all(files.map(async (file) => {
   return { slug: basename(file, '.md'), data: parse(frontmatter) };
 }));
 const published = records.filter((record) => record.data.status === 'published');
+const gameLinkKey = (url) => {
+  const { hostname, pathname } = new URL(url);
+  return hostname.replace(/^www\./, '') + pathname.replace(/\/$/, '');
+};
+const platformEntries = new Set(published
+  .filter(({ data }) => data.demo?.accessType === 'platform-game-page' && data.demo.url)
+  .map(({ data }) => gameLinkKey(data.demo.url)));
 
 assert.ok(published.length > 0, 'Game detail presentation requires published Games');
 assert.deepEqual(GAME_DETAIL_QUICK_KEYS, ['mechanism', 'rtp', 'volatility', 'max-win']);
@@ -112,6 +120,52 @@ for (const { slug, data } of published) {
   assert.equal(presentation.trust.sourceCount, data.sources?.length || (data.source ? 1 : 0), `${slug}: source count mismatch`);
 
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
+  const demo = data.demo;
+  const directDemo = Boolean(demo?.status === 'available' && demo.url && demo.accessType === 'direct-demo');
+  const intro = Boolean(demo?.status === 'available' && demo.url && demo.accessType === 'official-game-page');
+  const hero = html.match(/<section class="game-thirty-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  const quick = html.match(/<section class="game-quick-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  const ledger = html.match(/<dl class="game-data-ledger">([\s\S]*?)<\/dl>/)?.[1];
+  assert.match(hero ?? '', /^\s*<h2[^>]*>30 秒看懂<\/h2>\s*<p>/, slug + ': summary must precede stats');
+  for (const section of [hero, quick, ledger]) {
+    assert.doesNotMatch(section ?? '', /<dd[^>]*>\s*(?:原廠未公布|官方目錄未公布|<\/dd>)|缺值不等於不支援/, slug + ': empty cell leaked');
+  }
+  for (const pattern of [
+    /<title>([^<]*)<\/title>/,
+    /<meta property="og:title" content="([^"]*)"/,
+  ]) {
+    const value = html.match(pattern)?.[1];
+    assert.ok(value, slug + ': missing title metadata');
+    assert.equal(decodeHTML(value).includes('試玩'), directDemo, slug + ': title must follow the official direct entry');
+  }
+  const storedDescription = data.seoDescription ?? data.summary;
+  for (const pattern of [
+    /<meta name="description" content="([^"]*)"/,
+    /<meta property="og:description" content="([^"]*)"/,
+  ]) {
+    const value = html.match(pattern)?.[1];
+    assert.ok(value, slug + ': missing description metadata');
+    assert.equal(decodeHTMLAttribute(value), storedDescription, slug + ': description must match the Game record');
+  }
+  const schemas = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+    .map(([, json]) => JSON.parse(json));
+  const gameSchema = schemas.find((schema) => schema['@type'] === 'VideoGame');
+  assert.equal(gameSchema?.description, storedDescription, slug + ': JSON-LD description must match the Game record');
+  if (!directDemo) {
+    assert.doesNotMatch(storedDescription, /試玩/, slug + ': description mentions an unverified direct demo');
+    assert.doesNotMatch(JSON.stringify(schemas), /試玩/, slug + ': JSON-LD mentions an unverified direct demo');
+  }
+  assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
+  assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
+  assert.equal(html.includes('class="game-demo-access"'), directDemo || intro, slug + ': unexpected demo module');
+  if (directDemo || intro) {
+    const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
+    assert.ok(hero.includes(label), slug + ': missing official entry label');
+    assert.ok(hero.includes('href="' + demo.url.replaceAll('&', '&amp;') + '"'), slug + ': wrong official entry URL');
+  }
+  for (const [, url] of html.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"/g)) {
+    assert.ok(!platformEntries.has(gameLinkKey(url)), slug + ': platform entry leaked');
+  }
   assert.doesNotMatch(html, /official\s+field\s+label/i, `${slug}: internal field label leaked`);
   assert.doesNotMatch(html, /原廠未公布免費遊戲規則。|官方目錄未列出免費遊戲規則。/, `${slug}: obsolete free-game fallback leaked`);
   const freeGameRow = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
@@ -131,11 +185,16 @@ for (const { slug, data } of published) {
     html.indexOf('class="game-sources"'),
   ].filter((position) => position >= 0);
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b), `${slug}: shared reading order changed`);
-  assert.equal((html.match(/class="game-quick-read"/g) ?? []).length, 1, `${slug}: quick read must render once`);
-  const quickReadHtml = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0] ?? '';
-  assert.equal((quickReadHtml.match(/<dt>(主要玩法|已收錄 RTP|統一波動度|最高倍數)<\/dt>/g) ?? []).length, 4, `${slug}: quick read must expose four fields`);
+  const expectedQuick = [
+    presentation.quick.mechanism.value && '主要玩法',
+    recordedRtp.length > 0 && '已收錄 RTP',
+    presentation.quick.volatility.value && '統一波動度',
+    (presentation.quick.maxWin.value !== undefined || presentation.quick.maxWin.original) && '最高倍數',
+  ].filter(Boolean);
+  assert.equal(Boolean(quick), expectedQuick.length > 0, slug + ': quick section presence');
+  assert.deepEqual([...(quick ?? '').matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label), expectedQuick, slug + ': quick cells');
   assert.equal((html.match(/class="game-operation"/g) ?? []).length, 1, `${slug}: operation section must render once`);
-  assert.equal((html.match(/class="game-data-section"/g) ?? []).length, 1, `${slug}: full data section must render once`);
+  assert.equal(html.includes('class="game-data-section"'), Boolean(ledger?.includes('<dt>')), slug + ': empty ledger');
   assert.ok(!html.includes('game-dna-pilot') && !html.includes('遊戲 DNA'), `${slug}: single-game DNA Pilot leaked`);
 }
 
@@ -144,22 +203,30 @@ const bigBass = published.find((record) => record.slug === 'big-bass-bonanza');
 assert.ok(mahjong && bigBass, 'representative Games missing');
 const mahjongPresentation = buildGameDetailPresentation(mahjong.data);
 const bigBassPresentation = buildGameDetailPresentation(bigBass.data);
-assert.equal(mahjongPresentation.full.rtpValues.length, 7, 'Mahjong Ways must retain seven collected RTP values');
+assert.deepEqual(mahjongPresentation.full.rtpValues, [96.92], 'Mahjong Ways must retain the RTP from the rules text');
 assert.equal(mahjongPresentation.quick.rtp.hasPrimary, true, 'Mahjong Ways must retain its primary RTP');
-assert.equal(mahjongPresentation.quick.rtp.valueCount, 7, 'Mahjong Ways quick read must count distinct recorded RTP values');
 assert.equal(bigBassPresentation.quick.volatility.known, false, 'Big Bass volatility must remain unknown');
 assert.equal(bigBassPresentation.quick.maxWin.known, false, 'Big Bass Max Win must remain unknown');
 assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy must remain unknown');
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
 const bigBassHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
-for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄 RTP 數值', '查看 7 個已收錄數值', '接著探索', '資料來源與可信度']) {
+for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄 RTP 數值', '接著探索', '資料來源與可信度']) {
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
-assert.ok(mahjongHtml.includes('7 個已收錄數值'), 'Mahjong Ways: quick RTP count mismatch');
-for (const text of ['統一波動度</dt><dd class="is-unknown">原廠未公布', '最高倍數</dt><dd class="is-unknown">原廠未公布', '購買功能</dt><dd class="is-unknown">原廠未公布']) {
-  assert.ok(bigBassHtml.includes(text), `Big Bass Bonanza: missing honest unknown state ${text}`);
+assert.match(mahjongHtml, /<dt>已收錄 RTP<\/dt><dd>96\.92%<\/dd>/);
+for (const [slug, value] of [
+  ['fortune-tiger', 96.81],
+  ['mahjong-ways', 96.92],
+  ['fortune-ox', 96.75],
+  ['fortune-rabbit', 96.75],
+  ['mahjong-ways-2', 96.95],
+]) {
+  const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
+  const rtpRow = html.match(/<dt>已收錄 RTP 數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+  assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
+assert.doesNotMatch(bigBassHtml, /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
 const mahjongTrigger = published.find((record) => record.slug === 'mahjong-ways')?.data.freeGameTrigger?.trim();
 assert.ok(mahjongTrigger, 'Mahjong Ways must carry the recorded official free-game rule');
@@ -191,9 +258,7 @@ const noFreeGameHtml = await readFile(join(distGamesDirectory, 'fire-coins-bng',
 assert.ok(noFreeGameHtml.includes(`<strong>免費遊戲：</strong>${noFreeGame.data.freeGameTrigger}</p>`));
 
 const catalogHtml = await readFile(join(distGamesDirectory, 'little-farm-bng', 'index.html'), 'utf8');
-assert.ok(catalogHtml.includes('官方目錄未公布'), 'catalog-overlap Game must use the official catalog missing-value label');
-assert.ok(!catalogHtml.includes('原廠未公布'), 'catalog-overlap Game must not use the manufacturer missing-value label');
-assert.ok(bigBassHtml.includes('原廠未公布'), 'non-catalog Game must retain the manufacturer missing-value label');
+assert.doesNotMatch(catalogHtml, /<dd[^>]*>\s*(?:官方目錄未公布|原廠未公布)/);
 
 const pageSource = await readFile(new URL('../src/pages/games/[slug].astro', import.meta.url), 'utf8');
 assert.match(pageSource, /buildGameDetailPresentation\(entry\.data\)/, 'shared presentation must project from the current Game record');

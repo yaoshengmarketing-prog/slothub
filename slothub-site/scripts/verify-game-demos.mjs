@@ -78,30 +78,19 @@ for (const game of published) {
 }
 
 for (const expected of [
-  '試玩／遊戲入口',
-  '官方 Demo',
-  '前往官方 Demo 頁 ↗',
-  '提供的官方',
-  '尚未核實精確入口',
-  '同款遊戲平台頁',
-  '外部平台同款遊戲頁',
-  '前往平台遊戲頁 ↗',
-  '此頁不是',
+  '前往原廠免費試玩',
+  '前往原廠遊戲介紹頁',
   "isCatalogOverlap ? '目錄資料' : '廠商資料'",
   "isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '廠商官網 ↗'",
   'provider.data.officialUrl',
   'target="_blank"',
   'rel="nofollow noopener noreferrer"',
-  '官方 Demo／測試頁 ↗',
 ]) {
   if (!detailTemplate.includes(expected)) throw new Error(`Game detail missing Demo contract: ${expected}`);
 }
 if (/<iframe\b/i.test(detailTemplate)) throw new Error('Game detail must not embed third-party Demo content');
-if (!detailTemplate.includes("demo.accessType !== 'platform-game-page'") ||
-    !detailTemplate.includes('{availableDemo && <section class="game-demo-access"') ||
-    !detailTemplate.includes("isPlatformGamePage ? '前往平台遊戲頁 ↗'") ||
-    !detailTemplate.includes('{officialDemo && <li><a href={demo.url}')) {
-  throw new Error('Game detail must render verified official and platform entries with distinct labels');
+if (/前往平台遊戲頁|同款遊戲平台頁|demo\.platformName/.test(detailTemplate)) {
+  throw new Error('Game detail must omit platform Demo presentation');
 }
 
 const counts = Object.fromEntries([...allowedStatuses].map((status) => [status, published.filter((game) => game.data.demo.status === status).length]));
