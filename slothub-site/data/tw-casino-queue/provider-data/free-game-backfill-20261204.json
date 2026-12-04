@@ -2,7 +2,17 @@
   "provider": "mixed",
   "harvestedAt": "2026-12-04",
   "checkedAt": "2026-12-04",
-  "sourcesNote": "引文取自本輪實際重讀的原廠遊戲頁、資料表或公開規則。JILI 與 3 Oaks 的網址為產品頁公開使用的資料端點。CQ9 網址為官方 Help 公開載入的英文規則，依賠付表及規則的閱讀順序摘錄；方括號保留原廠對圖示的代碼，換行與空白按閱讀順序合併。僅公開介紹有明確免費遊戲機制時，保留原廠說明的範圍。",
+  "catalogSources": [
+    "https://site.cq9gaming.com/en/games",
+    "https://jiligames.com/",
+    "https://3oaks.com/game/rio_gems",
+    "https://bng.games/game/rio_gems/",
+    "https://www.relax-gaming.com/products/casino/attila",
+    "https://www.delulugaming.com/games.php",
+    "https://slotmill.com/games/emberfall"
+  ],
+  "games": [],
+  "sourcesNote": "引文取自本輪實際重讀的原廠遊戲頁、資料表或公開規則。JILI 與 3 Oaks 的網址為產品頁公開使用的資料端點。CQ9 網址為官方 Help 公開載入的英文規則，依賠付表及規則的閱讀順序摘錄；方括號保留原廠對圖示的代碼，換行與空白按閱讀順序合併。僅公開介紹有明確免費遊戲機制時，保留原廠說明的範圍。 產品頁與資料端點並列；補充觸發條件的原廠引文及網址見 triggerEvidence。 Pirate Queen 的 Scatter 符號名稱另由原廠產品頁功能圖核對。",
   "evidence": [
     {
       "gameSlug": "storm-of-seth",
@@ -21,14 +31,6 @@
       "gscImpressionsTw": 36
     },
     {
-      "gameSlug": "money-train-2",
-      "provider": "relax-gaming",
-      "url": "https://www.relax-gaming.com/products/casino/moneytrain2",
-      "quote": "3 or more scatters kick-start the adventure in the Money Cart Bonus Round, where players get the help of some of the best crooks in the business: the Collector, the Payer, and the Sniper! Persistent characters activate with each spin while the un-persistent run out of steam after a single activation - until the Necromancer turns up to bring them back to life! 3 spins get players started in the Bonus Round, with the chance of winning more with every symbol that lands.",
-      "freeGameTrigger": "出現 3 個以上 Scatter 觸發 Money Cart Bonus Round，起始有 3 次旋轉；每次有符號落下都有機會增加旋轉次數。",
-      "gscImpressionsTw": 19
-    },
-    {
       "gameSlug": "mahjong-ways",
       "provider": "pg-soft",
       "url": "https://www.pgsoft.com/uploads/Games/Pdf/MahjongWays_Gameinformation_ZH.pdf",
@@ -40,6 +42,7 @@
       "gameSlug": "golden-empire",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/103?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/103?showGame=true",
       "quote": "During Free Games, elimination leads to multiplier accumulation, and the excitement knows no bounds—the multiplier is unlimited!",
       "freeGameTrigger": "Free Games 期間，消除符號會累積倍數，倍數可持續疊加。",
       "gscImpressionsTw": 16
@@ -88,6 +91,7 @@
       "gameSlug": "super-ace",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/49?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/49?showGame=true",
       "quote": "Would you like supreme, amazing, and consecutive winning? Accumulated multipliers via elimination of consecutive winning that will be the more the better！ Free Game is no exception and double multipliers than the main game！",
       "freeGameTrigger": "Free Game 沿用連續消除累積倍數的機制，倍率為主遊戲的 2 倍。",
       "gscImpressionsTw": 12
@@ -113,7 +117,7 @@
       "provider": "relax-gaming",
       "url": "https://www.relax-gaming.com/products/casino/attila",
       "quote": "With 6 feud features, this ancient rivalry gets a lot more interesting. Landing a Hun or Roman Wild triggers Respins, where Wilds are both sticky and walking. When opposing Wilds come face-to-face, the Small Battle Free Spins round breaks out, with a 2x2 Wild. If Attila and Aetius enter the battlefield, 2-15 Wilds are shot at he reels and Walking Wild Respins begin. If, however, one of the generals triggers Respins in the Base Game and the character's opposing leader appears, then a Bit Battle Free Spins round erupts, with a 3x3 Wild that is worth its weight in gold. So prepare for battle, your game could go down in history!",
-      "freeGameTrigger": "敵對 Wild 相遇時觸發有 2×2 Wild 的 Small Battle Free Spins；若一名將領在主遊戲觸發 Respins 後，敵方將領也出現，則進入有 3×3 Wild 的大型戰鬥免費旋轉。",
+      "freeGameTrigger": "敵對 Wild 相遇時觸發有 2×2 Wild 的 Small Battle Free Spins；若一名將領在主遊戲觸發 Respins 後，敵方將領也出現，則進入有 3×3 Wild 的 Bit Battle Free Spins。",
       "gscImpressionsTw": 7
     },
     {
@@ -160,6 +164,7 @@
       "gameSlug": "devil-fire-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/193?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/193?showGame=false",
       "quote": "Yet, the excitement doesn't end there. During the free games (triggered between the 2nd and 4th rounds), each Little Devil landed has a chance to expand and get more Little Devils. In addition to raising your chances of winning, symbol expansion also brings bonuses that multiply your payout.",
       "freeGameTrigger": "Free Games 期間，每個落下的 Little Devil 都有機會擴展並增加 Little Devil，擴展時也可能帶來倍數加成。",
       "gscImpressionsTw": 3
@@ -200,6 +205,7 @@
       "gameSlug": "sun-of-egypt-4",
       "provider": "3-oaks-gaming",
       "url": "https://3oaks.com/api/v1/games/sun_of_egypt_4",
+      "productPageUrl": "https://3oaks.com/game/sun_of_egypt_4",
       "quote": "The BONUS ACCUM MECHANIC adds to the dynamism of the action. Every Sun Symbol that lands fills up a special meter, and when it's full, players get access to the HOLD & WIN BONUS. To top it all off, the FREE SPINS offer more BONUS and BOOST SYMBOLS, with the BONUS ACCUM MECHANIC active throughout.",
       "freeGameTrigger": "Free Spins 期間會出現更多 Bonus 與 Boost 符號，Bonus Accum 機制也會持續運作。",
       "gscImpressionsTw": 3
@@ -217,7 +223,7 @@
       "provider": "relax-gaming",
       "url": "https://www.relax-gaming.com/news/2024/06/relax-gaming-welcomes-players-to-the-jungle-in-epic-release-ancient-tumble",
       "quote": "Should players destroy all stone blocks during base gameplay six free spins will be automatically triggered in one of four different base game modes. Free Spin modes include Classic Free Spins, Coin Free Spins, Colossal Free Spins and Multiplier Ladder Free Spins. Classic Free Spins see multiplier and extra spins stone blocks present on the reels awarding up to three additional spins when destroyed. Coin Free Spins see up to 14 coin stone blocks appear in every single spin with coin multipliers also landing. Colossal Free Spins see colossal versions of normal symbols land on the reels, ranging from 2x2 to 5x5 in size. Multiplier Ladder Free Spins sees players work their way up a multiplier ladder after every single winning spin up to a maximum of x100. Reaching x10, x20 or x50 will award players with one additional spin, reaching x100 awards two spins. Any spin may randomly become a golden spin, this sees players have an increased chance to win. Should all stone blocks be destroyed, Super Free Spins are triggered, these contain features from all the regular Free Spins options.",
-      "freeGameTrigger": "主遊戲打碎所有石塊可觸發 6 次免費旋轉，進入 Classic、Coin、Colossal 或 Multiplier Ladder 模式；金色旋轉中打碎所有石塊則觸發結合各模式的 Super Free Spins。",
+      "freeGameTrigger": "主遊戲打碎所有石塊可觸發 6 次免費旋轉，進入 Classic、Coin、Colossal 或 Multiplier Ladder 模式；打碎所有石塊也可觸發結合各一般免費旋轉模式特色的 Super Free Spins。",
       "gscImpressionsTw": 2
     },
     {
@@ -240,6 +246,7 @@
       "gameSlug": "devil-fire-twins",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/593?lang=zh-CN",
+      "productPageUrl": "https://jiligames.com/PlusIntro/593?showGame=false",
       "quote": "红蓝小恶魔齐上阵！ Wild收集金币赢奖金，双魔出现还能奖金加倍，Free Game持续收集不间断！",
       "freeGameTrigger": "Free Game 期間，Wild 會持續收集金幣。",
       "gscImpressionsTw": 2
@@ -344,6 +351,7 @@
       "gameSlug": "sweet-magic",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/394?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/394?showGame=false",
       "quote": "Each match increases your power, starting at X2 and progressing to X4, X8, and even reaching the ultimate X128! In the Free Game (FG) mode, multipliers accumulate without resetting, and each match randomly generates new WILDs, helping you unlock the ultimate secrets of candy magic.",
       "freeGameTrigger": "Free Game 期間，連消累積的倍數會保留，每次配對還會隨機生成新的 Wild。",
       "gscImpressionsTw": 1
@@ -352,6 +360,7 @@
       "gameSlug": "trial-of-phoenix",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/208?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/208?showGame=false",
       "quote": "In the free game, at the end of each game, a winning symbol is randomly selected and upgraded to a more advanced symbol, and there is a chance to eliminate the winning symbol again, just like the rebirth of a phoenix, giving you another chance to win.",
       "freeGameTrigger": "Free Game 期間，每局結束時會隨機將一種得分符號升級，該符號有機會再次消除。",
       "gscImpressionsTw": 1
@@ -360,6 +369,7 @@
       "gameSlug": "wild-ace-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/181?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/181?showGame=false",
       "quote": "The free game also comes with a multiplier to double your winnings and make it even easier to win.",
       "freeGameTrigger": "Free Game 期間，得分以 2 倍計算。",
       "gscImpressionsTw": 1
@@ -368,6 +378,7 @@
       "gameSlug": "wild-racer",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/166?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/166?showGame=false",
       "quote": "Free games, sticky wilds appear, and the old driver will never get out of the car! Run with you to the end! Every time there are 3 cars, the number of free rounds +3, up to +9 rounds",
       "freeGameTrigger": "免費遊戲中會出現 Sticky Wild；每出現 3 台車就追加 3 回合，最多追加 9 回合。",
       "gscImpressionsTw": 1
@@ -400,6 +411,7 @@
       "gameSlug": "agent-ace",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/115?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/115?showGame=false",
       "quote": "The free game will definitely trigger the \"Ace Agent\" specification, which will increase the number of Wilds. After collecting the specified number of Wilds you can replace the specified symbols with \"Golden Wilds\" until the end of the free game to increase the number of rounds. That way you can't stop winning and gain big rewards!",
       "freeGameTrigger": "免費遊戲必定啟動 Ace Agent，增加 Wild 數量；收集指定數量的 Wild，可將指定符號換成 Golden Wild 並追加回合。",
       "gscImpressionsTw": 0
@@ -424,6 +436,7 @@
       "gameSlug": "aztec-priestess",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/209?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/209?showGame=false",
       "quote": "In the free rounds, along with the Mystery Symbols, you may also receive Multipliers, which, when accumulated, have limitless potential for amazing bonuses. By eliminating symbols, your multiplier along with your winnings will keep growing.",
       "freeGameTrigger": "免費回合中可能出現 Mystery Symbols 與倍數；消除符號會累積倍數。",
       "gscImpressionsTw": 0
@@ -440,6 +453,7 @@
       "gameSlug": "bao-boon-chin-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/36?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/36?showGame=false",
       "quote": "Each reel of Wilds triggered in the Free Games will receive +1 extra multiplier.",
       "freeGameTrigger": "Free Games 期間，每觸發一整輪 Wild，得分倍數加 1。",
       "gscImpressionsTw": 0
@@ -488,6 +502,7 @@
       "gameSlug": "bng-lady-fortune",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/lady_fortune",
+      "productPageUrl": "https://3oaks.com/game/lady_fortune",
       "quote": "The FREE SPINS round brings added excitement, as all the MULTIPLIERS that land contribute to a PROGRESSIVE TOTAL MULTIPLIER. This MULTIPLIER grows throughout the round, never resetting at the end of each cascade.",
       "freeGameTrigger": "Free Spins 期間，落下的倍數符號會加入 Progressive Total Multiplier，消除結束時仍保留累積值。",
       "gscImpressionsTw": 0
@@ -496,6 +511,7 @@
       "gameSlug": "bng-lucky-penny",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/lucky_penny",
+      "productPageUrl": "https://3oaks.com/game/lucky_penny",
       "quote": "The gaming thrill peaks during the FREE SPINS. Here, each MULTIPLIER that lands contributes to the TOTAL MULTIPLIER that keeps growing throughout the round. Players can also purchase a round of FREE SPINS or even SUPER FREE SPINS with a minimum MULTIPLIER of x10!",
       "freeGameTrigger": "Free Spins 期間，每個落下的倍數都會加到 Total Multiplier，並持續累積至回合結束；Super Free Spins 的倍數至少為 10 倍。",
       "gscImpressionsTw": 0
@@ -520,6 +536,7 @@
       "gameSlug": "coin-princess-x1000-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/coin_princess_x1000",
+      "productPageUrl": "https://3oaks.com/game/coin_princess_x1000",
       "quote": "And there’s more! In the FREE SPINS round, MULTIPLIERS become cumulative. Every time one lands during a successful cascade, its value gets added to the TOTAL MULTIPLIER displayed above the reels. This way, the TOTAL MULTIPLIER keeps building up and is applied to every cascade involving a MULTIPLIER SYMBOL for the duration of the round.",
       "freeGameTrigger": "Free Spins 期間，成功消除時落下的倍數會加入 Total Multiplier，累積總倍數套用於含倍數符號的消除。",
       "gscImpressionsTw": 0
@@ -536,6 +553,7 @@
       "gameSlug": "egypt-power-x1000-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/egypt_power_x1000",
+      "productPageUrl": "https://3oaks.com/game/egypt_power_x1000",
       "quote": "Landing four or more SCATTERS triggers FREE SPINS, where every MULTIPLIER from a winning spin adds to a TOTAL MULTIPLIER that builds throughout the feature — offering a powerful boost to win potential.",
       "freeGameTrigger": "出現 4 個以上 Scatter 觸發 Free Spins；得分旋轉中的倍數會持續加入 Total Multiplier。",
       "gscImpressionsTw": 0
@@ -600,6 +618,7 @@
       "gameSlug": "fortune-hook-boom",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/594?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/594?showGame=false",
       "quote": "During Free Games, WILD symbols have a chance to randomly gain extra multipliers, greatly boosting win strength and reward potential!",
       "freeGameTrigger": "Free Games 期間，Wild 有機會隨機附加倍數。",
       "gscImpressionsTw": 0
@@ -608,6 +627,7 @@
       "gameSlug": "gold-rush-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/137?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/137?showGame=false",
       "quote": "You can win great prizes through a variety of minerals, and in the free game, you can also win prizes through WILD locking for continuous winning lines. In addition, for the prize game, every mine quarry that lands means more rewards. In the bonus mode you can stack even higher rewards. Join the gold rush and win great prizes!",
       "freeGameTrigger": "免費遊戲期間，Wild 可鎖定在盤面，並持續參與連線得分。",
       "gscImpressionsTw": 0
@@ -632,6 +652,7 @@
       "gameSlug": "hot-chilli-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/5?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/5?showGame=false",
       "quote": "Hot Chilli collecting mania, unlock super-sized boards now! Collect chilies in the Free Games to unlock the boards, up to four boards at the same time. Bet once and win four times!",
       "freeGameTrigger": "Free Games 期間收集辣椒可解鎖盤面，最多同時開啟 4 個盤面。",
       "gscImpressionsTw": 0
@@ -656,6 +677,7 @@
       "gameSlug": "jungle-king-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/16?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/16?showGame=false",
       "quote": "In a free game, the King of Jungle arrives at the city but encounters aerial attacks. Counter these attacks and bring down the aircrafts. The more aircrafts you down, the higher your multiplier! Also, you get additional free games. The more you play, the bigger your multiplier. Come challenge the King of Jungle!",
       "freeGameTrigger": "Free Game 期間可擊落飛機提高倍數，並有機會獲得額外免費遊戲。",
       "gscImpressionsTw": 0
@@ -664,6 +686,7 @@
       "gameSlug": "king-arthur-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/214?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/214?showGame=false",
       "quote": "When the VS symbol appears in a free game, VS will definitely expand and come with a bonus multiplier. The bonus multiplier won by Wanjia is determined by the \"Duel\". If King Arthur wins, he will get a higher multiplier to win the grand prize!",
       "freeGameTrigger": "Free Game 中出現 VS 符號時，該符號會擴展並附帶由 Duel 結果決定的倍數。",
       "gscImpressionsTw": 0
@@ -672,6 +695,7 @@
       "gameSlug": "little-farm-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/little_farm",
+      "productPageUrl": "https://3oaks.com/game/little_farm",
       "quote": "But that’s not all! If players unlock the FREE SPINS game, they’ll step into a serene night on the farm, with the vigilant Dog keeping watch. Throughout this round, the Dog WILD remains on the reels, shifting to a new position with each spin. When the Fox Symbol appears, the Dog transforms into a WALKING WILD, chasing the Fox and leaving WILDS behind.",
       "freeGameTrigger": "Free Spins 期間，Dog Wild 每次旋轉會移動；狐狸出現時，狗會變成 Walking Wild 追逐狐狸並留下 Wild。",
       "gscImpressionsTw": 0
@@ -688,6 +712,7 @@
       "gameSlug": "lucky-penny-2-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/lucky_penny_2",
+      "productPageUrl": "https://3oaks.com/game/lucky_penny_2",
       "quote": "Landing at least four SCATTERS triggers FREE SPINS. In this round, any MULTIPLIER from a winning spin gets added to a TOTAL MULTIPLIER that keeps growing throughout the feature. In select markets (excluding the UK), players can also opt to buy access to FREE SPINS — or SUPER FREE SPINS, where any MULTIPLIER that may appear carries a minimum value of x10.",
       "freeGameTrigger": "出現 4 個以上 Scatter 觸發 Free Spins；得分旋轉中的倍數會持續加入 Total Multiplier。",
       "gscImpressionsTw": 0
@@ -696,6 +721,7 @@
       "gameSlug": "magic-lamp-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/108?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/108?showGame=false",
       "quote": "Play free games in the palace. So long as Aladdin rubs the lantern, its genie will grant you lots of winnings regardless of whether you get a line! The number of genies will determine how many chances you get at scoring a prize. And the number of Aladdin’s WILDs will determine your multiplied winnings.",
       "freeGameTrigger": "Free Games 期間，精靈數量決定得分機會，阿拉丁 Wild 的數量決定得分倍數。",
       "gscImpressionsTw": 0
@@ -704,6 +730,7 @@
       "gameSlug": "master-tiger",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/176?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/176?showGame=false",
       "quote": "The starting multiplier of the free game is X3! You will receive a multiplier every time you win and boost your payout!",
       "freeGameTrigger": "Free Game 起始倍數為 3 倍，每次得分都會獲得倍數。",
       "gscImpressionsTw": 0
@@ -712,6 +739,7 @@
       "gameSlug": "mayan-empire-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/135?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/135?showGame=false",
       "quote": "Gain a variety of symbols to get bonuses. Enter the Free Game to easily match the large symbols of multiple lines to win great prizes. You also have the opportunity to enter the special game in the Free Game! If you get a whole board in the special game, you can play it again, and if you keep gaining whole boards, you can keep getting free spins to gain bonuses.",
       "freeGameTrigger": "Free Game 中有機會進入特殊遊戲；在特殊遊戲中湊滿全盤即可重玩，持續湊滿全盤可再得免費旋轉。",
       "gscImpressionsTw": 0
@@ -720,6 +748,7 @@
       "gameSlug": "medusa-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/101?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/101?showGame=false",
       "quote": "Medusa is a well-known snake-haired demoness, a combination of beauty, fame, wealth and other desirable elements. Come conquer Medusa to achieve an extraordinary life. The higher the bet, the higher the Symbol payout, and there are two free games to choose from! Collect various Scatter in Step by Step to win the big prize. Free spins to remove low-level Symbols. Special Medusa symbols will also land in the free games to increase your payout.",
       "freeGameTrigger": "可從 2 種免費遊戲中選擇；免費遊戲期間會出現提高得分的特殊 Medusa 符號。",
       "gscImpressionsTw": 0
@@ -728,6 +757,7 @@
       "gameSlug": "mega-ace-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/134?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/134?showGame=false",
       "quote": "Gain multipliers when you eliminate. The more combo multipliers you get, the higher the combo multiplier, X1, X2, X3, X4, X5 for the base game, and X2, X4, X6, X8 for the free game, up to X10!!!",
       "freeGameTrigger": "Free Game 期間，消除連擊依序套用 2、4、6、8 倍，最高 10 倍。",
       "gscImpressionsTw": 0
@@ -736,6 +766,7 @@
       "gameSlug": "more-magic-apple-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/more_magic_apple",
+      "productPageUrl": "https://3oaks.com/game/more_magic_apple",
       "quote": "And that’s not all! The slot also features FREE SPINS with MULTIPLIER WILDS. Plus, the BONUS ACCUM MECHANIC increases the likelihood of triggering the respin game.",
       "freeGameTrigger": "Free Spins 期間有 Multiplier Wilds。",
       "gscImpressionsTw": 0
@@ -752,6 +783,7 @@
       "gameSlug": "party-night-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/76?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/76?showGame=false",
       "quote": "Also, there is the bartending mini-game that determines the number of rounds and multipliers of your free game. You can trigger up to 250 rounds!",
       "freeGameTrigger": "調酒小遊戲會決定免費遊戲回合數及倍數，最多可觸發 250 回合。",
       "gscImpressionsTw": 0
@@ -760,6 +792,7 @@
       "gameSlug": "pharaoh-treasure-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/85?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/85?showGame=false",
       "quote": "The maximum 7X6 variable reels with 117649 lines, continuous elimination multiplies the winning multiplier, and creates big prizes and different surprises every time. In the free game, Scarab awards you free games and guarantees the minimum number of lines, so it's easy to get big prizes with multiple links.",
       "freeGameTrigger": "Free Game 中，Scarab 可追加免費遊戲並保證最低連線數。",
       "gscImpressionsTw": 0
@@ -768,9 +801,15 @@
       "gameSlug": "pirate-queen-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/164?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/164?showGame=false",
       "quote": "And when you enter the free game, the board may randomly display bomb symbols. Fill your cannon cartridge, and the winning for each round will be multiplied by all bombs.",
-      "freeGameTrigger": "Free Game 期間，盤面有機會出現炸彈符號，炸彈可為該回合得分加乘。",
-      "gscImpressionsTw": 0
+      "freeGameTrigger": "骷髏海盜 Scatter 可觸發免費旋轉；Free Game 期間，盤面有機會出現炸彈符號，炸彈可為該回合得分加乘。",
+      "gscImpressionsTw": 0,
+      "triggerEvidence": {
+        "url": "https://jiligames.com/api/games/164?lang=zh-CN",
+        "quote": "危险的骷髅海盗会将你们卷入激烈战斗的免费游戏内",
+        "imageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KiVnsRH1xTI1ZQYR6le0JryUm4n4wtdPqCmkK6ME.png"
+      }
     },
     {
       "gameSlug": "ragnarok-40k-slotmill",
@@ -792,9 +831,14 @@
       "gameSlug": "safari-mystery",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/377?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/377?showGame=false",
       "quote": "Free Games: As long as there are still mystery symbols on the field, you can spin for free indefinitely",
-      "freeGameTrigger": "Free Games 期間，只要盤面仍有 Mystery Symbols，就可以繼續免費旋轉。",
-      "gscImpressionsTw": 0
+      "freeGameTrigger": "出現 Scatter 可觸發免費遊戲；Free Games 期間，只要盤面仍有 Mystery Symbols，就可以繼續免費旋轉。",
+      "gscImpressionsTw": 0,
+      "triggerEvidence": {
+        "url": "https://jiligames.com/api/games/377?lang=zh-CN",
+        "quote": "SCATTER出现进入免费游戏，"
+      }
     },
     {
       "gameSlug": "sands-of-eternity-slotmill",
@@ -824,6 +868,7 @@
       "gameSlug": "sweet-land-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/198?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/198?showGame=false",
       "quote": "In this game, you'll face a super-sized 7x7 board, and your mission is to remove candies to rack up multipliers. Get ready for a sugar rush as you eliminate candies with enthusiasm. What's even better? In the free game mode, the multiplier accumulates without resetting, so the longer you play, the more thrilling and rewarding the experience becomes!",
       "freeGameTrigger": "Free Game 期間，消除糖果累積的倍數會保留。",
       "gscImpressionsTw": 0
@@ -848,6 +893,7 @@
       "gameSlug": "thor-x-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/130?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/130?showGame=false",
       "quote": "Do you want to gain the Treasure of Asgard? Through the continuous elimination rewards, you gain more Free Games. The more eliminations the more games you play, and the more rounds you can get in the Free Game, and the more rewards you win. In addition, there is also a bonus game - the Yellow Spirit of the Gods. Show your courage and swing your weapon at the Fenrir Wolf to get exclusive rewards!",
       "freeGameTrigger": "Free Game 期間，持續消除符號可獲得更多免費回合。",
       "gscImpressionsTw": 0
@@ -888,6 +934,7 @@
       "gameSlug": "world-cup-jili",
       "provider": "jili-games",
       "url": "https://jiligames.com/api/games/146?lang=en-US",
+      "productPageUrl": "https://jiligames.com/PlusIntro/146?showGame=false",
       "quote": "In the free game, you can randomly get a multiplier of winning points in each game. With big symbols and superb technical football stars, you can score a goal. Excess bonuses are waiting for you. Enjoy the enthusiasm and excitement of the World Cup Football game perfectly!",
       "freeGameTrigger": "Free Game 期間，每局都可能隨機獲得得分倍數。",
       "gscImpressionsTw": 0
@@ -896,6 +943,7 @@
       "gameSlug": "bng-sun-of-egypt",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/sun_of_egypt",
+      "productPageUrl": "https://3oaks.com/game/sun_of_egypt",
       "quote": "Another standout feature is FREE SPINS, triggered by three SCATTERS SYMBOLS. During this mode, only high-value symbols are present, adding additional winning opportunities. Players can win ten more FREE SPINS by scoring an extra three SCATTERS while the feature is going on.",
       "freeGameTrigger": "出現 3 個 Scatter 觸發 Free Spins，期間只出現高價符號；再次出現 3 個 Scatter 可再加 10 次免費旋轉。",
       "gscImpressionsTw": 0
@@ -904,6 +952,7 @@
       "gameSlug": "bng-tiger-jungle",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/tiger_jungle",
+      "productPageUrl": "https://3oaks.com/game/tiger_jungle",
       "quote": "Landing three Temple SCATTERS triggers eight FREE SPINS, where Tiger WILDS become locked in place. Plus, if at least one sticky WILD SYMBOL lands on every reel, players will be rewarded with five extra FREE SPINS.",
       "freeGameTrigger": "出現 3 個神廟 Scatter，觸發 8 次免費旋轉，Tiger Wild 會鎖定；每個轉輪至少有 1 個 Sticky Wild 時，可再得 5 次。",
       "gscImpressionsTw": 0
@@ -936,9 +985,14 @@
       "gameSlug": "rio-gems-bng",
       "provider": "bng-3-oaks-catalog",
       "url": "https://3oaks.com/api/v1/games/rio_gems",
+      "productPageUrl": "https://3oaks.com/game/rio_gems",
       "quote": "To add even more excitement and winning potential, the game offers FREE SPINS with only top-paying symbols in play.",
-      "freeGameTrigger": "Free Spins 期間只會出現高價符號。",
-      "gscImpressionsTw": 0
+      "freeGameTrigger": "出現 3 個鼓 Scatter 觸發 8 次免費旋轉；期間只會出現高價與特殊符號。",
+      "gscImpressionsTw": 0,
+      "triggerEvidence": {
+        "url": "https://bng.games/api/games/rio_gems",
+        "quote": "3 Drums will be your ticket to 8 Free Spins, where only top-paying and special symbols are invited."
+      }
     }
   ]
 }

@@ -5,7 +5,7 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "Free Games 期間，只要盤面仍有 Mystery Symbols，就可以繼續免費旋轉。"
+freeGameTrigger: "出現 Scatter 可觸發免費遊戲；Free Games 期間，只要盤面仍有 Mystery Symbols，就可以繼續免費旋轉。"
 summary: JILI 官方將 Safari Mystery 列為 Slot，標示 40 Lines、最高 10,000 倍，並介紹 Mystery Symbols、Lion King、Multiplier 與免費旋轉。
 volatilityOriginal: MED
 maxWinMultiplier: 10000

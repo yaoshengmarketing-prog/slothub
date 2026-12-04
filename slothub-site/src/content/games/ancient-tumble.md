@@ -5,7 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
-freeGameTrigger: "主遊戲打碎所有石塊可觸發 6 次免費旋轉，進入 Classic、Coin、Colossal 或 Multiplier Ladder 模式；金色旋轉中打碎所有石塊則觸發結合各模式的 Super Free Spins。"
+freeGameTrigger: "主遊戲打碎所有石塊可觸發 6 次免費旋轉，進入 Classic、Coin、Colossal 或 Multiplier Ladder 模式；打碎所有石塊也可觸發結合各一般免費旋轉模式特色的 Super Free Spins。"
 summary: Relax Gaming 的 6×6、最高 46,656 Ways 連鎖作品；官方資料確認五種 Free Spins 模式、50×／400× Buy Feature 選項與 10,000× 上限。RTP 版本與波動度保留二級來源及其差異，不假裝成原廠統一尺度。
 rtpVariants: [96.1, 94]
 volatilityOriginal: "Secondary sources conflict: High (AboutSlots); Medium to High (OLBG)"

@@ -5,7 +5,7 @@ relatedGames: []
 provider: relax-gaming
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "敵對 Wild 相遇時觸發有 2×2 Wild 的 Small Battle Free Spins；若一名將領在主遊戲觸發 Respins 後，敵方將領也出現，則進入有 3×3 Wild 的大型戰鬥免費旋轉。"
+freeGameTrigger: "敵對 Wild 相遇時觸發有 2×2 Wild 的 Small Battle Free Spins；若一名將領在主遊戲觸發 Respins 後，敵方將領也出現，則進入有 3×3 Wild 的 Bit Battle Free Spins。"
 summary: Relax Gaming 的 20 Fixed Lines 老虎機；官方產品頁確認 Hun／Roman Wild 會觸發黏著、移動 Wild Respins，並有兩種 Battle Free Spins。官方頁未列 RTP、波動度與最高倍數，因此保留缺值。
 winMechanism: paylines
 winCount: 20
