@@ -1726,6 +1726,72 @@
   "games": [
     {
       "queueIds": [
+        "Q00283"
+      ],
+      "officialName": "Fruits Fever 5 lines",
+      "officialPageUrl": "https://bng.games/game/fruits_fever_5_lines/",
+      "officialImageUrl": "https://bng.games/media/public/fruits_fever_5_lines/fruits_fever_5_lines_banner_jifnc.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "水果狂熱5線",
+        "水果狂热5线"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-05 BNG English and Asia exact APIs HTTP 200 agree on ID fruits_fever_5_lines and release date 2025-08-12. Official JPEG HTTP 200, SHA256 c6733eea5be82eaf73337173ea739e2ec021ea153d36aa2b30a9d17393bfead5. 3 Oaks exact API HTTP 404; official title search HTTP 200 with no matches. Reviewed 108 items across 11 official catalog pages. Playson catalog, news, sitemap and candidate https://playson.com/en/game/fruits-fever-5-lines returned HTTP 403. Original studio cross-check incomplete. BNG exact /play/ HTTP 200 displayed a generic BNG title; gameplay not verified.",
+      "gameId": "fruits_fever_5_lines",
+      "releaseDate": "2025-08-12",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q00289"
+      ],
+      "officialName": "Maya Lock: Break and Win",
+      "officialPageUrl": "https://bng.games/game/maya_lock/",
+      "officialImageUrl": "https://bng.games/media/public/maya_lock/maya_lock_banner_nzbwq.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瑪雅金鎖: 爆金彩",
+        "玛雅金锁: 爆金彩"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-05 BNG English and Asia exact APIs HTTP 200 agree on ID maya_lock and release date 2025-11-25. Official JPEG HTTP 200, SHA256 fb21cb5d9279a0d13de86400f1e3d939e07799a9b4013d8d6513fdacc40e4ea4. 3 Oaks exact API HTTP 404; official title search HTTP 200 with no matches. Reviewed 108 items across 11 official catalog pages. Playson catalog, news, sitemap and candidate https://playson.com/en/game/maya-lock-break-and-win returned HTTP 403. Original studio cross-check incomplete. BNG exact /play/ HTTP 200 displayed a generic BNG title; gameplay not verified.",
+      "gameId": "maya_lock",
+      "releaseDate": "2025-11-25",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q00292"
+      ],
+      "officialName": "4 Supercharged Clovers: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/4_supercharged_clovers/",
+      "officialImageUrl": "https://bng.games/media/public/4_supercharged_clovers/4_supercharged_clovers_banner_dazip.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4超能幸運草: 集鴻運",
+        "4超能幸运草: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "2026-12-05 BNG English and Asia exact APIs HTTP 200 agree on ID 4_supercharged_clovers and release date 2026-05-28. Official JPEG HTTP 200, SHA256 7fe0cca9d59c9f189d252c55c235aec72b6082da9de90f8d2304af7b590e79e5. 3 Oaks exact API HTTP 404; official title search HTTP 200 with no matches. Reviewed 108 items across 11 official catalog pages. 3 Oaks lists 4 Clover Pots (2026-06-11) and 4 Super Clover Pots (2026-09-10) under different IDs and titles. Playson catalog, news, sitemap and candidate https://playson.com/en/game/4-supercharged-clovers-hold-and-win returned HTTP 403. Original studio cross-check incomplete. BNG exact /play/ HTTP 200 displayed a generic BNG title; gameplay not verified.",
+      "gameId": "4_supercharged_clovers",
+      "releaseDate": "2026-05-28",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
         "Q00274"
       ],
       "officialName": "4 Pots Riches: Hold and Win",
@@ -3337,7 +3403,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.\n2026-12-04 Q00274、Q00275、Q00282 連續三款遇 Playson 官方來源 HTTP 403，無法完成 D0 原開發商交叉核對。依 README C 切換下一家。",
+  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.\n2026-12-04 Q00274、Q00275、Q00282 連續三款遇 Playson 官方來源 HTTP 403，無法完成 D0 原開發商交叉核對。依 README C 切換下一家。\n2026-12-05 Q00283、Q00289、Q00292 連續三款遇 Playson 官方目錄、新聞、網站地圖與候選頁 HTTP 403，D0 原開發商交叉核對待補。依 README C 切換下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
