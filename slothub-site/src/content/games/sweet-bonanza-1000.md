@@ -17,7 +17,8 @@ maxWinLabelOriginal: "Maximum Win: 25,000x"
 reels: 6x5
 rows: 5
 winMechanism: pay-anywhere
-features: [cascading, scatter, free-spins, multiplier]
+bonusBuy: true
+features: ["cascading", "scatter", "free-spins", "multiplier", "bonus-buy"]
 bonusFeatures: [Tumble, Candy Bomb multipliers up to 1,000x, 8 or more matching symbols anywhere, 4+ Scatter triggers 10 Free Spins, 3+ Scatter retriggers 5 Free Spins]
 releaseDate: 2024-06-03
 gameId: "Pragmatic Play gameSymbol: vs20fruitswx"
@@ -30,7 +31,8 @@ sources:
   - { label: Pragmatic Play 官方中文遊戲頁（文字記為 5×5，與英文官方來源衝突）, url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sweet-bonanza-1000/", checkedAt: 2026-08-29 }
   - { label: Pragmatic Play 官方發布稿（續作、6×5、25,000x）, url: https://www.pragmaticplay.com/en/news/pragmatic-play-sweetens-up-candyland-in-sweet-bonanza-1000/, checkedAt: 2026-08-29 }
   - { label: Pragmatic Play 官方作品圖（原始 339×180 PNG；未裁切、未轉檔）, url: https://www.pragmaticplay.com/wp-content/uploads/2024/05/Sweet-Bonanza-1000_339x180.png, checkedAt: 2026-08-29 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20fruitswx/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.pragmaticplay.com/en/games/sweet-bonanza-1000/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-24
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---

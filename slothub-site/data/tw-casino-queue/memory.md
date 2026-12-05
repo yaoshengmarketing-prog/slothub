@@ -60,3 +60,4 @@ PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料�
 - 2026-12-04, Slotmill manual batch 4: verified nine new games and one Cash Pandas duplicate, blocked the unconfirmed Vikings Creed alias, omitted conflicting Emperor’s Rise volatility, and closed six #228 rows.
 - 2026-12-04, Slotmill manual batch 5: added four verified games, blocked two uncertain lobby-name mappings, closed nine #230 rows, and corrected the Chilli Bandits and Coin Quest records.
 - 2026-12-04, Pragmatic Play manual batch 1: verified ten existing games, recorded official rules conflicts and image hashes, and closed four merged Slotmill rows.
+- 2026-12-05, Pragmatic Play manual batch 2: checked ten existing pages, restored the original Sweet Bonanza PNG, logged official source differences, and closed 14 merged rows.
