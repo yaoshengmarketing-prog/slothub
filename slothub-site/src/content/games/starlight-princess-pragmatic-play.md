@@ -13,7 +13,9 @@ rtp: 96.50
 volatilityOriginal: highly-volatile
 volatilityNormalized: high
 winMechanism: pay-anywhere
-features: [cascading, multiplier, scatter, free-spins]
+maxWinMultiplier: 5000
+bonusBuy: true
+features: [cascading, multiplier, scatter, free-spins, bonus-buy]
 bonusFeatures: [Tumble, multiplier symbols 2x-500x, 4+ Scatter, 15 Free Spins, Ante Bet]
 gameId: "vs20starlight"
 releaseDate: 2021-09-23
@@ -26,7 +28,8 @@ sources:
   - { label: Pragmatic Play 官方 Starlight Princess 單款玩法與 Basic Game Info RTP, url: "https://www.pragmaticplay.com/en/games/starlight-princess/", checkedAt: 2026-11-24 }
   - { label: Pragmatic Play 官方發布稿（類型、波動度、玩法與發布日期）, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-delivers-regal-adventure-in-starlight-princess/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方單款作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/08/Starlight-Princess_EN_339x180_01.png", checkedAt: 2026-11-01 }
+  - { label: Pragmatic Play 官方單款遊戲規則, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20starlight/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-11-24, iframeStatus: not-tested, url: "https://demogamesfree-asia.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20starlight&websiteUrl=https://demogamesfree.pragmaticplay.net&jurisdiction=99&lang=zh&cur=USD", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-25
+lastVerifiedAt: 2026-12-04
+updatedAt: 2026-12-04
 ---
