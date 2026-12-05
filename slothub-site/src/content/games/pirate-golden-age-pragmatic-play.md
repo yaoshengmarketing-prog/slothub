@@ -14,6 +14,14 @@ features: [wild, free-spins, multiplier, scatter]
 bonusFeatures: [5x3 grid and twenty paylines, Skull Wilds, Three Bonus symbols trigger Free Spins, Mystery Coins reveal matching symbols and redistribute, Stacked coins on one position grant multipliers, Every five collected coins retrigger one to three spins, Maximum win 3000x]
 gameId: "vs20mtreasure"
 rtpVariants: [96.49]
+reels: "5×3"
+rows: 3
+winCount: 20
+paylines: "20 paylines"
+maxWinMultiplier: 3000
+volatility: high
+volatilityNormalized: high
+releaseDate: 2022-10-06
 image: { src: /assets/games/pirate-golden-age-pragmatic-play.png, alt: Pragmatic Play 官方 Pirate Golden Age 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Pirate-Golden-Age_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
 status: published
@@ -22,7 +30,10 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/pirate-golden-age/", checkedAt: 2026-11-07 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-07 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Pirate-Golden-Age_339x180.png", checkedAt: 2026-11-07 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20mtreasure/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/pirate-golden-age/", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方遊戲發布稿", url: "https://www.pragmaticplay.com/en/news/pragmatic-play-sets-sail-in-pirate-golden-age/", checkedAt: 2026-12-05 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mtreasure", accessType: direct-demo, presentation: external, checkedAt: 2026-11-07, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-07
-updatedAt: 2026-11-07
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---
