@@ -12,6 +12,10 @@ freeGameTrigger: 轉軸任意位置出現至少 3 個 BONUS，觸發免費旋轉
 winMechanism: paylines
 winCount: 50
 paylines: "50 lines"
+rtp: 96.0
+reels: "4×5"
+rows: 5
+releaseDate: "2017-08-29"
 features: [free-spins]
 bonusFeatures: [Royal family symbols stack on every reel, Free Spins include a side choice in the Pixie kingdom]
 gameId: "vs50pixie"
@@ -24,7 +28,10 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/pixie-wings-slot/", checkedAt: 2026-11-12 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-12 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2017/07/thumbs-pt-sitePixie_Wings_330x140px-2-1.png", checkedAt: 2026-11-12 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs50pixie/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方遊戲發布稿", url: "https://www.pragmaticplay.com/en/news/pixie-wings-launches/", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e7%b2%be%e7%81%b5%e7%bf%85%e8%86%80/", checkedAt: 2026-12-05 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50pixie&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-12, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-12
-updatedAt: 2026-11-12
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---
