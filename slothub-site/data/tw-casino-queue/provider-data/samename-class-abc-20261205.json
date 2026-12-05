@@ -1,0 +1,957 @@
+{
+  "provider": "Same-name classification (multiple providers)",
+  "harvestedAt": "2026-12-05",
+  "catalogSources": [
+    "https://developer.slotmill.com/gamelist/assets/game-info.js",
+    "https://site.cq9gaming.com/en/games"
+  ],
+  "games": [],
+  "evidenceScope": "Cross-provider queue decisions are recorded in reviews. The provider-owned harvest index remains the source of existing queueId registrations.",
+  "reviews": [
+    {
+      "queueId": "Q02500",
+      "priorClass": "C",
+      "queueProvider": "Slotmill",
+      "lobbyName": "亡命之徒",
+      "matchedSlug": "wanted-dead-or-a-wild",
+      "queueState": "blocked",
+      "officialName": "Outlaws",
+      "officialNameZhHant": "不法之徒",
+      "gameId": "19008",
+      "officialReleaseDate": "2020-12-14",
+      "rtp": 96.03,
+      "rtpVariants": [],
+      "volatility": "Medium-High",
+      "maxWin": 5000,
+      "matchNote": "Slotmill’s developer table maps outlaws to 19008. Hacksaw uses 1067 for a separate 15-line game with DuelReels and distinct artwork.",
+      "image": {
+        "url": "https://cms.slotmill.com/uploads/outlaws_logo_924286ea09.png",
+        "sha256": "7547689bcddcf3c04aeef6a192df4a62c2ace96fe55b36a3f60bf36fc539c64e"
+      },
+      "otherGameImage": {
+        "url": "https://www-live.hacksawgaming.com/casino_thumbnails/1067_hero_DESKTOP.png",
+        "sha256": "1622c865b377f1a4242bf74799530b2dad892cf73c5483c63512850d4923c40d",
+        "localPath": "/assets/games/wanted-dead-or-a-wild.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×3 grid",
+        "20 fixed paylines",
+        "96.03% RTP",
+        "Medium-High volatility",
+        "5,000× total-bet maximum",
+        "Dynamite Blast reveals adjacent prizes",
+        "Moving Crosshair increases Sticky Wild multipliers"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://slotmill.com/games/outlaws",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.slotmill.com/gamelist/assets/game-info.js",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.hacksawgaming.com/games/wanted-dead-or-a-wild",
+          "httpStatus": 200
+        }
+      ],
+      "officialGameKey": "outlaws",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q02533",
+      "priorClass": "A",
+      "queueProvider": "Slotmill",
+      "lobbyName": "鴻運熊貓",
+      "matchedSlug": "fortune-pandas-slotmill",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:fortune-pandas-slotmill",
+      "officialName": "Fortune Pandas",
+      "officialNameZhHant": "鴻運熊貓",
+      "gameId": "19059",
+      "officialReleaseDate": "2025-03-25",
+      "rtp": 96.01,
+      "volatility": null,
+      "maxWin": 6688,
+      "matchNote": "The developer table resolves Fortune Pandas as 19059 for 96.01% and 19060 for 94.03%.",
+      "image": {
+        "url": "https://cms.slotmill.com/uploads/game_Logo_Medium_ce4b26d0b7.png",
+        "sha256": "e4711b74bccd4c04f407180ba7671bac9a9d1cbf37144cab096838642fce7630",
+        "localPath": "/assets/games/fortune-pandas-slotmill.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×4 grid",
+        "20 paylines",
+        "96.01% and 94.03% RTP variants",
+        "Three Bonus symbols trigger Free Spins",
+        "Coin selects Sticky or Stacked Wilds, or both",
+        "6,688× maximum"
+      ],
+      "conflicts": [
+        "Product page calls volatility High and the developer table says Medium-High. Product page describes Sticky/Stacked Wilds, while the developer table labels its bonus features Sticky/Nudging Wild. Kept existing fields."
+      ],
+      "officialSources": [
+        {
+          "url": "https://slotmill.com/games/fortune-pandas",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.slotmill.com/gamelist/assets/game-info.js",
+          "httpStatus": 200
+        }
+      ],
+      "officialGameKey": "fortune-pandas"
+    },
+    {
+      "queueId": "Q02647",
+      "priorClass": "B",
+      "queueProvider": "PT(Playtech)",
+      "lobbyName": "開球",
+      "matchedSlug": "spinions-game-day",
+      "queueState": "blocked",
+      "blockerCategory": "duplicate-ambiguous",
+      "matchNote": "Quickspin confirms Spinions Game Day with 5×3, 10 paylines and Passing Wilds. No exact official source ties 開球 under the Playtech lobby label to this particular game. Parent-brand association cannot resolve an individual game.",
+      "candidateImage": {
+        "url": "https://quickspin.com/wp-content/uploads/2022/06/Spinions_GameDay_Quickspin.com_1300x520.png",
+        "sha256": "085deac8358ed658209ca2770d63eeeef4fe6ad034ca9c2f9ee2d2fd5dc69f03",
+        "localPath": "/assets/games/spinions-game-day.png",
+        "byteIdentical": true
+      },
+      "officialSources": [
+        {
+          "url": "https://quickspin.com/slots/spinions-game-day/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.playtech.com/quickspin-live-launch-second-game-sticky-bandits-roulette-live-following-success-with-big-bad-wolf-live/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://quickspin.com/zh-hans/slots/spinions-game-day/",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://clientarea.quickspin.com/wp-content/uploads/2022/08/Spinions_Game_Day_Game_Sheet_96_94_87.pdf",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q04690",
+      "priorClass": "C",
+      "queueProvider": "SimplePlay",
+      "lobbyName": "財神到",
+      "matchedSlug": "god-of-wealth-rsg",
+      "queueState": "blocked",
+      "officialName": "Cai Shen Dao",
+      "officialNameZhHant": "財神到",
+      "gameId": "EG-SLOT-A029",
+      "officialReleaseDate": "2019-07-01",
+      "rtp": 96.09,
+      "rtpVariants": [],
+      "volatility": "Medium",
+      "maxWin": null,
+      "matchNote": "SimplePlay’s exact Chinese and English pages use EG-SLOT-A029 and list 243 ways. RSG’s separate ID 27 lists 40 paylines and a different Free Game feature.",
+      "image": {
+        "url": "https://www.simpleplay.com/img/banner/banner_EG-SLOT-A029.jpg",
+        "sha256": "b2069b369ae6328d7b9826b6d729c624ad3145791d05fc2a745cede6275ae8a1"
+      },
+      "otherGameImage": {
+        "url": "https://www.rsg-games.com/assets/images/games/27/slot-GodofWealth-rsg-detail-banner-desktop-bg.webp",
+        "sha256": "a2d76db72241016daecee31b77d6584abd7b9e52f95f31bd515d20084218ecfa",
+        "localPath": "/assets/games/god-of-wealth-rsg.webp",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×3 grid",
+        "243 ways",
+        "96.09% RTP",
+        "Medium volatility",
+        "Up to 20 Free Spins",
+        "Each Wild can award up to 20× total bet during Free Spins"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.simpleplay.com/Slot/Cai-Shen-Dao?culture=zh-CN",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.rsg-games.com/zh-TW/games_detail_27.html",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Cai-Shen-Dao?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Cai-Shen-Dao?culture=zh-TW&ui-culture=zh-TW",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Bomber-Squad?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A029/en-US/desktop",
+          "httpStatus": 200
+        }
+      ],
+      "releaseDateEvidence": "Exact product page labels 1/7/2019 as Launch Date. The same English template prints 29/07/2020 for Bomber Squad, establishing day/month/year.",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q04691",
+      "priorClass": "C",
+      "queueProvider": "SimplePlay",
+      "lobbyName": "宙斯",
+      "matchedSlug": "zeus-cq9",
+      "queueState": "blocked",
+      "officialName": "Zeus",
+      "officialNameZhHant": "宙斯",
+      "gameId": "EG-SLOT-A036",
+      "officialReleaseDate": "2019-07-01",
+      "rtp": 94.22,
+      "rtpVariants": [],
+      "volatility": "Very High",
+      "maxWin": null,
+      "matchNote": "SimplePlay lists code EG-SLOT-A036 and 720 ways. CQ9 catalog ID 64 has distinct artwork and a different Wild feature.",
+      "image": {
+        "url": "https://www.simpleplay.com/img/banner/banner_EG-SLOT-A036.jpg",
+        "sha256": "a613a7fe0582cd3993bc829b37c77fe3197cf671ef4b8b472b1d87607b3cf481"
+      },
+      "otherGameImage": {
+        "url": "https://images.hfyali.com/cherry/background/GkFAfMmm.jpg",
+        "sha256": "9381f4f4ba31c3d736a69824784b51e9764dcb0ce6375321185cbea37a15e98a",
+        "localPath": "/assets/games/zeus-cq9.jpg",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "3–4–5–4–3 layout",
+        "720 ways",
+        "94.22% RTP",
+        "Very High volatility",
+        "Free Game Feature",
+        "Wild Lock Re-Spin on reel three",
+        "Selectable pay direction"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.simpleplay.com/Slot/Zeus?culture=zh-CN",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://site.cq9gaming.com/en/games",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Zeus?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Zeus?culture=zh-TW&ui-culture=zh-TW",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Bomber-Squad?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A036/en-US/desktop",
+          "httpStatus": 200
+        }
+      ],
+      "releaseDateEvidence": "Exact product page labels 1/7/2019 as Launch Date. The same English template prints 29/07/2020 for Bomber Squad, establishing day/month/year.",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q04694",
+      "priorClass": "C",
+      "queueProvider": "SimplePlay",
+      "lobbyName": "招財貓",
+      "matchedSlug": "lucky-neko-pg-soft",
+      "queueState": "blocked",
+      "officialName": "Fortune Cat",
+      "officialNameZhHant": "招財貓",
+      "gameId": "EG-SLOT-A021",
+      "officialReleaseDate": "2019-07-01",
+      "rtp": 96.29,
+      "rtpVariants": [],
+      "volatility": "Mid to High",
+      "maxWin": null,
+      "matchNote": "SimplePlay’s code is EG-SLOT-A021. PG SOFT’s distinct Lucky Neko uses game ID 89 and a six-reel layout. The latter uses 招財貓 as a lobby alias.",
+      "image": {
+        "url": "https://www.simpleplay.com/img/banner/banner_EG-SLOT-A021.jpg",
+        "sha256": "61fe7d4b599b6bbdfc6d7396343cf83aab3e239e70491586e7ac1a1c2d54d109"
+      },
+      "otherGameImage": {
+        "url": "https://www.pgsoft.com/uploads/Games/Images/1bb52586-61f5-41fc-a513-0164c34d0949.png",
+        "sha256": "f192bc1ae4d87152c544ab7e8a23ad04d9303f2fc318143ee884833c2023a720",
+        "localPath": "/assets/games/lucky-neko-pg-soft.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×4 grid",
+        "1,024 ways",
+        "96.29% RTP",
+        "Mid to High volatility",
+        "Free Game Feature",
+        "Random Wild Multiplier"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.simpleplay.com/Slot/Fortune-Cat?culture=zh-CN",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pgsoft.com/en/games/78/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Fortune-Cat?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Fortune-Cat?culture=zh-TW&ui-culture=zh-TW",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/Slot/Bomber-Squad?culture=en-US",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A021/en-US/desktop",
+          "httpStatus": 200
+        }
+      ],
+      "releaseDateEvidence": "Exact product page labels 1/7/2019 as Launch Date. The same English template prints 29/07/2020 for Bomber Squad, establishing day/month/year.",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q05060",
+      "priorClass": "C",
+      "queueProvider": "GameArt",
+      "lobbyName": "龍王",
+      "matchedSlug": "dragon-king-rsg",
+      "queueState": "blocked",
+      "officialName": "Dragon King",
+      "officialNameZhHant": null,
+      "gameId": "8",
+      "officialReleaseDate": "2014-10-07",
+      "rtp": null,
+      "rtpVariants": [
+        96.01,
+        93.98
+      ],
+      "volatility": "Low",
+      "maxWin": null,
+      "matchNote": "GameArt’s product links to game 8. The launcher returns gameId 8 and gameName DragonKing. RSG’s separate game ID 30 lists 243 ways and a different feature.",
+      "image": {
+        "url": "https://gameart.net/wp-content/uploads/2018/08/DragonKing_main_web-1024x683.jpg",
+        "sha256": "c421b337cc9700b9e6706bee903b928db23daa366e9d5fbe85e19d60fb2514a6"
+      },
+      "otherGameImage": {
+        "url": "https://www.rsg-games.com/assets/images/games/30/slot-DragonKing-rsg-detail-banner-desktop-bg.webp",
+        "sha256": "2a9671ec82ffe4ddebf4f86b670c23efb41a7aba3683c80622d16984b446041a",
+        "localPath": "/assets/games/dragon-king-rsg.webp",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "50 paylines",
+        "Low volatility",
+        "96.01% and 93.98% from the exact launcher’s accurateRTP map",
+        "Stacked Dragon Wilds substitute except for golden coins",
+        "Coins on reels 2–4 award five Free Spins",
+        "Free Spins can retrigger"
+      ],
+      "conflicts": [
+        "The product page’s 96% row has no label. Exact launcher accurateRTP lists 96.01% and 93.98%; recorded as variants, with no primary RTP assigned."
+      ],
+      "officialSources": [
+        {
+          "url": "https://gameart.net/game/dragon-king/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.rsg-games.com/zh-TW/games_detail_30.html",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://gameart.net/game/anubis-eclipse-3-mystic-gods/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=8",
+          "httpStatus": 200
+        }
+      ],
+      "releaseDateEvidence": "Exact page lists 07/10/2014. A second game in the same template lists 30/03/2027, establishing day/month/year.",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q05061",
+      "priorClass": "A",
+      "queueProvider": "Peter&Sons",
+      "lobbyName": "紅鬍子復仇",
+      "matchedSlug": "barbarossa-revenge",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:barbarossa-revenge",
+      "officialName": "Barbarossa Revenge",
+      "officialNameZhHant": null,
+      "gameId": "barbarossa-revenge",
+      "officialReleaseDate": "2025-01-13",
+      "rtp": 96.43,
+      "volatility": "VERY-HIGH",
+      "maxWin": 30000,
+      "matchNote": "The first-party product embeds launcher gameId barbarossa-revenge. Revenge maps to the named sequel and the same studio artwork. The separately listed Barbarossa has its own launcher key. The queue title is a lobby translation.",
+      "image": {
+        "url": "https://res.cloudinary.com/dvdvr52pj/image/upload/pas-media/Barbarossa-revenge_thumbnail-png.png",
+        "sha256": "0a5ccebbf128ec51a55130916aaf5d96ed94eb84de4a7e2e4341a8361de5c894",
+        "localPath": "/assets/games/barbarossa-revenge.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×3 grid",
+        "243 ways",
+        "96.43% default RTP",
+        "VERY-HIGH volatility",
+        "30,000× max payout",
+        "Wild Cascades",
+        "Free Spins retain their multiplier"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://peterandsonsgames.com/games/barbarossa-revenge",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://peterandsonsgames.com/games/barbarossa",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05062",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "暴徒Megaways",
+      "matchedSlug": "bandit-megaways-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:bandit-megaways-pragmatic-play",
+      "officialName": "Bandit Megaways™",
+      "officialNameZhHant": "暴徒Megaways",
+      "gameId": "vswaysbandit",
+      "officialReleaseDate": null,
+      "rtp": 96.55,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "The Chinese and English product pages use the same gameSymbol and official artwork.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Bandit-Megaways_339x180.png",
+        "sha256": "663cd18eaf1ed73821f30a9fb813121354532e3935458049234af2c07fd43ec0",
+        "localPath": "/assets/games/bandit-megaways-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.55% RTP",
+        "Tumbling reels",
+        "Up to 117,649 ways",
+        "Dynamite symbols carry up to 500×",
+        "Four to six Scatters award 15, 20 or 25 spins",
+        "Retriggers can add up to 30 spins"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/bandit-megaways/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/bandit-megaways/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05072",
+      "priorClass": "B",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "埃及魚之眼",
+      "matchedSlug": "fish-eye-reel-kingdom",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:fish-eye-reel-kingdom",
+      "officialName": "Fish Eye",
+      "officialNameZhHant": "埃及魚之眼",
+      "gameId": "vs10fisheye",
+      "officialReleaseDate": null,
+      "rtp": 96.07,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "Pragmatic Play lists the Chinese title and same gameSymbol, artwork and mechanics as the existing Reel Kingdom record. The exact Reel Kingdom route returns an app shell. The catalog verifies the duplicate without changing studio attribution.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2023/01/Fish-Eye_339x180.png",
+        "sha256": "c794928b826be793e25dddaaadff9623553d87b8265ff32e429ac58a102315a1",
+        "localPath": "/assets/games/fish-eye-reel-kingdom.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.07% RTP",
+        "10 paylines",
+        "Four Pharaohs trigger ten Free Spins",
+        "Additional Pharaohs collect fish prizes",
+        "Cleopatra removes the lowest fish and adds one spin",
+        "Largest single fish prize is 2,000×"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://reelkingdom.com/games/fish-eye-slot",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fish-eye/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/fish-eye/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05073",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "多汁水果",
+      "matchedSlug": "juicy-fruits-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:juicy-fruits-pragmatic-play",
+      "officialName": "Juicy Fruits™",
+      "officialNameZhHant": "多汁水果",
+      "gameId": "vs50juicyfr",
+      "officialReleaseDate": null,
+      "rtp": 96.51,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "English and localized product pages have the same gameSymbol, grid and bonus mechanics.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2021/03/Juicy_Fruits_EN_339x180.png",
+        "sha256": "177bd1ab6793d73ac9e007c962f5ead94e7046d39bbc7b90ad608ed62009375a",
+        "localPath": "/assets/games/juicy-fruits-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.51% RTP",
+        "5×5 grid",
+        "50 paylines",
+        "Progressive Free Spins",
+        "Scatters can add Free Spins",
+        "Wilds can expand to 5×5"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/juicy-fruits/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/juicy-fruits/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05074",
+      "priorClass": "B",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "東方的奧秘",
+      "matchedSlug": "mystery-of-the-orient-wild-streak-gaming",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:mystery-of-the-orient-wild-streak-gaming",
+      "officialName": "Mystery of the Orient",
+      "officialNameZhHant": "東方的奧秘",
+      "gameId": "vswaysmorient",
+      "officialReleaseDate": null,
+      "rtp": 96.0,
+      "volatility": "High",
+      "maxWin": null,
+      "matchNote": "Pragmatic Play’s localized product has the published gameSymbol. Bragg’s exact game page corroborates the title, layout and matching character artwork. The legacy Wild Streak catalog now returns 404, and Bragg’s corporate notice confirms the marque. Kept existing attribution.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2023/02/Mystry-of-the-Orient_339x180.png",
+        "sha256": "0b4d0217f899f57ebb628131b436c7eb6bf53da0bf4be4624b112ca139023a08",
+        "localPath": "/assets/games/mystery-of-the-orient-wild-streak-gaming.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.00% RTP",
+        "5×3 grid",
+        "Multiplier Wilds",
+        "Three Scatters award 15 spins",
+        "Arrows expand reels",
+        "Mystery symbols and jackpot prizes"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.bragg.group/games/mystery-of-the-orient/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/mystery-of-the-orient/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/mystery-of-the-orient/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://bragg.group/casino-games/wild-streak-gaming/",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://bragg.group/bragg-group-companies-oryx-gaming-spin-games-and-wild-streak-gaming-consolidate-under-single-brand/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://cdn.bragg.group/uploads/mystery_of_the_orient_3c4e343387.png",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05076",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "淘金熱",
+      "matchedSlug": "gold-rush-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:gold-rush-pragmatic-play",
+      "officialName": "Gold Rush™",
+      "officialNameZhHant": "淘金熱",
+      "gameId": "vs25goldrush",
+      "officialReleaseDate": null,
+      "rtp": 96.5,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "The localized and English Pragmatic Play pages use the same gameSymbol. The JILI record has separate artwork and ID 137. Existing release date was not corroborated by first-party launch material.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2017/12/thumbs-pt-site_Gold-Rush_330x140px-2.png",
+        "sha256": "fa403ee39c117c8a81116b0ef22fb24ed5ebe8a0759ef05c508fcdfd6114bbe5",
+        "localPath": "/assets/games/gold-rush-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.50% RTP",
+        "3×5 grid",
+        "25 paylines",
+        "Stacked Wild dynamite",
+        "Progressive Free Spins",
+        "Gold nuggets advance mining levels"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E6%B7%98%E9%87%91%E7%83%AD/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/gold-rush/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05077",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "狩獵之王",
+      "matchedSlug": "safari-king-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:safari-king-pragmatic-play",
+      "officialName": "Safari King™",
+      "officialNameZhHant": "狩獵之王",
+      "gameId": "vs50safariking",
+      "officialReleaseDate": null,
+      "rtp": 96.49,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "The localized and English Pragmatic Play pages use the same gameSymbol. The JILI record has separate artwork and ID 408.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2019/01/Safari-Kings%E2%84%A2_339x180px-2.png",
+        "sha256": "dd71ac3c0ceed74cfdb87bbe59409553aa516a1ea4f664835b926332b8a49453",
+        "localPath": "/assets/games/safari-king-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.49% RTP",
+        "5-reel, 4-row grid",
+        "50 paylines",
+        "Three bonus symbols give eight Free Spins",
+        "Safari King joins the reel strips",
+        "Bonus symbols add spins without a fixed limit"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E7%8B%A9%E7%8C%8E%E4%B9%8B%E7%8E%8B/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/safari-king/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05078",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "王者野牛",
+      "matchedSlug": "buffalo-king-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:buffalo-king-pragmatic-play",
+      "officialName": "Buffalo King™",
+      "officialNameZhHant": "王者野牛",
+      "gameId": "vs4096bufking",
+      "officialReleaseDate": null,
+      "rtp": 96.06,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "The matching gameSymbol identifies the base game. The current product page confirms the bonus multipliers. The published Demo maximum was outside the alias edit and was not reverified.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2019/11/Buffalo-King_339x180_EN.png",
+        "sha256": "cd97f919179d0c7de7a6ce1877690b924a487dc8d5b909001d149bae657cec71",
+        "localPath": "/assets/games/buffalo-king-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.06% RTP",
+        "6×4 grid",
+        "Three to six Bonus symbols give 8–100 Free Spins",
+        "Two to six Bonus symbols retrigger 5–100 extra spins",
+        "Wild multipliers of 2×, 3× or 5× stack"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E7%8E%8B%E8%80%85%E9%87%8E%E7%89%9B/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/buffalo-king/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05079",
+      "priorClass": "C",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "神龍運財",
+      "matchedSlug": "fortune-dragon-pg-soft",
+      "queueState": "blocked",
+      "officialName": "Fortune Dragon",
+      "officialNameZhHant": "神龍運財",
+      "gameId": "vs243fdragon",
+      "officialReleaseDate": null,
+      "rtp": 96.5,
+      "rtpVariants": [],
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "Pragmatic Play’s gameSymbol is vs243fdragon. PG SOFT’s independent game is ID 1695365, with a 3×3 grid, different artwork and a Fortune Spins feature.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2023/12/Fortune-Dragon_339x180.png",
+        "sha256": "1cd4d57b5650a2c2d63fb9cba32508acd9f8502f36753d627965bd2bcef4544e"
+      },
+      "otherGameImage": {
+        "url": "https://www.pgsoft.com/uploads/Games/Images/6db8b734-210d-4c7f-b427-0480a05a9e7d.png",
+        "sha256": "8ee2512a0538b7d4dde85bd0e23742f6ae41f7627ea5f149ddd8d43369f3c3a4",
+        "localPath": "/assets/games/fortune-dragon-pg-soft.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "5×3 grid",
+        "96.50% RTP",
+        "Wild multipliers up to 40×",
+        "Seven bonus options",
+        "Up to 25 Free Spins",
+        "Random option selects spins and a multiplier",
+        "Free Spins can retrigger"
+      ],
+      "conflicts": [
+        "The product pages refer to 243 paylines, but the exact game’s official localized rules resource labels its displayed number 243 ways to win. The normalized mechanism and count were left unset. The 40× figure describes a feature multiplier. No official launch date was found."
+      ],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fortune-dragon/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pgsoft.com/en/games/149/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/fortune-dragon/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs243fdragon/desktop/packages/zh_desktop.json",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://demogamesfree-asia.pragmaticplay.net/gs2c/html5Game.do?gameSymbol=vs243fdragon&lang=zh",
+          "httpStatus": 200
+        }
+      ],
+      "releaseDateEvidence": "No official release announcement or explicit date was found. The product page metadata is a publication timestamp.",
+      "publicationStatus": "deferred",
+      "deferReason": "Regional identity and the separate official game are confirmed. The queue row remains blocked in this PR because the parallel lane owns a concurrent change to the shared Demo coverage totals."
+    },
+    {
+      "queueId": "Q05087",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "黃金列車",
+      "matchedSlug": "gold-train-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:gold-train-pragmatic-play",
+      "officialName": "Gold Train™",
+      "officialNameZhHant": "黃金列車",
+      "gameId": "vs3train",
+      "officialReleaseDate": null,
+      "rtp": 97.16,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "Localized and English product pages identify the same gameSymbol. Existing release date was not corroborated by first-party launch material.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2017/05/thumbs-pt-site_Gold-Train_330x140px-1-2.png",
+        "sha256": "e7f840dff660f6ca56c954aa41555f97dd295767e15a3251f06da137e71a3426",
+        "localPath": "/assets/games/gold-train-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "97.16% RTP",
+        "3×3 grid",
+        "Progressive train bonus",
+        "Starts with five wagons",
+        "Each wagon has a random prize",
+        "Each Upgrade ticket adds five wagons"
+      ],
+      "conflicts": [
+        "Chinese page says five lines while the English page says three. Kept the published payline fields."
+      ],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E9%BB%84%E9%87%91%E5%88%97%E8%BD%A6/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/gold-train/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05109",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "猴子瘋狂",
+      "matchedSlug": "monkey-madness-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:monkey-madness-pragmatic-play",
+      "officialName": "Monkey Madness™",
+      "officialNameZhHant": "猴子瘋狂",
+      "gameId": "vs9madmonkey",
+      "officialReleaseDate": null,
+      "rtp": 96.53,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "Localized and English product pages identify the same gameSymbol. The other lobby label was not part of this row’s identity decision.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2017/11/thumbs-pt-site_Monkey-Madness_330x140px-1.png",
+        "sha256": "88334d57a42392b055724f9573d10c64a8070ebb248a692684a587369d464676",
+        "localPath": "/assets/games/monkey-madness-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.53% RTP",
+        "3×3 grid",
+        "Nine paylines",
+        "Monkey is Wild",
+        "One substituting monkey triples the win",
+        "Two multiply by nine",
+        "Three monkeys award up to 1,000× the bet"
+      ],
+      "conflicts": [],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E7%8C%B4%E5%AD%90%E7%96%AF%E7%8B%82/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/monkey-madness/",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "queueId": "Q05114",
+      "priorClass": "A",
+      "queueProvider": "Pragmatic Play",
+      "lobbyName": "超辣",
+      "matchedSlug": "hot-chilli-pragmatic-play",
+      "queueState": "skipped",
+      "queueNote": "duplicate-of:hot-chilli-pragmatic-play",
+      "officialName": "Hot Chilli™",
+      "officialNameZhHant": "超級辣",
+      "gameId": "vs9hotroll",
+      "officialReleaseDate": "2019-08-08",
+      "rtp": 96.52,
+      "volatility": null,
+      "maxWin": null,
+      "matchNote": "The Pragmatic Play localized title 超级辣 supports the shortened lobby alias 超辣. The JILI record has separate artwork and ID 5. Official launch announcement is dated 2019-08-08.",
+      "image": {
+        "url": "https://www.pragmaticplay.com/wp-content/uploads/2019/06/Hot-Chilli%E2%84%A2_v02_339x180-3.png",
+        "sha256": "0a5d5bc2a9968cabb82d361f0ac01635f4f6de6d1f701e98a5ab87a18c8a22e5",
+        "localPath": "/assets/games/hot-chilli-pragmatic-play.png",
+        "byteIdentical": true
+      },
+      "verifiedFacts": [
+        "96.52% RTP",
+        "3×3 grid",
+        "Three matching symbols on reels 1–3 pay",
+        "Certain non-matching symbols combine",
+        "Chilli multipliers of 2×, 3×, 4× or 5×"
+      ],
+      "conflicts": [
+        "The official product copy gives 888× without a bet basis. No whole-game maximum was added."
+      ],
+      "officialSources": [
+        {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%E8%B6%85%E7%BA%A7%E8%BE%A3/?gamelang=zh",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/hot-chilli/",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-release-innovative-new-title-hot-chilli/",
+          "httpStatus": 200
+        }
+      ]
+    }
+  ]
+}

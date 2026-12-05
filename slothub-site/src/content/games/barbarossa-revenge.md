@@ -1,7 +1,7 @@
 ---
 name: Barbarossa Revenge
 originalName: Barbarossa Revenge
-aliases: []
+aliases: ["紅鬍子復仇"]
 seriesId: barbarossa
 seriesNameZhHant: Barbarossa
 relatedGames: []

@@ -1,7 +1,8 @@
 ---
 name: Gold Rush™
 originalName: Gold Rush™
-aliases: [Gold Rush]
+displayNameZhHant: "淘金熱"
+aliases: ["Gold Rush", "淘金熱"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

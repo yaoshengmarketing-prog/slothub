@@ -1,7 +1,8 @@
 ---
 name: Mystery of the Orient
 originalName: Mystery of the Orient
-aliases: []
+displayNameZhHant: "東方的奧秘"
+aliases: ["東方的奧秘"]
 relatedGames: []
 provider: wild-streak-gaming
 primaryType: slots

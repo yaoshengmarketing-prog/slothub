@@ -1,7 +1,8 @@
 ---
 name: Safari King™
 originalName: Safari King™
-aliases: [Safari King]
+displayNameZhHant: "狩獵之王"
+aliases: ["Safari King", "狩獵之王"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

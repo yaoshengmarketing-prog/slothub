@@ -1,7 +1,8 @@
 ---
 name: Juicy Fruits™
 originalName: Juicy Fruits™
-aliases: [Juicy Fruits]
+displayNameZhHant: "多汁水果"
+aliases: ["Juicy Fruits", "多汁水果"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

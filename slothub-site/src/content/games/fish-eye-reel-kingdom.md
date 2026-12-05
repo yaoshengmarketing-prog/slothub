@@ -1,7 +1,8 @@
 ---
 name: Fish Eye
 originalName: Fish Eye
-aliases: []
+displayNameZhHant: "埃及魚之眼"
+aliases: ["埃及魚之眼"]
 relatedGames: []
 provider: reel-kingdom
 primaryType: slots
