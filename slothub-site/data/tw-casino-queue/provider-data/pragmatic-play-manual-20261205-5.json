@@ -1,0 +1,1817 @@
+{
+  "provider": "Pragmatic Play",
+  "harvestedAt": "2026-12-05",
+  "catalogSources": [
+    "https://www.pragmaticplay.com/en/games/",
+    "https://www.pragmaticplay.com/sitemap_index.xml"
+  ],
+  "catalogComparison": {
+    "catalogHttpStatus": 200,
+    "gameSitemaps": [
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 64
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap2.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap3.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 68
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap4.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 62
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap5.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 42
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap6.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 49
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap7.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 62
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap8.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 39
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap9.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 13
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap10.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 30
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap11.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap12.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 65
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap13.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 31
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap14.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 17
+      }
+    ],
+    "englishGameUrlsRetrieved": 688,
+    "scopedQueueRowsMatched": 20
+  },
+  "method": "Read-only HTTPS GET from the existing network. Exact product artwork was linked by the product HTML, PNG structure verified, and SHA-256 matched against the existing asset. Localized rules were read for the exact symbol. Demo gameplay was not reverified.",
+  "games": [
+    {
+      "queueIds": [
+        "Q03875"
+      ],
+      "slug": "starlight-christmas-pragmatic-play",
+      "officialName": "Starlight Christmas",
+      "gameId": "vs20schristmas",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/starlight-christmas/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/starlight-christmas/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/11/Starlight-Christmas_339x180.png",
+      "imageSha256": "05cce8b738d077db6b9d065f12ec9c02ac69017b9e870527edb025b09f0febf4",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": 5000,
+      "releaseDate": "2022-12-16",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "星光圣诞系列",
+        "星光聖誕系列"
+      ],
+      "queueNameZhHant": "星光聖誕系列",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/starlight-christmas/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "05cce8b738d077db6b9d065f12ec9c02ac69017b9e870527edb025b09f0febf4",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20schristmas/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.5,
+        "chineseBasicGameInfoRtp": 96.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product",
+          "fact": "Six columns by five rows and tumbling symbols; any spin can include random multipliers up to 500x."
+        },
+        {
+          "source": "rules",
+          "fact": "Four or more scatters start 15 free spins; three or more during the feature add five."
+        },
+        {
+          "source": "rules",
+          "fact": "The help text confirms high volatility, a 5,000x win ceiling and an explicit free-spin buy option."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "winMechanism / winCount",
+          "product": "English copy mentions both 12 matching symbols in a cluster and 20 paylines.",
+          "launch": "Describes anywhere wins with eight matching symbols.",
+          "action": "Leave the structured mechanism, win count and payline fields unset."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-goes-on-festive-fairytale-adventure-in-starlight-christmas/",
+        "httpStatus": 200,
+        "publishedDate": "2022-12-16"
+      },
+      "recordedPageRtp": 96.5,
+      "recordedPageRtpVariants": [
+        96.5
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03876"
+      ],
+      "slug": "resurrecting-riches-pragmatic-play",
+      "officialName": "Resurrecting Riches",
+      "gameId": "vswaysresurich",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/resurrecting-riches/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/resurrecting-riches/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Resurrecting-Riches_339x180.png",
+      "imageSha256": "5a44e367574812f98257c5e2061d2bde87657b9aaca911582f1c42e9bc8fa1d1",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": 4000,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "暴富快活"
+      ],
+      "queueNameZhHant": "暴富快活",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/resurrecting-riches/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "5a44e367574812f98257c5e2061d2bde87657b9aaca911582f1c42e9bc8fa1d1",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysresurich/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.5,
+        "chineseBasicGameInfoRtp": 96.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product",
+          "fact": "Money symbols may land on reels 1–5 and the phoenix collects them from reel 6."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Five or more money symbols without a phoenix trigger a respin; collecting a Bonus money symbol starts 8, 10 or 12 free spins."
+        },
+        {
+          "source": "rules",
+          "fact": "Pay routes are stated, as are high volatility, a 4,000x win ceiling and an explicit free-spin buy option."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "recordedPageRtp": 96.5,
+      "recordedPageRtpVariants": [
+        96.5
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03877"
+      ],
+      "slug": "gorilla-mayhem-pragmatic-play",
+      "officialName": "Gorilla Mayhem",
+      "gameId": "vs1024gmayhem",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/gorilla-mayhem/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/gorilla-mayhem/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Gorilla-Mayhem_339x180.png",
+      "imageSha256": "43ba534dad039a8f74b5d48e32060e18e476323a1479cdcc8d4a0ec338301d19",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 5000,
+      "releaseDate": "2022-07-28",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "暴怒猩猩"
+      ],
+      "queueNameZhHant": "暴怒猩猩",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/gorilla-mayhem/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "43ba534dad039a8f74b5d48e32060e18e476323a1479cdcc8d4a0ec338301d19",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs1024gmayhem/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.5,
+        "chineseBasicGameInfoRtp": 95.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product",
+          "fact": "Five columns, four rows, and 1,024 win routes."
+        },
+        {
+          "source": "launch",
+          "fact": "Three, four or five scatters award 10, 15 or 20 free spins respectively; high volatility and a 5,000x maximum."
+        },
+        {
+          "source": "rules",
+          "fact": "Free-spin purchase rules and repeat triggering are described."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.5,
+          "chineseProduct": 95.5,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-goes-bananas-with-gorilla-mayhem/",
+        "httpStatus": 200,
+        "publishedDate": "2022-07-28"
+      },
+      "recordedPageRtp": 96.5,
+      "recordedPageRtpVariants": [
+        96.5
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winCount",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03878"
+      ],
+      "slug": "jelly-candy-pragmatic-play",
+      "officialName": "Jelly Candy",
+      "gameId": "vs5jellyc",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/jelly-candy/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/jelly-candy/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2025/04/Jelly-Candy_339x180_NB.png",
+      "imageSha256": "bf98ad0f722b3e59c96bcea1a0e7af47f5787427fcd9c0f3ed1b017c8e2a970c",
+      "rtp": 96.52,
+      "volatility": "medium",
+      "maxWin": 375,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [],
+      "queueNameZhHant": "果凍糖",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/jelly-candy/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "bf98ad0f722b3e59c96bcea1a0e7af47f5787427fcd9c0f3ed1b017c8e2a970c",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs5jellyc/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.52,
+        "chineseBasicGameInfoRtp": 96.52
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product",
+          "fact": "Three columns and three rows on the main grid, with five paylines."
+        },
+        {
+          "source": "product",
+          "fact": "The separate horizontal reel applies a multiplier of up to 15x; whole-game wins up to 375x."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Lemon wilds help form line wins. The help text gives medium volatility and has no free-spin feature."
+        }
+      ],
+      "conflicts": [],
+      "notes": [
+        "The provider’s Chinese localization displays the English title. Retained the queue’s Traditional Chinese display name."
+      ],
+      "siteDisposition": "existing-enrich",
+      "recordedPageRtp": 96.52,
+      "recordedPageRtpVariants": [
+        96.52
+      ],
+      "changedFields": [
+        "reels",
+        "rows",
+        "winMechanism",
+        "winCount",
+        "paylines",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03879"
+      ],
+      "slug": "hot-to-burn-extreme-pragmatic-play",
+      "officialName": "Hot to Burn® Extreme",
+      "gameId": "vs40hotburnx",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/hot-to-burn-extreme/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/hot-to-burn-extreme/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/08/Hot-to-Burn™_EN_339x180_04.png",
+      "imageSha256": "c52a8392146d4e272b782b19436013d82c32c7d61ed3555f97bbf79f3d0d5b9c",
+      "rtp": null,
+      "volatility": "medium",
+      "maxWin": 5000,
+      "releaseDate": "2022-08-18",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "极度热火燃烧",
+        "極度熱火燃燒"
+      ],
+      "queueNameZhHant": "極度熱火燃燒",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/hot-to-burn-extreme/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "c52a8392146d4e272b782b19436013d82c32c7d61ed3555f97bbf79f3d0d5b9c",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs40hotburnx/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.65,
+        "chineseBasicGameInfoRtp": 95.62
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "Both sources list 40 paylines and a free-spin feature."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Three, four or five scatters initially award 10, 15 or 20 free spins; the product page lists a 5,000x maximum."
+        },
+        {
+          "source": "rules",
+          "fact": "The help text describes medium volatility and an explicit free-spin purchase."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "reels / rows",
+          "product": "5×3.",
+          "launch": "4×5.",
+          "action": "Leave the structured dimensions unset."
+        },
+        {
+          "field": "freeGameTrigger (retrigger amounts)",
+          "product": "Confirms retriggering.",
+          "rules": "Localized retrigger sentence lists scatter counts 3, 20, 5 and awards 10, 15, 4.",
+          "action": "Preserve the existing trigger text; add no retrigger quantities."
+        },
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.65,
+          "chineseProduct": 95.62,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-turns-the-reels-to-flames-in-hot-to-burn-extreme/",
+        "httpStatus": 200,
+        "publishedDate": "2022-08-18"
+      },
+      "recordedPageRtp": 96.65,
+      "recordedPageRtpVariants": [
+        96.65
+      ],
+      "changedFields": [
+        "features",
+        "winCount",
+        "paylines",
+        "volatility",
+        "volatilityNormalized",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03880"
+      ],
+      "slug": "sugar-rush-1000-pragmatic-play",
+      "officialName": "Sugar Rush 1000",
+      "gameId": "vs20sugarrushx",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/sugar-rush-1000/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sugar-rush-1000/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Sugar-Rush-1000_339x180.png",
+      "imageSha256": "584fdf799c18c33cbee5b359e550535f7729e53dac568851c6df33834fdb503d",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 25000,
+      "releaseDate": "2024-03-18",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "极速糖果1000",
+        "極速糖果1000"
+      ],
+      "queueNameZhHant": "極速糖果1000",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sugar-rush-1000/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "584fdf799c18c33cbee5b359e550535f7729e53dac568851c6df33834fdb503d",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sugarrushx/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.0,
+        "chineseBasicGameInfoRtp": 97.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "7×7 cluster layout with tumbling wins and per-position multipliers reaching 1,024x."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "Three through seven scatters award 10, 12, 15, 20 or 30 free spins; maximum win 25,000x."
+        },
+        {
+          "source": "rules",
+          "fact": "High-volatility help text and explicit free-spin purchase options."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.0,
+          "chineseProduct": 97.5,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-adds-to-sweet-sensation-in-sugar-rush-1000/",
+        "httpStatus": 200,
+        "publishedDate": "2024-03-18"
+      },
+      "recordedPageRtp": 96.0,
+      "recordedPageRtpVariants": [],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03881"
+      ],
+      "slug": "santas-xmas-rush-pragmatic-play",
+      "officialName": "Santa’s Xmas Rush",
+      "gameId": "vs20rainbowrsh",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/santas-xmas-rush/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/santas-xmas-rush/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/11/Santas-Xmas-Rush_339x180.png",
+      "imageSha256": "837ee0be8fb109d67da49c6d6a163bde75c1adac4f4514b03d0aaf54c6f79993",
+      "rtp": 96.51,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": "2024-11-28",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "极速圣诞快乐",
+        "極速聖誕快樂"
+      ],
+      "queueNameZhHant": "極速聖誕快樂",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/santas-xmas-rush/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "837ee0be8fb109d67da49c6d6a163bde75c1adac4f4514b03d0aaf54c6f79993",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20rainbowrsh/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.51,
+        "chineseBasicGameInfoRtp": 96.51
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "6×6 cluster-pays layout; cash or respins through Santa and snowflake marks."
+        },
+        {
+          "source": "product + launch + rules",
+          "fact": "Four to seven scatters start 10–22 free spins; the full game can award 10,000x."
+        },
+        {
+          "source": "rules",
+          "fact": "High-volatility help and an explicit free-spin purchase option."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-delivers-festive-cheer-with-santas-xmas-rush/",
+        "httpStatus": 200,
+        "publishedDate": "2024-11-28"
+      },
+      "recordedPageRtp": 96.51,
+      "recordedPageRtpVariants": [
+        96.51
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03882"
+      ],
+      "slug": "crystal-caverns-megaways-pragmatic-play",
+      "officialName": "Crystal Caverns Megaways™",
+      "gameId": "vswayscryscav",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/crystal-caverns-megaways/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/crystal-caverns-megaways/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2021/12/Crystal-Cavern-Megaways_339x180-1.png",
+      "imageSha256": "e305efff0faf703f316698c4240ab40206121adc992944b7f7a26e48aea05f69",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": "2021-12-14",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "水晶洞穴Megaways"
+      ],
+      "queueNameZhHant": "水晶洞穴Megaways",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/crystal-caverns-megaways/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "e305efff0faf703f316698c4240ab40206121adc992944b7f7a26e48aea05f69",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswayscryscav/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.46,
+        "chineseBasicGameInfoRtp": 95.42
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + rules",
+          "fact": "Megaways with six reels and up to 200,704 routes; the middle reels have an additional top-row position."
+        },
+        {
+          "source": "product + launch",
+          "fact": "Gold wilds expand below the top row; tumble wins can raise the active multiplier."
+        },
+        {
+          "source": "rules",
+          "fact": "High volatility, a 10,000x win ceiling, and an explicit free-spin purchase option."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.46,
+          "chineseProduct": 95.42,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [
+        "The launch’s 6×7 shorthand describes the main reels. The exact rules describe the additional top position and variable heights, so no fixed row count was added."
+      ],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-ties-up-the-year-with-crystal-caverns-megaways/",
+        "httpStatus": 200,
+        "publishedDate": "2021-12-14"
+      },
+      "recordedPageRtp": 96.46,
+      "recordedPageRtpVariants": [
+        96.46
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "winMechanism",
+        "winCount",
+        "volatility",
+        "volatilityNormalized",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03883"
+      ],
+      "slug": "fruit-party-pragmatic-play",
+      "officialName": "Fruit Party™",
+      "gameId": "vs20fruitparty",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/fruit-party-slot/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b0%b4%e6%9e%9c%e6%b4%be%e5%af%b9/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2020/05/Fruit-Party%E2%84%A2_339x180_01-1.png",
+      "imageSha256": "374907acb8d6c12d0096ef6c6bad5ccb215cb6f988519835c2f2a53c581563b8",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": 5000,
+      "releaseDate": "2020-05-27",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "水果派对",
+        "水果派對"
+      ],
+      "queueNameZhHant": "水果派對",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b0%b4%e6%9e%9c%e6%b4%be%e5%af%b9/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "374907acb8d6c12d0096ef6c6bad5ccb215cb6f988519835c2f2a53c581563b8",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20fruitparty/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.5,
+        "chineseBasicGameInfoRtp": 96.5,
+        "discardedChineseGuess": {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fruit-party-slot/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pragmaticplay.com/ro/jocuri/fruit-party-pacanele/"
+        }
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "7×7 cluster-pays with tumbling wins."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Three or more base-game scatters start ten free spins; three to seven during free spins award 10–14 more."
+        },
+        {
+          "source": "rules",
+          "fact": "A 5,000x whole-game ceiling, high volatility, and an explicit free-spin purchase option."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-gets-summer-started-with-fruit-party/",
+        "httpStatus": 200,
+        "publishedDate": "2020-05-27"
+      },
+      "recordedPageRtp": 96.5,
+      "recordedPageRtpVariants": [
+        96.5
+      ],
+      "changedFields": [
+        "features",
+        "rtpVariants",
+        "bonusBuy",
+        "freeGameTrigger",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03884"
+      ],
+      "slug": "fruit-party-2-pragmatic-play",
+      "officialName": "Fruit Party 2™",
+      "gameId": "vs20fparty2",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/fruit-party-2/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fruit-party-2/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2021/07/Fruit_Party_2_EN_339x180.png",
+      "imageSha256": "bf4c1aca3fb7907091dec2344094f7f0fb17c77aa7f6118ee400292532d909a8",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 5000,
+      "releaseDate": "2021-08-05",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "水果派对 2",
+        "水果派對 2"
+      ],
+      "queueNameZhHant": "水果派對 2",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fruit-party-2/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "bf4c1aca3fb7907091dec2344094f7f0fb17c77aa7f6118ee400292532d909a8",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20fparty2/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.53,
+        "chineseBasicGameInfoRtp": 95.45
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch + rules",
+          "fact": "7×7 cluster-pays and tumbling multiplier wilds."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Three to seven scatters award 10–25 initial free spins; wild multipliers can reach 729x within the feature."
+        },
+        {
+          "source": "rules",
+          "fact": "High volatility and a 5,000x whole-game ceiling. Launch and rules explicitly describe a buy feature."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.53,
+          "chineseProduct": 95.45,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-back-with-juicier-wins-than-ever-in-fruit-party-2/",
+        "httpStatus": 200,
+        "publishedDate": "2021-08-05"
+      },
+      "recordedPageRtp": 96.53,
+      "recordedPageRtpVariants": [
+        96.53
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03885"
+      ],
+      "slug": "cash-bonanza-pragmatic-play",
+      "officialName": "Cash Bonanza™",
+      "gameId": "vswaysbankbonz",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/cash-bonanza/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/cash-bonanza/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2021/09/Cash_Bonanza_EN_339x180.png",
+      "imageSha256": "e005764676a4764f5eab1342394e40f4b5ee08d7a59d1d9b6f199078a38779c6",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 5000,
+      "releaseDate": "2021-10-18",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "水果银行",
+        "水果銀行"
+      ],
+      "queueNameZhHant": "水果銀行",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/cash-bonanza/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "e005764676a4764f5eab1342394e40f4b5ee08d7a59d1d9b6f199078a38779c6",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysbankbonz/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.52,
+        "chineseBasicGameInfoRtp": 95.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + rules",
+          "fact": "Six reels; the respin feature can expand the layout up to eight symbols per reel."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "Three or more scatters trigger free spins; three initially award eight spins. The expanding ways feature uses respins."
+        },
+        {
+          "source": "rules",
+          "fact": "High volatility, a 5,000x whole-game ceiling and roaming multiplier wilds during free spins."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "winCount",
+          "rules": "262,144 maximum ways.",
+          "launch": "262,114 maximum ways.",
+          "action": "Leave the structured win count unset."
+        },
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.52,
+          "chineseProduct": 95.5,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-brings-classic-theme-to-life-in-cash-bonanza/",
+        "httpStatus": 200,
+        "publishedDate": "2021-10-18"
+      },
+      "recordedPageRtp": null,
+      "recordedPageRtpVariants": [
+        96.52
+      ],
+      "changedFields": [
+        "freeGameTrigger",
+        "features",
+        "reels",
+        "winMechanism",
+        "volatility",
+        "volatilityNormalized",
+        "releaseDate",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03886"
+      ],
+      "slug": "the-dog-house-pragmatic-play",
+      "officialName": "The Dog House®",
+      "gameId": "vs20doghouse",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/the-dog-house-slot/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b1%aa%e6%b1%aa%e4%b9%8b%e5%ae%b6/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2019/02/The-Dog-House%E2%84%A2_339x180px-1-1.png",
+      "imageSha256": "283dcea3be043880dc593d1878d0d542e4b19d531834bd33d3c1bc35042605e4",
+      "rtp": 96.51,
+      "volatility": "high",
+      "maxWin": 6750,
+      "releaseDate": "2019-05-09",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "汪汪之家"
+      ],
+      "queueNameZhHant": "汪汪之家",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b1%aa%e6%b1%aa%e4%b9%8b%e5%ae%b6/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "283dcea3be043880dc593d1878d0d542e4b19d531834bd33d3c1bc35042605e4",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20doghouse/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.51,
+        "chineseBasicGameInfoRtp": 96.51,
+        "discardedChineseGuess": {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-slot/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pragmaticplay.com/ro/jocuri/the-dog-house-megaways-pacanele/"
+        }
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product",
+          "fact": "Original game uses 5×3 and 20 paylines with multiplier wilds."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Three paw bonus symbols trigger the free spins; wilds can remain in place during free spins."
+        },
+        {
+          "source": "launch",
+          "fact": "The release confirms 6,750x maximum win and the dated 2019-05-09 announcement."
+        }
+      ],
+      "conflicts": [],
+      "notes": [
+        "Existing-check only; no page fields changed."
+      ],
+      "siteDisposition": "existing-check",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-launches-the-dog-house/",
+        "httpStatus": 200,
+        "publishedDate": "2019-05-09"
+      },
+      "recordedPageRtp": 96.51,
+      "recordedPageRtpVariants": [],
+      "changedFields": []
+    },
+    {
+      "queueIds": [
+        "Q03887"
+      ],
+      "slug": "the-dog-house-muttley-crew-pragmatic-play",
+      "officialName": "The Dog House – Muttley Crew",
+      "gameId": "vs20dhcluster2",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/the-dog-house-muttley-crew/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-muttley-crew/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/09/The-Dog-House-Muttley-Crew_339x180.png",
+      "imageSha256": "78b1b8f093552d3791b473d45352a92f86976c5ff440acb4285b4a2e4241131a",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": 7500,
+      "releaseDate": "2024-10-03",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "汪汪之家 – 穆特利伙伴",
+        "汪汪之家 – 穆特利夥伴"
+      ],
+      "queueNameZhHant": "汪汪之家 – 穆特利夥伴",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-muttley-crew/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "78b1b8f093552d3791b473d45352a92f86976c5ff440acb4285b4a2e4241131a",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20dhcluster2/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.5,
+        "chineseBasicGameInfoRtp": 96.5
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "5×5 cluster-pays layout; at least five matching icons form a cluster."
+        },
+        {
+          "source": "product + launch",
+          "fact": "Three to five bonus symbols grant 10–20 free spins; multiplier wilds are sticky during free spins."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "Whole-game win ceiling 7,500x. Rules list high volatility and free-spin purchase choices."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-sets-sail-with-the-dog-house-muttley-crew/",
+        "httpStatus": 200,
+        "publishedDate": "2024-10-03"
+      },
+      "recordedPageRtp": 96.5,
+      "recordedPageRtpVariants": [
+        96.5
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03888"
+      ],
+      "slug": "the-dog-house-dog-or-alive-pragmatic-play",
+      "officialName": "The Dog House – Dog or Alive",
+      "gameId": "vs20doghouse2",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/the-dog-house-dog-or-alive/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-dog-or-alive/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/03/The-Dog-House-Dog-or-Alive_339x180-2.png",
+      "imageSha256": "c35698cf5506283bc457375aa66b761ba181e91092eecbece274785d75664cba",
+      "rtp": 96.08,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": "2024-03-28",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "汪汪之家 狗狗神气",
+        "汪汪之家 狗狗神氣"
+      ],
+      "queueNameZhHant": "汪汪之家 狗狗神氣",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-dog-or-alive/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "c35698cf5506283bc457375aa66b761ba181e91092eecbece274785d75664cba",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20doghouse2/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.08,
+        "chineseBasicGameInfoRtp": 96.08
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "5×3 main layout; three safe bonus symbols trigger free spins."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Nine positions in the separate 3×3 feature grid determine the starting free-spin count; sticky wilds may appear on reels two through four."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "10,000x maximum, high-volatility help, and an explicit buy option in the rules."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-explores-new-frontiers-in-the-dog-house-dog-or-alive/",
+        "httpStatus": 200,
+        "publishedDate": "2024-03-28"
+      },
+      "recordedPageRtp": 96.08,
+      "recordedPageRtpVariants": [
+        96.08
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03889"
+      ],
+      "slug": "the-dog-house-megaways-pragmatic-play",
+      "officialName": "The Dog House Megaways™",
+      "gameId": "vswaysdogs",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/the-dog-house-megaways-slot/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b1%aa%e6%b1%aa%e4%b9%8b%e5%ae%b6megaways/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2020/07/DOHO_Megaways™_EN_339x180.png",
+      "imageSha256": "ecee2997115709b50fa15008658c7de07e3a0d0e3af695de720d4e856170b7fc",
+      "rtp": 96.55,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2020-08-12",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "汪汪之家 Megaways"
+      ],
+      "queueNameZhHant": "汪汪之家Megaways",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e6%b1%aa%e6%b1%aa%e4%b9%8b%e5%ae%b6megaways/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "ecee2997115709b50fa15008658c7de07e3a0d0e3af695de720d4e856170b7fc",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysdogs/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.55,
+        "chineseBasicGameInfoRtp": 96.55,
+        "discardedChineseGuess": {
+          "url": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-megaways-slot/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pragmaticplay.com/bg/%D1%81%D0%BB%D0%BE%D1%82%D0%BE%D0%B2%D0%B5/the-dog-house-megaways/"
+        }
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + rules",
+          "fact": "Megaways uses six variable-height reels and has 117,649 maximum routes."
+        },
+        {
+          "source": "product + rules",
+          "fact": "There are Sticky Wilds and Raining Wilds free-spin modes; the rules describe an explicit free-spin purchase."
+        },
+        {
+          "source": "rules",
+          "fact": "High-volatility help text is present."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "freeGameTrigger",
+          "product + rules": "Three through six scatters trigger mode selection.",
+          "launch": "Describes triggering mode selection with four paw bonus symbols.",
+          "action": "Keep the existing trigger text."
+        },
+        {
+          "field": "wild multipliers",
+          "product": "2x or 3x wilds in product description.",
+          "rules": "Wilds in the free-spin modes can include 1x.",
+          "action": "Preserve existing mode-specific wording."
+        }
+      ],
+      "notes": [
+        "The release states up to 12,305x specifically in Sticky Wilds. No whole-game ceiling is inferred from that mode-specific value."
+      ],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-brings-back-the-beloved-characters-with-the-dog-house-megaways/",
+        "httpStatus": 200,
+        "publishedDate": "2020-08-12"
+      },
+      "recordedPageRtp": 96.55,
+      "recordedPageRtpVariants": [
+        96.55
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "volatility",
+        "volatilityNormalized",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03890"
+      ],
+      "slug": "sleeping-dragon-pragmatic-play",
+      "officialName": "Sleeping Dragon",
+      "gameId": "vs25sleepdrag",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/sleeping-dragon/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sleeping-dragon/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2025/04/Sleeping-Dragon_339x180-1.png",
+      "imageSha256": "b3c715770a65c42c6886c7e63360d759019f88a45b10ca4e4809225b61b96fd4",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "沉睡之龙",
+        "沉睡之龍"
+      ],
+      "queueNameZhHant": "沉睡之龍",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sleeping-dragon/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "b3c715770a65c42c6886c7e63360d759019f88a45b10ca4e4809225b61b96fd4",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs25sleepdrag/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": null,
+        "chineseBasicGameInfoRtp": null
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + rules",
+          "fact": "Six or more money symbols can trigger a three-respin feature; adding a money symbol resets the respin count."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Three, four or five scatters grant six, nine or fifty free spins. Reels two through four merge during free spins."
+        },
+        {
+          "source": "rules",
+          "fact": "Paylines, high-volatility help and explicit purchase options for free spins and respins."
+        }
+      ],
+      "conflicts": [],
+      "notes": [
+        "Both Basic Game Info RTP cells are empty and the paytable leaves RTP as a runtime placeholder. The described 7,000x is a full-grid feature prize, so the whole-game maximum remains unfilled."
+      ],
+      "siteDisposition": "existing-enrich",
+      "recordedPageRtp": null,
+      "recordedPageRtpVariants": [],
+      "changedFields": [
+        "features",
+        "winMechanism",
+        "volatility",
+        "volatilityNormalized",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03891"
+      ],
+      "slug": "revenge-of-loki-megaways-pragmatic-play",
+      "officialName": "Revenge of Loki Megaways",
+      "gameId": "vswaysloki",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/revenge-of-loki-megaways/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/revenge-of-loki-megaways/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Revenge-of-Loki-Megaways_339x180.png",
+      "imageSha256": "c8faf50eab2466a634cc379b4a9772130b8bd0309ec78b113f11827587db6f1e",
+      "rtp": 96.51,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2024-05-30",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "洛基复仇Megaways",
+        "洛基復仇Megaways"
+      ],
+      "queueNameZhHant": "洛基復仇Megaways",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/revenge-of-loki-megaways/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "c8faf50eab2466a634cc379b4a9772130b8bd0309ec78b113f11827587db6f1e",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysloki/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.51,
+        "chineseBasicGameInfoRtp": 96.51
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch + rules",
+          "fact": "Six Megaways reels with up to 117,649 routes."
+        },
+        {
+          "source": "product + launch",
+          "fact": "Four scatters begin nine free spins, with up to 18 awarded initially; a Loki super symbol can grant extra spins."
+        },
+        {
+          "source": "rules",
+          "fact": "High-volatility help and explicit free-spin purchase options."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "maxWinMultiplier",
+          "product + launch": "10,000x.",
+          "rules": "The localized intro states 7,500x.",
+          "action": "Leave the structured whole-game maximum unset."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-returns-with-super-symbols-in-revenge-of-loki-megaways/",
+        "httpStatus": 200,
+        "publishedDate": "2024-05-30"
+      },
+      "recordedPageRtp": 96.51,
+      "recordedPageRtpVariants": [
+        96.51
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "winMechanism",
+        "winCount",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03892"
+      ],
+      "slug": "lokis-riches-pragmatic-play",
+      "officialName": "Loki’s Riches",
+      "gameId": "vs20loksriches",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/lokis-riches/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/lokis-riches/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/01/Lokis-Riches_339x180-1.png",
+      "imageSha256": "e217912eb918365d0505c9d275d3ea9b1ad3185a30b783d0aa45200f53d2e848",
+      "rtp": 96.04,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": "2024-01-25",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "洛基财富",
+        "洛基財富"
+      ],
+      "queueNameZhHant": "洛基財富",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/lokis-riches/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "e217912eb918365d0505c9d275d3ea9b1ad3185a30b783d0aa45200f53d2e848",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20loksriches/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.04,
+        "chineseBasicGameInfoRtp": 96.04
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "7×7 cluster-pays; five adjacent matching symbols form a win, and selected symbols can expand 2×2."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "Four scatters trigger ten free spins and four in the feature retrigger it."
+        },
+        {
+          "source": "product + launch + rules",
+          "fact": "10,000x maximum; rules provide high-volatility help and explicit free-spin purchase."
+        }
+      ],
+      "conflicts": [],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-goes-norse-in-search-of-lokis-riches/",
+        "httpStatus": 200,
+        "publishedDate": "2024-01-25"
+      },
+      "recordedPageRtp": 96.04,
+      "recordedPageRtpVariants": [
+        96.04
+      ],
+      "changedFields": [
+        "features",
+        "reels",
+        "rows",
+        "winMechanism",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "rtpVariants",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03893"
+      ],
+      "slug": "pinup-girls-pragmatic-play",
+      "officialName": "Pinup Girls",
+      "gameId": "vs20ltng",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/pinup-girls/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/pinup-girls/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2023/01/Pinup_Girls_339x180.png",
+      "imageSha256": "2500415f309665a61b7dcb72abb636e22d5d7349df2d6b4e156a300a7834822a",
+      "rtp": 96.44,
+      "volatility": "high",
+      "maxWin": 3000,
+      "releaseDate": "2023-01-12",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "海报女郎",
+        "海報女郎"
+      ],
+      "queueNameZhHant": "海報女郎",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/pinup-girls/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "2500415f309665a61b7dcb72abb636e22d5d7349df2d6b4e156a300a7834822a",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20ltng/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.44,
+        "chineseBasicGameInfoRtp": 96.44
+      },
+      "verifiedGameplay": [
+        {
+          "source": "launch",
+          "fact": "20 paylines, a lipstick wild, and multiplier positions across the three middle reels."
+        },
+        {
+          "source": "launch + rules",
+          "fact": "Three or more scatters trigger free spins; rules enumerate 10, 15 or 20 spins."
+        },
+        {
+          "source": "rules",
+          "fact": "High volatility, a 3,000x whole-game ceiling and explicit free-spin purchase."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "reels / rows",
+          "product": "4×5.",
+          "launch": "5×4.",
+          "action": "Leave the structured dimensions unset because the two sources use reversed dimension labels."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-brings-retro-glamour-in-pinup-girls/",
+        "httpStatus": 200,
+        "publishedDate": "2023-01-12"
+      },
+      "recordedPageRtp": 96.44,
+      "recordedPageRtpVariants": [
+        96.44
+      ],
+      "changedFields": [
+        "features",
+        "winMechanism",
+        "winCount",
+        "paylines",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "rtp",
+        "releaseDate",
+        "bonusBuy",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03894"
+      ],
+      "slug": "pirate-golden-age-pragmatic-play",
+      "officialName": "Pirate Golden Age",
+      "gameId": "vs20mtreasure",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/pirate-golden-age/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/pirate-golden-age/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Pirate-Golden-Age_339x180.png",
+      "imageSha256": "7903fbf40806effc315fee026e5d7b43cffabe1c35c1190865e7bf5db027a2d2",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 3000,
+      "releaseDate": "2022-10-06",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "海盗黄金时代",
+        "海盜黃金時代"
+      ],
+      "queueNameZhHant": "海盜黃金時代",
+      "matchConfidence": "high",
+      "matchNote": "Exact English product, sitemap entry, local and official Game Symbol, and byte-identical first-party product artwork. Name, alias and Game Symbol checks identified one existing Pragmatic Play page.",
+      "sourceChecks": {
+        "productHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "chinesePageFinalUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/pirate-golden-age/",
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "imageDimensions": [
+          339,
+          180
+        ],
+        "localImageSha256": "7903fbf40806effc315fee026e5d7b43cffabe1c35c1190865e7bf5db027a2d2",
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20mtreasure/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "englishBasicGameInfoRtp": 96.49,
+        "chineseBasicGameInfoRtp": 95.29
+      },
+      "verifiedGameplay": [
+        {
+          "source": "product + launch",
+          "fact": "5×3 layout, 20 paylines and a skull wild."
+        },
+        {
+          "source": "product + launch + rules",
+          "fact": "Three bonus symbols start seven free spins; each set of five mystery coins can award one to three more."
+        },
+        {
+          "source": "product + rules",
+          "fact": "Whole-game maximum 3,000x; high-volatility help text in the exact rules."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "rtp / rtpVariants",
+          "englishProduct": 96.49,
+          "chineseProduct": 95.29,
+          "action": "Retain both existing fields. The localized pages do not label the two headline values as versions or modes."
+        }
+      ],
+      "notes": [],
+      "siteDisposition": "existing-enrich",
+      "launchSource": {
+        "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-sets-sail-in-pirate-golden-age/",
+        "httpStatus": 200,
+        "publishedDate": "2022-10-06"
+      },
+      "recordedPageRtp": null,
+      "recordedPageRtpVariants": [
+        96.49
+      ],
+      "changedFields": [
+        "reels",
+        "rows",
+        "winCount",
+        "paylines",
+        "maxWinMultiplier",
+        "volatility",
+        "volatilityNormalized",
+        "releaseDate",
+        "sources",
+        "lastVerifiedAt",
+        "updatedAt"
+      ]
+    }
+  ]
+}

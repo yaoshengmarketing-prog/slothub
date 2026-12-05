@@ -15,10 +15,14 @@ maxWinMultiplier: 5000
 volatility: high
 volatilityNormalized: high
 releaseDate: 2022-07-28
-features: [wild, multiplier, free-spins]
+features: [wild, multiplier, free-spins, scatter, bonus-buy]
 bonusFeatures: [5x4 reels, 1024 ways to win, Wild multipliers, Progressive retriggerable Free Spins]
 gameId: "vs1024gmayhem"
 rtpVariants: [96.50]
+reels: "5×4"
+rows: 4
+winCount: 1024
+bonusBuy: true
 image: { src: /assets/games/gorilla-mayhem-pragmatic-play.png, alt: Pragmatic Play 官方 Gorilla Mayhem 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Gorilla-Mayhem_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
@@ -27,7 +31,10 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/gorilla-mayhem/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Gorilla-Mayhem_339x180.png", checkedAt: 2026-11-08 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs1024gmayhem/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/gorilla-mayhem/", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方遊戲發布稿", url: "https://www.pragmaticplay.com/en/news/pragmatic-play-goes-bananas-with-gorilla-mayhem/", checkedAt: 2026-12-05 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---
