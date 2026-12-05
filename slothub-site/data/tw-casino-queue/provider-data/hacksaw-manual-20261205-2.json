@@ -1,0 +1,636 @@
+{
+  "provider": "Hacksaw",
+  "harvestedAt": "2026-12-05",
+  "catalogSources": [
+    "https://www.hacksawgaming.com/games",
+    "https://www.hacksawgaming.com/games/slots",
+    "https://www.hacksawgaming.com/games/scratchcards",
+    "https://www.hacksawgaming.com/news",
+    "https://www.hacksawgaming.com/sitemap.xml"
+  ],
+  "scope": "Manual lane B, Q01535–Q01554 in queue order",
+  "catalogAudit": {
+    "cards": 264,
+    "catalogHttpStatus": 200,
+    "localizedCatalogCandidates": [
+      {
+        "locale": "zh",
+        "httpStatus": 404
+      },
+      {
+        "locale": "zh-cn",
+        "httpStatus": 404
+      },
+      {
+        "locale": "zh-hant",
+        "httpStatus": 404
+      }
+    ],
+    "method": "Terminal read-only GET; official Slots and Scratchcards catalog cards and news archive cross-checked. No IP switch. Single-game control IDs from partner development links are identified separately from Hacksaw catalog IDs."
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q01535"
+      ],
+      "officialName": "Darkside Prairie: Magical Beast",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "Darkside Prairie: 魔獸"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方六月回顧 HTTP 200，列為 Trusty Gaming 的 Darkside Prairie: Magical Beast",
+      "developer": "Trusty Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/june-round-up"
+      ],
+      "releasePeriod": "2026-06",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01536"
+      ],
+      "officialName": "Gladius: Death or Glory",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "Gladius：生死榮耀"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方 2025 年回顧 HTTP 200，將 Gladius: Death or Glory 歸為 Backseat Gaming",
+      "developer": "Backseat Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://backseatgaming.com/gladius-death-or-glory/",
+          "httpStatus": 404
+        }
+      ],
+      "releasePeriod": "2025",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01537"
+      ],
+      "officialName": "Go Panda",
+      "officialPageUrl": null,
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1064.jpg",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "Go Panda"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "other: 原廠 Scratchcards 目錄列為刮刮卡（ID 1064）；單款候選 HTTP 404，與本列 slot 分類不符",
+      "gameId": "1064",
+      "officialCategory": "Scratchcards",
+      "imageSha256": "dd5987b205ab19c7d097883a50ae56db06307d1b93f7b0556a6b3b2084d4de03",
+      "imageHttpStatus": 200,
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/go-panda",
+          "httpStatus": 404
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01538"
+      ],
+      "officialName": "Joker Never Retires",
+      "officialPageUrl": "https://bullsharkgames.io/games/joker-never-retires/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2026/08/JokerNeverRetires_mobile.png",
+      "releaseDate": "2026-09-11",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 12000,
+      "demoUrl": null,
+      "zhNames": [
+        "Joker 永不退休"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "The studio page names the exact title, game ID and release day. Fresh studio artwork bytes match the published page asset.",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "gameId": "2436",
+      "gameIdEvidence": "Studio product page launch control",
+      "rtpVariants": [
+        96.27,
+        94.31
+      ],
+      "imageSha256": "03a403492503bd2e412e1c32d8583a509f2d5fb74f220ab14e7718a7dcd47562",
+      "imageHttpStatus": 200,
+      "duplicateOf": "joker-never-retires",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01539"
+      ],
+      "officialName": "King Treasure",
+      "officialPageUrl": null,
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1010.jpg",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "King Treasure"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "other: 原廠 Scratchcards 目錄列為刮刮卡（ID 1010）；單款候選 HTTP 404，與本列 slot 分類不符",
+      "gameId": "1010",
+      "officialCategory": "Scratchcards",
+      "imageSha256": "9ff74aae944c63fd5d8bae1e25adeb088e74609620308622d51acf4bad74584b",
+      "imageHttpStatus": 200,
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/king-treasure",
+          "httpStatus": 404
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01540"
+      ],
+      "officialName": "Le Bandit Hold & Win",
+      "officialPageUrl": "https://www.hacksawgaming.com/games/le-bandit-hold-%26-win",
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2465.jpg",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 2500,
+      "demoUrl": null,
+      "zhNames": [
+        "Le Bandit Hold & Win"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact title and ID are present in the catalog and on the official product page. Fresh JPEG bytes match the published page asset; the official roundup only establishes the launch month.",
+      "developer": "Hacksaw Gaming",
+      "imageSha256": "55a5bc2ace3e29e15d532037fda64c3b7adbaeb4951b276bd0dbd5d8a58be253",
+      "imageHttpStatus": 200,
+      "gameId": "2465",
+      "releasePeriod": "2026-09",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "rtpVariants": [
+        96.27,
+        94.29,
+        92.23,
+        86.28
+      ],
+      "duplicateOf": "le-bandit-hold-and-win-hacksaw",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01541"
+      ],
+      "officialName": "Prince Treasure",
+      "officialPageUrl": null,
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1013.jpg",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "Prince Treasure"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "other: 原廠 Scratchcards 目錄列為刮刮卡（ID 1013）；單款候選 HTTP 404，與本列 slot 分類不符",
+      "gameId": "1013",
+      "officialCategory": "Scratchcards",
+      "imageSha256": "288a1835143bb326cf1256397ca8cbc2be0d71ff86063d57085d8de873029408",
+      "imageHttpStatus": 200,
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/prince-treasure",
+          "httpStatus": 404
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01542"
+      ],
+      "officialName": "Stick'Em",
+      "officialPageUrl": "https://www.hacksawgaming.com/news/stick-em-our-very-first-slot-release",
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1042.jpg",
+      "releaseDate": "2019-09-19",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "Stick'em"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Official Slots catalog provides the exact title, ID and JPEG. The exact official release article provides dated game facts despite the modern product URL returning HTTP 404. No first-party Chinese display title was verified.",
+      "developer": "Hacksaw Gaming",
+      "imageSha256": "5b9f8617d6d471c66244e20699a9f562fa6c82146152cd381759f8084b85bb7d",
+      "imageHttpStatus": 200,
+      "gameId": "1042",
+      "releaseDateScope": "General release. The official release announcement explicitly distinguishes it from the earlier two-week exclusive window.",
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/stick-em",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/stickem",
+          "httpStatus": 404
+        }
+      ],
+      "reels": 5,
+      "rows": 4,
+      "facts": [
+        "First Hacksaw slot",
+        "Canny the Can",
+        "5 reels and 4 rows",
+        "Sticky Win Spins",
+        "Free spins with high-paying symbols",
+        "Three-level bonus wheel",
+        "1930s art",
+        "Dynamic music progression"
+      ],
+      "slug": "stick-em-hacksaw",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01543"
+      ],
+      "officialName": "Vatica: Voice of Lost Souls",
+      "officialPageUrl": "https://goodtimesstudios.com/games/vatica-voice-of-lost-souls/",
+      "officialImageUrl": "https://goodtimesstudios.com/wp-content/uploads/vatica-hero.webp",
+      "releaseDate": "2026-09-14",
+      "rtp": 96.6,
+      "volatility": "medium",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "Vatica－失落靈魂之聲"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方九月回顧及單款頁 HTTP 200，開發商為 GoodTimes Studios",
+      "developer": "GoodTimes Studios",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "gameId": "2009",
+      "gameIdEvidence": "Game ID parameter in the studio’s development launch control",
+      "imageSha256": "871ddca00e0518f6c4cbe13d9b94b2716abcbec4deff4db44e299569950a6a2a",
+      "imageHttpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01544"
+      ],
+      "officialName": "Triumph of the 3 Gods",
+      "officialPageUrl": "https://nownowgaming.com/partner-games/triumph-of-the-3-gods",
+      "officialImageUrl": "https://cdn.prod.website-files.com/671fea4121b1122f9a0027d8/6a8f434ba0db93a4492ff055_triumph_of_three_gods_logo.png",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "三位神祇的凱旋"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方九月回顧及單款頁 HTTP 200，開發商為 NowNow Gaming",
+      "developer": "NowNow Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "releasePeriod": "2026-09",
+      "gameId": "2489",
+      "gameIdEvidence": "Game ID parameter in the studio’s development launch control",
+      "imageSha256": "3a45226b728247bfbf650f899b03e59d1a75752482d2df3302fd9a5f54ebf09f",
+      "imageHttpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01545"
+      ],
+      "officialName": "Commander of Tridents",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "三叉戟指揮官"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: OpenRGS 週年公告 HTTP 200，將 Commander of Tridents 歸為 Backseat Gaming",
+      "developer": "Backseat Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/happy-birthday-hacksaw-openrgs-celebrating-one-whole-year-of-designing-developing-and-distributing"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/trident-commander",
+          "httpStatus": 404
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01546"
+      ],
+      "officialName": "Crown of the Undying",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "不朽之冠"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 官方七月回顧列出 Foxhound Games 的 Crown of the Undying，缺官方中文名或遊戲 ID 交叉確認",
+      "developer": "Foxhound Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/june-round-up",
+        "https://www.hacksawgaming.com/news/july-round-up"
+      ],
+      "releasePeriod": "2026-07",
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/immortal-crown",
+          "httpStatus": 404
+        }
+      ],
+      "officialNameUnverified": true,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01547"
+      ],
+      "officialName": "Outlaw Rooster",
+      "officialPageUrl": "https://nownowgaming.com/partner-games/outlaw-rooster",
+      "officialImageUrl": "https://cdn.prod.website-files.com/671fea4121b1122f9a0027d8/6a8f44f0af96ed62d6111a13_outlaw_logo.png",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "不法公雞"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方十月回顧及單款頁 HTTP 200，開發商為 NowNow Gaming",
+      "developer": "NowNow Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/october-rewind-hacksaw-gaming-openrgs",
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "releasePeriod": "2026-10",
+      "gameId": "2614",
+      "gameIdEvidence": "Game ID parameter in the studio’s development launch control",
+      "imageSha256": "61346b563bcce09567b01ca5919f0e0462a7f591fd40ef89c369aed218202294",
+      "imageHttpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01548"
+      ],
+      "officialName": "不焚者",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "不焚者"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 原廠目錄無精確名稱，The Unburnt 候選 HTTP 404；週年公告中的 Fireborn 缺同款依據",
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/the-unburnt",
+          "httpStatus": 404
+        }
+      ],
+      "sources": [
+        "https://www.hacksawgaming.com/news/happy-birthday-hacksaw-openrgs-celebrating-one-whole-year-of-designing-developing-and-distributing"
+      ],
+      "officialNameUnverified": true,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01549"
+      ],
+      "officialName": "Henry 8th Calves of Steel",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "亨利八世：鋼鐵小腿"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方七月回顧 HTTP 200，將 Henry 8th Calves of Steel 歸為 Kitsune Studios",
+      "developer": "Kitsune Studios",
+      "sources": [
+        "https://www.hacksawgaming.com/news/july-round-up",
+        "https://www.hacksawgaming.com/news/june-round-up"
+      ],
+      "releasePeriod": "2026-07",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01550"
+      ],
+      "officialName": "Penguin Royale",
+      "officialPageUrl": "https://nownowgaming.com/partner-games/penguin-royale",
+      "officialImageUrl": "https://cdn.prod.website-files.com/671fea4121b1122f9a0027d8/6967f7f2bdb3bcbc5cdea399_2.png",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "企鵝皇家"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方二月回顧及單款頁 HTTP 200，開發商為 NowNow Gaming",
+      "developer": "NowNow Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/february-round-up",
+        "https://www.hacksawgaming.com/news/january-round-up"
+      ],
+      "releasePeriod": "2026-02",
+      "announcedReleaseDate": "2026-02-10",
+      "gameId": "2028",
+      "gameIdEvidence": "Game ID parameter in the studio’s development launch control",
+      "imageSha256": "78cb2c92f58cd398392759b6b06d7400ba2c7a1f628d34305e95d41d34e24548",
+      "imageHttpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01551"
+      ],
+      "officialName": "Book of Whispers",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "低語之書"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方九月回顧 HTTP 200，開發商為 Trusty Gaming；其遊戲目錄 HTTP 403",
+      "developer": "Trusty Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-round-up",
+        "https://www.hacksawgaming.com/news/august-round-up"
+      ],
+      "releasePeriod": "2025-09",
+      "announcedReleaseDate": "2025-09-09",
+      "candidatePages": [
+        {
+          "requestedUrl": "https://trustygaming.com/games",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01552"
+      ],
+      "officialName": "Keep'em",
+      "officialPageUrl": "https://www.hacksawgaming.com/games/keep-em",
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/1494.jpg",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "保留它們"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "The lobby label is a literal translation of Keep'em, the unique complete title in the Slots catalog; Keep 'em Cool has a different full title and game ID. The single-game page, Try it ID and artwork agree. No first-party Chinese display title, RTP or exact release date was verified.",
+      "developer": "Hacksaw Gaming",
+      "imageSha256": "e13582fd426de69631d73d25ab42e08144bb5d718787cbefde9a999d13c72575",
+      "imageHttpStatus": 200,
+      "gameId": "1494",
+      "reels": 6,
+      "rows": 5,
+      "winCount": 15625,
+      "facts": [
+        "6 reels and 5 rows",
+        "15,625 ways",
+        "3/5 volatility",
+        "10,000x max in all modes",
+        "GET’EM collects Cash symbols",
+        "Three initial respins on reels 3 and 4",
+        "Three FS awards start with ten spins each",
+        "Bonus Buy explicitly described"
+      ],
+      "slug": "keep-em-hacksaw",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01553"
+      ],
+      "officialName": "Club Cabana",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "俱樂部卡巴納"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方七月回顧 HTTP 200，將 Club Cabana 歸為 Kitsune Studios",
+      "developer": "Kitsune Studios",
+      "sources": [
+        "https://www.hacksawgaming.com/news/july-round-up-hot-highlights",
+        "https://www.hacksawgaming.com/news/june-round-up-awards-and-anniversaries",
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "releasePeriod": "2025-07",
+      "announcedReleaseDate": "2025-07-01",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01554"
+      ],
+      "officialName": "The Jack & Rose",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "傑克與羅絲"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方六月回顧 HTTP 200，將 The Jack & Rose 歸為 Kitsune Studios",
+      "developer": "Kitsune Studios",
+      "sources": [
+        "https://www.hacksawgaming.com/news/june-round-up"
+      ],
+      "releasePeriod": "2026-06",
+      "demoStatus": "not-verified"
+    }
+  ]
+}
