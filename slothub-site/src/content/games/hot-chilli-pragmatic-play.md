@@ -1,7 +1,8 @@
 ---
 name: Hot Chilli™
 originalName: Hot Chilli™
-aliases: [Hot Chilli]
+displayNameZhHant: "超級辣"
+aliases: ["Hot Chilli", "超辣"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

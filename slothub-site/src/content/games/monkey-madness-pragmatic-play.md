@@ -1,7 +1,8 @@
 ---
 name: Monkey Madness™
 originalName: Monkey Madness™
-aliases: [Monkey Madness]
+displayNameZhHant: "猴子瘋狂"
+aliases: ["Monkey Madness", "猴子瘋狂"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

@@ -1,7 +1,8 @@
 ---
 name: Bandit Megaways™
 originalName: Bandit Megaways™
-aliases: [Bandit Megaways]
+displayNameZhHant: "暴徒Megaways"
+aliases: ["Bandit Megaways", "暴徒Megaways"]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots

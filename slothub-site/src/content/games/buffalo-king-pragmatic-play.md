@@ -1,7 +1,8 @@
 ---
 name: Buffalo King™
 originalName: Buffalo King™
-aliases: [Buffalo King]
+displayNameZhHant: "王者野牛"
+aliases: ["Buffalo King", "王者野牛"]
 relatedGames: [buffalo-king-megaways-pragmatic-play, buffalo-king-untamed-megaways-pragmatic-play]
 provider: pragmatic-play
 primaryType: slots

@@ -2,7 +2,7 @@
 name: "Fortune Pandas"
 originalName: "Fortune Pandas"
 displayNameZhHant: "鴻運熊貓"
-aliases: ["福運熊貓"]
+aliases: ["福運熊貓", "鴻運熊貓"]
 provider: "slotmill"
 primaryType: "slots"
 subtypes: ["video-slots"]
