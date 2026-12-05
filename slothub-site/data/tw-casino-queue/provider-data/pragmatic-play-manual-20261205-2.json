@@ -1,0 +1,906 @@
+{
+  "provider": "Pragmatic Play",
+  "harvestedAt": "2026-12-05",
+  "catalogSources": [
+    "https://www.pragmaticplay.com/en/games/",
+    "https://www.pragmaticplay.com/sitemap_index.xml"
+  ],
+  "catalogComparison": {
+    "catalogHttpStatus": 200,
+    "gameSitemaps": [
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 64
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap2.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap3.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 68
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap4.xml",
+        "httpStatus": 503,
+        "englishGameUrls": 62,
+        "retryUrl": "https://www.pragmaticplay.com/games-sitemap4.xml?source=queue",
+        "retryHttpStatus": 200
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap5.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 43
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap6.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 49
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap7.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 62
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap8.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 39
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap9.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 13
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap10.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 30
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap11.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap12.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 65
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap13.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 31
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap14.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 17
+      }
+    ],
+    "englishGameUrlsRetrieved": 688,
+    "queueRowsReviewed": 725,
+    "rowsWithExistingGameFiles": 367,
+    "existingPageUrlsFoundInRetrievedCatalog": 363,
+    "scope": "Compared every Pragmatic Play queue row by its existing game reference and official English page URL. Unmatched rows remain unverified."
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q03397"
+      ],
+      "slug": "samurai-code-pragmatic-play",
+      "officialName": "Samurai Code",
+      "gameId": "vs12scode",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/samurai-code/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/samurai-code/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/06/Samurai-Code_339x180.png",
+      "imageSha256": "60fd032219ee118c44b4260141bdcf20d50c5b5b96826ca3b169aa6a489aa8af",
+      "rtp": 96.08,
+      "volatility": null,
+      "maxWin": null,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "武士密码",
+        "武士密碼"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs12scode/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": null,
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs12scode&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.08
+        },
+        "reels": {
+          "before": null,
+          "after": "5×4"
+        },
+        "rows": {
+          "before": null,
+          "after": 4
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "paylines"
+        },
+        "features": {
+          "before": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "cash-collection"
+          ],
+          "after": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "cash-collection",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03398"
+      ],
+      "slug": "eternal-empress-freeze-time-pragmatic-play",
+      "officialName": "Eternal Empress – Freeze Time",
+      "gameId": "vswaysfreezet",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/eternal-empress-freeze-time/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/eternal-empress-freeze-time/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/10/Eternal-Empress-Freeze-Time_339x180.png",
+      "imageSha256": "7545c533877b72aa3132edb6994c48d2525937a6f5c60fe32554edf7065158b1",
+      "rtp": 96.5,
+      "volatility": null,
+      "maxWin": 4888,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "永恒女皇 – 急冻时刻",
+        "永恆女皇 – 急凍時刻"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap7.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysfreezet/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": null,
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysfreezet&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "reels": {
+          "before": null,
+          "after": "5×3"
+        },
+        "rows": {
+          "before": null,
+          "after": 3
+        },
+        "features": {
+          "before": [
+            "scatter",
+            "free-spins",
+            "respins",
+            "cash-collection",
+            "sticky-symbols"
+          ],
+          "after": [
+            "scatter",
+            "free-spins",
+            "respins",
+            "cash-collection",
+            "sticky-symbols",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      },
+      "releaseDateNote": "Existing date 2024-11-14 retained. No official launch date independently confirmed in this batch."
+    },
+    {
+      "queueIds": [
+        "Q03399"
+      ],
+      "slug": "the-dog-house-royal-hunt-pragmatic-play",
+      "officialName": "The Dog House – Royal Hunt",
+      "gameId": "vs20dhsuper",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/the-dog-house-royal-hunt/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-royal-hunt/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2025/02/The-Dog-House-Royal-Hunt_339x180.png",
+      "imageSha256": "9162ec4c25feab4e9f1647599c6f32cc4c4bdd1a3d2c3a03b3080bdbcd505db6",
+      "rtp": 96.5,
+      "volatility": null,
+      "maxWin": 8000,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "汪汪之家 – 皇家狩猎",
+        "汪汪之家 – 皇家狩獵"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap8.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20dhsuper/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": null,
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20dhsuper&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.5
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": 8000
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "paylines"
+        },
+        "features": {
+          "before": [
+            "wild",
+            "multiplier",
+            "scatter",
+            "free-spins"
+          ],
+          "after": [
+            "wild",
+            "multiplier",
+            "scatter",
+            "free-spins",
+            "sticky-symbols",
+            "respins",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03400"
+      ],
+      "slug": "rocket-blast-megaways-pragmatic-play",
+      "officialName": "Rocket Blast Megaways",
+      "gameId": "vswaysrockblst",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/rocket-blast-megaways/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/rocket-blast-megaways/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2023/07/Rocket-Blast-Megaways_339x180-1.png",
+      "imageSha256": "5661b2f019f2c95f5227d0d2e6d9e012587969d59f79b8d4230d3cb755de93c9",
+      "rtp": 96.01,
+      "volatility": null,
+      "maxWin": null,
+      "releaseDate": "2023-08-03",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "火箭弹爆破 Megaways™",
+        "火箭彈爆破 Megaways"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap5.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysrockblst/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-gears-up-for-blast-off-with-rocket-blast-megaways/",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysrockblst&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.01
+        },
+        "reels": {
+          "before": null,
+          "after": "6 軸，每軸最多 7 個符號"
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "megaways"
+        },
+        "winCount": {
+          "before": null,
+          "after": 117649
+        },
+        "paylines": {
+          "before": null,
+          "after": "最多 117,649 種動態贏法"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2023-08-03"
+        },
+        "features": {
+          "before": [
+            "wild",
+            "scatter",
+            "cascading",
+            "free-spins"
+          ],
+          "after": [
+            "wild",
+            "scatter",
+            "cascading",
+            "free-spins",
+            "sticky-symbols",
+            "multiplier",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03401"
+      ],
+      "slug": "fire-hot-5-pragmatic-play",
+      "officialName": "Fire Hot 5",
+      "gameId": "vs5firehot",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/fire-hot-5/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fire-hot-5/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/08/Fire-Hot-5_339x180.png",
+      "imageSha256": "38a0ab519636706c2351ea0149be36c8291ffeb7ae0f41f83f69fcb3b102fea4",
+      "rtp": 96.27,
+      "volatility": null,
+      "maxWin": null,
+      "releaseDate": "2022-08-29",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "热火 5",
+        "熱火 5"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap3.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs5firehot/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-unveils-cutting-edge-fire-hot-collection/",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5firehot&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.27
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "paylines"
+        },
+        "winCount": {
+          "before": null,
+          "after": 5
+        },
+        "paylines": {
+          "before": null,
+          "after": "5 條支付線"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2022-08-29"
+        },
+        "features": {
+          "before": [
+            "wild"
+          ],
+          "after": [
+            "wild",
+            "scatter"
+          ]
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03402"
+      ],
+      "slug": "forging-wilds-pragmatic-play",
+      "officialName": "Forging Wilds",
+      "gameId": "vs20forgewilds",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/forging-wilds/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/forging-wilds/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Forging-Wilds_339x180.png",
+      "imageSha256": "04d4d162d004e0f3957681eee32d383d34fbcfa8383f5cc64c1d2c5de87eaabb",
+      "rtp": 96.52,
+      "volatility": null,
+      "maxWin": 10000,
+      "releaseDate": "2024-08-26",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "狂野锻造",
+        "狂野鍛造"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap7.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20forgewilds/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/wp-json/wp/v2/posts?slug=pragmatic-play-fires-up-big-wins-in-forging-wilds&lang=en",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20forgewilds&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "reels": {
+          "before": null,
+          "after": "5×3"
+        },
+        "rows": {
+          "before": null,
+          "after": 3
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "paylines"
+        },
+        "features": {
+          "before": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "sticky-symbols"
+          ],
+          "after": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "sticky-symbols",
+            "respins",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      },
+      "conflicts": [
+        {
+          "field": "bonus mechanics",
+          "details": "The English and Chinese product pages describe free spins and differ on whether two or three Scatters retrigger. The exact demo rules and official launch describe free respins with a pool of Wilds. Existing descriptions and free-spins tag were retained pending reconciliation. The two latter sources independently document respins and the exact rules document a buy option.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/forging-wilds/",
+            "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/forging-wilds/",
+            "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20forgewilds/desktop/packages/zh_desktop.json?key=82168",
+            "https://www.pragmaticplay.com/wp-json/wp/v2/posts?slug=pragmatic-play-fires-up-big-wins-in-forging-wilds&lang=en"
+          ]
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03403"
+      ],
+      "slug": "sweet-bonanza",
+      "officialName": "Sweet Bonanza®",
+      "gameId": "vs20fruitsw",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e7%94%9c%e5%85%a5%e5%bf%83%e6%89%89/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2019/03/Sweet-Bonanza%E2%84%A2_Thumb_339x180-3.png",
+      "imageSha256": "4ea012850e29b2148767cccd7309cf9a151a5517ea747406ec39899903da0c00",
+      "rtp": 96.48,
+      "volatility": "high",
+      "maxWin": 21175,
+      "releaseDate": "2019-06-25",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "甜入心扉™",
+        "甜入心扉"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap11.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20fruitsw/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-launches-sweet-bonanza/",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fruitsw&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "gameId": {
+          "before": null,
+          "after": "vs20fruitsw"
+        },
+        "features": {
+          "before": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier"
+          ],
+          "after": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        },
+        "image": {
+          "before": "600×500 padded derivative",
+          "after": "339×180, byte-identical official PNG"
+        }
+      },
+      "conflicts": [
+        {
+          "field": "rtp",
+          "details": "The current official product page lists 96.48%, which is already among the page variants. The existing 96.51% headline was retained because the sources report different values.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/",
+            "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e7%94%9c%e5%85%a5%e5%bf%83%e6%89%89/"
+          ]
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03404"
+      ],
+      "slug": "sweet-bonanza-1000",
+      "officialName": "Sweet Bonanza 1000",
+      "gameId": "vs20fruitswx",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/sweet-bonanza-1000/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sweet-bonanza-1000/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Sweet-Bonanza-1000_339x180.png",
+      "imageSha256": "da3c5fea01b4a60da448f9bcbda8e07970cbcce621244b365a281514e995f845",
+      "rtp": 96.53,
+      "volatility": null,
+      "maxWin": 25000,
+      "releaseDate": "2024-06-03",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "甜入心扉 1000",
+        "甜入心扉1000"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20fruitswx/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-sweetens-up-candyland-in-sweet-bonanza-1000/",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fruitswx&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "features": {
+          "before": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier"
+          ],
+          "after": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      },
+      "conflicts": [
+        {
+          "field": "reels",
+          "details": "English product page and launch say 6×5; Chinese product page says 5×5. Existing grid and rows were retained.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/sweet-bonanza-1000/",
+            "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sweet-bonanza-1000/",
+            "https://www.pragmaticplay.com/en/news/pragmatic-play-sweetens-up-candyland-in-sweet-bonanza-1000/"
+          ]
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03405"
+      ],
+      "slug": "sweet-bonanza-xmas-pragmatic-play",
+      "officialName": "Sweet Bonanza® Xmas",
+      "gameId": "vs20sbxmas",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/sweet-bonanza-xmas-slot/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/%e7%94%9c%e5%bf%83%e7%9b%9b%e5%ae%b4%e5%9c%a3%e8%af%9e/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2019/11/Sweet-Bonanza-Xmas%E2%84%A2_339x180.png",
+      "imageSha256": "c8a3b7cbe1a7e3f65bd330c7c26b18bcaf34caab93d5b56def28dc98b7eebe60",
+      "rtp": 96.48,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2019-11-28",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "甜心盛宴圣诞™",
+        "甜心盛宴聖誕"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap11.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sbxmas/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": "https://www.pragmaticplay.com/en/news/the-holidays-are-here-with-pragmatic-plays-sweet-bonanza-xmas/?lang=en",
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sbxmas&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.48
+        },
+        "reels": {
+          "before": null,
+          "after": "5×6"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityOriginal": {
+          "before": null,
+          "after": "high volatility"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2019-11-28"
+        },
+        "features": {
+          "before": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier"
+          ],
+          "after": [
+            "cascading",
+            "scatter",
+            "free-spins",
+            "multiplier",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      },
+      "conflicts": [
+        {
+          "field": "maxWin",
+          "details": "The existing page reports the official demo intro claim of over 21,100×. No exact whole-game cap was established from the source; multiplier-symbol values are separate.",
+          "urls": [
+            "https://www.pragmaticplay.com/en/games/sweet-bonanza-xmas-slot/",
+            "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sbxmas/desktop/packages/zh_desktop.json?key=82168"
+          ]
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03406"
+      ],
+      "slug": "wildies-pragmatic-play",
+      "officialName": "Wildies",
+      "gameId": "vs25wildies",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/wildies/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/wildies/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Wildies_339x180.png",
+      "imageSha256": "0f69e423a1d5eeee75dbe41edc5689575909dedf9e32502814ff5f86283c9d72",
+      "rtp": 96.01,
+      "volatility": null,
+      "maxWin": 7500,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "甜蜜派对",
+        "甜蜜派對"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Matched existing published Pragmatic Play page by names and aliases, exact gameSymbol and official image. Traditional Chinese display name matches the official Chinese title after conversion.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rulesHttpStatus": 200,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs25wildies/desktop/packages/zh_desktop.json?key=82168",
+        "launchSource": null,
+        "terminalDemoHtmlStatus": 200,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25wildies&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "currentNetworkNote": "Public GET. HTML shell and matching official rules retrieved. Interactive launch not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": 96.01
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": 7500
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "paylines"
+        },
+        "features": {
+          "before": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "respins",
+            "multiplier"
+          ],
+          "after": [
+            "wild",
+            "scatter",
+            "free-spins",
+            "respins",
+            "multiplier",
+            "sticky-symbols",
+            "bonus-buy"
+          ]
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": true
+        }
+      }
+    }
+  ]
+}

@@ -7,7 +7,7 @@ provider: "slotmill"
 primaryType: "slots"
 subtypes: ["video-slots"]
 summary: "兩兄弟在北方森林釀造飲品。5×4 盤面可出現帶倍數的 Wild，Old Betty 則會在盤面加入 Wild。"
-playSummary: "進入免費旋轉後，黏性 Wild 會留在輪軸上。Fast Track 可直接進入獎勵功能，Xtra-Bet 可提高基本遊戲觸發獎勵的機會。"
+playSummary: "進入免費旋轉後，黏性 Wild 會留在輪軸上。"
 relatedGames: ["brew-brothers-xmas-brew"]
 rtp: 96.09
 rtpVariants: [96.09]
