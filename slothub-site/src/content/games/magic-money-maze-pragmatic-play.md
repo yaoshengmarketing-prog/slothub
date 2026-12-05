@@ -13,6 +13,16 @@ summary: Pragmatic Play 官方 Magic Money Maze 採 5x3 轉輪與 10 條支付�
 bonusFeatures: [5x3 reels, 10 paylines, High volatility, Maze-style bonus, 10000x maximum win]
 gameId: "vs10mmm"
 rtpVariants: [96.61]
+volatility: high
+volatilityNormalized: high
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "10,000x"
+reels: "5×3"
+rows: 3
+winCount: 10
+paylines: "10 條"
+features: [bonus-buy]
+bonusBuy: true
 image: { src: /assets/games/magic-money-maze-pragmatic-play.png, alt: Pragmatic Play 官方 Magic Money Maze 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Magic-Money-Maze™_EN_339x180_04.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
 status: published
@@ -21,7 +31,9 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/magic-money-maze/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Magic-Money-Maze™_EN_339x180_04.png", checkedAt: 2026-11-08 }
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/magic-money-maze/", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs10mmm/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---

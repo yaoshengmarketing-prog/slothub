@@ -14,9 +14,10 @@ reels: 3x3
 rows: 3
 winMechanism: ways-to-win
 winCount: 27
-features: [scatter, free-spins, respins, multiplier]
+features: [scatter, free-spins, respins, multiplier, bonus-buy]
 bonusFeatures: [middle reel princess Scatter triggers a held Scatter respin, three Scatters trigger Free Spins, collecting twelve Scatters during Free Spins awards Super Free Spins]
 gameId: "vswaysjapan"
+bonusBuy: true
 image: { src: /assets/games/starlight-princess-pachi-pragmatic-play.png, alt: Pragmatic Play 官方 Starlight Princess Pachi 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Starlight-Princess-Pachi_339x180.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
 status: published
@@ -25,7 +26,9 @@ sources:
   - { label: Pragmatic Play 官方單款玩法、27 ways 與 RTP 96.04%, url: "https://www.pragmaticplay.com/en/games/starlight-princess-pachi/", checkedAt: 2026-11-24 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方 Starlight Princess Pachi 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Starlight-Princess-Pachi_339x180.png", checkedAt: 2026-11-04 }
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/starlight-princess-pachi/", checkedAt: 2026-12-05 }
+  - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysjapan/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-24
+lastVerifiedAt: 2026-12-05
+updatedAt: 2026-12-05
 ---

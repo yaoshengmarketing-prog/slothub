@@ -1,0 +1,927 @@
+{
+  "provider": "Pragmatic Play",
+  "harvestedAt": "2026-12-05",
+  "catalogSources": [
+    "https://www.pragmaticplay.com/en/games/",
+    "https://www.pragmaticplay.com/sitemap_index.xml"
+  ],
+  "catalogComparison": {
+    "catalogHttpStatus": 200,
+    "gameSitemaps": [
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 63
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap2.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap3.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 68
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap4.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 62
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap5.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 43
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap6.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 49
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap7.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 62
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap8.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 39
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap9.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 13
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap10.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 30
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap11.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 73
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap12.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 65
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap13.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 31
+      },
+      {
+        "url": "https://www.pragmaticplay.com/games-sitemap14.xml",
+        "httpStatus": 200,
+        "englishGameUrls": 17
+      }
+    ],
+    "englishGameUrlsRetrieved": 687,
+    "queueRowsReviewed": 725,
+    "existingEnglishSourceUrlsMatched": 364,
+    "scope": "Compared all Pragmatic Play queue rows with catalog sitemap URLs through existing first-party references. Unmatched rows were not assigned a new identity."
+  },
+  "sweetBonanzaHeadlineCheck": {
+    "officialPageUrl": "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/",
+    "englishPageHttpStatus": 200,
+    "rtpBefore": 96.51,
+    "rtpAfter": 96.48,
+    "rtpVariantsRetained": [
+      96.51,
+      96.48
+    ]
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q03417"
+      ],
+      "slug": "barn-festival-pragmatic-play",
+      "officialName": "Barn Festival",
+      "gameId": "vs20farmfest",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/barn-festival/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/barn-festival/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Barn-Festival_339x180.png",
+      "imageSha256": "4ce784bcce6fa39295f7295ba8ff12a4e54b3a7bd1f03ce242216a36df1cbc8a",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 20000,
+      "releaseDate": "2022-03-31",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "农场嘉年华",
+        "農場嘉年華"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap3.xml"
+        ],
+        "rtpEnglish": 96.45,
+        "rtpChinese": 95.31,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20farmfest/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-escapes-to-the-country-in-barn-festival/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20farmfest&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "conflicts": [
+        "RTP: the English Basic Game Info lists 96.45%, and the Chinese Basic Game Info lists 95.31%. The existing 96.45% headline and variants are retained.",
+        "Bonus terminology: both product pages call the four-Money-symbol round free spins; the launch announcement and game rules describe Money Respin. The existing public trigger and feature tags for this round are retained. The rules explicitly identify an optional purchase for Money Respin."
+      ],
+      "publicFieldChanges": {
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "reels": {
+          "before": null,
+          "after": "\"6×5\""
+        },
+        "rows": {
+          "before": null,
+          "after": "5"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2022-03-31"
+        },
+        "features": {
+          "before": "[cascading, multiplier, free-spins, respins]",
+          "after": "[cascading, multiplier, free-spins, respins, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03418"
+      ],
+      "slug": "shining-hot-20-pragmatic-play",
+      "officialName": "Shining Hot 20",
+      "gameId": "vs20sh",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/shining-hot-20/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/shining-hot-20/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Shining-Hot-20_339x180.png",
+      "imageSha256": "5a3a0f878e4534f36b39177f51ee3093bc86d673f4a25cbcfb84fd4a26db5aa6",
+      "rtp": 96.35,
+      "volatility": "high",
+      "maxWin": 2500,
+      "releaseDate": "2022-07-18",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "闪亮热火 20",
+        "閃亮熱火 20",
+        "閃亮 熱火 20"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap3.xml"
+        ],
+        "rtpEnglish": 96.35,
+        "rtpChinese": 96.35,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sh/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-launches-nostalgia-inducing-shining-hot-series/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sh&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "publicFieldChanges": {
+        "displayNameZhHant": {
+          "before": "閃亮 熱火 20",
+          "after": "閃亮熱火 20"
+        },
+        "aliases": {
+          "before": "[\"Shining Hot 20™\",\"Shining Hot 20\"]",
+          "after": "[\"Shining Hot 20™\",\"Shining Hot 20\",\"閃亮 熱火 20\"]"
+        },
+        "rtp": {
+          "before": null,
+          "after": "96.35"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": "2500"
+        },
+        "maxWinLabelOriginal": {
+          "before": null,
+          "after": "\"2,500x\""
+        },
+        "winCount": {
+          "before": null,
+          "after": "20"
+        },
+        "paylines": {
+          "before": null,
+          "after": "\"20 條\""
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2022-07-18"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03419"
+      ],
+      "slug": "shining-hot-5-pragmatic-play",
+      "officialName": "Shining Hot 5",
+      "gameId": "vs5sh",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/shining-hot-5/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/shining-hot-5/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Shining-Hot-5_339x180.png",
+      "imageSha256": "1712a036421ab9934d660e60608d0efb04ff852ceb8cd34ceec3d9e2305dbed2",
+      "rtp": 96.33,
+      "volatility": "high",
+      "maxWin": 2500,
+      "releaseDate": "2022-07-18",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "闪亮热火 5",
+        "閃亮熱火 5",
+        "閃亮 熱火 5"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap3.xml"
+        ],
+        "rtpEnglish": 96.33,
+        "rtpChinese": 96.33,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs5sh/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-launches-nostalgia-inducing-shining-hot-series/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5sh&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "publicFieldChanges": {
+        "displayNameZhHant": {
+          "before": "閃亮 熱火 5",
+          "after": "閃亮熱火 5"
+        },
+        "aliases": {
+          "before": "[\"Shining Hot 5™\",\"Shining Hot 5\"]",
+          "after": "[\"Shining Hot 5™\",\"Shining Hot 5\",\"閃亮 熱火 5\"]"
+        },
+        "rtp": {
+          "before": null,
+          "after": "96.33"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": "2500"
+        },
+        "maxWinLabelOriginal": {
+          "before": null,
+          "after": "\"2,500x\""
+        },
+        "winCount": {
+          "before": null,
+          "after": "5"
+        },
+        "paylines": {
+          "before": null,
+          "after": "\"5 條\""
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2022-07-18"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03420"
+      ],
+      "slug": "candy-blitz-bombs-pragmatic-play",
+      "officialName": "Candy Blitz Bombs",
+      "gameId": "vs20candybltz2",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/candy-blitz-bombs/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/candy-blitz-bombs/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/04/Candy-Blitz-Bombs_339x180.png",
+      "imageSha256": "fd9e8ebf50a4e11eea6f71fa606e84d45c2dd38efa0aaa94c4613d2e10e38b76",
+      "rtp": 96.49,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2024-04-29",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "糖果闪电轰炸",
+        "糖果閃電轟炸",
+        "閃電糖果轟炸"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rtpEnglish": 96.49,
+        "rtpChinese": 96.49,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20candybltz2/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-drops-candy-blitz-bombs/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20candybltz2&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "conflicts": [
+        "Free spins: both product pages list 10/12/14 for four/five/six Scatters and also claim up to 10. The launch announcement and rules corroborate 10/12/14. The existing trigger is retained.",
+        "Bomb symbol multiplier: both product pages give 1x–500x, while the launch announcement gives 3x–500x. The existing figure is retained."
+      ],
+      "notes": [
+        "The existing 5,000x maximum was retained. The reviewed sources did not expose a numeric whole-game cap."
+      ],
+      "publicFieldChanges": {
+        "displayNameZhHant": {
+          "before": "閃電糖果轟炸",
+          "after": "糖果閃電轟炸"
+        },
+        "aliases": {
+          "before": "[\"Candy Blitz Bombs\"]",
+          "after": "[\"Candy Blitz Bombs\",\"閃電糖果轟炸\"]"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "reels": {
+          "before": null,
+          "after": "\"6×5\""
+        },
+        "rows": {
+          "before": null,
+          "after": "5"
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "pay-anywhere"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2024-04-29"
+        },
+        "features": {
+          "before": "[cascading, multiplier, free-spins]",
+          "after": "[cascading, multiplier, free-spins, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03421"
+      ],
+      "slug": "aztec-powernudge-pragmatic-play",
+      "officialName": "Aztec Powernudge",
+      "gameId": "vs20sbpnudge",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/aztec-powernudge/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/aztec-powernudge/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Aztec-Powernudge_339x180.png",
+      "imageSha256": "dc7ddf1d1f5b6f827ac0e62eb0b85717fafe62af52c9c90fecf47f8a45fa98f3",
+      "rtp": 96.46,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2024-04-04",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "阿兹特克 Powernudge",
+        "阿茲特克 Powernudge"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rtpEnglish": 96.46,
+        "rtpChinese": 96.46,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sbpnudge/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-uncovers-a-diamond-in-aztec-powernudge/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sbpnudge&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "publicFieldChanges": {
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "reels": {
+          "before": null,
+          "after": "\"6×5\""
+        },
+        "rows": {
+          "before": null,
+          "after": "5"
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "pay-anywhere"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2024-04-04"
+        },
+        "features": {
+          "before": "[multiplier, free-spins]",
+          "after": "[multiplier, free-spins, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03422"
+      ],
+      "slug": "magic-money-maze-pragmatic-play",
+      "officialName": "Magic Money Maze",
+      "gameId": "vs10mmm",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/magic-money-maze/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/magic-money-maze/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Magic-Money-Maze™_EN_339x180_04.png",
+      "imageSha256": "60c76e914d45abba2c92717bc7b6830d90c1876743ffbfa443128e075f7f19d5",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "魔幻钱迷宫",
+        "魔幻錢迷宮"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap3.xml"
+        ],
+        "rtpEnglish": 96.61,
+        "rtpChinese": 95.6,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs10mmm/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": null,
+        "datedGameIntroduction": "https://www.pragmaticplay.com/en/news/explore-magic-money-maze/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10mmm&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "conflicts": [
+        "RTP: the English Basic Game Info lists 96.61%, and the Chinese Basic Game Info lists 95.60%. The existing variants and absent public headline are retained."
+      ],
+      "notes": [
+        "The dated game introduction corroborates the maximum and board bonus. It does not identify a release date."
+      ],
+      "publicFieldChanges": {
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": "10000"
+        },
+        "maxWinLabelOriginal": {
+          "before": null,
+          "after": "\"10,000x\""
+        },
+        "reels": {
+          "before": null,
+          "after": "\"5×3\""
+        },
+        "rows": {
+          "before": null,
+          "after": "3"
+        },
+        "winCount": {
+          "before": null,
+          "after": "10"
+        },
+        "paylines": {
+          "before": null,
+          "after": "\"10 條\""
+        },
+        "features": {
+          "before": null,
+          "after": "[bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03871"
+      ],
+      "slug": "trees-of-treasure-pragmatic-play",
+      "officialName": "Trees of Treasure",
+      "gameId": "vs20treesot",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/trees-of-treasure/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/trees-of-treasure/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/01/Trees-of-Treasure_339x180.png",
+      "imageSha256": "96a870f5250fd8ae417f23ffee226fd3358963578ecfe8f130c8af2d0a8fe268",
+      "rtp": 96.1,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "招财树",
+        "招財樹"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rtpEnglish": 96.1,
+        "rtpChinese": 96.1,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20treesot/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": null,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20treesot&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "conflicts": [
+        "Maximum: the English product description lists up to 15,000x the bet in Money Respin, while the Chinese product description lists up to 10,000x. The numeric maximum remains unset.",
+        "Payout rules: the rules package includes both a left-to-right payline description and a description of payouts from any starting reel or row. The product pages describe left-to-right combinations. The public mechanism and line count remain unset."
+      ],
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": "96.10"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "reels": {
+          "before": null,
+          "after": "\"5×3\""
+        },
+        "rows": {
+          "before": null,
+          "after": "3"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03872"
+      ],
+      "slug": "mining-rush-pragmatic-play",
+      "officialName": "Mining Rush",
+      "gameId": "vs20minerush",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/mining-rush/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/mining-rush/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/11/Mining-Rush_339x180.png",
+      "imageSha256": "0ba20548aa7e8d01084ee84145328142ef7288ac1d5357188f94632a42832b0c",
+      "rtp": 96.56,
+      "volatility": "high",
+      "maxWin": 10000,
+      "releaseDate": "2024-12-12",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "official-game-page",
+      "zhNames": [
+        "采矿热",
+        "採礦熱"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap7.xml"
+        ],
+        "rtpEnglish": 96.56,
+        "rtpChinese": 96.56,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20minerush/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-unearths-wins-of-up-to-10000x-in-mining-rush/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20minerush&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "publicFieldChanges": {
+        "rtp": {
+          "before": null,
+          "after": "96.56"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "maxWinMultiplier": {
+          "before": null,
+          "after": "10000"
+        },
+        "maxWinLabelOriginal": {
+          "before": null,
+          "after": "\"10,000x\""
+        },
+        "reels": {
+          "before": null,
+          "after": "\"7×7\""
+        },
+        "rows": {
+          "before": null,
+          "after": "7"
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "cluster-pays"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2024-12-12"
+        },
+        "features": {
+          "before": "[scatter, free-spins, sticky-symbols]",
+          "after": "[scatter, free-spins, sticky-symbols, cascading, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03873"
+      ],
+      "slug": "starlight-princess-1000-pragmatic-play",
+      "officialName": "Starlight Princess 1000™",
+      "gameId": "vs20starlightx",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/starlight-princess-1000/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/starlight-princess-1000/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2023/07/Starlight-Princess-1000_339x180.png",
+      "imageSha256": "fbb4e554a0f1c1dbd1d908c2e71f2341ee897af3a550c58c4a6f9c8ba78589a3",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": null,
+      "releaseDate": "2023-10-26",
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "available",
+      "existingSiteDemoAccessType": "direct-demo",
+      "zhNames": [
+        "星光公主 1000"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap5.xml"
+        ],
+        "rtpEnglish": 96.5,
+        "rtpChinese": 96.5,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20starlightx/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": "https://www.pragmaticplay.com/en/news/pragmatic-play-takes-the-crown-with-starlight-princess-1000/",
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20starlightx&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "publicFieldChanges": {
+        "displayNameZhHant": {
+          "before": "星光公主1000",
+          "after": "星光公主 1000"
+        },
+        "aliases": {
+          "before": "[\"Starlight Princess 1000\",\"星光公主 1000\"]",
+          "after": "[\"Starlight Princess 1000\",\"星光公主 1000\",\"星光公主1000\"]"
+        },
+        "volatility": {
+          "before": null,
+          "after": "high"
+        },
+        "volatilityNormalized": {
+          "before": null,
+          "after": "high"
+        },
+        "reels": {
+          "before": null,
+          "after": "\"5×6\""
+        },
+        "rows": {
+          "before": null,
+          "after": "6"
+        },
+        "winMechanism": {
+          "before": null,
+          "after": "pay-anywhere"
+        },
+        "releaseDate": {
+          "before": null,
+          "after": "2023-10-26"
+        },
+        "features": {
+          "before": "[free-spins, cascading, multiplier, scatter]",
+          "after": "[free-spins, cascading, multiplier, scatter, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    },
+    {
+      "queueIds": [
+        "Q03874"
+      ],
+      "slug": "starlight-princess-pachi-pragmatic-play",
+      "officialName": "Starlight Princess Pachi",
+      "gameId": "vswaysjapan",
+      "officialPageUrl": "https://www.pragmaticplay.com/en/games/starlight-princess-pachi/",
+      "officialChinesePageUrl": "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/starlight-princess-pachi/",
+      "officialImageUrl": "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Starlight-Princess-Pachi_339x180.png",
+      "imageSha256": "691a954a531124ce073c33fc8e129470be6cc24676575bcf2e73c89053cc4f57",
+      "rtp": 96.04,
+      "volatility": null,
+      "maxWin": null,
+      "releaseDate": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "existingSiteDemoStatus": "not-verified",
+      "existingSiteDemoAccessType": null,
+      "zhNames": [
+        "星光公主帕奇"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Exact existing Pragmatic Play title by English heading, Chinese title, aliases, gameSymbol, official sitemap and byte-identical artwork.",
+      "sourceChecks": {
+        "englishPageHttpStatus": 200,
+        "chinesePageHttpStatus": 200,
+        "imageHttpStatus": 200,
+        "imageMime": "image/png",
+        "localImageByteIdentical": true,
+        "catalogSources": [
+          "https://www.pragmaticplay.com/games-sitemap6.xml"
+        ],
+        "rtpEnglish": 96.04,
+        "rtpChinese": 96.04,
+        "rulesUrl": "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysjapan/desktop/packages/zh_desktop.json?key=82168",
+        "rulesHttpStatus": 200,
+        "rulesEnglishHttpStatus": 404,
+        "launchSource": null,
+        "demoCandidateUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysjapan&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
+        "terminalDemoHtmlStatus": 200,
+        "currentNetworkNote": "Official terminal GET returned game HTML and rules. Interactive loading was not verified."
+      },
+      "conflicts": [
+        "Volatility: the official rules store a high-volatility English description at a MediumVolatility entry. Neither product page supplies a volatility rating. The public field remains unset."
+      ],
+      "publicFieldChanges": {
+        "features": {
+          "before": "[scatter, free-spins, respins, multiplier]",
+          "after": "[scatter, free-spins, respins, multiplier, bonus-buy]"
+        },
+        "bonusBuy": {
+          "before": null,
+          "after": "true"
+        }
+      }
+    }
+  ]
+}

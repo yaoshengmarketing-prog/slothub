@@ -62,3 +62,4 @@ PR #197 的 10 個上線遊戲在 BNG 與 3 Oaks 官方單款 API 均有資料�
 - 2026-12-04, Pragmatic Play manual batch 1: verified ten existing games, recorded official rules conflicts and image hashes, and closed four merged Slotmill rows.
 - 2026-12-05, Pragmatic Play manual batch 2: checked ten existing pages, restored the original Sweet Bonanza PNG, logged official source differences, and closed 14 merged rows.
 - 2026-12-05, Pragmatic Play manual batch 3: enriched ten existing games, verified official image hashes, logged source conflicts, and closed 20 merged queue rows.
+- 2026-12-05, Pragmatic Play manual batch 4: enriched ten existing games, verified official image hashes, corrected Sweet Bonanza’s headline RTP, and closed ten #237 rows.
