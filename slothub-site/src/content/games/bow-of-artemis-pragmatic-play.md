@@ -11,8 +11,16 @@ subtypes: [video-slots]
 summary: Pragmatic Play 官方 Bow of Artemis 是希臘神話與狩獵主題的八乘八格老虎機。五個以上相同圖示形成群集，消除圖示及特殊格位可帶來修飾效果；收集圖示會提升 Gold Fever 倍數。
 maxWinMultiplier: 10000
 releaseDate: 2024-07-29
-features: [wild, cascading, multiplier]
+features: ["wild", "cascading", "multiplier", "bonus-buy", "giant-symbols"]
 bonusFeatures: [marked spots apply Wild and board modifiers during tumbles, Gold Fever counts collected symbols, level multipliers can increase up to 10x]
+reels: "8×8"
+rows: 8
+winMechanism: "cluster-pays"
+bonusBuy: true
+rtp: 96.05
+rtpVariants: [96.05]
+volatility: "high"
+volatilityNormalized: "high"
 gameId: "vs20gembondx"
 image: { src: /assets/games/bow-of-artemis-pragmatic-play.png, alt: Pragmatic Play 官方 Bow of Artemis 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Bow-of-Artemis_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
@@ -22,7 +30,10 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/bow-of-artemis/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Bow of Artemis 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Bow-of-Artemis_339x180.png", checkedAt: 2026-11-02 }
+  - { label: Pragmatic Play 官方中文單款頁, url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/bow-of-artemis/", checkedAt: 2026-12-06 }
+  - { label: Pragmatic Play 官方遊戲規則, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20gembondx/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-06 }
+  - { label: Pragmatic Play 官方發布稿, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-marks-the-spot-in-bow-of-artemis/", checkedAt: 2026-12-06 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/bow-of-artemis/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-06
+updatedAt: 2026-12-06
 ---
