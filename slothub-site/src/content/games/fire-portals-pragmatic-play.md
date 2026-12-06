@@ -14,8 +14,13 @@ maxWinMultiplier: 10000
 volatility: high
 volatilityNormalized: high
 releaseDate: 2024-03-21
-features: [free-spins, wild, multiplier]
+features: ["free-spins", "wild", "multiplier", "cascading", "scatter", "sticky-symbols", "bonus-buy"]
 bonusFeatures: [five or more horizontally or vertically connected symbols form a win, winning symbols tumble away and new symbols fall, Fire Portal Wild starts at x1 and increases after each winning participation, Wilds in the same win merge their multipliers, three or more Scatters trigger at least ten Free Spins, Fire Portal Wilds persist throughout the Free Spins bonus]
+reels: "7×7"
+rows: 7
+winMechanism: "cluster-pays"
+bonusBuy: true
+rtpVariants: [96.06]
 gameId: "vs20portals"
 image: { src: /assets/games/fire-portals-pragmatic-play.png, alt: Pragmatic Play 官方 Fire Portals 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Fire-Portals_339x180.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
@@ -25,7 +30,10 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fire-portals/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Fire-Portals_339x180.png", checkedAt: 2026-11-04 }
+  - { label: Pragmatic Play 官方中文單款頁, url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/fire-portals/", checkedAt: 2026-12-06 }
+  - { label: Pragmatic Play 官方遊戲規則, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20portals/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-06 }
+  - { label: Pragmatic Play 官方發布稿, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-roaming-wilds-in-fire-portals/", checkedAt: 2026-12-06 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: 2026-12-06
+updatedAt: 2026-12-06
 ---
