@@ -1,0 +1,739 @@
+{
+  "provider": "Hacksaw",
+  "harvestedAt": "2026-12-06",
+  "catalogSources": [
+    "https://www.hacksawgaming.com/games",
+    "https://www.hacksawgaming.com/games/slots",
+    "https://www.hacksawgaming.com/games/scratchcards",
+    "https://www.hacksawgaming.com/games/instant-win-games",
+    "https://www.hacksawgaming.com/news",
+    "https://www.hacksawgaming.com/sitemap.xml"
+  ],
+  "scope": "Manual lane B, Q01555–Q01574 in queue order",
+  "catalogAudit": {
+    "catalogHttpStatus": 200,
+    "cards": 264,
+    "slotCards": 196,
+    "scratchcardCards": 52,
+    "instantWinCards": 14,
+    "publishedGamesChecked": 1987,
+    "localizedCatalogCandidates": [
+      {
+        "locale": "zh",
+        "httpStatus": 404
+      },
+      {
+        "locale": "zh-cn",
+        "httpStatus": 404
+      },
+      {
+        "locale": "zh-hant",
+        "httpStatus": 404
+      }
+    ],
+    "method": "Terminal read-only GET. Matched exact catalog and OpenRGS news titles against first-party studio pages where available, then checked all published names, alternate names and relevant game IDs. Exact playable demos were not verified."
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q01555"
+      ],
+      "officialName": "Bullshark Brawl",
+      "officialPageUrl": "https://bullsharkgames.io/games/bullshark-brawl/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2026/07/BullsharkBrawlThumb_430x326.png",
+      "releaseDate": "2026-08-14",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "公牛鯊混戰"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方八月回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Bullshark Brawl）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/august-rewind-hacksaw-gaming-openrgs"
+      ],
+      "gameId": "2352",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "14th August 2026",
+      "rtpVariants": [
+        96.28,
+        94.27
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "f891e30b3c090c35c9ae04b50836fb0e1e836f39472e112a05e2dd3eca116cd9"
+    },
+    {
+      "queueIds": [
+        "Q01556"
+      ],
+      "officialName": "Unverified",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "再旋轉大師"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 原廠 Slots 目錄的 The Respinners（ID 1058）缺中文對照，The Respinners 與 Respin Master 單款候選均 HTTP 404",
+      "demoStatus": "not-verified",
+      "sources": [
+        "https://www.hacksawgaming.com/games/slots"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/the-respinners",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/respin-master",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/respins-master",
+          "httpStatus": 404
+        }
+      ],
+      "identityEvidence": "The Respinners is a catalog lead only (ID 1058). Time Spinners (ID 1181) is a separate official title.",
+      "officialNameVerified": false
+    },
+    {
+      "queueIds": [
+        "Q01557"
+      ],
+      "officialName": "Arctic Duel",
+      "officialPageUrl": "https://bullsharkgames.io/games/arctic-duel/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2026/09/ArcticDuelThumb_430x326.png",
+      "releaseDate": "2026-10-16",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "冰雪對決"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "provider-unconfirmed: 官方九月回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Arctic Duel）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "gameId": "2562",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "16th October 2026",
+      "rtpVariants": [
+        96.3,
+        94.24,
+        92.33
+      ],
+      "identityEvidence": "Arctic Duel matches the ice-and-duel wording. Backseat’s separately listed Sleigh Showdown names a sleigh. Bullshark’s exact title page exposes game ID 2562 through its staging launch control.",
+      "imageHttpStatus": 200,
+      "imageSha256": "e046649ab78edd90b375a933ebcde39d0d94dd804a98ddd3b1ccf505efc15c4c"
+    },
+    {
+      "queueIds": [
+        "Q01558"
+      ],
+      "officialName": "Mortal Oath",
+      "officialPageUrl": null,
+      "officialImageUrl": "https://foxhoundgames.com/assets/images/team/thumbnailmo.png",
+      "releaseDate": "2026-02-24",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "凡人誓約"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "duplicate-of:mortal-oath",
+      "demoStatus": "not-verified",
+      "duplicateOf": "mortal-oath",
+      "developer": "Foxhound Games",
+      "gameId": "1844",
+      "gameIdEvidence": "Foxhound Games catalog page bundle pairs the exact title, image and game ID.",
+      "sources": [
+        "https://foxhoundgames.com/games",
+        "https://foxhoundgames.com/_next/static/chunks/app/games/page-f686710269d71d05.js",
+        "https://www.hacksawgaming.com/news/hacksaw-openrgs-adds-foxhound-games-as-new-partner-studio",
+        "https://www.hacksawgaming.com/news/january-round-up",
+        "https://www.hacksawgaming.com/news/february-round-up"
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "73156107cd14aac09c6b618dcc87c824d57d011038c4f70d977c11021ea5a9fd",
+      "imageMatchesPublishedAsset": true
+    },
+    {
+      "queueIds": [
+        "Q01559"
+      ],
+      "officialName": "Blade Master",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "刀鋒大師"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: OpenRGS 週年公告 HTTP 200，將 Blade Master 歸為 Backseat Gaming",
+      "demoStatus": "not-verified",
+      "developer": "Backseat Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/happy-birthday-hacksaw-openrgs-celebrating-one-whole-year-of-designing-developing-and-distributing",
+        "https://backseatgaming.com/games/"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://backseatgaming.com/games/blade-master/",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/blade-master",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01560"
+      ],
+      "officialName": "Midnight Mirage",
+      "officialPageUrl": "https://www.pineappleplay.com/games/midnight-mirage/",
+      "officialImageUrl": "https://cdn.sanity.io/images/bseqkidu/production/6615956d94cfa1df7208440af03da41b9aa0b8b8-1920x1080.png?w=1920&q=80&fm=webp&auto=format",
+      "releaseDate": "2026-04-08",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 25000,
+      "demoUrl": null,
+      "zhNames": [
+        "午夜幻影"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方四月回顧及單款頁 HTTP 200，開發商為 Pineapple Play（Midnight Mirage）",
+      "demoStatus": "not-verified",
+      "developer": "Pineapple Play",
+      "sources": [
+        "https://www.hacksawgaming.com/news/april-round-up"
+      ],
+      "gameId": "2136",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "8 April 2026",
+      "rtpVariants": [
+        96.42,
+        94.36
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "10999102d9014ecf081e4353da69e406ae2c25d8be831e7de55c640e3e5b730c"
+    },
+    {
+      "queueIds": [
+        "Q01561"
+      ],
+      "officialName": "Ancient Paws",
+      "officialPageUrl": "https://bullsharkgames.io/games/ancient-paws/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2025/03/AncientPawsThumb_430x326.jpg",
+      "releaseDate": "2025-04-01",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 15000,
+      "demoUrl": null,
+      "zhNames": [
+        "古老的爪子"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方 2025 年回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Ancient Paws）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "gameId": "1596",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "01 April 2025",
+      "rtpVariants": [
+        96.16,
+        94.25
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "b3845a2c9836bd9699b10e189dbaa74fb3fe5d4927949d1db28627d1b3a6cdbb"
+    },
+    {
+      "queueIds": [
+        "Q01562"
+      ],
+      "officialName": "Coop Clash",
+      "officialPageUrl": "https://bullsharkgames.io/games/coop-clash/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2025/03/CoopClashThumb_430x326.jpg",
+      "releaseDate": "2025-02-04",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 12000,
+      "demoUrl": null,
+      "zhNames": [
+        "合作社衝突"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方 2025 年回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Coop Clash）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "gameId": "1720",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "4 February 2025",
+      "rtpVariants": [
+        96.15,
+        94.21
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "0db7167de74530ed5ec11e7b70a5cc24ca7a205364f89aca1182c223b23616b1"
+    },
+    {
+      "queueIds": [
+        "Q01563"
+      ],
+      "officialName": "Unverified",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "呆瓜派對"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 原廠 Slots 目錄的 Dork Unit 與 Dorks of the Deep 缺中文對照，Dork Party 單款候選 HTTP 404",
+      "demoStatus": "not-verified",
+      "sources": [
+        "https://www.hacksawgaming.com/games/slots"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/dork-party",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/dorks-party",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/dork-unit",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/dorks-of-the-deep",
+          "httpStatus": 200
+        }
+      ],
+      "identityEvidence": "Dork Unit (ID 1172) and Dorks of the Deep (ID 1430) share the lobby wording only in part.",
+      "officialNameVerified": false
+    },
+    {
+      "queueIds": [
+        "Q01564"
+      ],
+      "officialName": "Buzz Patrol",
+      "officialPageUrl": "https://bullsharkgames.io/games/buzz-patrol/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2026/04/BuzzPatrolThumb_430x326.jpg",
+      "releaseDate": "2026-05-26",
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "嗡嗡巡邏隊"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方五月回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Buzz Patrol）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/may-round-up"
+      ],
+      "gameId": "2175",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "26th May 2026",
+      "rtpVariants": [
+        96.31,
+        94.26
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "e7e541bc58e587998c5a3d8f8b48817561f8b118d7c6269226134436aa01f39c"
+    },
+    {
+      "queueIds": [
+        "Q01565"
+      ],
+      "officialName": "Clover Club",
+      "officialPageUrl": "https://bullsharkgames.io/games/clover-club/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2025/02/CloverClubThumb_430x326-1-1.png",
+      "releaseDate": "2025-03-25",
+      "rtp": null,
+      "volatility": "4/5",
+      "maxWin": 12000,
+      "demoUrl": null,
+      "zhNames": [
+        "四葉草俱樂部"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方 2025 年回顧及單款頁 HTTP 200，開發商為 Bullshark Games（Clover Club）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "gameId": "1576",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "25 March 2025",
+      "rtpVariants": [
+        96.31,
+        94.25
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "d3f81787fd8b762f4b5ffc635e1adbf5f90eae6d2c3aea8f41c58d9cb976d261"
+    },
+    {
+      "queueIds": [
+        "Q01566"
+      ],
+      "officialName": "The Library",
+      "officialPageUrl": null,
+      "officialImageUrl": "https://kitsunestudios.uk/wp-content/uploads/2026/03/lib2.png",
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "圖書館"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "duplicate-of:the-library-kitsune",
+      "demoStatus": "not-verified",
+      "duplicateOf": "the-library-kitsune",
+      "developer": "Kitsune Studios",
+      "releasePeriod": "2025-03",
+      "sources": [
+        "https://www.hacksawgaming.com/news/new-studio-launch-hacksaw-openrgs-welcomes-kitsune-gaming-studios",
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up",
+        "https://www.hacksawgaming.com/news/hacksaw-deepens-partnership-with-kitsune-studios"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://kitsunestudios.uk/kitsune-studios-games/",
+          "httpStatus": 404
+        }
+      ],
+      "identityEvidence": "Hacksaw identifies The Library as Kitsune’s debut title and dates the start of the studio’s OpenRGS releases to March 2025. Its sequel is explicitly titled The Library Overdue.",
+      "imageHttpStatus": 404
+    },
+    {
+      "queueIds": [
+        "Q01567"
+      ],
+      "officialName": "Totem Poles",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "圖騰柱"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方一月回顧 HTTP 200，將 Totem Poles 歸為 Kitsune Studios",
+      "demoStatus": "not-verified",
+      "developer": "Kitsune Studios",
+      "sources": [
+        "https://www.hacksawgaming.com/news/january-round-up",
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://kitsunestudios.uk/kitsune-studios-games/",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/totem-poles",
+          "httpStatus": 404
+        }
+      ],
+      "identityEvidence": "The round-up confirms the launch month and studio. Totem Tower Bonanza is a different title from the Backseat catalog.",
+      "releasePeriod": "2026-01"
+    },
+    {
+      "queueIds": [
+        "Q01568"
+      ],
+      "officialName": "Unverified",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "地獄烈焰"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 官方來源有 Flames of Hades、Infernus 與 Hellmageddon，缺中文名或遊戲 ID 可唯一對應；Hellfire 單款候選 HTTP 404",
+      "demoStatus": "not-verified",
+      "sources": [
+        "https://www.hacksawgaming.com/news/2025-celebrations-yearly-round-up",
+        "https://www.hacksawgaming.com/games/slots"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://backseatgaming.com/games/flames-of-hades/",
+          "httpStatus": 200,
+          "officialName": "Flames of Hades"
+        },
+        {
+          "requestedUrl": "https://backseatgaming.com/games/infernus/",
+          "httpStatus": 404,
+          "officialName": "Infernus"
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/hellmageddon",
+          "httpStatus": 200,
+          "officialName": "Hellmageddon"
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/hellfire",
+          "httpStatus": 404,
+          "officialName": "Hellfire"
+        }
+      ],
+      "identityEvidence": "Flames of Hades is a Backseat product, Infernus is credited to Backseat in the OpenRGS year-end list, and Hellmageddon is a distinct Hacksaw slot (ID 2521).",
+      "officialNameVerified": false
+    },
+    {
+      "queueIds": [
+        "Q01569"
+      ],
+      "officialName": "Junkyard Kings",
+      "officialPageUrl": "https://bullsharkgames.io/games/junkyard-kings/",
+      "officialImageUrl": "https://bullsharkgames.io/wp-content/uploads/2025/03/JunkyardKings_Thumb_430x326.jpg",
+      "releaseDate": "2024-05-28",
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 12000,
+      "demoUrl": null,
+      "zhNames": [
+        "垃圾場國王"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: OpenRGS 週年公告及單款頁 HTTP 200，開發商為 Bullshark Games（Junkyard Kings）",
+      "demoStatus": "not-verified",
+      "developer": "Bullshark Games",
+      "sources": [
+        "https://www.hacksawgaming.com/news/happy-birthday-hacksaw-openrgs-celebrating-one-whole-year-of-designing-developing-and-distributing"
+      ],
+      "gameId": "1526",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "28 May 2024",
+      "rtpVariants": [
+        96.26,
+        94.33
+      ],
+      "identityEvidence": "The studio’s product title has no sequel number. Junkyard Kings 2 has a separate studio page and ID 2089.",
+      "imageHttpStatus": 200,
+      "imageSha256": "be3125b5325f373f50e773255e2973cffa83b8cc1112c080c26c8fd004cc10a6"
+    },
+    {
+      "queueIds": [
+        "Q01570"
+      ],
+      "officialName": "Great Game Serengeti",
+      "officialPageUrl": "https://www.hacksawgaming.com/games/great-game-serengeti",
+      "officialImageUrl": "https://www-live.hacksawgaming.com/casino_thumbnails/2620.jpg",
+      "releaseDate": "2026-09-10",
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 5000,
+      "demoUrl": null,
+      "zhNames": [
+        "塞倫蓋蒂獵"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "duplicate-of:great-game-serengeti-hacksaw",
+      "demoStatus": "not-verified",
+      "duplicateOf": "great-game-serengeti-hacksaw",
+      "developer": "Hacksaw Gaming",
+      "gameId": "2620",
+      "sources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://www.hacksawgaming.com/news/september-rewind-hacksaw-gaming-openrgs"
+      ],
+      "rtpVariants": [
+        96.29,
+        94.21,
+        92.3,
+        86.24
+      ],
+      "gameIdEvidence": "Exact official Slots catalog card and linked product page artwork.",
+      "identityEvidence": "The lobby label is the exact prefix of the existing display name 塞倫蓋蒂獵影 for Q01526. The official September release round-up and exact Slots catalog card identify the same game.",
+      "imageHttpStatus": 200,
+      "imageSha256": "a4a2205edcf74c000cbbb9eadfe8741671d47671a989dd63b420bc8dda249dee",
+      "imageMatchesPublishedAsset": true,
+      "releaseDateEvidence": "10th September 2026, Game Data on the official product page"
+    },
+    {
+      "queueIds": [
+        "Q01571"
+      ],
+      "officialName": "Space Zoo",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "太空動物園"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: OpenRGS 週年公告 HTTP 200，將 Space Zoo 歸為 Backseat Gaming",
+      "demoStatus": "not-verified",
+      "developer": "Backseat Gaming",
+      "sources": [
+        "https://www.hacksawgaming.com/news/happy-birthday-hacksaw-openrgs-celebrating-one-whole-year-of-designing-developing-and-distributing",
+        "https://backseatgaming.com/games/"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://backseatgaming.com/games/space-zoo/",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/space-zoo",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01572"
+      ],
+      "officialName": "Unverified",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "奧丁神殿"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 原廠 Slots 目錄無同名項目，Odin’s Temple 與 Temple of Odin 單款候選均 HTTP 404",
+      "demoStatus": "not-verified",
+      "sources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://backseatgaming.com/games/"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/odins-temple",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/odin-temple",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/temple-of-odin",
+          "httpStatus": 404
+        }
+      ],
+      "officialNameVerified": false
+    },
+    {
+      "queueIds": [
+        "Q01573"
+      ],
+      "officialName": "Unverified",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "releaseDate": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "好運大拇指"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "name-uncertain: 原廠 Slots、Scratchcards 與 Instant Win 目錄無同名項目，Lucky Thumb 及 Lucky Thumbs 單款候選均 HTTP 404",
+      "demoStatus": "not-verified",
+      "sources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://www.hacksawgaming.com/games/scratchcards",
+        "https://www.hacksawgaming.com/games/instant-win-games"
+      ],
+      "candidatePages": [
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/lucky-thumb",
+          "httpStatus": 404
+        },
+        {
+          "requestedUrl": "https://www.hacksawgaming.com/games/lucky-thumbs",
+          "httpStatus": 404
+        }
+      ],
+      "officialNameVerified": false
+    },
+    {
+      "queueIds": [
+        "Q01574"
+      ],
+      "officialName": "Hangovers & Holidays",
+      "officialPageUrl": "https://www.pineappleplay.com/games/hangovers-and-holidays/",
+      "officialImageUrl": "https://cdn.sanity.io/images/bseqkidu/production/a4a84b8ca66b0fcc741feb3ebe6b290a5d5ff712-1920x1080.png?w=1920&q=80&fm=webp&auto=format",
+      "releaseDate": "2026-10-28",
+      "rtp": null,
+      "volatility": "3/5",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "宿醉與假期"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "provider-unconfirmed: 官方十月回顧及單款頁 HTTP 200，開發商為 Pineapple Play（Hangovers & Holidays）",
+      "demoStatus": "not-verified",
+      "developer": "Pineapple Play",
+      "sources": [
+        "https://www.hacksawgaming.com/news/october-rewind-hacksaw-gaming-openrgs"
+      ],
+      "gameId": "2629",
+      "gameIdEvidence": "Official studio product-page launch control",
+      "releaseDateEvidence": "28 October 2026",
+      "rtpVariants": [
+        96.34,
+        94.28
+      ],
+      "imageHttpStatus": 200,
+      "imageSha256": "d9256dda415757d010741e9b83733ae00ea7a72ef46a325f4baa9b19eaaddd71"
+    }
+  ]
+}
