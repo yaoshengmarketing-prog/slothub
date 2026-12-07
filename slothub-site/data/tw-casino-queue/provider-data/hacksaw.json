@@ -1,6 +1,6 @@
 {
   "provider": "Hacksaw",
-  "harvestedAt": "2026-12-04",
+  "harvestedAt": "2026-12-08",
   "catalogAudit": {
     "checkedAt": "2026-12-04",
     "catalogCardCount": 264,
@@ -13,7 +13,10 @@
     }
   },
   "catalogSources": [
-    "https://www.hacksawgaming.com/games"
+    "https://www.hacksawgaming.com/games",
+    "https://www.hacksawgaming.com/games/slots",
+    "https://www.hacksawgaming.com/news",
+    "https://www.hacksawgaming.com/sitemap.xml"
   ],
   "games": [
     {
@@ -3846,6 +3849,70 @@
         "https://www.hacksawgaming.com/games",
         "https://www.hacksawgaming.com/games/great-game-serengeti"
       ]
+    },
+    {
+      "queueIds": [
+        "Q01575"
+      ],
+      "officialName": "未確認（依佇列中文名待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "寶石鬼"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Dandy Diamonds 為寶石題材候選，官方單款頁 HTTP 200；官網沒有可把大廳中文名對應至該 Game ID 的資料",
+      "checkedAt": "2026-12-08",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/dandy-diamonds"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01576"
+      ],
+      "officialName": "未確認（依佇列中文名待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "尋寶奪金"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Arizona James and The Lost Relics 的官方單款頁 HTTP 200；尋寶題材相符，沒有中文名或 Game ID 證據可確認同款",
+      "checkedAt": "2026-12-08",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/arizona-james-and-the-lost-relics"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01577"
+      ],
+      "officialName": "未確認（依佇列中文名待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "小豬叢集狩獵"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Magic Piggy OG 與 3 Magic Piggy Banks 的官方單款頁 HTTP 200，均標示得獎線；無法對應叢集遊戲中文名",
+      "checkedAt": "2026-12-08",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/magic-piggy-og",
+        "https://www.hacksawgaming.com/games/3-magic-piggy-banks-hold-and-win"
+      ]
     }
   ],
   "unmatchedQueueEvidence": [
@@ -3903,5 +3970,5 @@
       "matchNote": "Hacksaw 官方目錄無精確名稱，8-Bit Quest、8Bit Quest 與 Eight Bit Quest 官方候選均 HTTP 404"
     }
   ],
-  "skipNote": "Q01491-Q01493 were three consecutive no-official-page blocks; switch provider after Q01493.\n2026-12-05 Q01532、Q01533、Q01534 連續三筆 no-official-page。官方目錄與精確單款候選已核對，依 README C 切換下一家。"
+  "skipNote": "2026-12-08 Q01575–Q01577 連續三筆 name-uncertain。已對照官方目錄、Slot 目錄、新聞、網站地圖以及四個候選的原廠單款頁，缺大廳名稱對應官方 Game ID 的證據，本輪換下一家。"
 }
