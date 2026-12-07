@@ -1,12 +1,12 @@
 {
   "provider": "BNG",
-  "harvestedAt": "2026-12-02",
+  "harvestedAt": "2026-12-05",
   "catalogSources": [
     "https://bng.games/games/",
     "https://bng.games/api/games",
     "https://asia.bng.games/api/games"
   ],
-  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used. 2026-12-02: seven exact BNG English and Asian Chinese APIs and single-game pages returned HTTP 200; official banners returned HTTP 200 with JPEG or valid PNG bytes. Three further bilingual BNG APIs returned HTTP 200 but credit Playson; corresponding Playson pages returned HTTP 403 on the current network. No paid browser or IP switch.",
+  "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used. 2026-12-02: seven exact BNG English and Asian Chinese APIs and single-game pages returned HTTP 200; official banners returned HTTP 200 with JPEG or valid PNG bytes. Three further bilingual BNG APIs returned HTTP 200 but credit Playson; corresponding Playson pages returned HTTP 403 on the current network. No paid browser or IP switch. 2026-12-05: the official English and Asian Chinese catalog APIs each returned HTTP 200 with 222 entries, paired by Game ID. The three batch items were checked against bilingual exact APIs and official JPEGs.",
   "publishedGameAudit": {
     "checkedAt": "2026-11-28",
     "scope": "28 published BNG queue games from PR #39, #41 and #43",
@@ -38,686 +38,961 @@
     ],
     "result": "官方 /api/games HTTP 200，213 筆目錄的公開欄位無 zh、zh-hant、title_zh 或 name_zh，JSON 無中文字。抽查 clover_charm 單款 API 的 languages 列表雖含 zh／zh-hant，但 ?lang=zh-hant、?language=zh-hant、?locale=zh-hant 與 Accept-Language: zh-Hant 測試仍回傳英文 title。抽查 /play/clover_charm/ launcher 的 HTML title 仍是英文，未取得官方中文名稱對照或 Game ID 對應。九筆既有 name-uncertain 維持 blocked；不得以原廠支援中文介面推論大廳中文名。 2026-11-29: BNG public channel bilingual posts 108, 40, 126 and 119 now uniquely map four current queue titles to first-party API game IDs; the earlier 12 name-uncertain rows were not reclassified in this run. Social post IDs are discovery/name evidence; game pages use first-party BNG detail/API/image URLs. Bilingual post 36 maps More Magic Apple to distinct Q00143; Q00083 remains name-uncertain."
   },
-  "catalogCount": 213,
+  "catalogCount": 222,
   "catalog": [
+    {
+      "gameId": "madwing",
+      "officialName": "Madwing",
+      "officialPageUrl": "https://bng.games/game/madwing/",
+      "officialImageUrl": "https://bng.games/media/public/madwing/madwing_banner_kkxmj.jpg",
+      "providerName": "bng",
+      "officialChineseName": "狂翼",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "cricket_rush",
+      "officialName": "Cricket Rush",
+      "officialPageUrl": "https://bng.games/game/cricket_rush/",
+      "officialImageUrl": "https://bng.games/media/public/cricket_rush/cricket_rush_banner_qydls.jpg",
+      "providerName": "bng",
+      "officialChineseName": "板球狂飙",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "redwing",
+      "officialName": "Redwing",
+      "officialPageUrl": "https://bng.games/game/redwing/",
+      "officialImageUrl": "https://bng.games/media/public/redwing/redwing_banner_jmrnv.jpg",
+      "providerName": "bng",
+      "officialChineseName": "红翼",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "baseball_crash",
+      "officialName": "Baseball Crash",
+      "officialPageUrl": "https://bng.games/game/baseball_crash/",
+      "officialImageUrl": "https://bng.games/media/public/baseball_crash/baseball_crash_banner_ialkb.jpg",
+      "providerName": "bng",
+      "officialChineseName": "全民打棒球",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "crazy_chicken",
+      "officialName": "Crazy Chicken",
+      "officialPageUrl": "https://bng.games/game/crazy_chicken/",
+      "officialImageUrl": "https://bng.games/media/public/crazy_chicken/crazy_chicken_banner_lrlse.jpg",
+      "providerName": "bng",
+      "officialChineseName": "疯狂小鸡",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "rangex",
+      "officialName": "RangeX",
+      "officialPageUrl": "https://bng.games/game/rangex/",
+      "officialImageUrl": "https://bng.games/media/public/rangex/rangex_banner_mqdic.jpg",
+      "providerName": "bng",
+      "officialChineseName": "喷射X",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "rikshax",
+      "officialName": "RikshaX",
+      "officialPageUrl": "https://bng.games/game/rikshax/",
+      "officialImageUrl": "https://bng.games/media/public/rikshax/rikshax_banner_hrehe.jpg",
+      "providerName": "bng",
+      "officialChineseName": "嘟嘟狂飙X",
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "gameId": "elephantx",
+      "officialName": "ElephantX",
+      "officialPageUrl": "https://bng.games/game/elephantx/",
+      "officialImageUrl": "https://bng.games/media/public/elephantx/elephantx_banner_iepwx.jpg",
+      "providerName": "bng",
+      "officialChineseName": "大象X",
+      "releaseDate": "2026-12-04"
+    },
     {
       "gameId": "lucky_penny_3_pots_super_wheel",
       "officialName": "Lucky Penny 3 Pots: Super Wheel",
       "officialPageUrl": "https://bng.games/game/lucky_penny_3_pots_super_wheel/",
       "officialImageUrl": "https://bng.games/media/public/lucky_penny_3_pots_super_wheel/lucky_penny_3_pots_super_wheel_banner_biwmk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3锅幸运币大亨: 超级轮盘",
+      "releaseDate": "2026-11-26"
     },
     {
       "gameId": "coinup_volcano",
       "officialName": "Coin UP Volcano: Hold and Win",
       "officialPageUrl": "https://bng.games/game/coinup_volcano/",
       "officialImageUrl": "https://bng.games/media/public/coinup_volcano/coinup_volcano_banner_pwssc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金币火山: 集鸿运",
+      "releaseDate": "2026-11-19"
     },
     {
       "gameId": "thunder_strike_xxl",
       "officialName": "Thunder Strike XXL",
       "officialPageUrl": "https://bng.games/game/thunder_strike_xxl/",
       "officialImageUrl": "https://bng.games/media/public/thunder_strike_xxl/thunder_strike_xxl_banner_eycqf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电强袭 XXL",
+      "releaseDate": "2026-11-12"
+    },
+    {
+      "gameId": "coin_strike_xxl_multicoin",
+      "officialName": "Coin Strike XXL: Multicoin",
+      "officialPageUrl": "https://bng.games/game/coin_strike_xxl_multicoin/",
+      "officialImageUrl": "https://bng.games/media/public/coin_strike_xxl_multicoin/coin_strike_xxl_multicoin_banner_psiup.jpg",
+      "providerName": "bng",
+      "officialChineseName": "雷霆宝藏 XXL: Multicoin",
+      "releaseDate": "2026-12-03"
     },
     {
       "gameId": "four_chili_pots",
       "officialName": "4 Chili Pots: Hold and Win",
       "officialPageUrl": "https://bng.games/game/four_chili_pots/",
       "officialImageUrl": "https://bng.games/media/public/four_chili_pots/four_chili_pots_banner_rqcgw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4宝辣椒锅: 集鸿运",
+      "releaseDate": "2026-10-29"
     },
     {
       "gameId": "super_hotfire_diamonds",
       "officialName": "Super Hotfire Diamonds: Hold and Win",
       "officialPageUrl": "https://bng.games/game/super_hotfire_diamonds/",
       "officialImageUrl": "https://bng.games/media/public/super_hotfire_diamonds/super_hotfire_diamonds_banner_qmbsd.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超级大爆钻: 集鸿运",
+      "releaseDate": "2026-10-22"
     },
     {
       "gameId": "4_fire_rockets",
       "officialName": "4 Fire Rockets: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_fire_rockets/",
       "officialImageUrl": "https://bng.games/media/public/4_fire_rockets/4_fire_rockets_banner_bvubi.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火箭四射: 集鸿运",
+      "releaseDate": "2026-10-15"
     },
     {
       "gameId": "thunder_coins_three",
       "officialName": "3 Thunder Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/thunder_coins_three/",
       "officialImageUrl": "https://bng.games/media/public/thunder_coins_three/thunder_coins_three_banner_jdnjw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3闪电金币: 集鸿运",
+      "releaseDate": "2026-10-08"
     },
     {
       "gameId": "four_pots_riches_super_wheel",
       "officialName": "4 Pots Riches: Super Wheel",
       "officialPageUrl": "https://bng.games/game/four_pots_riches_super_wheel/",
       "officialImageUrl": "https://bng.games/media/public/four_pots_riches_super_wheel/four_pots_riches_super_wheel_banner_nwnqb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4锅富翁: 超级轮盘",
+      "releaseDate": "2026-11-05"
     },
     {
       "gameId": "4_clover_pots",
       "officialName": "4 Clover Pots: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_clover_pots/",
       "officialImageUrl": "https://bng.games/media/public/4_clover_pots/4_clover_pots_banner_inaut.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4个三叶草罐: 集鸿运",
+      "releaseDate": "2026-09-24"
     },
     {
       "gameId": "locomotoro",
       "officialName": "Locomotoro",
       "officialPageUrl": "https://bng.games/game/locomotoro/",
       "officialImageUrl": "https://bng.games/media/public/locomotoro/locomotoro_banner_nprtz.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "黄金公牛号",
+      "releaseDate": "2026-09-17"
     },
     {
       "gameId": "4_fortune_clovers",
       "officialName": "4 Fortune Clovers: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_fortune_clovers/",
       "officialImageUrl": "https://bng.games/media/public/4_fortune_clovers/4_fortune_clovers_banner_chznt.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4聚宝幸运草: 集鸿运",
+      "releaseDate": "2026-09-10"
     },
     {
       "gameId": "rhino_coins",
       "officialName": "Rhino Coins: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/rhino_coins/",
       "officialImageUrl": "https://bng.games/media/public/rhino_coins/rhino_coins_banner_kyhpw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "荒野犀金: 击红利",
+      "releaseDate": "2026-10-01"
     },
     {
       "gameId": "pink_clovers_xxxl",
       "officialName": "Pink Clovers XXXL: Hold and Win",
       "officialPageUrl": "https://bng.games/game/pink_clovers_xxxl/",
       "officialImageUrl": "https://bng.games/media/public/pink_clovers_xxxl/pink_clovers_xxxl_banner_whwep.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "粉红四叶草 XXXL: 集鸿运",
+      "releaseDate": "2026-08-27"
     },
     {
       "gameId": "supercharged_diamonds_3",
       "officialName": "3 Supercharged Diamonds: Hold and Win",
       "officialPageUrl": "https://bng.games/game/supercharged_diamonds_3/",
       "officialImageUrl": "https://bng.games/media/public/supercharged_diamonds_3/supercharged_diamonds_3_banner_egtbt.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3超能宝钻: 集鸿运",
+      "releaseDate": "2026-08-20"
     },
     {
       "gameId": "lucky_penny_powerscatter",
       "officialName": "Lucky Penny Power Scatter",
       "officialPageUrl": "https://bng.games/game/lucky_penny_powerscatter/",
       "officialImageUrl": "https://bng.games/media/public/lucky_penny_powerscatter/lucky_penny_powerscatter_banner_spoqc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "幸运币大亨 极运金",
+      "releaseDate": "2026-08-06"
     },
     {
       "gameId": "4_scarab_coins",
       "officialName": "4 Scarab Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_scarab_coins/",
       "officialImageUrl": "https://bng.games/media/public/4_scarab_coins/4_scarab_coins_banner_sspfc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4圣甲虫传奇: 集鸿运",
+      "releaseDate": "2026-07-30"
     },
     {
       "gameId": "lucky_apple_x1000",
       "officialName": "Lucky Apple x1000",
       "officialPageUrl": "https://bng.games/game/lucky_apple_x1000/",
       "officialImageUrl": "https://bng.games/media/public/lucky_apple_x1000/lucky_apple_x1000_banner_jscwb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金苹果公主 x1000",
+      "releaseDate": "2026-09-03"
     },
     {
       "gameId": "chili_amigos_4",
       "officialName": "4 Chili Amigos: Hold and Win",
       "officialPageUrl": "https://bng.games/game/chili_amigos_4/",
       "officialImageUrl": "https://bng.games/media/public/chili_amigos_4/chili_amigos_4_banner_omqkq.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4辣椒嘉年华: 集鸿运",
+      "releaseDate": "2026-07-23"
     },
     {
       "gameId": "lucky_digger",
       "officialName": "Lucky Digger",
       "officialPageUrl": "https://bng.games/game/lucky_digger/",
       "officialImageUrl": "https://bng.games/media/public/lucky_digger/lucky_digger_banner_fecem.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "幸运淘金客",
+      "releaseDate": "2026-07-16"
     },
     {
       "gameId": "4_egypt_scarabs",
       "officialName": "4 Egypt Scarabs: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_egypt_scarabs/",
       "officialImageUrl": "https://bng.games/media/public/4_egypt_scarabs/4_egypt_scarabs_banner_rrocw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4圣甲虫财宝: 集鸿运",
+      "releaseDate": "2026-07-09"
     },
     {
       "gameId": "purple_diamond",
       "officialName": "Purple Diamond: Hold and Win",
       "officialPageUrl": "https://bng.games/game/purple_diamond/",
       "officialImageUrl": "https://bng.games/media/public/purple_diamond/purple_diamond_banner_vokie.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "紫钻传奇: 集鸿运",
+      "releaseDate": "2026-08-13"
     },
     {
       "gameId": "dj_tiger_x1000",
       "officialName": "DJ Tiger x1000",
       "officialPageUrl": "https://bng.games/game/dj_tiger_x1000/",
       "officialImageUrl": "https://bng.games/media/public/dj_tiger_x1000/dj_tiger_x1000_banner_xtrzg.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "电音虎王 x1000",
+      "releaseDate": "2026-07-01"
     },
     {
       "gameId": "thunder_coins_xxl_multicoin",
       "officialName": "Thunder Coins XXL: Multicoin",
       "officialPageUrl": "https://bng.games/game/thunder_coins_xxl_multicoin/",
       "officialImageUrl": "https://bng.games/media/public/thunder_coins_xxl_multicoin/thunder_coins_xxl_multicoin_banner_mlmjk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电金币 XXL: Multicoin",
+      "releaseDate": "2026-06-25"
     },
     {
       "gameId": "4_fairy_flowers",
       "officialName": "4 Fairy Flowers: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_fairy_flowers/",
       "officialImageUrl": "https://bng.games/media/public/4_fairy_flowers/4_fairy_flowers_banner_zngbm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4仙子奇缘: 集鸿运",
+      "releaseDate": "2026-06-18"
     },
     {
       "gameId": "sugar_teddy",
       "officialName": "Sugar Teddy x1000",
       "officialPageUrl": "https://bng.games/game/sugar_teddy/",
       "officialImageUrl": "https://bng.games/media/public/sugar_teddy/sugar_teddy_banner_opcuf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "糖果泰迪 x1000",
+      "releaseDate": "2026-06-11"
     },
     {
       "gameId": "tornado_power",
       "officialName": "Tornado Power: Hold and Win",
       "officialPageUrl": "https://bng.games/game/tornado_power/",
       "officialImageUrl": "https://bng.games/media/public/tornado_power/tornado_power_banner_scjvr.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "风暴狂潮: 集鸿运",
+      "releaseDate": "2026-06-04"
     },
     {
       "gameId": "4_supercharged_clovers",
       "officialName": "4 Supercharged Clovers: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_supercharged_clovers/",
       "officialImageUrl": "https://bng.games/media/public/4_supercharged_clovers/4_supercharged_clovers_banner_dazip.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4超能幸运草: 集鸿运",
+      "releaseDate": "2026-05-28"
     },
     {
       "gameId": "coin_strike_xxl",
       "officialName": "Coin Strike XXL: Hold and Win",
       "officialPageUrl": "https://bng.games/game/coin_strike_xxl/",
       "officialImageUrl": "https://bng.games/media/public/coin_strike_xxl/coin_strike_xxl_banner_vvbpi.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "雷霆宝藏 XXL: 集鸿运",
+      "releaseDate": "2026-05-21"
     },
     {
       "gameId": "3_super_hungry_pandas",
       "officialName": "3 Super Hungry Pandas",
       "officialPageUrl": "https://bng.games/game/3_super_hungry_pandas/",
       "officialImageUrl": "https://bng.games/media/public/3_super_hungry_pandas/3_super_hungry_pandas_banner_tasyb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3超级贪食熊猫: 集鸿运",
+      "releaseDate": "2026-05-14"
     },
     {
       "gameId": "coin_tornado",
       "officialName": "Coin Tornado",
       "officialPageUrl": "https://bng.games/game/coin_tornado/",
       "officialImageUrl": "https://bng.games/media/public/coin_tornado/coin_tornado_banner_urimu.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金币龙卷风: 集鸿运",
+      "releaseDate": "2026-05-07"
     },
     {
       "gameId": "diamonds_power_xxl",
       "officialName": "Diamonds Power XXL: Hold and Win",
       "officialPageUrl": "https://bng.games/game/diamonds_power_xxl/",
       "officialImageUrl": "https://bng.games/media/public/diamonds_power_xxl/diamonds_power_xxl_banner_tvdqh.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超能宝钻XXL: 集鸿运",
+      "releaseDate": "2026-05-07"
     },
     {
       "gameId": "3_super_coin_volcanoes",
-      "officialName": "3 Super Coin Volcanoes ",
+      "officialName": "3 Super Coin Volcanoes",
       "officialPageUrl": "https://bng.games/game/3_super_coin_volcanoes/",
       "officialImageUrl": "https://bng.games/media/public/3_super_coin_volcanoes/3_super_coin_volcanoes_banner_mzatm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超3座金爆火山: 击红利",
+      "releaseDate": "2026-04-30"
     },
     {
       "gameId": "lava_coins_2",
       "officialName": "Lava Coins 2: Hold and Win",
       "officialPageUrl": "https://bng.games/game/lava_coins_2/",
       "officialImageUrl": "https://bng.games/media/public/lava_coins_2/lava_coins_2_banner_bnhqz.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "熔岩金币2: 集鸿运",
+      "releaseDate": "2026-04-23"
     },
     {
       "gameId": "golden_penny_2",
       "officialName": "Golden Penny 2 x1000",
       "officialPageUrl": "https://bng.games/game/golden_penny_2/",
       "officialImageUrl": "https://bng.games/media/public/golden_penny_2/golden_penny_2_banner_dabju.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "爱尔兰大亨2 x1000",
+      "releaseDate": "2026-04-16"
     },
     {
       "gameId": "egypt_fire_2",
       "officialName": "Egypt Fire 2: Hold and Win",
       "officialPageUrl": "https://bng.games/game/egypt_fire_2/",
       "officialImageUrl": "https://bng.games/media/public/egypt_fire_2/egypt_fire_2_banner_mhztr.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰古埃及2: 集鸿运",
+      "releaseDate": "2026-04-09"
     },
     {
       "gameId": "more_energy_coins",
       "officialName": "More Energy Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/more_energy_coins/",
       "officialImageUrl": "https://bng.games/media/public/more_energy_coins/more_energy_coins_banner_gwdls.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "疯狂聚能金币: 集鸿运",
+      "releaseDate": "2026-04-02"
     },
     {
       "gameId": "flaming_bells",
       "officialName": "Flaming Bells: Hold and Win",
       "officialPageUrl": "https://bng.games/game/flaming_bells/",
       "officialImageUrl": "https://bng.games/media/public/flaming_bells/flaming_bells_banner_rblyg.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰金铃: 集鸿运",
+      "releaseDate": "2026-04-02"
     },
     {
       "gameId": "golden_penny",
       "officialName": "Golden Penny x1000",
       "officialPageUrl": "https://bng.games/game/golden_penny/",
       "officialImageUrl": "https://bng.games/media/public/golden_penny/golden_penny_banner_znhfs.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "爱尔兰大亨 x1000",
+      "releaseDate": "2026-03-26"
     },
     {
       "gameId": "double_joker_fever",
       "officialName": "Double Joker: Fever",
       "officialPageUrl": "https://bng.games/game/double_joker_fever/",
       "officialImageUrl": "https://bng.games/media/public/double_joker_fever/double_joker_fever_banner_uikan.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "小丑双响炮: Fever",
+      "releaseDate": "2026-03-26"
     },
     {
       "gameId": "power_sun_xxl",
       "officialName": "Power Sun XXL",
       "officialPageUrl": "https://bng.games/game/power_sun_xxl/",
       "officialImageUrl": "https://bng.games/media/public/power_sun_xxl/power_sun_xxl_banner_wwjpk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈阳之力 XXL: 集鸿运",
+      "releaseDate": "2026-03-19"
     },
     {
       "gameId": "4_pots_of_egypt",
       "officialName": "4 Pots of Egypt",
       "officialPageUrl": "https://bng.games/game/4_pots_of_egypt/",
       "officialImageUrl": "https://bng.games/media/public/4_pots_of_egypt/4_pots_of_egypt_banner_bbpoc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "埃及四宝壶: 集鸿运",
+      "releaseDate": "2026-03-19"
     },
     {
       "gameId": "egypt_power_x1000",
       "officialName": "Egypt Power x1000",
       "officialPageUrl": "https://bng.games/game/egypt_power_x1000/",
       "officialImageUrl": "https://bng.games/media/public/egypt_power_x1000/egypt_power_x1000_banner_ovknw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "法老之力 x1000",
+      "releaseDate": "2026-03-12"
     },
     {
       "gameId": "3_gates_of_pyramid",
       "officialName": "3 Gates of Pyramid",
       "officialPageUrl": "https://bng.games/game/3_gates_of_pyramid/",
       "officialImageUrl": "https://bng.games/media/public/3_gates_of_pyramid/3_gates_of_pyramid_banner_pkoqk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3重金字塔",
+      "releaseDate": "2026-02-26"
     },
     {
       "gameId": "crown_strike",
       "officialName": "Crown Strike: Hold and Win",
       "officialPageUrl": "https://bng.games/game/crown_strike/",
       "officialImageUrl": "https://bng.games/media/public/crown_strike/crown_strike_banner_ubzmr.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "皇冠强袭: 集鸿运",
+      "releaseDate": "2026-02-12"
     },
     {
       "gameId": "forge_of_vulcan",
       "officialName": "Forge of Vulcan",
       "officialPageUrl": "https://bng.games/game/forge_of_vulcan/",
       "officialImageUrl": "https://bng.games/media/public/forge_of_vulcan/forge_of_vulcan_banner_susai.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火神伏尔甘",
+      "releaseDate": "2026-02-05"
     },
     {
       "gameId": "super_hot_teapots",
       "officialName": "Super Hot Teapots: Hold and Win",
       "officialPageUrl": "https://bng.games/game/super_hot_teapots/",
       "officialImageUrl": "https://bng.games/media/public/super_hot_teapots/super_hot_teapots_banner_iioed.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "爆烫壶满金: 集鸿运",
+      "releaseDate": "2026-03-05"
     },
     {
       "gameId": "sun_of_egypt_5",
       "officialName": "Sun of Egypt 5: Hold and Win",
       "officialPageUrl": "https://bng.games/game/sun_of_egypt_5/",
       "officialImageUrl": "https://bng.games/media/public/sun_of_egypt_5/sun_of_egypt_5_banner_menhb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "太阳神殿5: 集鸿运",
+      "releaseDate": "2026-01-29"
     },
     {
       "gameId": "lucky_penny_2",
       "officialName": "Lucky Penny 2",
       "officialPageUrl": "https://bng.games/game/lucky_penny_2/",
       "officialImageUrl": "https://bng.games/media/public/lucky_penny_2/lucky_penny_2_banner_ggoaq.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "幸运币大亨2",
+      "releaseDate": "2026-01-22"
     },
     {
       "gameId": "charge_clovers",
       "officialName": "Charge the Clovers: Hit The Bonus",
       "officialPageUrl": "https://bng.games/game/charge_clovers/",
       "officialImageUrl": "https://bng.games/media/public/charge_clovers/charge_clovers_banner_umrow.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "黄金闪电幸运草: 击红利",
+      "releaseDate": "2026-01-15"
     },
     {
       "gameId": "3_royal_coins",
       "officialName": "3 Royal Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_royal_coins/",
       "officialImageUrl": "https://bng.games/media/public/3_royal_coins/3_royal_coins_banner_zepdl.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3皇家钱滚滚: 集鸿运",
+      "releaseDate": "2026-02-12"
     },
     {
       "gameId": "magic_clovers",
       "officialName": "Magic Clovers: Hold and Win",
       "officialPageUrl": "https://bng.games/game/magic_clovers/",
       "officialImageUrl": "https://bng.games/media/public/magic_clovers/magic_clovers_banner_gamim.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "魔法幸运草: 集鸿运",
+      "releaseDate": "2026-01-08"
     },
     {
       "gameId": "rockin_joker",
       "officialName": "Rockin' Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/rockin_joker/",
       "officialImageUrl": "https://bng.games/media/public/rockin_joker/rockin_joker_banner_imlnd.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "摇滚小丑: 集鸿运",
+      "releaseDate": "2025-12-25"
     },
     {
       "gameId": "coin_volcano_2",
       "officialName": "Coin Volcano 2",
       "officialPageUrl": "https://bng.games/game/coin_volcano_2/",
       "officialImageUrl": "https://bng.games/media/public/coin_volcano_2/coin_volcano_2_banner_nsggv.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金爆火山2: 集鸿运",
+      "releaseDate": "2025-12-11"
     },
     {
       "gameId": "maya_lock",
       "officialName": "Maya Lock: Break and Win",
       "officialPageUrl": "https://bng.games/game/maya_lock/",
       "officialImageUrl": "https://bng.games/media/public/maya_lock/maya_lock_banner_nzbwq.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "玛雅金锁: 爆金彩",
+      "releaseDate": "2025-11-25"
     },
     {
       "gameId": "4_pots_riches",
       "officialName": "4 Pots Riches: Hold and Win",
       "officialPageUrl": "https://bng.games/game/4_pots_riches/",
       "officialImageUrl": "https://bng.games/media/public/4_pots_riches/4_pots_riches_banner_qvrkl.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "4锅富翁:集鸿运",
+      "releaseDate": "2025-11-18"
     },
     {
       "gameId": "coin_strike_2",
       "officialName": "Coin Strike 2: Hold and Win",
       "officialPageUrl": "https://bng.games/game/coin_strike_2/",
       "officialImageUrl": "https://bng.games/media/public/coin_strike_2/coin_strike_2_banner_bkktr.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "雷霆宝藏2:集鸿运",
+      "releaseDate": "2025-11-11"
     },
     {
       "gameId": "thunder_coins_xxl",
       "officialName": "Thunder Coins XXL: Hold and Win",
       "officialPageUrl": "https://bng.games/game/thunder_coins_xxl/",
       "officialImageUrl": "https://bng.games/media/public/thunder_coins_xxl/thunder_coins_xxl_banner_fjvoe.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电金币XXL:集鸿运",
+      "releaseDate": "2025-11-04"
     },
     {
       "gameId": "super_pink_joker",
       "officialName": "Super Pink Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/super_pink_joker/",
       "officialImageUrl": "https://bng.games/media/public/super_pink_joker/super_pink_joker_banner_bxpbs.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超级粉红小丑:集鸿运",
+      "releaseDate": "2025-10-21"
     },
     {
       "gameId": "3_hot_teapots",
       "officialName": "3 Hot Teapots",
       "officialPageUrl": "https://bng.games/game/3_hot_teapots/",
       "officialImageUrl": "https://bng.games/media/public/3_hot_teapots/3_hot_teapots_banner_zwcem.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3壶满金:集鸿运",
+      "releaseDate": "2025-10-14"
     },
     {
       "gameId": "lion_gems_3pots",
       "officialName": "Lion Gems 3 Pots: Hold and Win",
       "officialPageUrl": "https://bng.games/game/lion_gems_3pots/",
       "officialImageUrl": "https://bng.games/media/public/lion_gems_3pots/lion_gems_3pots_banner_ebkmb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "狮王3宝钻: 集鸿运",
+      "releaseDate": "2025-10-07"
     },
     {
       "gameId": "super_china_pots",
       "officialName": "Super China Pots",
       "officialPageUrl": "https://bng.games/game/super_china_pots/",
       "officialImageUrl": "https://bng.games/media/public/super_china_pots/super_china_pots_banner_vflym.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超级金满福: 集鸿运",
+      "releaseDate": "2025-09-23"
     },
     {
       "gameId": "space_coins",
       "officialName": "Space Coins",
       "officialPageUrl": "https://bng.games/game/space_coins/",
       "officialImageUrl": "https://bng.games/media/public/space_coins/space_coins_banner_qxonc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超星币: 集鸿运",
+      "releaseDate": "2025-09-09"
     },
     {
       "gameId": "coin_princess_x1000",
       "officialName": "Coin Princess x1000",
       "officialPageUrl": "https://bng.games/game/coin_princess_x1000/",
       "officialImageUrl": "https://bng.games/media/public/coin_princess_x1000/coin_princess_x1000_banner_npcol.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "公主賞千金 x1000",
+      "releaseDate": "2025-09-02"
     },
     {
       "gameId": "3xcatch",
       "officialName": "3x Catch",
       "officialPageUrl": "https://bng.games/game/3xcatch/",
       "officialImageUrl": "https://bng.games/media/public/3xcatch/3xcatch_banner_nctys.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3x 打鱼季",
+      "releaseDate": "2025-08-26"
     },
     {
       "gameId": "zeus_power",
       "officialName": "Zeus Power",
       "officialPageUrl": "https://bng.games/game/zeus_power/",
       "officialImageUrl": "https://bng.games/media/public/zeus_power/zeus_power_banner_nltmm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "宙斯之怒",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "flash_joker_fever",
       "officialName": "Flash Joker : Fever",
       "officialPageUrl": "https://bng.games/game/flash_joker_fever/",
       "officialImageUrl": "https://bng.games/media/public/flash_joker_fever/flash_joker_fever_banner_xslev.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电小丑:狂热",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "pig_up",
       "officialName": "Pig Up",
       "officialPageUrl": "https://bng.games/game/pig_up/",
       "officialImageUrl": "https://bng.games/media/public/pig_up/pig_up_banner_oqear.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "猪你发财:击红利",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "bluffy_cat",
       "officialName": "Bluffy Cat",
       "officialPageUrl": "https://bng.games/game/bluffy_cat/",
       "officialImageUrl": "https://bng.games/media/public/bluffy_cat/bluffy_cat_banner_hyokx.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "狡猾猫大亨",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "cash_volcano",
       "officialName": "Cash Volcano",
       "officialPageUrl": "https://bng.games/game/cash_volcano/",
       "officialImageUrl": "https://bng.games/media/public/cash_volcano/cash_volcano_banner_qwhlf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火山爆发: 集鸿运",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "wild_cats_fire",
       "officialName": "Wild Cats Fire: Hold and Win",
       "officialPageUrl": "https://bng.games/game/wild_cats_fire/",
       "officialImageUrl": "https://bng.games/media/public/wild_cats_fire/wild_cats_fire_banner_xufkc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈豹传说:集鸿运",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "hot_chilli_joker",
       "officialName": "Hot Chilli Joker",
       "officialPageUrl": "https://bng.games/game/hot_chilli_joker/",
       "officialImageUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火辣小丑 : 擊紅利",
+      "releaseDate": "2025-08-19"
     },
     {
       "gameId": "3_fortune_trees",
       "officialName": "3 Fortune Trees",
       "officialPageUrl": "https://bng.games/game/3_fortune_trees/",
       "officialImageUrl": "https://bng.games/media/public/3_fortune_trees/3_fortune_trees_banner_diimc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3金发财树-集鸿运",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "nights_of_fire",
       "officialName": "Nights of Fire: Hold and Win",
       "officialPageUrl": "https://bng.games/game/nights_of_fire/",
       "officialImageUrl": "https://bng.games/media/public/nights_of_fire/nights_of_fire_banner_nwgkn.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "拉丁夜焰: 集鸿运",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "mariachi_lock",
       "officialName": "Mariachi Lock",
       "officialPageUrl": "https://bng.games/game/mariachi_lock/",
       "officialImageUrl": "https://bng.games/media/public/mariachi_lock/mariachi_lock_banner_nwdmx.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "墨西哥狂欢夜",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "fruits_and_sevens_fever",
       "officialName": "Fruits & Sevens: Fever",
       "officialPageUrl": "https://bng.games/game/fruits_and_sevens_fever/",
       "officialImageUrl": "https://bng.games/media/public/fruits_and_sevens_fever/fruits_and_sevens_fever_banner_fddhj.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火焰幸运星: Fever",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "fruits_and_joker_fever",
       "officialName": "Fruits & Joker: Fever",
       "officialPageUrl": "https://bng.games/game/fruits_and_joker_fever/",
       "officialImageUrl": "https://bng.games/media/public/fruits_and_joker_fever/fruits_and_joker_fever_banner_ewkki.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "疯狂小丑果盘: Fever",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "fruits_fever_5_lines",
       "officialName": "Fruits Fever 5 lines",
       "officialPageUrl": "https://bng.games/game/fruits_fever_5_lines/",
       "officialImageUrl": "https://bng.games/media/public/fruits_fever_5_lines/fruits_fever_5_lines_banner_jifnc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "水果狂热5线",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "3_hungry_pandas",
       "officialName": "3 Hungry Pandas Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_hungry_pandas/",
       "officialImageUrl": "https://bng.games/media/public/3_hungry_pandas/3_hungry_pandas_banner_bnpgl.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3贪食熊猫-集鸿运",
+      "releaseDate": "2025-08-12"
     },
     {
       "gameId": "king_of_the_sky",
       "officialName": "King of the Sky: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/king_of_the_sky/",
       "officialImageUrl": "https://bng.games/media/public/king_of_the_sky/king_of_the_sky_banner_cjoff.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "天鹰传说: 击红利",
+      "releaseDate": "2025-08-05"
     },
     {
       "gameId": "3_super_hot_chillies",
       "officialName": "3 Super Hot Chillies: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_super_hot_chillies/",
       "officialImageUrl": "https://bng.games/media/public/3_super_hot_chillies/3_super_hot_chillies_banner_luvbf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "特级辣椒3重奏: 集鸿运",
+      "releaseDate": "2025-07-22"
     },
     {
       "gameId": "dancing_joker",
       "officialName": "Dancing Joker",
       "officialPageUrl": "https://bng.games/game/dancing_joker/",
       "officialImageUrl": "https://bng.games/media/public/dancing_joker/dancing_joker_banner_lxrsv.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "放克小丑",
+      "releaseDate": "2025-07-08"
     },
     {
       "gameId": "royal_express",
       "officialName": "Royal Express: Hold and Win",
       "officialPageUrl": "https://bng.games/game/royal_express/",
       "officialImageUrl": "https://bng.games/media/public/royal_express/royal_express_banner_trydh.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "皇家特快车: 集鸿运",
+      "releaseDate": "2025-06-24"
     },
     {
       "gameId": "3_chillies_and_joker",
       "officialName": "3 Chillies and Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_chillies_and_joker/",
       "officialImageUrl": "https://bng.games/media/public/3_chillies_and_joker/3_chillies_and_joker_banner_wukpc.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3色辣小丑: 集鸿运",
+      "releaseDate": "2025-06-17"
     },
     {
       "gameId": "3_luxor_pots",
       "officialName": "3 Luxor Pots: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_luxor_pots/",
       "officialImageUrl": "https://bng.games/media/public/3_luxor_pots/3_luxor_pots_banner_ekijn.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3卢克索宝藏: 集鸿运",
+      "releaseDate": "2025-05-13"
     },
     {
       "gameId": "coin_express",
       "officialName": "Coin Express",
       "officialPageUrl": "https://bng.games/game/coin_express/",
       "officialImageUrl": "https://bng.games/media/public/coin_express/coin_express_banner_eiuxg.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金币特快车:集鸿运",
+      "releaseDate": "2025-10-28"
     },
     {
       "gameId": "3_aztec_temples",
       "officialName": "3 Aztec Temples",
       "officialPageUrl": "https://bng.games/game/3_aztec_temples/",
       "officialImageUrl": "https://bng.games/media/public/3_aztec_temples/3_aztec_temples_banner_qtfrl.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "阿兹特克三神殿",
+      "releaseDate": "2025-02-27"
     },
     {
       "gameId": "power_sun",
       "officialName": "Power Sun",
       "officialPageUrl": "https://bng.games/game/power_sun/",
       "officialImageUrl": "https://bng.games/media/public/power_sun/power_sun_banner_evlbh.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈阳之力",
+      "releaseDate": "2025-02-13"
     },
     {
       "gameId": "3_clover_pots_extra",
       "officialName": "3 Clover Pots Extra",
       "officialPageUrl": "https://bng.games/game/3_clover_pots_extra/",
       "officialImageUrl": "https://bng.games/media/public/3_clover_pots_extra/3_clover_pots_extra_banner_kvvvm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3个三叶草罐强化",
+      "releaseDate": "2025-05-16"
     },
     {
       "gameId": "coin_lamp",
       "officialName": "Coin Lamp",
       "officialPageUrl": "https://bng.games/game/coin_lamp/",
       "officialImageUrl": "https://bng.games/media/public/coin_lamp/coin_lamp_banner_lnlui.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金币神灯",
+      "releaseDate": "2025-01-16"
     },
     {
       "gameId": "rocket_wins",
       "officialName": "Rocket Wins",
       "officialPageUrl": "https://bng.games/game/rocket_wins/",
       "officialImageUrl": "https://bng.games/media/public/rocket_wins/rocket_wins_banner_wezrp.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烟花富贵",
+      "releaseDate": "2024-12-19"
     },
     {
       "gameId": "3_african_drums",
       "officialName": "3 African Drums",
       "officialPageUrl": "https://bng.games/game/3_african_drums/",
       "officialImageUrl": "https://bng.games/media/public/3_african_drums/3_african_drums_banner_gchsy.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3非洲战鼓",
+      "releaseDate": "2025-04-18"
     },
     {
       "gameId": "hawaii_riches",
       "officialName": "Hawaii Riches",
       "officialPageUrl": "https://bng.games/game/hawaii_riches/",
       "officialImageUrl": "https://bng.games/media/public/hawil_riches/hawil_riches_banner_xxlai.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "热浪海滩:红利金库",
+      "releaseDate": "2024-11-21"
     },
     {
       "gameId": "25_cookies",
       "officialName": "25 Cookies: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/25_cookies/",
       "officialImageUrl": "https://bng.games/media/public/25_cookies/25_cookies_banner_pbjjb.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "圣诞姜饼人: 击红利",
+      "releaseDate": "2025-12-18"
     },
     {
       "gameId": "merry_giftmas",
       "officialName": "Merry Giftmas: Hold and Win",
       "officialPageUrl": "https://bng.games/game/merry_giftmas/",
       "officialImageUrl": "https://bng.games/media/public/merry_giftmas/merry_giftmas_banner_bpnre.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "惊奇礼物夜: 集鸿运",
+      "releaseDate": "2025-05-09"
     },
     {
       "gameId": "jingle_coins",
       "officialName": "Jingle Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/jingle_coins/",
       "officialImageUrl": "https://bng.games/media/public/jingle_coins/jingle_coins_banner_xhzwu.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金铃满袋: 集鸿运",
+      "releaseDate": "2025-05-09"
     },
     {
       "gameId": "lava_coins",
       "officialName": "Lava Coins",
       "officialPageUrl": "https://bng.games/game/lava_coins/",
       "officialImageUrl": "https://bng.games/media/public/lava_coins/lava_coins_banner_vpvwj.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "熔岩金币",
+      "releaseDate": "2025-05-20"
     },
     {
       "gameId": "china_festival",
       "officialName": "China Festival",
       "officialPageUrl": "https://bng.games/game/china_festival/",
       "officialImageUrl": "https://bng.games/media/public/china_festival/china_festival_banner_ksmec.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "盛世庆典",
+      "releaseDate": "2024-10-17"
     },
     {
       "gameId": "light_clovers",
@@ -729,441 +1004,567 @@
       "officialName": "Lightning Clovers: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/light_clovers/",
       "officialImageUrl": "https://bng.games/media/public/lightning_clowers/lightning_clowers_banner_llrji.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电四叶草: 击红利",
+      "releaseDate": "2025-05-09"
     },
     {
       "gameId": "3_coin_volcanoes",
       "officialName": "3 Coin Volcanoes",
       "officialPageUrl": "https://bng.games/game/3_coin_volcanoes/",
       "officialImageUrl": "https://bng.games/media/public/3_coin_volcanoes/3_coin_volcanoes_banner_bsaqm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3座金爆火山: 击红利",
+      "releaseDate": "2024-10-10"
     },
     {
       "gameId": "pink_joker",
       "officialName": "Pink Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/pink_joker/",
       "officialImageUrl": "https://bng.games/media/public/pink_joker/pink_joker_banner_igvfw.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "粉红小丑: 集鸿运",
+      "releaseDate": "2025-04-25"
     },
     {
       "gameId": "3_pots_of_egypt",
       "officialName": "3 Pots of Egypt",
       "officialPageUrl": "https://bng.games/game/3_pots_of_egypt/",
       "officialImageUrl": "https://bng.games/media/public/3_pots_of_egypt/3_pots_of_egypt_banner_tvlna.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "埃及三宝壶",
+      "releaseDate": "2024-09-19"
     },
     {
       "gameId": "hot_fire_fruits",
       "officialName": "Hot Fire Fruits",
       "officialPageUrl": "https://bng.games/game/hot_fire_fruits/",
       "officialImageUrl": "https://bng.games/media/public/hot_fire_fruits/hot_fire_fruits_banner_xglrm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火焰水果盘",
+      "releaseDate": "2024-09-12"
     },
     {
       "gameId": "3_pirate_barrels",
       "officialName": "3 Pirate Barrels: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_pirate_barrels/",
       "officialImageUrl": "https://bng.games/media/public/3_pirate_barrels/3_pirate_barrels_banner_dknwz.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3海盗秘宝: 集鸿运",
+      "releaseDate": "2025-05-06"
     },
     {
       "gameId": "fortune_globe",
       "officialName": "Fortune Globe: Hold and Win",
       "officialPageUrl": "https://bng.games/game/fortune_globe/",
       "officialImageUrl": "https://bng.games/media/public/fortune_globe/fortune_globe_banner_onpvx.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "开运水晶球: 集鸿运",
+      "releaseDate": "2025-05-16"
     },
     {
       "gameId": "piggy_power",
       "officialName": "Piggy Power: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/piggy_power/",
       "officialImageUrl": "https://bng.games/media/public/piggy_power/piggy_power_banner_fchcm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "财气猪宝: 击红利",
+      "releaseDate": "2025-04-25"
     },
     {
       "gameId": "lucky_penny",
       "officialName": "Lucky Penny",
       "officialPageUrl": "https://bng.games/game/lucky_penny/",
       "officialImageUrl": "https://bng.games/media/public/lucky_penny/lucky_penny_banner_yndms.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "幸运币大亨",
+      "releaseDate": "2024-07-18"
     },
     {
       "gameId": "scharged_clovers",
       "officialName": "Supercharged Clovers: Hold and Win",
       "officialPageUrl": "https://bng.games/game/scharged_clovers/",
       "officialImageUrl": "https://bng.games/media/public/scharged_clovers/scharged_clovers_banner_vsqik.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超能幸运草: 集鸿运",
+      "releaseDate": "2025-04-25"
     },
     {
       "gameId": "3carts_of_gold",
       "officialName": "3 Carts of Gold: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3carts_of_gold/",
       "officialImageUrl": "https://bng.games/media/public/3carts_of_gold/3carts_of_gold_banner_zpdpk.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3色金矿车",
+      "releaseDate": "2025-05-02"
     },
     {
       "gameId": "super_hot_chilli",
       "officialName": "Super Hot Chilli",
       "officialPageUrl": "https://bng.games/game/super_hot_chilli/",
       "officialImageUrl": "https://bng.games/media/public/super_hot_chilli/super_hot_chilli_banner_hvqrc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "呛辣魔鬼椒",
+      "releaseDate": "2024-06-13"
     },
     {
       "gameId": "coin_lightning",
       "officialName": "Coin UP: Lightning",
       "officialPageUrl": "https://bng.games/game/coin_lightning/",
       "officialImageUrl": "https://bng.games/media/public/coin_lightning/coin_lightning_banner_qgnqk.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金币狂潮: 雷霆",
+      "releaseDate": "2024-06-06"
     },
     {
       "gameId": "golden_teapot",
       "officialName": "Golden Teapot",
       "officialPageUrl": "https://bng.games/game/golden_teapot/",
       "officialImageUrl": "https://bng.games/media/public/golden_teapot/golden_teapot_banner_rrdtf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "富贵金壶-集鸿运",
+      "releaseDate": "2025-04-18"
     },
     {
       "gameId": "thunder_coins",
       "officialName": "Thunder Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/thunder_coins/",
       "officialImageUrl": "https://bng.games/media/public/thunder_coins/thunder_coins_banner_vnnjx.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "闪电金币: 集鸿运",
+      "releaseDate": "2025-05-13"
     },
     {
       "gameId": "sky_coins",
       "officialName": "Sky Coins",
       "officialPageUrl": "https://bng.games/game/sky_coins/",
       "officialImageUrl": "https://bng.games/media/public/sky_coins/sky_coins_banner_uwesp.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "天灯赐福",
+      "releaseDate": "2024-05-09"
     },
     {
       "gameId": "super_sticky_piggy",
       "officialName": "Super Sticky Piggy",
       "officialPageUrl": "https://bng.games/game/super_sticky_piggy/",
       "officialImageUrl": "https://bng.games/media/public/super_sticky_piggy/super_sticky_piggy_banner_vgxwr.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超级猪宝大盗",
+      "releaseDate": "2024-04-25"
     },
     {
       "gameId": "lamp_of_wonder",
       "officialName": "Lamp of Wonder",
       "officialPageUrl": "https://bng.games/game/lamp_of_wonder/",
       "officialImageUrl": "https://bng.games/media/public/lamp_of_wonder/lamp_of_wonder_banner_pliut.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "拉丁神灯",
+      "releaseDate": "2024-04-18"
     },
     {
       "gameId": "energy_joker",
       "officialName": "Energy Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/energy_joker/",
       "officialImageUrl": "https://bng.games/media/public/energy_joker/energy_joker_banner_vtadr.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "雷霆小丑: 集鸿运",
+      "releaseDate": "2025-05-30"
     },
     {
       "gameId": "fishing_bear",
       "officialName": "Fishin’ Bear",
       "officialPageUrl": "https://bng.games/game/fishing_bear/",
       "officialImageUrl": "https://bng.games/media/public/fishing_bear/fishing_bear_banner_nthqz.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "棕熊钓客",
+      "releaseDate": "2024-03-28"
     },
     {
       "gameId": "arizona_heist",
       "officialName": "Arizona Heist: Hold and Win",
       "officialPageUrl": "https://bng.games/game/arizona_heist/",
       "officialImageUrl": "https://bng.games/media/public/arizona_heist/arizona_heist_banner_nndhd.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "亚利桑那劫案: 集鸿运",
+      "releaseDate": "2025-05-02"
     },
     {
       "gameId": "3_china_pots",
       "officialName": "3 China Pots",
       "officialPageUrl": "https://bng.games/game/3_china_pots/",
       "officialImageUrl": "https://bng.games/media/public/3_china_pots/3_china_pots_banner_ewphx.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3金满福",
+      "releaseDate": "2024-03-14"
     },
     {
       "gameId": "clover_charm",
       "officialName": "Clover Charm: Hit the Bonus",
       "officialPageUrl": "https://bng.games/game/clover_charm/",
       "officialImageUrl": "https://bng.games/media/public/clover_charm/clover_charm_banner_lizlt.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "魔幻四叶草: 击红利",
+      "releaseDate": "2025-06-06"
     },
     {
       "gameId": "sunny_fruits_2",
       "officialName": "Sunny Fruits 2: Hold & Win",
       "officialPageUrl": "https://bng.games/game/sunny_fruits_2/",
       "officialImageUrl": "https://bng.games/media/public/sunny_fruits_2/sunny_fruits_2_banner_dcjla.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "夏日果情2: 集鸿运",
+      "releaseDate": "2025-05-30"
     },
     {
       "gameId": "lion_coins",
       "officialName": "Lion Coins",
       "officialPageUrl": "https://bng.games/game/lion_coins/",
       "officialImageUrl": "https://bng.games/media/public/lion_coins/lion_coins_banner_umzue.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金狮贺岁",
+      "releaseDate": "2024-02-08"
     },
     {
       "gameId": "3_magic_lamps",
       "officialName": "3 Magic Lamps: Hold & Win",
       "officialPageUrl": "https://bng.games/game/3_magic_lamps/",
       "officialImageUrl": "https://bng.games/media/public/3_magic_lamps/3_magic_lamps_banner_wjbcz.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3重奏神灯: 集鸿运",
+      "releaseDate": "2025-05-27"
     },
     {
       "gameId": "3_clover_pots",
       "officialName": "3 Clover Pots",
       "officialPageUrl": "https://bng.games/game/3_clover_pots/",
       "officialImageUrl": "https://bng.games/media/public/3_clover_pots/3_clover_pots_banner_jdvmh.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3个三叶草罐",
+      "releaseDate": "2025-04-18"
     },
     {
       "gameId": "3pots_extra",
       "officialName": "3 Pots Riches Extra: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3pots_extra/",
       "officialImageUrl": "https://bng.games/media/public/3_pots_riches_extra/3_pots_riches_extra_banner_esock.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3锅富翁强化: 集鸿运",
+      "releaseDate": "2025-05-06"
     },
     {
       "gameId": "sky_pearls",
       "officialName": "Sky Pearls",
       "officialPageUrl": "https://bng.games/game/sky_pearls/",
       "officialImageUrl": "https://bng.games/media/public/sky_pearls/sky_pearls_banner_flqze.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "天空的珍珠-集鸿运",
+      "releaseDate": "2025-05-20"
     },
     {
       "gameId": "3_egypt_chests",
       "officialName": "3 Egypt Chests",
       "officialPageUrl": "https://bng.games/game/3_egypt_chests/",
       "officialImageUrl": "https://bng.games/media/public/3_egypt_chests/3_egypt_chests_banner_npnlh.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3埃及宝盒",
+      "releaseDate": "2024-01-18"
     },
     {
       "gameId": "power_crown",
       "officialName": "Power Crown: Hold and Win",
       "officialPageUrl": "https://bng.games/game/power_crown/",
       "officialImageUrl": "https://bng.games/media/public/power_crown/power_crown_banner_tdsde.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "至尊皇冠: 集鸿运",
+      "releaseDate": "2025-05-06"
     },
     {
       "gameId": "fire_temple",
       "officialName": "Fire temple: Hold and Win",
       "officialPageUrl": "https://bng.games/game/fire_temple/",
       "officialImageUrl": "https://bng.games/media/public/fire_temple/fire_temple_banner_vfgjm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火焰神殿: 集鸿运",
+      "releaseDate": "2025-05-23"
     },
     {
       "gameId": "sherwood_coins",
       "officialName": "Sherwood Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/sherwood_coins/",
       "officialImageUrl": "https://bng.games/media/public/sherwood_coins/sherwood_coins_banner_qcmxx.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "侠盗罗宾汉: 集鸿运",
+      "releaseDate": "2025-05-27"
     },
     {
       "gameId": "diamonds_power",
       "officialName": "Diamonds Power: Hold and Win",
       "officialPageUrl": "https://bng.games/game/diamonds_power/",
       "officialImageUrl": "https://bng.games/media/public/diamonds_power/diamonds_power_banner_sbkuu.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "超能宝钻: 集鸿运",
+      "releaseDate": "2025-04-29"
     },
     {
       "gameId": "sun_of_egypt_4",
       "officialName": "Sun of Egypt 4",
       "officialPageUrl": "https://bng.games/game/sun_of_egypt_4/",
       "officialImageUrl": "https://bng.games/media/public/sun_of_egypt_4/sun_of_egypt_4_banner_cyldf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "太阳神殿4 - 集鸿运",
+      "releaseDate": "2023-12-07"
     },
     {
       "gameId": "gold_nuggets",
       "officialName": "Gold Nuggets",
       "officialPageUrl": "https://bng.games/game/gold_nuggets/",
       "officialImageUrl": "https://bng.games/media/public/gold_nuggets/gold_nuggets_banner_prfta.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "爆金矿坑",
+      "releaseDate": "2023-11-16"
     },
     {
       "gameId": "fire_coins",
       "officialName": "Fire Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/fire_coins/",
       "officialImageUrl": "https://bng.games/media/public/fire_coins/fire_coins_banner_okzmv.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰金币: 集鸿运",
+      "releaseDate": "2025-06-06"
     },
     {
       "gameId": "crystal_scarabs",
       "officialName": "Crystal Scarabs",
       "officialPageUrl": "https://bng.games/game/crystal_scarabs/",
       "officialImageUrl": "https://bng.games/media/public/crystal_scarabs/crystal_scarabs_banner_uotbd.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "水晶圣甲虫",
+      "releaseDate": "2023-10-26"
     },
     {
       "gameId": "african_spirit_sticky_wilds",
       "officialName": "African Spirit Sticky Wilds",
       "officialPageUrl": "https://bng.games/game/african_spirit_sticky_wilds/",
       "officialImageUrl": "https://bng.games/media/public/african_spirit_sticky_wilds/african_spirit_sticky_wilds_banner_gunzr.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "非洲之魂",
+      "releaseDate": "2025-04-18"
     },
     {
       "gameId": "pearl_ocean",
       "officialName": "Pearl Ocean: Hold and Win",
       "officialPageUrl": "https://bng.games/game/pearl_ocean/",
       "officialImageUrl": "https://bng.games/media/public/pearl_ocean/pearl_ocean_banner_euoxy.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "深海珍宝: 集鸿运",
+      "releaseDate": "2025-06-03"
     },
     {
       "gameId": "energy_coins",
       "officialName": "Energy Coins: Hold and Win",
       "officialPageUrl": "https://bng.games/game/energy_coins/",
       "officialImageUrl": "https://bng.games/media/public/energy_coins/energy_coins_banner_zcdqr.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "聚能金币: 集鸿运",
+      "releaseDate": "2025-06-10"
     },
     {
       "gameId": "crown_n_diamonds",
       "officialName": "Crown and Diamonds: Hold and Win",
       "officialPageUrl": "https://bng.games/game/crown_n_diamonds/",
       "officialImageUrl": "https://bng.games/media/public/crown_n_diamonds/crown_n_diamonds_banner_hsogu.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "皇冠宝钻: 集鸿运",
+      "releaseDate": "2025-05-23"
     },
     {
       "gameId": "coin_up",
       "officialName": "Coin UP: Hot Fire",
       "officialPageUrl": "https://bng.games/game/coin_up/",
       "officialImageUrl": "https://bng.games/media/public/coin_up/coin_up_banner_stbxi.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火爆金币",
+      "releaseDate": "2023-12-21"
     },
     {
       "gameId": "aztec_fire_2",
       "officialName": "Aztec Fire 2 Hold and Win",
       "officialPageUrl": "https://bng.games/game/aztec_fire_2/",
       "officialImageUrl": "https://bng.games/media/public/aztec_fire_2/aztec_fire_2_banner_sjjti.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰阿兹特克2-集鸿运金多倍",
+      "releaseDate": "2023-11-30"
     },
     {
       "gameId": "grab_more_gold",
       "officialName": "Grab More Gold",
       "officialPageUrl": "https://bng.games/game/grab_more_gold/",
       "officialImageUrl": "https://bng.games/media/public/grab_more_gold/grab_more_gold_banner_gwcza.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "疯狂矿坑夺宝",
+      "releaseDate": "2023-10-12"
     },
     {
       "gameId": "little_farm",
       "officialName": "Little Farm Hold and Win",
       "officialPageUrl": "https://bng.games/game/little_farm/",
       "officialImageUrl": "https://bng.games/media/public/little_farm/little_farm_banner_jbybv.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "快乐小农庄",
+      "releaseDate": "2023-08-24"
     },
     {
       "gameId": "777_coins",
       "officialName": "777 Coins",
       "officialPageUrl": "https://bng.games/game/777_coins/",
       "officialImageUrl": "https://bng.games/media/public/777_coins/777_coins_banner_uwcok.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "777币胜",
+      "releaseDate": "2023-09-14"
     },
     {
       "gameId": "green_chilli_2",
       "officialName": "Green Chilli 2",
       "officialPageUrl": "https://bng.games/game/green_chilli_2/",
       "officialImageUrl": "https://bng.games/media/public/green_chilli_2/green_chilli_2_banner_qdelm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "小辣娇2-集鸿运",
+      "releaseDate": "2023-08-10"
     },
     {
       "gameId": "3pots_riches",
       "officialName": "3 Pots Riches: Hold and Win",
       "officialPageUrl": "https://bng.games/game/3pots_riches/",
       "officialImageUrl": "https://bng.games/media/public/3pots_riches/3pots_riches_banner_actdz.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "3锅富翁: 集鸿运",
+      "releaseDate": "2025-05-20"
     },
     {
       "gameId": "black_wolf_2",
       "officialName": "Black Wolf 2",
       "officialPageUrl": "https://bng.games/game/black_wolf_2/",
       "officialImageUrl": "https://bng.games/media/public/black_wolf_2/black_wolf_2_banner_pihet.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "⿊狼2-集鸿运",
+      "releaseDate": "2023-08-31"
     },
     {
       "gameId": "forest_spirit",
       "officialName": "Forest Spirit",
       "officialPageUrl": "https://bng.games/game/forest_spirit/",
       "officialImageUrl": "https://bng.games/media/public/forest_spirit/forest_spirit_banner_kifxe.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "德鲁伊之森-集鸿运",
+      "releaseDate": "2023-07-27"
     },
     {
       "gameId": "3_hot_chillies",
       "officialName": "3 Hot Chillies",
       "officialPageUrl": "https://bng.games/game/3_hot_chillies/",
       "officialImageUrl": "https://bng.games/media/public/3_hot_chillies/3_hot_chillies_banner_yjcoc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "辣椒3重奏-集鸿运",
+      "releaseDate": "2023-09-28"
     },
     {
       "gameId": "lady_fortune",
       "officialName": "Lady Fortune",
       "officialPageUrl": "https://bng.games/game/lady_fortune/",
       "officialImageUrl": "https://bng.games/media/public/lady_fortune/lady_fortune_banner_mdvsp.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "天宫圣女",
+      "releaseDate": "2023-06-22"
     },
     {
       "gameId": "buffalo_power_2",
       "officialName": "Buffalo Power 2: Hold and Win",
       "officialPageUrl": "https://bng.games/game/buffalo_power_2/",
       "officialImageUrl": "https://bng.games/media/public/buffalo_power_2/buffalo_power_2_banner_hffxv.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "蛮牛向钱冲2:集鸿运",
+      "releaseDate": "2025-05-23"
     },
     {
       "gameId": "grab_the_gold",
       "officialName": "Grab the Gold!",
       "officialPageUrl": "https://bng.games/game/grab_the_gold/",
       "officialImageUrl": "https://bng.games/media/public/grab_the_gold/grab_the_gold_banner_yxvbq.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "矿坑夺宝",
+      "releaseDate": "2023-05-11"
     },
     {
       "gameId": "coin_volcano",
       "officialName": "Coin Volcano",
       "officialPageUrl": "https://bng.games/game/coin_volcano/",
       "officialImageUrl": "https://bng.games/media/public/coin_volcano/coin_volcano_banner_hyptc.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金爆火山-集鸿运",
+      "releaseDate": "2023-07-13"
     },
     {
       "gameId": "coin_strike",
       "officialName": "Coin Strike: Hold and Win",
       "officialPageUrl": "https://bng.games/game/coin_strike/",
       "officialImageUrl": "https://bng.games/media/public/coin_strike/coin_strike_banner_qtumz.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "雷霆宝藏: 集鸿运",
+      "releaseDate": "2025-04-29"
     },
     {
       "gameId": "more_magic_apple",
       "officialName": "More Magic Apple",
       "officialPageUrl": "https://bng.games/game/more_magic_apple/",
       "officialImageUrl": "https://bng.games/media/public/more_magic_apple/more_magic_apple_banner_qsbqe.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "疯狂致命毒苹果-集鸿运",
+      "releaseDate": "2023-04-20"
     },
     {
       "gameId": "tiger_gems",
       "officialName": "Tiger Gems-Hold and Win",
       "officialPageUrl": "https://bng.games/game/tiger_gems/",
       "officialImageUrl": "https://bng.games/media/public/tiger_gems/tiger_gems_banner_lyyjr.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "白虎传 - 集鸿运",
+      "releaseDate": "2023-05-25"
     },
     {
       "gameId": "royal_joker",
       "officialName": "Royal Joker: Hold and Win",
       "officialPageUrl": "https://bng.games/game/royal_joker/",
       "officialImageUrl": "https://bng.games/media/public/royal_joker/royal_joker_banner_mkclx.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "皇家小丑: 集鸿运",
+      "releaseDate": "2025-05-30"
     },
     {
       "gameId": "mammoth_peak",
       "officialName": "Mammoth Peak: Hold and Win",
       "officialPageUrl": "https://bng.games/game/mammoth_peak/",
       "officialImageUrl": "https://bng.games/media/public/mammoth_peak/mammoth_peak_banner_lvwxo.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "猛犸大进击: 集鸿运",
+      "releaseDate": "2025-06-03"
     },
     {
       "gameId": "maya_sun",
       "officialName": "Maya Sun",
       "officialPageUrl": "https://bng.games/game/maya_sun/",
       "officialImageUrl": "https://bng.games/media/public/maya_sun/maya_sun_banner_gizub.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "玛雅太阳",
+      "releaseDate": "2023-03-23"
     },
     {
       "gameId": "dragon_wealth",
       "officialName": "Dragon Wealth Hold and Win",
       "officialPageUrl": "https://bng.games/game/dragon_wealth/",
       "officialImageUrl": "https://bng.games/media/public/dragon_wealth/dragon_wealth_banner_gmscn.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "神龙吐珠-集鸿运",
+      "releaseDate": "2023-02-23"
     },
     {
       "gameId": "pirate_chest",
@@ -1175,112 +1576,144 @@
       "officialName": "Pirate Chest: Hold and Win",
       "officialPageUrl": "https://bng.games/game/pirate_chest/",
       "officialImageUrl": "https://bng.games/media/public/pirate_chest/pirate_chest_banner_acduy.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "深海秘宝: 集鸿运",
+      "releaseDate": "2025-05-27"
     },
     {
       "gameId": "egypt_fire",
       "officialName": "Egypt Fire: Hold and Win",
       "officialPageUrl": "https://bng.games/game/egypt_fire/",
       "officialImageUrl": "https://bng.games/media/public/egypt_fire/egypt_fire_banner_lsegp.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰古埃及: 集鸿运",
+      "releaseDate": "2023-04-06"
     },
     {
       "gameId": "boom_gold",
       "officialName": "Boom! Boom! Gold!",
       "officialPageUrl": "https://bng.games/game/boom_gold/",
       "officialImageUrl": "https://bng.games/media/public/boom_gold/boom_gold_banner_zjqjo.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "Boom! Boom! 淘金王",
+      "releaseDate": "2023-03-09"
     },
     {
       "gameId": "sunlight_princess",
       "officialName": "Sunlight Princess",
       "officialPageUrl": "https://bng.games/game/sunlight_princess/",
       "officialImageUrl": "https://bng.games/media/public/sunlight_princess/sunlight_princess_banner_naann.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "艳阳公主",
+      "releaseDate": "2023-02-02"
     },
     {
       "gameId": "treasures_fire",
       "officialName": "Treasures of Fire: Scatter Pays",
       "officialPageUrl": "https://bng.games/game/treasures_fire/",
       "officialImageUrl": "https://bng.games/media/public/treasures_fire/treasures_fire_banner_wmyfl.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "火龙秘宝: 幸运夺宝",
+      "releaseDate": "2025-05-02"
     },
     {
       "gameId": "goddess_of_egypt",
       "officialName": "Goddess of Egypt",
       "officialPageUrl": "https://bng.games/game/goddess_of_egypt/",
       "officialImageUrl": "https://bng.games/media/public/goddess_of_egypt/goddess_of_egypt_banner_cyhcz.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "埃及女神",
+      "releaseDate": "2025-04-18"
     },
     {
       "gameId": "rio_gems",
       "officialName": "Rio Gems",
       "officialPageUrl": "https://bng.games/game/rio_gems/",
       "officialImageUrl": "https://bng.games/media/public/rio_gems/rio_gems_banner_gkiok.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "里约嘉年华 - 集鸿运",
+      "releaseDate": "2022-12-15"
     },
     {
       "gameId": "hit_more_gold",
       "officialName": "Hit More Gold Hold and Win",
       "officialPageUrl": "https://bng.games/game/hit_more_gold/",
       "officialImageUrl": "https://bng.games/media/public/hit_more_gold/hit_more_gold_banner_zcfzf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "疯狂淘金乐-集鸿运",
+      "releaseDate": "2022-11-24"
     },
     {
       "gameId": "royal_coins_2",
       "officialName": "Royal Coins 2: Hold and Win",
       "officialPageUrl": "https://bng.games/game/royal_coins_2/",
       "officialImageUrl": "https://bng.games/media/public/royal_coins_2/royal_coins_2_banner_tcgjo.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "皇家钱滚滚2: 集鸿运",
+      "releaseDate": "2025-04-29"
     },
     {
       "gameId": "sticky_piggy",
       "officialName": "Sticky Piggy",
       "officialPageUrl": "https://bng.games/game/sticky_piggy/",
       "officialImageUrl": "https://bng.games/media/public/sticky_piggy/sticky_piggy_banner_hdxsn.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "猪宝大盗",
+      "releaseDate": "2022-10-20"
     },
     {
       "gameId": "green_chilli",
       "officialName": "Green Chilli",
       "officialPageUrl": "https://bng.games/game/green_chilli/",
       "officialImageUrl": "https://bng.games/media/public/green_chilli/green_chilli_banner_wbdal.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "小辣娇-集鸿运",
+      "releaseDate": "2022-09-29"
     },
     {
       "gameId": "big_heist",
       "officialName": "Big Heist",
       "officialPageUrl": "https://bng.games/game/big_heist/",
       "officialImageUrl": "https://bng.games/media/public/big_heist/big_heist_banner_efqes.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "惊天大盗",
+      "releaseDate": "2022-09-08"
     },
     {
       "gameId": "luxor_gold",
       "officialName": "Luxor Gold: Hold and Win",
       "officialPageUrl": "https://bng.games/game/luxor_gold/",
       "officialImageUrl": "https://bng.games/media/public/luxor_gold/luxor_gold_banner_wohxm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "卢克索神庙: 集鸿运",
+      "releaseDate": "2025-06-10"
     },
     {
       "gameId": "aztec_fire",
       "officialName": "Aztec Fire Hold and Win",
       "officialPageUrl": "https://bng.games/game/aztec_fire/",
       "officialImageUrl": "https://bng.games/media/public/aztec_fire/aztec_fire_banner_bjomk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈焰阿兹特克-集鸿运",
+      "releaseDate": "2022-08-04"
     },
     {
       "gameId": "lotus_charm",
       "officialName": "Lotus Charm",
       "officialPageUrl": "https://bng.games/game/lotus_charm/",
       "officialImageUrl": "https://bng.games/media/public/lotus_charm/lotus_charm_banner_fcoyx.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "莲花奇缘-超百搭集鸿运",
+      "releaseDate": "2022-07-21"
     },
     {
       "gameId": "magic_apple_2",
       "officialName": "Magic Apple 2 Hold and Win",
       "officialPageUrl": "https://bng.games/game/magic_apple_2/",
       "officialImageUrl": "https://bng.games/media/public/magic_apple_2/magic_apple_2_banner_xypvj.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "致命毒苹果2-集鸿运",
+      "releaseDate": "2022-05-26"
     },
     {
       "gameId": "lion_gems",
@@ -1289,262 +1722,336 @@
       ],
       "originalStudioEvidenceUrl": "https://playson.com/game/lion-gems-hold-and-win",
       "matchNote": "2026-11-29: BNG API HTTP 200 explicitly describes this as a Playson release; Playson official exact game page confirms original studio. No BNG page published.",
-      "officialName": " Lion Gems: Hold and Win",
+      "officialName": "Lion Gems: Hold and Win",
       "officialPageUrl": "https://bng.games/game/lion_gems/",
       "officialImageUrl": "https://bng.games/media/public/lion_gems/lion_gems_banner_kwcqp.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "狮王秘宝: 集鸿运",
+      "releaseDate": "2025-06-03"
     },
     {
       "gameId": "sun_of_egypt_3",
       "officialName": "Sun of Egypt 3 Hold and Win",
       "officialPageUrl": "https://bng.games/game/sun_of_egypt_3/",
       "officialImageUrl": "https://bng.games/media/public/sun_of_egypt_3/sun_of_egypt_3_banner_xobfo.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "太阳神殿3 - 集鸿运",
+      "releaseDate": "2022-03-24"
     },
     {
       "gameId": "pearl_diver_2",
       "officialName": "Pearl Diver 2: Treasure Chest",
       "officialPageUrl": "https://bng.games/game/pearl_diver_2/",
       "officialImageUrl": "https://bng.games/media/public/pearl_diver_2/pearl_diver_2_banner_mrbnk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "采珠潜水员2: 藏宝箱",
+      "releaseDate": "2022-03-10"
     },
     {
       "gameId": "happy_fish",
       "officialName": "Happy Fish",
       "officialPageUrl": "https://bng.games/game/happy_fish/",
       "officialImageUrl": "https://bng.games/media/public/happy_fish/happy_fish_banner_szwaz.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "快乐鱼",
+      "releaseDate": "2022-03-03"
     },
     {
       "gameId": "wolf_power_mega",
       "officialName": "Wolf Power Megaways",
       "officialPageUrl": "https://bng.games/game/wolf_power_mega/",
       "officialImageUrl": "https://bng.games/media/public/wolf_power_mega/wolf_power_mega_banner_ngzlb.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "狼魂Megaways",
+      "releaseDate": "2025-05-27"
     },
     {
       "gameId": "queen_of_the_sun",
       "officialName": "Queen of the Sun",
       "officialPageUrl": "https://bng.games/game/queen_of_the_sun/",
       "officialImageUrl": "https://bng.games/media/public/queen_of_the_sun/queen_of_the_sun_banner_emsjb.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "烈日女神-集鸿运",
+      "releaseDate": "2022-02-10"
     },
     {
       "gameId": "black_wolf",
       "officialName": "Black Wolf Hold and Win",
       "officialPageUrl": "https://bng.games/game/black_wolf/",
       "officialImageUrl": "https://bng.games/media/public/black_wolf/black_wolf_banner_kodrk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "黑狼-集鸿运",
+      "releaseDate": "2021-12-09"
     },
     {
       "gameId": "golden_dancing_lion",
       "officialName": "Golden Dancing Lion",
       "officialPageUrl": "https://bng.games/game/golden_dancing_lion/",
       "officialImageUrl": "https://bng.games/media/public/golden_dancing_lion/golden_dancing_lion_banner_hoxmm.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金禧迎狮-集鸿运",
+      "releaseDate": "2025-05-16"
     },
     {
       "gameId": "candy_boom",
       "officialName": "Candy Boom",
       "officialPageUrl": "https://bng.games/game/candy_boom/",
       "officialImageUrl": "https://bng.games/media/public/candy_boom/candy_boom_banner_rkebf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "轰炸糖果",
+      "releaseDate": "2021-11-18"
     },
     {
       "gameId": "gold_express",
       "officialName": "Gold Express",
       "officialPageUrl": "https://bng.games/game/gold_express/",
       "officialImageUrl": "https://bng.games/media/public/golden_express/golden_express_banner_iayrp.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "黄金特快车-集鸿运",
+      "releaseDate": "2021-11-04"
     },
     {
       "gameId": "tiger_jungle",
       "officialName": "Tiger Jungle Hold and Win",
       "officialPageUrl": "https://bng.games/game/tiger_jungle/",
       "officialImageUrl": "https://bng.games/media/public/tiger_jungle/tiger_jungle_banner_ufniw.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "丛林之王-集鸿运",
+      "releaseDate": "2021-09-23"
     },
     {
       "gameId": "wolf_night",
       "officialName": "Wolf Night Hold and Win",
       "officialPageUrl": "https://bng.games/game/wolf_night/",
       "officialImageUrl": "https://bng.games/media/public/wolf_night/wolf_night_banner_nwkpk.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "月夜狼嚎-集鸿运",
+      "releaseDate": "2021-08-26"
     },
     {
       "gameId": "3_coins_egypt",
       "officialName": "3 Coins: Egypt",
       "officialPageUrl": "https://bng.games/game/3_coins_egypt/",
       "officialImageUrl": "https://bng.games/media/public/3_coins_egypt/3_coins_egypt_banner_iobov.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "圣甲虫大三元-集鸿运",
+      "releaseDate": "2021-07-29"
     },
     {
       "gameId": "scarab_boost",
       "officialName": "Scarab Boost",
       "officialPageUrl": "https://bng.games/game/scarab_boost/",
       "officialImageUrl": "https://bng.games/media/public/scarab_boost/scarab_boost_banner_yavgj.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "圣甲降临-集鸿运",
+      "releaseDate": "2021-06-24"
     },
     {
       "gameId": "buffalo_megaways",
       "officialName": "Buffalo Power Megaways",
       "officialPageUrl": "https://bng.games/game/buffalo_megaways/",
       "officialImageUrl": "https://bng.games/media/public/buffalo_power_megaways/buffalo_power_megaways_banner_eqwwf.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "蛮牛向钱冲: Megaways",
+      "releaseDate": "2025-06-03"
     },
     {
       "gameId": "hit_the_gold",
       "officialName": "Hit the Gold Hold and Win",
       "officialPageUrl": "https://bng.games/game/hit_the_gold/",
       "officialImageUrl": "https://bng.games/media/public/hit_the_gold/hit_the_gold_banner_smciy.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "淘金乐-集鸿运",
+      "releaseDate": "2021-06-10"
     },
     {
       "gameId": "magic_apple",
       "officialName": "Magic Apple Hold and Win",
       "officialPageUrl": "https://bng.games/game/magic_apple/",
       "officialImageUrl": "https://bng.games/media/public/magic_apple/magic_apple_banner_lqepi.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "致命毒苹果-集鸿运",
+      "releaseDate": "2021-03-25"
     },
     {
       "gameId": "wolf_saga",
       "officialName": "Wolf Saga Hold and Win",
       "officialPageUrl": "https://bng.games/game/wolf_saga/",
       "officialImageUrl": "https://bng.games/media/public/wolf_saga/wolf_saga_banner_xwaqa.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "狼佐贺-集鸿运",
+      "releaseDate": "2021-02-18"
     },
     {
       "gameId": "3_coins",
       "officialName": "3 Coins Hold and Win",
       "officialPageUrl": "https://bng.games/game/3_coins/",
       "officialImageUrl": "https://bng.games/media/public/3_coins/3_coins_banner_crnpa.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "大三元 - 集鸿运",
+      "releaseDate": "2021-01-28"
     },
     {
       "gameId": "legend_of_cleopatra_megaways",
       "officialName": "Legend of Cleopatra Megaways",
       "officialPageUrl": "https://bng.games/game/legend_of_cleopatra_megaways/",
       "officialImageUrl": "https://bng.games/media/public/legend_of_cleopatra_megaways/legend_of_cleopatra_megaways_banner_ablvm.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "女王的传奇 Megaways",
+      "releaseDate": "2025-07-01"
     },
     {
       "gameId": "tiger_stone",
       "officialName": "Tiger Stone",
       "officialPageUrl": "https://bng.games/game/tiger_stone/",
       "officialImageUrl": "https://bng.games/media/public/tiger_stone/tiger_stone_banner_mdgay.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "金钻霸虎-集鸿运",
+      "releaseDate": "2020-11-26"
     },
     {
       "gameId": "scarab_temple",
       "officialName": "Scarab Temple",
       "officialPageUrl": "https://bng.games/game/scarab_temple/",
       "officialImageUrl": "https://bng.games/media/public/scarab_temple/scarab_temple_banner_xaweu.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "圣甲虫王朝-集鸿运",
+      "releaseDate": "2020-10-15"
     },
     {
       "gameId": "sun_of_egypt_2",
       "officialName": "Sun of Egypt 2 Hold and Win",
       "officialPageUrl": "https://bng.games/game/sun_of_egypt_2/",
       "officialImageUrl": "https://bng.games/media/public/sun_of_egypt_2/sun_of_egypt_2_banner_vnyic.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "太阳神殿2 - 集鸿运",
+      "releaseDate": "2020-10-29"
     },
     {
       "gameId": "thunder_of_olympus",
       "officialName": "Thunder of Olympus",
       "officialPageUrl": "https://bng.games/game/thunder_of_olympus/",
       "officialImageUrl": "https://bng.games/media/public/thunder_of_olympus/thunder_of_olympus_banner_kdzsf.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "诸神之战-集鸿运",
+      "releaseDate": "2020-09-24"
     },
     {
       "gameId": "15_dragon_pearls",
       "officialName": "15 Dragon Pearls Hold and Win",
       "officialPageUrl": "https://bng.games/game/15_dragon_pearls/",
       "officialImageUrl": "https://bng.games/media/public/15_dragon_pearls/15_dragon_pearls_banner_ezukj.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "钱龙-集鸿运",
+      "releaseDate": "2020-08-27"
     },
     {
       "gameId": "buffalo_power",
       "officialName": "Buffalo Power: Hold and Win",
       "officialPageUrl": "https://bng.games/game/buffalo_power/",
       "officialImageUrl": "https://bng.games/media/public/buffalo_power/buffalo_power_banner_ocybk.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "蛮牛向钱冲: 集鸿运",
+      "releaseDate": "2025-05-30"
     },
     {
       "gameId": "aztec_sun",
       "officialName": "Aztec Sun Hold and Win",
       "officialPageUrl": "https://bng.games/game/aztec_sun/",
       "officialImageUrl": "https://bng.games/media/public/aztec_sun/aztec_sun_banner_bejoc.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "阿兹特克王朝 - 集鸿运",
+      "releaseDate": "2020-06-25"
     },
     {
       "gameId": "solar_temple",
       "officialName": "Solar Temple",
       "officialPageUrl": "https://bng.games/game/solar_temple/",
       "officialImageUrl": "https://bng.games/media/public/solar_temple/solar_temple_banner_pkgja.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "玛雅盛典",
+      "releaseDate": "2025-06-06"
     },
     {
       "gameId": "moon_sisters",
       "officialName": "Moon Sisters Hold and Win",
       "officialPageUrl": "https://bng.games/game/moon_sisters/",
       "officialImageUrl": "https://bng.games/media/public/moon_sisters/moon_sisters_banner_trqom.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "月夜双娇 - 集鸿运",
+      "releaseDate": "2020-05-28"
     },
     {
       "gameId": "great_panda",
       "officialName": "Great Panda",
       "officialPageUrl": "https://bng.games/game/great_panda/",
       "officialImageUrl": "https://bng.games/media/public/great_panda/great_panda_banner_uzjak.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "福胖达 - 集鸿运",
+      "releaseDate": "2020-03-26"
     },
     {
       "gameId": "tigers_gold",
       "officialName": "Tiger’s Gold",
       "officialPageUrl": "https://bng.games/game/tigers_gold/",
       "officialImageUrl": "https://bng.games/media/public/tigers_gold/tigers_gold_banner_fgflt.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "福虎生风 - 集鸿运",
+      "releaseDate": "2020-01-30"
     },
     {
       "gameId": "solar_queen",
       "officialName": "Solar Queen",
       "officialPageUrl": "https://bng.games/game/solar_queen/",
       "officialImageUrl": "https://bng.games/media/public/solar_queen/solar_queen_banner_paija.png",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "天后",
+      "releaseDate": "2025-06-10"
     },
     {
       "gameId": "sun_of_egypt",
       "officialName": "Sun of Egypt Hold and Win",
       "officialPageUrl": "https://bng.games/game/sun_of_egypt/",
       "officialImageUrl": "https://bng.games/media/public/sun_of_egypt/sun_of_egypt_banner_zbrok.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "太阳神殿 - 集鸿运",
+      "releaseDate": "2019-11-28"
     },
     {
       "gameId": "scarab_riches",
       "officialName": "Scarab Riches",
       "officialPageUrl": "https://bng.games/game/scarab_riches/",
       "officialImageUrl": "https://bng.games/media/public/scarab_riches/scarab_riches_banner_jixbp.jpg",
-      "providerName": "bng"
-    },
-    {
-      "gameId": "olympian_gods",
-      "officialName": "Olympian Gods",
-      "officialPageUrl": "https://bng.games/game/olympian_gods/",
-      "officialImageUrl": "https://bng.games/media/public/olympian_gods/olympian_gods_banner_tugbt.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "钱滚滚圣甲虫",
+      "releaseDate": "2025-05-13"
     },
     {
       "gameId": "dragon_pearls",
       "officialName": "Dragon Pearls Hold and Win",
       "officialPageUrl": "https://bng.games/game/dragon_pearls/",
       "officialImageUrl": "https://bng.games/media/public/dragon_pearls/dragon_pearls_banner_TCt0sbA.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "15 龙珠 - 集鸿运",
+      "releaseDate": "2019-03-27"
     },
     {
       "gameId": "book_of_sun_multichance",
       "officialName": "Book of Sun Multichance",
       "officialPageUrl": "https://bng.games/game/book_of_sun_multichance/",
       "officialImageUrl": "https://bng.games/media/public/book_of_sun_multichance/book_of_sun_multichance_banner_GIehvui.jpg",
-      "providerName": "bng"
+      "providerName": "bng",
+      "officialChineseName": "法老宝典:​多胜彩",
+      "releaseDate": "2019-05-28"
+    },
+    {
+      "gameId": "olympian_gods",
+      "officialName": "Olympian Gods",
+      "officialPageUrl": "https://bng.games/game/olympian_gods/",
+      "officialImageUrl": "https://bng.games/media/public/olympian_gods/olympian_gods_banner_tugbt.jpg",
+      "providerName": "bng",
+      "officialChineseName": "诸神荣耀",
+      "releaseDate": "2025-04-18"
     }
   ],
   "queueRowsPendingMatch": [
@@ -3380,6 +3887,111 @@
       "matchConfidence": "high",
       "matchNote": "Exact BNG English and Asian Chinese single-game APIs and page HTTP 200 on 2026-12-02; provider_name bng, title, 5x3 grid, 25 lines and release date matched. Original banner HTTP 200 text/plain but valid PNG signature and SHA256 verified. Jackpot values are feature-specific, not a whole-game maximum. Demo not visually verified.",
       "imageSha256": "a62970a408b078b68dd6a82e1182940220c4dbeb59876b8f18a89b73cadb9b6b"
+    },
+    {
+      "queueIds": [
+        "Q00294"
+      ],
+      "officialName": "Cash Volcano",
+      "officialPageUrl": "https://bng.games/game/cash_volcano/",
+      "officialImageUrl": "https://bng.games/media/public/cash_volcano/cash_volcano_banner_qwhlf.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "火山爆發: 集鴻運",
+        "火山爆发: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG exact bilingual APIs HTTP 200 agree on ID and release date. Official BNG product page HTTP 200; official artwork HTTP 200 JPEG and SHA-256 verified. Catalog match does not establish the originating studio. 3 Oaks exact ID returned HTTP 404; official title search HTTP 200 with zero matching items. Playson official catalog, news, sitemap and candidate product page returned HTTP 403. Exact BNG play route HTTP 200; rendered game not verified.",
+      "gameId": "cash_volcano",
+      "releaseDate": "2025-08-19",
+      "imageSha256": "7437632932e1fda1b4757b80f7ea8beaf05783a7f7ba86df004987e2f617d4d0",
+      "demoStatus": "not-verified",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "checkedSourceUrls": [
+        "https://bng.games/api/games/cash_volcano",
+        "https://asia.bng.games/api/games/cash_volcano",
+        "https://3oaks.com/api/v1/games/cash_volcano",
+        "https://3oaks.com/api/v1/games?game_name=Cash%20Volcano",
+        "https://3oaks.com/news/",
+        "https://playson.com/games/",
+        "https://playson.com/news/",
+        "https://playson.com/sitemap.xml",
+        "https://playson.com/en/game/cash-volcano",
+        "https://bng.games/play/cash_volcano/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q00298"
+      ],
+      "officialName": "Rockin' Joker: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/rockin_joker/",
+      "officialImageUrl": "https://bng.games/media/public/rockin_joker/rockin_joker_banner_imlnd.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "搖滾小丑: 集鴻運",
+        "摇滚小丑: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG exact bilingual APIs HTTP 200 agree on ID and release date. Official BNG product page HTTP 200; official artwork HTTP 200 JPEG and SHA-256 verified. Catalog match does not establish the originating studio. 3 Oaks exact ID returned HTTP 404; official title search HTTP 200 with zero matching items. Playson official catalog, news, sitemap and candidate product page returned HTTP 403. Exact BNG play route HTTP 200; rendered game not verified.",
+      "gameId": "rockin_joker",
+      "releaseDate": "2025-12-25",
+      "imageSha256": "b83d2b3dfcc33bceb3003e7ec035c3c14d1aebc65e805edce52639f2f556284a",
+      "demoStatus": "not-verified",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "checkedSourceUrls": [
+        "https://bng.games/api/games/rockin_joker",
+        "https://asia.bng.games/api/games/rockin_joker",
+        "https://3oaks.com/api/v1/games/rockin_joker",
+        "https://3oaks.com/api/v1/games?game_name=Rockin%20Joker",
+        "https://3oaks.com/news/",
+        "https://playson.com/games/",
+        "https://playson.com/news/",
+        "https://playson.com/sitemap.xml",
+        "https://playson.com/en/game/rockin-joker-hold-and-win",
+        "https://bng.games/play/rockin_joker/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q00300"
+      ],
+      "officialName": "Coin Tornado",
+      "officialPageUrl": "https://bng.games/game/coin_tornado/",
+      "officialImageUrl": "https://bng.games/media/public/coin_tornado/coin_tornado_banner_urimu.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "金幣龍捲風: 集鴻運",
+        "金币龙卷风: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG exact bilingual APIs HTTP 200 agree on ID and release date. Official BNG product page HTTP 200; official artwork HTTP 200 JPEG and SHA-256 verified. Catalog match does not establish the originating studio. 3 Oaks exact ID returned HTTP 404; official title search HTTP 200 with zero matching items. Playson official catalog, news, sitemap and candidate product page returned HTTP 403. Exact BNG play route HTTP 200; rendered game not verified.",
+      "gameId": "coin_tornado",
+      "releaseDate": "2026-05-07",
+      "imageSha256": "3141f7eac62695b2adf68033b822a0452f2fd64ae924bfe4cdaa87855c376943",
+      "demoStatus": "not-verified",
+      "originalStudioCrossCheck": "source-geo-blocked",
+      "checkedSourceUrls": [
+        "https://bng.games/api/games/coin_tornado",
+        "https://asia.bng.games/api/games/coin_tornado",
+        "https://3oaks.com/api/v1/games/coin_tornado",
+        "https://3oaks.com/api/v1/games?game_name=Coin%20Tornado",
+        "https://3oaks.com/news/",
+        "https://playson.com/games/",
+        "https://playson.com/news/",
+        "https://playson.com/sitemap.xml",
+        "https://playson.com/en/game/coin-tornado",
+        "https://bng.games/play/coin_tornado/"
+      ]
     }
   ],
   "batch22Audit": {
@@ -3403,7 +4015,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.\n2026-12-04 Q00274、Q00275、Q00282 連續三款遇 Playson 官方來源 HTTP 403，無法完成 D0 原開發商交叉核對。依 README C 切換下一家。\n2026-12-05 Q00283、Q00289、Q00292 連續三款遇 Playson 官方目錄、新聞、網站地圖與候選頁 HTTP 403，D0 原開發商交叉核對待補。依 README C 切換下一家。",
+  "skipNote": "2026-11-28 本次建頁階段 Q00032、Q00067、Q00070 連續 3 款 name-uncertain blocked，依 queue README C 切換下一家；官方 API /api/games 及候選單款可存取，但缺三個中文大廳名對應原廠 Game ID 的證據。內建瀏覽器 browser access host unavailable，未使用付費瀏覽器或切換 IP。\n2026-11-29 run 12: Q00093, Q00094, Q00095 were three consecutive name-uncertain new-page blockers. Official BNG API HTTP 200 for lion_gems, lion_coins, energy_coins, more_energy_coins and sherwood_coins, but no first-party bilingual title or ID mapping tied these exact Taiwan queue names to a unique game. No game page or image was published. No paid browser or IP switch. Per README C, skip BNG for this run.\\n2026-11-29 run 15: Q00096 and Q00098 are name-uncertain; Q00097 has no exact official page (candidate API 404). Three consecutive new-page blockers; skip BNG for this run under README C. No paid browser or IP switch.\n2026-11-29 run 21: Q00116, Q00117, Q00118 are three consecutive provider-unconfirmed new-page blockers. BNG bilingual API maps titles, but 3 Oaks first-party pages claim the same games. No BNG pages were published; switch to next queue provider. No paid browser or IP switch.\n2026-11-29 follow-up: Q00124, Q00125 and Q00126 were consecutive provider-unconfirmed new-page blockers. Playson and 3 Oaks first-party material conflicts with simple BNG attribution; BNG exact-game API returned HTTP 200 for each. No pages were published; switch to T9 under README C. No paid browser or IP change.\n2026-11-29 batch 20: Q00128, Q00129 and Q00130 are three consecutive provider-unconfirmed blockers. BNG exact-game APIs returned HTTP 200, but Playson first-party exact product pages identify all three as Playson releases. An initial BNG page batch was withdrawn after PR review found catalog-versus-original-studio conflicts. No BNG pages were retained. Per README C, switch to T9. Built-in browser host unavailable; no paid browser or IP switch.\n2026-11-29 batch 22: Q00135, Q00136, Q00141 were three consecutive provider-unconfirmed blockers after Q00133 and Q00134 were verified and restored; Playson and 3 Oaks first-party catalogs conflict with BNG attribution. Switch to T9 under README C; no paid browser or IP change.\n2026-12-04 Q00274、Q00275、Q00282 連續三款遇 Playson 官方來源 HTTP 403，無法完成 D0 原開發商交叉核對。依 README C 切換下一家。\n2026-12-05 Q00283、Q00289、Q00292 連續三款遇 Playson 官方目錄、新聞、網站地圖與候選頁 HTTP 403，D0 原開發商交叉核對待補。依 README C 切換下一家。\n2026-12-05 下午批次 Q00294、Q00298、Q00300 連續三次無法存取 Playson 官方來源（HTTP 403），原開發商交叉核對未完成，依 README C 換下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
@@ -3822,8 +4434,37 @@
     "checkedAt": "2026-12-03",
     "method": "Exact BNG and Asia BNG single-game APIs returned HTTP 200 with data; 3 Oaks exact APIs returned HTTP 404. Playson official sitemap and games catalog had no matching titles.",
     "games": [
-      { "queueIds": ["Q00341"], "gameId": "3_fortune_trees", "officialName": "3 Fortune Trees", "officialNameZh": "3金发财树-集鸿运", "officialPageUrl": "https://bng.games/game/3_fortune_trees/", "asiaPageUrl": "https://asia.bng.games/game/3_fortune_trees/", "officialImageUrl": "https://bng.games/media/public/3_fortune_trees/3_fortune_trees_banner_diimc.jpg", "releaseDate": "2025-08-12", "outcome": "Already published as 3-fortune-trees; queue skipped as duplicate." },
-      { "queueIds": ["Q00396", "Q00411"], "gameId": "hot_chilli_joker", "officialName": "Hot Chilli Joker", "officialNameZh": "火辣小丑 : 擊紅利", "officialPageUrl": "https://bng.games/game/hot_chilli_joker/", "asiaPageUrl": "https://asia.bng.games/game/hot_chilli_joker/", "officialImageUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "releaseDate": "2025-08-19", "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null, "outcome": "Q00396 new BNG page; Q00411 duplicate." }
+      {
+        "queueIds": [
+          "Q00341"
+        ],
+        "gameId": "3_fortune_trees",
+        "officialName": "3 Fortune Trees",
+        "officialNameZh": "3金发财树-集鸿运",
+        "officialPageUrl": "https://bng.games/game/3_fortune_trees/",
+        "asiaPageUrl": "https://asia.bng.games/game/3_fortune_trees/",
+        "officialImageUrl": "https://bng.games/media/public/3_fortune_trees/3_fortune_trees_banner_diimc.jpg",
+        "releaseDate": "2025-08-12",
+        "outcome": "Already published as 3-fortune-trees; queue skipped as duplicate."
+      },
+      {
+        "queueIds": [
+          "Q00396",
+          "Q00411"
+        ],
+        "gameId": "hot_chilli_joker",
+        "officialName": "Hot Chilli Joker",
+        "officialNameZh": "火辣小丑 : 擊紅利",
+        "officialPageUrl": "https://bng.games/game/hot_chilli_joker/",
+        "asiaPageUrl": "https://asia.bng.games/game/hot_chilli_joker/",
+        "officialImageUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg",
+        "releaseDate": "2025-08-19",
+        "rtp": null,
+        "volatility": null,
+        "maxWin": null,
+        "demoUrl": null,
+        "outcome": "Q00396 new BNG page; Q00411 duplicate."
+      }
     ]
   },
   "d0AuditFiveRows": {
@@ -3878,6 +4519,1137 @@
         "threeOaksHttpStatus": 404,
         "playsonPageUrl": "https://playson.com/game/buffalo-power-megaways",
         "outcome": "Same game as Q00164; Playson official page and CDN JPEG verified 2026-12-02; skipped as duplicate-of:buffalo-power-megaways."
+      }
+    ]
+  },
+  "latestCatalogQueueComparison": {
+    "checkedAt": "2026-12-05",
+    "method": "Compared every BNG queue row to bilingual official catalog titles and carried forward recorded Game IDs. A literal title candidate is not a verified identity; untranslated variants can remain unmatched.",
+    "rows": [
+      {
+        "queueId": "Q00003",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00004",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00005",
+        "gameId": "3_hot_chillies",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00006",
+        "gameId": "happy_fish",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00007",
+        "gameId": "candy_boom",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00008",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00009",
+        "gameId": "big_heist",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00010",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00011",
+        "gameId": "super_sticky_piggy",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00012",
+        "gameId": "15_dragon_pearls",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00013",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00014",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00015",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00016",
+        "gameId": "coin_volcano",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00017",
+        "gameId": "pearl_diver_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00018",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00019",
+        "gameId": "goddess_of_egypt",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00020",
+        "gameId": "777_coins",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00022",
+        "gameId": "aztec_fire_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00023",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00024",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00025",
+        "gameId": "green_chilli_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00026",
+        "gameId": "black_wolf_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00027",
+        "gameId": "fishing_bear",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00029",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00030",
+        "gameId": "dragon_pearls",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00031",
+        "gameId": "sun_of_egypt_3",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00032",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00033",
+        "gameId": "green_chilli",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00037",
+        "gameId": "great_panda",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00038",
+        "gameId": "moon_sisters",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00040",
+        "gameId": "fire_coins",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00041",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00042",
+        "gameId": "boom_gold",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00043",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00045",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00047",
+        "gameId": "aztec_fire",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00050",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00054",
+        "gameId": "3carts_of_gold",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00056",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00058",
+        "gameId": "black_wolf",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00059",
+        "gameId": "3_super_hot_chillies",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00060",
+        "gameId": "arizona_heist",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00061",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00063",
+        "gameId": "hot_fire_fruits",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00065",
+        "gameId": "forest_spirit",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00067",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00070",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00073",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00074",
+        "gameId": "lamp_of_wonder",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00076",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00077",
+        "gameId": "tiger_gems",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00081",
+        "gameId": "3_pots_of_egypt",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00082",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00083",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00084",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00085",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00086",
+        "gameId": "3_china_pots",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00087",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00091",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00092",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00093",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00094",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00095",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00096",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00097",
+        "gameId": "dancing_joker",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00098",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00100",
+        "gameId": "china_festival",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00101",
+        "gameId": "3pots_extra",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00102",
+        "gameId": "lotus_charm",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00103",
+        "gameId": "rocket_wins",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00107",
+        "gameId": "power_crown",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00109",
+        "gameId": "queen_of_the_sun",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00110",
+        "gameId": "scarab_boost",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00111",
+        "gameId": "royal_coins_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00113",
+        "gameId": "gold_express",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00114",
+        "gameId": "sky_coins",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00115",
+        "gameId": "wolf_night",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00116",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00117",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00118",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00119",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00120",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00122",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00124",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00125",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00126",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00128",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00129",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00130",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00131",
+        "gameId": "solar_queen",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00132",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00133",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00134",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00135",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00136",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00139",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00141",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00142",
+        "gameId": "little_farm",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00143",
+        "gameId": "more_magic_apple",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00144",
+        "gameId": "egypt_fire",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00150",
+        "gameId": "3_aztec_temples",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00154",
+        "gameId": "fortune_globe",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00155",
+        "gameId": "3_magic_lamps",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00157",
+        "gameId": "sunlight_princess",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00161",
+        "gameId": "legend_of_cleopatra_megaways",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00164",
+        "gameId": "buffalo_megaways",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00224",
+        "gameId": "lucky_penny_2",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00226",
+        "gameId": "coin_princess_x1000",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00227",
+        "gameId": "egypt_power_x1000",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00241",
+        "gameId": "3_hot_teapots",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00266",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00273",
+        "gameId": "rio_gems",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00274",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00275",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00278",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00282",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00283",
+        "gameId": "fruits_fever_5_lines",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00284",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00286",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00287",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00288",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00289",
+        "gameId": "maya_lock",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00292",
+        "gameId": "4_supercharged_clovers",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00294",
+        "gameId": "cash_volcano",
+        "match": "verified-bilingual-catalog"
+      },
+      {
+        "queueId": "Q00298",
+        "gameId": "rockin_joker",
+        "match": "verified-bilingual-catalog"
+      },
+      {
+        "queueId": "Q00300",
+        "gameId": "coin_tornado",
+        "match": "verified-bilingual-catalog"
+      },
+      {
+        "queueId": "Q00301",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00302",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00303",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00304",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00305",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00306",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00307",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00308",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00309",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00310",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00311",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00312",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00313",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00314",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00315",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00316",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00317",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00318",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00319",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00320",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00321",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00322",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00323",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00324",
+        "gameId": "african_spirit_sticky_wilds",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00325",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00330",
+        "gameId": "sugar_teddy",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00332",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00333",
+        "gameId": "zeus_power",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00334",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00335",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00336",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00338",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00339",
+        "gameId": "3_gates_of_pyramid",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00340",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00341",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00342",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00344",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00345",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00346",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00348",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00349",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00350",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00351",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00352",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00353",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00354",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00355",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00356",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00357",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00358",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00359",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00360",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00361",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00362",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00363",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00364",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00365",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00366",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00367",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00368",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00369",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00370",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00371",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00372",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00373",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00388",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00390",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00391",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00392",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00396",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00397",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00402",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00403",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00404",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00405",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00406",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00407",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00408",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00410",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00411",
+        "gameId": "hot_chilli_joker",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00412",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00413",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00428",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00429",
+        "gameId": "3_magic_lamps",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00430",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00431",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00432",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00433",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00434",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00435",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00436",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00437",
+        "gameId": "buffalo_megaways",
+        "match": "previously-mapped"
+      },
+      {
+        "queueId": "Q00438",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00548",
+        "gameId": "boom_gold",
+        "match": "literal-catalog-candidate"
+      },
+      {
+        "queueId": "Q00561",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00563",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00566",
+        "gameId": null,
+        "match": "no-literal-match"
+      },
+      {
+        "queueId": "Q00572",
+        "gameId": null,
+        "match": "no-literal-match"
       }
     ]
   }
