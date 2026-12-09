@@ -1,0 +1,59 @@
+{
+  "provider": "AFB",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://www.afbgaming.net/games/"
+  ],
+  "catalogStatus": {
+    "httpStatus": 200,
+    "detail": "官方目錄的公開 GET 提供單款入口。需表單的額外清單未使用。"
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q04355"
+      ],
+      "officialName": "5 Dragon Kings",
+      "officialPageUrl": "https://www.afbgaming.net/games/five-dragon-kings",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/308x218/fiveDragonKings.png",
+      "officialGameId": "fiveDragonKings",
+      "releaseDate": null,
+      "rtp": 96.5,
+      "volatility": "Medium",
+      "maxWin": 10000,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [],
+      "matchConfidence": "high"
+    }
+  ],
+  "unmatchedQueueIds": [
+    "Q04356",
+    "Q04357",
+    "Q04358"
+  ],
+  "attempts": [
+    {
+      "queueId": "Q04356",
+      "candidateTitle": "Alice",
+      "candidateUrl": "https://www.afbgaming.net/games/alice",
+      "httpStatus": 404,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q04357",
+      "candidateTitle": "Andar Bahar",
+      "candidateUrl": "https://www.afbgaming.net/games/andar-bahar",
+      "httpStatus": 404,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q04358",
+      "candidateTitle": "Att Poker",
+      "candidateUrl": "https://www.afbgaming.net/games/att-poker",
+      "httpStatus": 404,
+      "demoStatus": "not-verified"
+    }
+  ],
+  "skipNote": "Q04356–Q04358 連續三筆找不到正式單款頁，換下一家。下一款同廠待核對 Q04359。"
+}
