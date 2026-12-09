@@ -1,0 +1,43 @@
+{
+  "provider": "AFA",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://afagaming.com/zh/home/",
+    "https://afagaming.com/zh/tw-feature/",
+    "https://afagaming.com/zh/tw-demo/"
+  ],
+  "catalogStatus": {
+    "httpStatus": 200,
+    "detail": "原廠首頁及繁中產品、試玩頁可讀；三筆台灣名稱無法從官方內容核對遊戲 ID 或單款身分。"
+  },
+  "games": [],
+  "unmatchedQueueIds": [
+    "Q03250",
+    "Q03251",
+    "Q03252"
+  ],
+  "attempts": [
+    {
+      "queueId": "Q03250",
+      "candidateTitle": "三分神域",
+      "candidateUrl": "https://afagaming.com/zh/tw-demo/",
+      "httpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q03251",
+      "candidateTitle": "九頭蛇",
+      "candidateUrl": "https://afagaming.com/zh/tw-demo/",
+      "httpStatus": 200,
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q03252",
+      "candidateTitle": "修成正果",
+      "candidateUrl": "https://afagaming.com/zh/tw-demo/",
+      "httpStatus": 200,
+      "demoStatus": "not-verified"
+    }
+  ],
+  "skipNote": "Q03250–Q03252 連續三筆缺原廠名稱與 ID 對照，依 README C 換下一家。"
+}
