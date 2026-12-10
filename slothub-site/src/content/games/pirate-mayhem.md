@@ -12,7 +12,7 @@ rtpVariants: [96.01]
 features: [bonus-buy]
 bonusFeatures: [Bonus Buy, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/pirate-mayhem-incredible-gaming.webp, alt: Stake Engine 官方 Pirate Mayhem 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/6f6f6fae44087c7025d28ad9c95690cfc666a07f83bac9a8e92e3c1228e9e100?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/pirate-mayhem-incredible-gaming.webp, alt: "Incredible Gaming《Pirate Mayhem》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/6f6f6fae44087c7025d28ad9c95690cfc666a07f83bac9a8e92e3c1228e9e100?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Pirate Mayhem 同款頁, url: https://stake.com/casino/games/incrediblegaming-pirate-mayhem, checkedAt: 2026-10-15 }
