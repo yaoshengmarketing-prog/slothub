@@ -21,7 +21,7 @@ bonusFeatures: [Split Symbols, Barrels, Global Multiplier, Bonus Round, Super Bo
 bonusBuy: true
 minBet: 0.01
 releaseDate: 2026-10-02
-image: { src: /assets/games/moonshine-terminal.webp, alt: Stake Engine 官方 Moonshine 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/46942c91d6a7bca9256b834d38ef996d98993183b7984893af78e8fdd98f27b2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/moonshine-terminal.webp, alt: "Terminal Games《Moonshine》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/46942c91d6a7bca9256b834d38ef996d98993183b7984893af78e8fdd98f27b2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Moonshine 同款頁, url: https://stake.com/casino/games/terminal-moonshine, checkedAt: 2026-10-14 }

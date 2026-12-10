@@ -12,7 +12,7 @@ rtpVariants: [96]
 features: [bonus-buy]
 bonusFeatures: [Bonus Buy]
 bonusBuy: true
-image: { src: /assets/games/sweet-stake-18-gaming.webp, alt: Stake Engine 官方 Sweet Stake 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/ed7296a3e53a37493ba0f236bd772504fa1ebc73de0bea2be8f5917ea8ae9eb5?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/sweet-stake-18-gaming.webp, alt: "18 Gaming《Sweet Stake》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/ed7296a3e53a37493ba0f236bd772504fa1ebc73de0bea2be8f5917ea8ae9eb5?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Sweet Stake 同款頁, url: https://stake.com/casino/games/18gaming-sweet-stake, checkedAt: 2026-10-14 }

@@ -15,7 +15,7 @@ winMechanism: cluster-pays
 features: [cascading, multiplier, bonus-buy]
 bonusFeatures: [Cluster Pays, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/elementals-journey-degen-lab.webp, alt: Stake Engine 官方 Elementals Journey 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/619ca1afb6f20881fe7b8b86a2f3e737114585830554d098504da0102e5add95?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/elementals-journey-degen-lab.webp, alt: "Degen Lab《Elementals Journey》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/619ca1afb6f20881fe7b8b86a2f3e737114585830554d098504da0102e5add95?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Degen Lab 官方 Elementals Journey 遊戲頁, url: https://degen-lab.com/games/degenlab-elementals-journey, checkedAt: 2026-10-18 }
