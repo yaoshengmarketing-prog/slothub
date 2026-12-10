@@ -11,7 +11,7 @@ rtp: 96
 rtpVariants: [96]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/dj-beat-drop-darkbyte.webp, alt: Stake Engine 官方 DJ Beat Drop 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/2ba87adf0f538cb6b7dfad8fe255249ab6f8ab873464288336f5423ed86d38f4?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/dj-beat-drop-darkbyte.webp, alt: "Darkbyte《DJ Beat Drop》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/2ba87adf0f538cb6b7dfad8fe255249ab6f8ab873464288336f5423ed86d38f4?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 DJ Beat Drop 同款頁, url: https://stake.com/casino/games/darkbyte-dj-beat-drop, checkedAt: 2026-10-14 }
