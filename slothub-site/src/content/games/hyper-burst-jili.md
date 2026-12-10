@@ -13,13 +13,13 @@ paylines: "Official field label Paylines; value 10"
 bonusFeatures: []
 releasePeriod: "2019-04"
 gameId: "14"
-image: { src: /assets/games/hyper-burst-jili.png, alt: JILI 官方 HYPER BURST 作品圖, sourceUrl: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", retrievedAt: 2026-10-30 }
+image: { src: /assets/games/hyper-burst-jili.png, alt: JILI 官方 HYPER BURST 作品圖, sourceUrl: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
 source: { label: JILI 官方 HYPER BURST 遊戲頁, url: "https://jiligames.com/PlusIntro/14?showGame=false", checkedAt: 2026-10-30 }
 sources:
   - { label: JILI 官方 HYPER BURST Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/14?showGame=false", checkedAt: 2026-10-30 }
-  - { label: JILI 官方目錄作品圖, url: "https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", checkedAt: 2026-10-30 }
+  - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/14?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
