@@ -1,0 +1,13 @@
+---
+import { publicImageDimensions } from '../lib/public-image-dimensions';
+
+interface Props {
+  src: string;
+  alt: string;
+  loading?: 'eager' | 'lazy';
+}
+
+const { src, alt, loading } = Astro.props;
+const { width, height } = await publicImageDimensions(src);
+---
+<img src={src} alt={alt} width={width} height={height} loading={loading} />

@@ -1,4 +1,5 @@
 ---
+import PublicImage from "../../components/PublicImage.astro";
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubIndex } from '../../lib/provider-hub.mjs';
@@ -41,7 +42,7 @@ const providers = buildProviderHubIndex(providerEntries, gameEntries, {
     {providers.map(({ providerSlug, provider, sampleSize }) => (
       <a href={providerUrl(providerSlug)}>
         {provider.logo
-          ? <span class="provider-logo"><img src={provider.logo.src} alt={provider.logo.alt} loading="lazy" /></span>
+          ? <span class="provider-logo"><PublicImage src={provider.logo.src} alt={provider.logo.alt} loading="lazy" /></span>
           : <span>{provider.name.slice(0, 2).toUpperCase()}</span>}
         <div>
           <small>{providerSlug === 'bng-3-oaks-catalog' ? '官方目錄交集' : provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' / ')}</small>

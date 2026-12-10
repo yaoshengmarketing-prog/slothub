@@ -12,7 +12,7 @@ rtpVariants: [96.7]
 features: [bonus-buy]
 bonusFeatures: [Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/soul-frontier-monolith.webp, alt: Stake Engine 官方 Soul Frontier 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/03c5248305cb502329841475c0d793e682f238d9c53b56ae4609bd56555bd77b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/soul-frontier-monolith.webp, alt: "Monolith《Soul Frontier》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/03c5248305cb502329841475c0d793e682f238d9c53b56ae4609bd56555bd77b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Soul Frontier 同款頁, url: https://stake.com/casino/games/monolith-soul-frontier, checkedAt: 2026-10-14 }

@@ -11,7 +11,7 @@ rtp: 96.15
 rtpVariants: [96.15]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/hellshot-scatterbrain-games.webp, alt: Stake Engine 官方 Hellshot 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/3dea9da3c708390aadd8b0b7e4ac0850b3f3cd0089b8ca221eccba8ad3123d01?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/hellshot-scatterbrain-games.webp, alt: "Scatterbrain Games《Hellshot》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/3dea9da3c708390aadd8b0b7e4ac0850b3f3cd0089b8ca221eccba8ad3123d01?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Hellshot 同款頁, url: https://stake.com/casino/games/scatterbraingames-hellshot, checkedAt: 2026-10-14 }

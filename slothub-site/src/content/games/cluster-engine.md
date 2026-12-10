@@ -12,7 +12,7 @@ rtpVariants: [96.5]
 features: [cascading, bonus-buy]
 bonusFeatures: [Cascading, Bonus Buy]
 bonusBuy: true
-image: { src: /assets/games/cluster-engine-crimson-clover.webp, alt: Stake Engine 官方 Cluster Engine 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/32ba03b6ce0b3abdcb052926dec556e96ef2893977bb4640a746a79186f98317?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/cluster-engine-crimson-clover.webp, alt: "Crimson Clover《Cluster Engine》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/32ba03b6ce0b3abdcb052926dec556e96ef2893977bb4640a746a79186f98317?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Cluster Engine 同款頁, url: https://stake.com/casino/games/crimsonclover-cluster-engine, checkedAt: 2026-10-15 }
