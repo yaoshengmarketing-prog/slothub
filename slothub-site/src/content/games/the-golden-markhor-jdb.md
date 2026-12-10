@@ -12,6 +12,12 @@ maxWinMultiplier: 13000
 maxWinLabelOriginal: "Maximum Win 13000X"
 paylines: 1 Line
 bonusFeatures: [Number Linking, Multipliers, Respins, Bonus Reel, Feature Buy]
+volatility: "low"
+releasePeriod: "2026"
+winMechanism: "paylines"
+winCount: 1
+features: ["multiplier","respins","bonus-buy"]
+bonusBuy: true
 image: { src: /assets/games/the-golden-markhor-jdb.jpg, alt: JDB Gaming 官方 The Golden Markhor 遊戲圖，金色大角羊, sourceUrl: "https://www.jdbgaming.com/upload_image/gamesCoverOne/gamesCoverOne_2075f843f03ec6dae4567985ce54bc7d.jpg", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -21,7 +27,12 @@ sources:
   - { label: JDB Gaming 官方發行新聞與玩法, url: "https://www.jdbgaming.com/en/news/games/the-golden-markhor", checkedAt: 2026-10-30 }
   - { label: JDB Gaming 官方黃金靈羊中文新聞, url: "https://www.jdbgaming.com/cn/news/games/the-golden-markhor", checkedAt: 2026-10-30 }
   - { label: JDB Gaming 官方 The Golden Markhor 遊戲圖片, url: "https://www.jdbgaming.com/upload_image/gamesCoverOne/gamesCoverOne_2075f843f03ec6dae4567985ce54bc7d.jpg", checkedAt: 2026-10-30 }
+  - { label: "JDB Gaming 官方單款頁（本次回查 HTTP 403；欄位依 2026-10-30 官方擷取紀錄整理）", url: "https://www.jdbgaming.com/en/games/slot/the-golden-markhor", checkedAt: 2026-12-10 }
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "Slots Launch 的同名 JDB 款式標示 Coming Soon；BC.Game 有同名資料，但尚未核實匿名可用的試玩入口。" }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-10
 ---
+
+## 來源核對說明
+
+本頁新增欄位依 2026 年 10 月 30 日保存的 JDB 官方資料整理。2026 年 12 月 10 日回查官方單款頁時收到 HTTP 403，未能重新確認現行免費遊戲與獎勵規則、官方圖片及試玩載入結果；缺少可靠證據的欄位維持留空。

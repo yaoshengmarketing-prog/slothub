@@ -12,6 +12,12 @@ maxWinMultiplier: 50000
 maxWinLabelOriginal: "Maximum Win 50000X"
 paylines: 243 Ways
 bonusFeatures: [Free Spins, Feature Buy]
+volatility: "high"
+releasePeriod: "2018"
+winMechanism: "ways-to-win"
+winCount: 243
+features: ["cascading","free-spins","multiplier","bonus-buy"]
+bonusBuy: true
 image: { src: /assets/games/birds-party-jdb.jpg, alt: Slots Launch 所標示 JDB Birds Party 的同款遊戲圖, sourceUrl: "https://assets.slotslaunch.com/22452/birds-party.jpg", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -21,7 +27,12 @@ sources:
   - { label: JDB Gaming 官方飞鸟派对單款頁（中文別名）, url: "https://www.jdbgaming.com/cn/games/slot/birds-party", checkedAt: 2026-10-30 }
   - { label: Slots Launch Birds Party by JDB 同款頁與圖片歸屬, url: "https://slotslaunch.com/jdb-gaming/birds-party", checkedAt: 2026-10-30 }
   - { label: Slots Launch Birds Party 圖片, url: "https://assets.slotslaunch.com/22452/birds-party.jpg", checkedAt: 2026-10-30 }
+  - { label: "JDB Gaming 官方單款頁（本次回查 HTTP 403；欄位依 2026-10-30 官方擷取紀錄整理）", url: "https://www.jdbgaming.com/en/games/slot/birds-party", checkedAt: 2026-12-10 }
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "Slots Launch 同名同廠商頁的發行年、Ways/Lines 和功能與 JDB 官方頁衝突；圖片標題及 50000X 相符，但試玩是否為同版本未核實，不標記可玩入口。" }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-10
 ---
+
+## 來源核對說明
+
+本頁新增欄位依 2026 年 10 月 30 日保存的 JDB 官方資料整理。2026 年 12 月 10 日回查官方單款頁時收到 HTTP 403，未能重新確認現行免費遊戲與獎勵規則、官方圖片及試玩載入結果；缺少可靠證據的欄位維持留空。
