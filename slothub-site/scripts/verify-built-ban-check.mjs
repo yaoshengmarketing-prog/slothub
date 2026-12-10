@@ -1,7 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { execFileSync } from 'node:child_process';
 import { checkBuiltHtml } from './built-ban-check.mjs';
 
 const site = fileURLToPath(new URL('../', import.meta.url));
