@@ -8,6 +8,8 @@ provider: shady-lady
 primaryType: slots
 subtypes: [video-slots]
 summary: "《摻入》採用 5 軸 6 列與 7,776 條得獎路線。原廠單款遊戲頁列出三種 RTP 設定、最高 20,000 倍與高波動。"
+playSummary: "打火機符號會觸發 Burning Buds，隨機燒去盤面的 Bud 符號，並揭開相同的神秘符號。燒去紫色或金色的 Laced Buds 後，會分別召喚帶有 ×1／×2／×3 或 ×1／×5／×10／×100 倍數的大象；大象降落在盤面的隨機位置並作為 Wild。"
+freeGameTrigger: "3 個 Scatter 符號觸發 Bonus，獲得 6 次免費旋轉；4 個 Scatter 符號觸發 Super Bonus，獲得 8 次免費旋轉。"
 releaseDate: 2026-01-01
 rtpVariants: [96.12, 94.04, 91.92]
 gameId: laced
@@ -19,8 +21,8 @@ reels: "5"
 rows: 6
 winMechanism: ways-to-win
 winCount: 7776
-features: [cascading, free-spins, scatter, wild, multiplier, bonus-buy]
-bonusFeatures: [Cascading Wins, Burning Buds, Laced Buds, Bonus, Super Bonus, Boosters, Loot Box, Bonus Buy]
+features: [free-spins, scatter, wild, multiplier, bonus-buy]
+bonusFeatures: [Burning Buds, Laced Buds, Bonus, Super Bonus, Boosters, Bonus Buy, Highlight Reels, Loot Boxes]
 bonusBuy: true
 minBet: 0.10
 maxBet: 50
@@ -36,5 +38,3 @@ demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-原廠單款遊戲頁列出 96.12%、94.04% 與 91.92% 三種 RTP 設定，未指定台灣佇列對應哪一種。原廠標示的波動度區間為高。燒灼功能可移除盤面部分阻擋符號，並揭開相同的神秘符號。
