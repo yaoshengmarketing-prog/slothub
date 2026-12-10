@@ -2,11 +2,11 @@
   "version": 2,
   "generatedAt": "2026-12-02T16:22:33.070Z",
   "checkedAt": "2026-12-09",
-  "gameCount": 1995,
+  "gameCount": 1996,
   "providerCount": 373,
-  "sourcePageCount": 4263,
+  "sourcePageCount": 4266,
   "counts": {
-    "not-verified": 776,
+    "not-verified": 777,
     "available": 1215,
     "access-restricted": 4
   },
@@ -104,14 +104,38 @@
       "checkedAt": "2026-12-03",
       "evidence": "Kendoo's exact Hot Chilli Joker game page returned HTTP 200 and matches the stored 3x3, Joker's Madness, Chilli Bonus, Sticky Coin, Mystery and Collect features. Its official release news returned HTTP 200 and claims the game. BNG entries are catalog evidence only.",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/hot-chilli-joker", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/play/hot_chilli_joker/", "httpStatus": 200 }
+        {
+          "requestedUrl": "https://kendoo.com/games/hot-chilli-joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/play/hot_chilli_joker/",
+          "httpStatus": 200
+        }
       ]
     },
     {
@@ -931,8 +955,14 @@
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-03",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/3-fortune-trees", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo", "httpStatus": 200 },
+        {
+          "requestedUrl": "https://kendoo.com/games/3-fortune-trees",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo",
+          "httpStatus": 200
+        },
         {
           "requestedUrl": "https://bng.games/game/3_fortune_trees/",
           "finalUrl": "https://bng.games/game/3_fortune_trees/",
@@ -55187,6 +55217,25 @@
         }
       ],
       "evidence": "The official detail page links a launcher for Game ID 133. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "three-musketeers-simpleplay",
+      "name": "Three Musketeers",
+      "provider": "simpleplay",
+      "status": "not-verified",
+      "checkedAt": "2026-12-09",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.simpleplay.com/Slot/Three-Musketeers",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A045/en-US/desktop",
+          "httpStatus": 302
+        }
+      ],
+      "evidence": "Official detail identified the same game by EG-SLOT-A045. Its demo launcher returned HTTP 302. Playable screen not verified."
     }
   ]
 }
