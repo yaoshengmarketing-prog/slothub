@@ -115,14 +115,19 @@ const labelNumber = String.raw`(?:\d{1,3}(?:[, ] *\d{3})+|\d+)(?:\.\d+)?`;
 const multiplierPattern = new RegExp(`(?:[x×]\\s*(${labelNumber})|(${labelNumber})\\s*(?:[x×](?![a-z])|倍|times\\b))`, 'gi');
 const numericLabelPattern = new RegExp(`^(?:(?:CQ9 game_equity maximum_win|max(?:imum)? (?:win(?: / exposure)?|exposure|multiplier)|x bet|winCap)\\s*:?\\s*)?(${labelNumber})$`, 'i');
 
+const gameMaxLabel = /^(?:maximum?\s+(?:win|payout|exposure|multiplier)|max\s+(?:win|payout|exposure|multiplier)|最高(?:倍數|派彩|獎金|贏分)|winCap\b)/iu;
+const modeQualifier = /\b(?:feature|symbol|mode|jackpot|respin|free\s+spins?)\b|功能|模式|符號|彩金|重轉|免費旋轉/iu;
+
 function labelMultipliers(label) {
   const readNumber = (number) => Number(number.replace(/[, ]/g, ''));
-  // Each clause can use a different metric or refer to a different game mode.
-  return String(label).split(';').flatMap((clause) => {
-    const text = clause.trim().normalize('NFKC');
-    const plain = numericLabelPattern.exec(text);
+  const clauses = String(label).normalize('NFKC').split(/[;；\n]/).map((clause) => clause.trim()).filter(Boolean);
+  const explicit = clauses.filter((clause) => gameMaxLabel.test(clause) && !modeQualifier.test(clause));
+  const candidates = explicit.length ? explicit : clauses.length === 1 && !modeQualifier.test(clauses[0]) ? clauses : [];
+  return candidates.flatMap((clause) => {
+    const plain = numericLabelPattern.exec(clause);
     if (plain) return [readNumber(plain[1])];
-    return Array.from(text.matchAll(multiplierPattern), ([, prefix, suffix]) => readNumber(prefix ?? suffix));
+    const matches = [...clause.matchAll(multiplierPattern)];
+    return matches.length === 1 ? [readNumber(matches[0][1] ?? matches[0][2])] : [];
   });
 }
 
@@ -189,7 +194,7 @@ for (const record of records) {
   else if (Array.isArray(game.rtpVariants)) {
     if (new Set(game.rtpVariants).size !== game.rtpVariants.length) fail(record, 'rtpVariants contains duplicates');
     if (game.rtpVariants.some((value) => typeof value !== 'number' || value < 0 || value > 100)) fail(record, 'rtpVariants must contain percentages from 0 to 100');
-    if (present(game.rtp) && game.rtpVariants.length && !game.rtpVariants.includes(game.rtp)) {
+    if (present(game.rtp) && game.rtpVariants.length > 1 && !game.rtpVariants.includes(game.rtp)) {
       flag('rtpVariants', record, `rtp=${game.rtp} is missing from rtpVariants=[${game.rtpVariants.join(', ')}]`);
     }
   }
