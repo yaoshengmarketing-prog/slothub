@@ -12,7 +12,6 @@ rows: 3
 winMechanism: "other"
 bonusBuy: true
 jackpotType: "fixed"
-freeGameTrigger: "主遊戲中間一列出現任意 3 個符號，即可啟動 Bonus Game 或 Super Bonus Game；獎勵遊戲起始有 3 次重轉，每個新符號會將剩餘次數重設為 3。主遊戲沒有一般連線獎金。"
 summary: "BNG 官方《Sky Coins》採 3×3 盤面。中間一列填入任意 3 個符號可啟動重轉，黏著 Bonus 符號在獎勵遊戲前保留；天燈計量表可開啟 Ultra Bonus。"
 features: ["respins", "sticky-symbols", "cash-collection", "jackpot", "multiplier", "bonus-buy"]
 releaseDate: 2024-05-09
@@ -37,3 +36,5 @@ updatedAt: 2026-12-10
 遊戲內規則說明，主遊戲沒有一般連線獎金；中間一列出現任意 3 個符號即可啟動獎勵遊戲，並非必須全是 Bonus 符號。獎勵遊戲起始有 3 次重轉，每個新符號會將剩餘次數重設為 3。集滿全部 9 個位置可獲得 Grand Jackpot。
 
 官方產品介紹將進階回合稱為 Ultra Bonus，並描述以 Bonus 符號填滿天燈計量表；本次官方入口提供的規則則使用 Super Bonus Game 名稱，寫明可於主遊戲隨機觸發，且起始保證啟動倍數功能。兩份官方資料的名稱與觸發描述不同，應以實際載入版本的說明為準。規則另列出購買獎勵遊戲的選項。
+
+**重轉觸發**　主遊戲中間一列出現任意 3 個符號，即可啟動 Bonus Game 或 Super Bonus Game；獎勵遊戲起始有 3 次重轉，每個新符號會將剩餘次數重設為 3。主遊戲沒有一般連線獎金。
