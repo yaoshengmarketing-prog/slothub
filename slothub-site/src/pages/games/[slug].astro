@@ -141,11 +141,12 @@ const demoLinkText = isDirectDemo ? '前往原廠免費試玩' : '前往原廠�
 const demoAccessLabel = isDirectDemo ? '原廠免費試玩' : '原廠遊戲介紹頁';
 const minBet = presentation.full.minBet;
 const maxBet = presentation.full.maxBet;
-const betRange = minBet !== undefined && maxBet !== undefined
+const betRangeAmount = minBet !== undefined && maxBet !== undefined
   ? `${formatNumber(minBet)} ～ ${formatNumber(maxBet)}`
   : minBet !== undefined ? `最低 ${formatNumber(minBet)}`
   : maxBet !== undefined ? `最高 ${formatNumber(maxBet)}`
   : undefined;
+const betRange = betRangeAmount && [presentation.full.betCurrency, betRangeAmount].filter(Boolean).join(' ');
 const fullSpecs = [
   { label: isCatalogOverlap ? '官方目錄波動度' : '原廠波動度', value: presentation.full.volatilityOriginal, guidePlacement: 'full-volatility' as const },
   { label: 'Slot Hub 統一波動度', value: volatility, note: volatility ? '編輯統一顯示，不是產業共同量表。' : undefined },

@@ -35,6 +35,7 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "官方單款頁所列試玩網址回應 HTTP 200，但僅顯示 Redirecting... 停放導流殼頁，未確認遊戲載入；維持未核實。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+betCurrency: EUR
 ---
 
 ## 官方規則補充
