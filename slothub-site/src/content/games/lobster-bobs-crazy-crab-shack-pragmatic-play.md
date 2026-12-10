@@ -12,7 +12,6 @@ features: [scatter, free-spins, multiplier, wild, bonus-buy, respins]
 bonusFeatures: [three or more golden crab symbols can award up to x2000, three or more Free Spins symbols trigger up to thirty Free Spins, x2 or x3 multiplier applies to all bonus wins including crab symbols]
 gameId: "vs20lobcrab"
 rtp: 96.03
-rtpVariants: [96.03]
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "5x3"

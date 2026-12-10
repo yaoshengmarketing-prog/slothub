@@ -11,7 +11,6 @@ freeGameTrigger: "畫面任意位置出現3、4或5個BONUS可贏得8次免費�
 features: [free-spins, multiplier, wild, cascading, scatter, bonus-buy]
 bonusFeatures: [5x3 grid with 30 paylines, 3、4 或 5 個 BONUS 觸發八次免費旋轉與隨機 2 至 10 倍乘數, Wild occupies reels three through five during Free Spins, First two bonus reels use cascades, 回合結束時可隨機重觸發八次免費旋轉並重新抽取乘數]
 gameId: "vs20lampinf"
-rtpVariants: [96.07]
 rtp: 96.07
 volatility: "high"
 volatilityOriginal: "High volatility"
@@ -36,3 +35,5 @@ demo: { status: "not-verified", checkedAt: "2026-12-10", iframeStatus: "not-test
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
+
+原廠產品頁將重觸發寫為出現 3 個 Scatter。本文採局內規則，回合結束時可隨機重觸發，起始的 4 或 5 個 Bonus 分別保證 1 或 2 次重觸發。

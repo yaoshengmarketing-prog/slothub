@@ -12,7 +12,6 @@ features: [wild, free-spins, multiplier, scatter, bonus-buy, giant-symbols]
 bonusFeatures: [5x5 grid with twenty paylines, Wilds can carry double or triple multipliers and vary in size, three or more Scatters award six Free Spins, 免費旋轉最多使用四個盤面，收集綠色 Scatter 可解鎖其餘盤面並增加旋轉次數, blue Scatters upgrade Wild size for newly unlocked boards]
 gameId: "vs50jfmulthold"
 rtp: 96.04
-rtpVariants: [96.04]
 volatility: "high"
 volatilityOriginal: "High volatility"
 maxWinMultiplier: 8000

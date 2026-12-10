@@ -11,7 +11,6 @@ freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並
 features: [free-spins, wild, scatter, multiplier, respins]
 bonusFeatures: [5x3 grid, Wild can expand to fill a reel, Three Scatters trigger six Free Spins, Expanding Wilds can nudge during Free Spins, Overall multiplier increases with Wild symbols in view]
 gameId: "vs20mvwild"
-rtpVariants: [96.48]
 rtp: 96.48
 volatility: "high"
 volatilityOriginal: "High volatility"

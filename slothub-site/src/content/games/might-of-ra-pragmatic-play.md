@@ -12,7 +12,6 @@ freeGameTrigger: "出現3個或更多BONUS符號觸發15次免費旋轉。回合
 features: [wild, free-spins, scatter, multiplier]
 bonusFeatures: [Six reels, Three adjacent symbols pay, Bonus scatters, Collect ankhs to add up to 24 wild symbols]
 gameId: "vs50mightra"
-rtpVariants: [96.49]
 rtp: 96.49
 volatility: "high"
 volatilityOriginal: "High volatility"

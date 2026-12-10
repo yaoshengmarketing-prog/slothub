@@ -12,7 +12,6 @@ features: [multiplier, wild]
 bonusFeatures: [dynamite wilds on reel three trigger a win multiplier when part of a win, win multiplier starts at two times and can reach one hundred times]
 gameId: "vs1mjokfp"
 rtp: 96.46
-rtpVariants: [96.46]
 winMechanism: "pay-anywhere"
 image: { src: /assets/games/master-gems-pragmatic-play.png, alt: Pragmatic Play 官方 Master Gems 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/07/Master-Gems_339x180_NB.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false

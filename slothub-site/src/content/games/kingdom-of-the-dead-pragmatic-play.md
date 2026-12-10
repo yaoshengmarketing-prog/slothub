@@ -12,7 +12,6 @@ freeGameTrigger: 轉軸任意位置出現至少 3 個 Scatter，觸發 10 次免
 features: [free-spins, scatter, wild, bonus-buy]
 bonusFeatures: [5x3 grid, 10 paylines, Three Scatters enter choice of two Free Spins rounds, One round uses the same expanding special symbol, Alternate round changes expanding special symbol each spin]
 gameId: "vs10kingofdth"
-rtpVariants: [96.07]
 rtp: 96.07
 volatility: "high"
 volatilityOriginal: "High volatility"

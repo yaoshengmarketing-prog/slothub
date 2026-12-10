@@ -1,5 +1,4 @@
 ---
-freeGameTrigger: "中央轉軸出現 3 個現金（MONEY）符號，觸發 Hold & Spin／HOLD AND RESPIN BONUS，從 4 次重新旋轉開始；出現新 MONEY 時重置為 4。"
 name: Little Gem
 originalName: Little Gem
 aliases: [Little Gem™]
@@ -11,7 +10,6 @@ summary: Pragmatic Play 官方 Little Gem 以彩色寶石為主題，核心功�
 features: [hold-and-spin, respins, wild]
 bonusFeatures: [Hold and Spin bonus round, 2460x maximum win]
 gameId: "vs5littlegem"
-rtpVariants: [96.70]
 rtp: 96.7
 volatility: "medium"
 volatilityOriginal: "Medium volatility"
@@ -37,3 +35,5 @@ demo: { status: "not-verified", checkedAt: "2026-12-10", iframeStatus: "not-test
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
+
+**重轉觸發**　中央轉軸出現 3 個現金（MONEY）符號，觸發 Hold & Spin／HOLD AND RESPIN BONUS，從 4 次重新旋轉開始；出現新 MONEY 時重置為 4。

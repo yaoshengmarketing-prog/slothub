@@ -291,14 +291,14 @@
   "games": [],
   "counts": {
     "games": 10,
-    "fieldsFilled": 94,
+    "fieldsFilled": 90,
     "fieldsLeftBlank": 61,
     "sourceUrlsChecked": 40,
     "sourceUrls200": 39
   },
   "limitations": [
     "minBet/maxBet placeholders are unfilled in the rules; no currency-specific values inferred.",
-    "RTP variants include only published product-page RTP; no values inferred from placeholders.",
+    "Single product-page RTP values are recorded in rtp; no additional configurations inferred.",
     "John Hunter: product page 4000x versus startup text 5500x; structured max-win fields left blank and existing 4000x statement retained with a note.",
     "Master Gems: generic startup max-win/free-spin text and multiple volatility assets were not treated as verified active rules.",
     "Official English en_desktop.json discovery paths returned 404 for all games; working official zh_desktop.json rules were used.",
@@ -618,7 +618,6 @@
       "officialNewsUrl": null,
       "fieldsFilled": [
         "rtp",
-        "rtpVariants",
         "volatility",
         "volatilityOriginal",
         "maxWinMultiplier",
@@ -684,16 +683,6 @@
           "field": "rtp",
           "oldValue": null,
           "newValue": 96.04,
-          "sourceUrls": [
-            "https://www.pragmaticplay.com/en/games/juicy-fruits-multihold/"
-          ]
-        },
-        {
-          "field": "rtpVariants",
-          "oldValue": null,
-          "newValue": [
-            96.04
-          ],
           "sourceUrls": [
             "https://www.pragmaticplay.com/en/games/juicy-fruits-multihold/"
           ]
@@ -1133,6 +1122,11 @@
         "symbol": "vs20lampinf",
         "interactiveLoadingVerified": false,
         "statusRetained": "not-verified"
+      },
+      "freeSpinsConflict": {
+        "selected": "in-game rules",
+        "productPage": "3 Scatter retriggers",
+        "inGame": "Random retrigger after the round; 4/5 Bonus on entry guarantee 1/2 retriggers"
       }
     },
     {
@@ -1302,7 +1296,6 @@
       "officialNewsUrl": "https://www.pragmaticplay.com/en/news/pragmatic-play-heads-under-the-sea-to-lobster-bobs-crazy-crab-shack/",
       "fieldsFilled": [
         "rtp",
-        "rtpVariants",
         "volatility",
         "volatilityOriginal",
         "reels",
@@ -1335,16 +1328,6 @@
           "field": "rtp",
           "oldValue": null,
           "newValue": 96.03,
-          "sourceUrls": [
-            "https://www.pragmaticplay.com/en/games/lobster-bobs-crazy-crab-shack/"
-          ]
-        },
-        {
-          "field": "rtpVariants",
-          "oldValue": null,
-          "newValue": [
-            96.03
-          ],
           "sourceUrls": [
             "https://www.pragmaticplay.com/en/games/lobster-bobs-crazy-crab-shack/"
           ]
@@ -1445,7 +1428,6 @@
       "officialNewsUrl": null,
       "fieldsFilled": [
         "rtp",
-        "rtpVariants",
         "volatility",
         "volatilityOriginal",
         "maxWinMultiplier",
@@ -1480,16 +1462,6 @@
           "field": "rtp",
           "oldValue": null,
           "newValue": 96.04,
-          "sourceUrls": [
-            "https://www.pragmaticplay.com/id/permainan/lobster-bobs-sea-food-and-win-it/"
-          ]
-        },
-        {
-          "field": "rtpVariants",
-          "oldValue": null,
-          "newValue": [
-            96.04
-          ],
           "sourceUrls": [
             "https://www.pragmaticplay.com/id/permainan/lobster-bobs-sea-food-and-win-it/"
           ]
@@ -1588,6 +1560,11 @@
         "symbol": "vs20lobseafd",
         "interactiveLoadingVerified": false,
         "statusRetained": "not-verified"
+      },
+      "freeSpinsConflict": {
+        "selected": "in-game rules (vs20lobseafd)",
+        "productPage": "3/4/5 anchors award 8/12/15 spins",
+        "inGame": "3 Free Spin symbols award a randomly assigned 10/15/20/25/30 spins"
       }
     },
     {
@@ -1597,7 +1574,6 @@
       "officialNewsUrl": null,
       "fieldsFilled": [
         "rtp",
-        "rtpVariants",
         "winMechanism"
       ],
       "facts": [
@@ -1605,16 +1581,6 @@
           "field": "rtp",
           "oldValue": null,
           "newValue": 96.46,
-          "sourceUrls": [
-            "https://www.pragmaticplay.com/en/games/master-gems/"
-          ]
-        },
-        {
-          "field": "rtpVariants",
-          "oldValue": null,
-          "newValue": [
-            96.46
-          ],
           "sourceUrls": [
             "https://www.pragmaticplay.com/en/games/master-gems/"
           ]

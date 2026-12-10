@@ -11,7 +11,6 @@ freeGameTrigger: 轉軸任意位置出現至少 3 個 Scatter，可觸發 10 次
 features: [respins, free-spins, scatter, wild, bonus-buy]
 bonusFeatures: [Random Mystery symbol expands to fill reels in base game, Expanding symbol triggers repeating respins until absent, Three Book Scatters trigger ten Free Spins, Player chooses expanding symbol for bonus, Bonus expansion also triggers respins, Three more Books retrigger Free Spins, Maximum win 4000x]
 gameId: "vs10tut"
-rtpVariants: [96.50]
 rtp: 96.5
 volatility: "high"
 volatilityOriginal: "High volatility"
