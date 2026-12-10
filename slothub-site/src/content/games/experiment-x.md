@@ -20,7 +20,7 @@ winMechanism: paylines
 features: [free-spins, wild, sticky-symbols, scatter, multiplier, bonus-buy]
 bonusFeatures: [Bonus Feature, Super Bonus Feature, Global Multiplier, Bonus Booster, Bonus Hyper, Bonus Buy, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/experiment-x-uppercut-gaming.webp, alt: Stake Engine 官方 Experiment X 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/17b0c5f41485ff45e6cf5796379b8b6ca2797238bcbbed8b75c8d477a731636b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/experiment-x-uppercut-gaming.webp, alt: "Uppercut Gaming《Experiment X》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/17b0c5f41485ff45e6cf5796379b8b6ca2797238bcbbed8b75c8d477a731636b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Experiment X 同款頁（投注上下限欄位互相衝突，未採值）, url: https://stake.com/casino/games/uppercut-experiment-x, checkedAt: 2026-10-14 }
