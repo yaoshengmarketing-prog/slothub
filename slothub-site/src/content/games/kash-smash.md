@@ -11,7 +11,7 @@ rtp: 96.5
 rtpVariants: [96.5]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/kash-smash-lucky-bastards-studio.webp, alt: Stake Engine 官方 Kash Smash 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/f8e4e52054683baf965f670e0033e760b4e30ba4e60a8ac77055d33cb8554b06?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/kash-smash-lucky-bastards-studio.webp, alt: "Lucky Bastards Studio《Kash Smash》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/f8e4e52054683baf965f670e0033e760b4e30ba4e60a8ac77055d33cb8554b06?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Kash Smash 同款頁, url: https://stake.com/casino/games/luckybastardsstudio-kash-smash, checkedAt: 2026-10-14 }

@@ -12,7 +12,7 @@ rtpVariants: [96.47]
 features: [cascading, bonus-buy]
 bonusFeatures: [Cascading, Bonus Buy]
 bonusBuy: true
-image: { src: /assets/games/paint-jam-minty-fresh.webp, alt: Stake Engine 官方 Paint Jam 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/4f9a6c7ed3e9198f4ede0eb16fd99129f525ef3c8b7ec94f7af6d1c39f388f82?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/paint-jam-minty-fresh.webp, alt: "Minty Fresh《Paint Jam》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/4f9a6c7ed3e9198f4ede0eb16fd99129f525ef3c8b7ec94f7af6d1c39f388f82?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Paint Jam 同款頁, url: https://stake.com/casino/games/mintyfresh-paint-jam, checkedAt: 2026-10-14 }
