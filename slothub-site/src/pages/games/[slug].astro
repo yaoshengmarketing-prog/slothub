@@ -1,4 +1,5 @@
 ---
+import PublicImage from "../../components/PublicImage.astro";
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
@@ -235,7 +236,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 
     <header class="game-file-hero">
       <figure class="game-file-art">
-        {entry.data.image ? <img src={entry.data.image.src} alt={entry.data.image.alt} /> : <div aria-hidden="true">{displayName.slice(0, 1)}</div>}
+        {entry.data.image ? <PublicImage src={entry.data.image.src} alt={entry.data.image.alt} /> : <div aria-hidden="true">{displayName.slice(0, 1)}</div>}
         <figcaption>{primaryTypeLabels[entry.data.primaryType] ?? entry.data.primaryType}</figcaption>
       </figure>
       <div class="game-file-identity">
@@ -359,14 +360,14 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       <div class="game-section-heading"><p class="eyebrow">接著看</p><div><h2 id="next-explore-title">接著探索</h2><p>{isCatalogOverlap ? '從已確認的系列、主要玩法、玩法相近或目錄來源繼續找。' : '從已確認的系列、主要玩法、玩法相近或遊戲廠商繼續找。'}</p></div></div>
 
       {seriesGames.length > 0 && <div class="game-explore-group"><h3>同系列遊戲</h3><div class="related-game-grid">
-        {seriesGames.map((item) => item && <a href={gameUrl(item.id)}>{item.data.image && <img src={item.data.image.src} alt="" loading="lazy" />}<span><strong>{item.data.displayNameZhHant ?? item.data.originalName ?? item.data.name}</strong>{item.data.displayNameZhHant && <small>{item.data.originalName ?? item.data.name}</small>}</span>{item.data.installment && <b>第 {item.data.installment} 代</b>}</a>)}
+        {seriesGames.map((item) => item && <a href={gameUrl(item.id)}>{item.data.image && <PublicImage src={item.data.image.src} alt="" loading="lazy" />}<span><strong>{item.data.displayNameZhHant ?? item.data.originalName ?? item.data.name}</strong>{item.data.displayNameZhHant && <small>{item.data.originalName ?? item.data.name}</small>}</span>{item.data.installment && <b>第 {item.data.installment} 代</b>}</a>)}
       </div></div>}
 
       {similarPlay.items.length > 0 && similarMechanismLabel && <div class="game-similar-play" aria-labelledby="similar-play-title">
         <div class="similar-play-subheading"><h3 id="similar-play-title">玩法相近</h3><p>依主要賠付機制整理，功能與規則可能不同。</p></div>
         <ul class="similar-play-grid">
           {similarPlay.items.map(({ game: item, reasons }) => <li><a href={gameUrl(item.slug)} data-similar-play-slug={item.slug}>
-            {item.image ? <img src={item.image.src} alt="" loading="lazy" /> : <span class="similar-play-placeholder" aria-hidden="true">{item.name.slice(0, 1)}</span>}
+            {item.image ? <PublicImage src={item.image.src} alt="" loading="lazy" /> : <span class="similar-play-placeholder" aria-hidden="true">{item.name.slice(0, 1)}</span>}
             <span class="similar-play-card-body">
               <span class="similar-play-identity"><strong>{item.name}</strong><small>{item.providerName}</small></span>
               <span class="similar-play-reasons"><b>{similarMechanismLabel}</b>{reasons.map((reason: { type: string; value: string | number }) => <small>{similarReasonLabel(reason)}</small>)}</span>

@@ -28,6 +28,7 @@ const {
 
 const canonical = absoluteUrl(canonicalPath);
 const ogImage = absoluteUrl('/og-default.png');
+const ogImageAlt = 'Slot Hub 老虎機資料庫，四格彩色字母拼出 SLOT';
 const context = { '@context': 'https://schema.org' };
 const schemas: Record<string, unknown>[] = schema === false ? [] : [{
   ...context,
@@ -82,7 +83,9 @@ const isPreview = SITE.environment !== 'production';
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#6757d9" />
     {schemas.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
