@@ -8,6 +8,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
+playSummary: "原廠單款頁將最高 100 倍列為 Bonus 符號的觸發獎勵。免費旋轉中再出現至少三個 Bonus 符號，可追加五次旋轉，原廠介紹未列再觸發次數上限。"
 summary: Pragmatic Play 官方 Buffalo King Megaways 採六個消除轉輪與超過二十萬種得獎方式。四至六個 Bonus 符號可啟動十二至二十二次免費旋轉；其間 Wild 帶有二、三或五倍倍數，更多 Bonus 符號可追加旋轉。官方 RTP 為 96.52%。
 maxWinMultiplier: 5000
 volatility: high
@@ -20,12 +21,12 @@ rtpVariants: [96.52]
 image: { src: /assets/games/buffalo-king-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Buffalo King Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/04/Buffalo-King-Megaways_339x180_EN.png", retrievedAt: 2026-11-09 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Buffalo King Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/", checkedAt: 2026-11-09 }
+source: { label: Pragmatic Play 官方 Buffalo King Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/", checkedAt: 2026-12-09 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/04/Buffalo-King-Megaways_339x180_EN.png", checkedAt: 2026-11-09 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysbufking&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-09, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-09
-updatedAt: 2026-11-09
+updatedAt: 2026-12-09
 ---
