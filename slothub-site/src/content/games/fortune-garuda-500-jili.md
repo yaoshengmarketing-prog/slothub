@@ -18,7 +18,7 @@ status: published
 source: { label: JILI 官方 Fortune Garuda 500 遊戲頁, url: "https://jiligames.com/PlusIntro/696?showGame=false", checkedAt: 2026-10-30 }
 sources:
   - { label: JILI 官方 Fortune Garuda 500 Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/696?showGame=false", checkedAt: 2026-10-30 }
-  - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VZTpsy8uhVdo91y0dlhqdTZPJkNK3UZgPvS8I27i.png", checkedAt: 2026-10-30 }
+  - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VZTpsy8uhVdo91y0dlhqdTZPJkNK3UZgPvS8I27i.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/696?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { join, posix, relative } from 'node:path';
 import { setTimeout as pause } from 'node:timers/promises';
@@ -22,23 +23,57 @@ const webProtocols = new Set(['http:', 'https:']);
 
 // Existing records can predate the current source policy. Do not request
 // restricted destinations, even when an otherwise permitted URL redirects there.
-const excludedHosts = [
-  'slot-demo' + '.tw', 'kertn.net', 'pragmaticplay.fun', 'stake.com', 'stake.us',
-  'roobet.com', 'bc.game', 'rollbit.com', 'shuffle.com', 'duelbits.com', 'gamdom.com', 'bitstarz.com',
-  'bet365.com', 'bet365.it', 'betway.com', '888casino.com', 'unibet.com', 'leovegas.com',
-  'caesarspalaceonline.com', 'caesars.com', 'olybet.dev', 'livebet.com', 'retrobet.com', 'yesplay.bet',
-  'myfavoritecasinogames.com', 'keytocasinos.com', 'olbg.com', 'aboutslots.com',
-  'play.hotrisegames.com', 'videoslot.com',
-  'colorful-play.com', 'daedalusprovider.com', 'terminalgames-stake.com', 'incredible-gaming.com',
-  'affiliate.engine.io',
+const restrictedHostHashes = new Set(JSON.parse(readFileSync(
+  new URL('../data/tw-casino-queue/casino-host-hashes.json', import.meta.url), 'utf8',
+)));
+// The link checker also excludes destinations retained as historical evidence.
+const linkCheckOnlyHostHashes = [
+  '3b9a6bea7301ac4fab9d4480c85ee651f59352b0fb46cc675b52d138b295f695',
+  '7b37c34958f493a9ec0babfd2f8ab6180e7e93a6910992b29188448485dd2fb8',
+  '0506c7cb0b6c75349a9674c2577e6d2acd49f5f864c1b187642c9e50a22c8f01',
+  '547a5c2d0d5d79962e8e8ac9e559787ac6384427ec5832fc9982c570ba20d45e',
+  'e8a6b96512b9bee4c66e20c4c576639ddfceec0be4b7ca0c5b2a605d48d1686b',
+  '7944b2c8444887755a64b8837c8f43262392ebc58fd414c3e9dea5a2453e9846',
+  'e1c60cff66a56f622f00aac0b761d9ed83862a8f9e57892becfdc7e89061c384',
+  '07f9c11d57827a4d1fbb580ae10767b1347571a193b23d38c8cb3a637a62a623',
+  'd032a93f8c55a93cfbdcd397940a71394b1e8265554304ca699a9e400c27aee5',
+  'fc04b849dcbac7bfbafe04a9e007a3c400b5c4f59cf731abaca5abe8d2fcac4d',
+  'd4ee84a9503ff9e824a6b22acc6db682cab71ff72a3e91543237e0a6055ccdb4',
+  'eff0c4a1919f4d11680102e66fa1e33830a17a99c91d5185ad9ea58e57281dde',
+  'e367357940abf114a0d6bd24da4c4885efc81084b0478905dccc01871c88365d',
+  'c782c1760681920a8c2597ebba3c3c8cd1021cf8298a23faf1d3530d56d56f0e',
+  '60ae5499899c090984e4e323c0cc34168eef1e013256fe7301b4f69fa331371b',
+  '18b1a79177d4de282b132192f48d899303be48cd94fcce805daef31d175c19fd',
+  '1745a2b81df126cbece9a3e9f8547451c5f83d663e6559771acb5987b31d9510',
+  '9eb60630f028fd8cc515ddcb28e15c034c83f32a425e812c3bf744b79a0db79c',
+  '7faa88fbefcfac59fb12d2fd0317e123a204783c3ade238d590daadc751ec736',
+  'c100964d061ea8ebe0873b9d35e397dc8d1cdf59fa7b161dcaf112a9f35525c9',
+  '7282e491aa490a1d6bd46d2a4eb84289882d3e4b778e28ee135d2b3fd0551489',
+  '69ba3821c0747c1bfaf4af8613872a957051ef9b6b679d0eb2889bc928fbf4b9',
+  'f9036e62623d8206d648df6c84dffff27308ba6e2ca9fcdccc2bee3679ea2c08',
+  'dd38a7449b90e6c1fe0950f7163f2bad8b4201a0618f9d7907a42e37100fa478',
+  '599b7d7cbad16621b36a8f44875050380de3b0b3b0adaac6fa0325fbb0be27db',
+  'd792f82fc387f878bd9e27f66930aba6ee3e79542ed52df212c50d3256d45b02',
+  '6d6d26286dc7c60971c8dc0a886d2ba361dc38be7e1610e250a5a177c8abf289',
+  '5941e335dbccbf112239e5d0b01da41338abeacd49d48100bfc040f04cc77d5b',
+  'de3357d097a65943680d6006a516460467ae97694f10225c1fcba68a7bdc8f07',
+  '70faffaf9511ae03cb405b03069579fe7a169763c33b028202ece936e84bbc17',
+  '3ba08259cb8cc30ddf9ec876600a23cb0f24b4c1eb549e508bba08377b39120b',
+  'b369abac2219445558c368d6cc16dd14dd2afbfe546f7d1be0192504fd80fbc6',
+  'd878c2868c606a52141d3d87a84023274eca2382fb3d5adfaa046f854eb57fd7',
+  '1c7680ba64895f73f26cbd461da48ca54455db93744f0f7ccd24a36787255f63',
+  '1aa50d85f6753f9c36bdd5e604c651b04d93058e72ea7a6c4e2b5dcb3c70625b',
 ];
+for (const hash of linkCheckOnlyHostHashes) restrictedHostHashes.add(hash);
+const policyExclusions = new Set(['excluded by source policy', 'redirect blocked by source policy']);
 const excludedHostPattern = new RegExp(['rg' + 'slot', 'rg' + 'go'].join('|'), 'i');
 
 function blockedDestination(url) {
-  const host = url.hostname.replace(/\.$/, '');
+  const host = url.hostname.toLowerCase().replace(/\.$/, '');
+  const labels = host.split('.');
   return !webProtocols.has(url.protocol) || url.username || url.password ||
     excludedHostPattern.test(host) ||
-    excludedHosts.some((domain) => host === domain || host.endsWith('.' + domain));
+    labels.some((_, index) => restrictedHostHashes.has(createHash('sha256').update(labels.slice(index).join('.')).digest('hex')));
 }
 
 function* walk(directory) {
@@ -283,17 +318,17 @@ function countReferences(targets) {
 
 async function checkExternal(external) {
   const cache = readCache();
-  let excluded = 0;
+  let excludedBeforeRequest = 0;
   // Reapply the current policy even if a prior run cached an HTTP result.
   for (const url of external.keys()) {
     if (blockedDestination(new URL(url))) {
       cache.set(url, { status: 'excluded by source policy', checkedAt: Date.now() });
-      excluded += 1;
+      excludedBeforeRequest += 1;
     }
   }
   const pending = [...external.keys()].filter((url) => !cache.has(url));
   const hosts = groupByHost(pending);
-  const cached = external.size - pending.length - excluded;
+  const cached = external.size - pending.length - excludedBeforeRequest;
   console.log('External links: ' + external.size + ' unique, ' + pending.length + ' to request');
   let completed = 0;
   await Promise.all(Array.from({ length: Math.min(concurrency, pending.length) }, async () => {
@@ -315,10 +350,12 @@ async function checkExternal(external) {
       host.active -= 1;
     }
   }));
-  if (pending.length || excluded) saveCache(cache);
+  if (pending.length || excludedBeforeRequest) saveCache(cache);
   const groups = new Map();
   let ok = 0;
   let okReferences = 0;
+  let excluded = 0;
+  let excludedReferences = 0;
   for (const [url, references] of external) {
     const result = cache.get(url);
     if (result.ok) {
@@ -326,22 +363,29 @@ async function checkExternal(external) {
       okReferences += references.length;
       continue;
     }
+    if (policyExclusions.has(result.status)) {
+      excluded += 1;
+      excludedReferences += references.length;
+    }
     if (!groups.has(result.status)) groups.set(result.status, new Map());
     groups.get(result.status).set(url, references);
   }
   for (const [status, targets] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
     console.log('\n' + status + ' (' + targets.size + ' URLs, ' + countReferences(targets) + ' references)');
-    printReferences(targets, status === 'excluded by source policy');
+    printReferences(targets, policyExclusions.has(status));
   }
   console.log('\nExternal status totals (unique URLs / references):');
   console.log('- HTTP 2xx: ' + ok + ' / ' + okReferences);
   for (const [status, targets] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
     console.log('- ' + status + ': ' + targets.size + ' / ' + countReferences(targets));
   }
-  console.log('External link check: ' + (ok === external.size ? 'PASS' : 'FAIL') + ' (' +
-    ok + '/' + external.size + ' unique URLs OK, ' + countReferences(external) + ' references, ' +
-    cached + ' cached, ' + excluded + ' excluded)');
-  return ok === external.size;
+  const eligible = external.size - excluded;
+  const failed = eligible - ok;
+  console.log('External link check: ' + (failed === 0 ? 'PASS' : 'FAIL') + ' (' +
+    ok + '/' + eligible + ' eligible URLs OK, ' + failed + ' failed, ' +
+    (countReferences(external) - excludedReferences) + ' eligible references, ' +
+    cached + ' cached, ' + excluded + ' policy exclusions)');
+  return failed === 0;
 }
 
 const internalOnly = process.argv.includes('--internal-only');

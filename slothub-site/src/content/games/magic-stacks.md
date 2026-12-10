@@ -15,10 +15,10 @@ gameId: "massive/magicstacks"
 image: { src: /assets/games/magic-stacks-massive.png, alt: Massive Studios 官方 Magic Stacks 遊戲圖, sourceUrl: https://studio.engine.io/api/asset/image/019d1a61-a7d0-709e-85d9-56ebb3190c03, retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
-source: { label: Juice 官方 Magic Stacks 單款頁, url: https://juiceplay.com/games/magic-stacks, checkedAt: 2026-10-14 }
+source: { label: Juice 官方 Magic Stacks 單款頁, url: https://juiceplay.com/games/magic-stacks, checkedAt: 2026-12-10 }
 sources:
   - { label: Juice 官方 Massive Studios Studio 與作品目錄, url: https://juiceplay.com/studios/massive, checkedAt: 2026-10-14 }
-  - { label: Juice 官方 Magic Stacks 單款頁（作品身份、RTP、圖片與 Demo）, url: https://juiceplay.com/games/magic-stacks, checkedAt: 2026-10-14 }
+  - { label: Juice 官方 Magic Stacks 單款頁（作品身份、RTP、圖片與 Demo）, url: https://juiceplay.com/games/magic-stacks, checkedAt: 2026-12-10 }
   - { label: Juice 官方遊戲快照（作品代碼與 Demo 路由）, url: https://juiceplay.com/juice-games.json, checkedAt: 2026-10-14 }
 demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: https://affiliate.engine.io/v1/game/url/juice/massive/magicstacks, accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-14

@@ -15,10 +15,10 @@ gameId: "knucklehead/knuckleheadbrothers"
 image: { src: /assets/games/knucklehead-brothers-syndicate.png, alt: Knucklehead Syndicate 官方 Knucklehead Brothers 遊戲圖, sourceUrl: https://studio.engine.io/api/asset/image/019d2faf-d2c0-7a21-b891-f47d47e67055, retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
-source: { label: Juice 官方 Knucklehead Brothers 單款頁, url: https://www.juiceplay.com/games/knucklehead-brothers, checkedAt: 2026-10-14 }
+source: { label: Juice 官方 Knucklehead Brothers 單款頁, url: https://www.juiceplay.com/games/knucklehead-brothers, checkedAt: 2026-12-10 }
 sources:
   - { label: Juice 官方 Knucklehead Syndicate Studio 與作品目錄, url: https://juiceplay.com/studios/knucklehead, checkedAt: 2026-10-14 }
-  - { label: Juice 官方 Knucklehead Brothers 單款頁（作品身份、RTP、圖片與 Demo）, url: https://www.juiceplay.com/games/knucklehead-brothers, checkedAt: 2026-10-14 }
+  - { label: Juice 官方 Knucklehead Brothers 單款頁（作品身份、RTP、圖片與 Demo）, url: https://www.juiceplay.com/games/knucklehead-brothers, checkedAt: 2026-12-10 }
   - { label: Juice 官方遊戲快照（作品代碼與 Demo 路由）, url: https://juiceplay.com/juice-games.json, checkedAt: 2026-10-14 }
 demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: https://affiliate.engine.io/v1/game/url/juice/knucklehead/knuckleheadbrothers, accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-14

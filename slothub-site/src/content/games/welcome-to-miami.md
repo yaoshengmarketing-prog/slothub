@@ -24,10 +24,10 @@ gameId: "twist/70-sta"
 image: { src: /assets/games/welcome-to-miami-twist.png, alt: Twist Gaming 官方 Welcome To Miami 遊戲圖, sourceUrl: https://studio.engine.io/api/asset/image/01a03187-3b9f-70da-9c54-61e1982c5643, retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
-source: { label: Juice 官方 Welcome To Miami 單款頁, url: https://juiceplay.com/games/welcome-to-miami, checkedAt: 2026-10-14 }
+source: { label: Juice 官方 Welcome To Miami 單款頁, url: https://juiceplay.com/games/welcome-to-miami, checkedAt: 2026-12-10 }
 sources:
   - { label: Juice 官方 Twist Gaming Studio 與作品目錄, url: https://juiceplay.com/studios/twist, checkedAt: 2026-10-14 }
-  - { label: Juice 官方 Welcome To Miami 單款頁（RTP、最高倍數、圖片與 Demo）, url: https://juiceplay.com/games/welcome-to-miami, checkedAt: 2026-10-14 }
+  - { label: Juice 官方 Welcome To Miami 單款頁（RTP、最高倍數、圖片與 Demo）, url: https://juiceplay.com/games/welcome-to-miami, checkedAt: 2026-12-10 }
   - { label: Juice 官方 Welcome To Miami 發布稿（發行日、盤面、波動度、玩法與功能）, url: https://juiceplay.com/news/welcome-to-miami-launches-today, checkedAt: 2026-10-14 }
   - { label: Juice／Engine 官方 Fair API（作品代碼與 RTP mode）, url: https://fair.engine.io/catalogue, checkedAt: 2026-10-14 }
 demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: https://affiliate.engine.io/v1/game/url/studio/twist/70-sta, accessType: direct-demo, presentation: external }

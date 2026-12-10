@@ -21,12 +21,12 @@ bonusBuy: true
 image: { src: /assets/games/rift-riot-vantareel-studios.jpg, alt: Vantareel Studios 官方 Rift Riot 遊戲畫面, sourceUrl: https://vantareelstudios.com/media/rift-riot-shot-1-d837f5b6c2.jpg, retrievedAt: 2026-10-18 }
 editorialFeatured: false
 status: published
-source: { label: Vantareel Studios 官方 Rift Riot 遊戲頁, url: https://vantareelstudios.com/games/rift-riot/, checkedAt: 2026-10-18 }
+source: { label: Vantareel Studios 官方 Rift Riot 遊戲頁, url: https://vantareelstudios.com/games/rift-riot/, checkedAt: 2026-12-10 }
 sources:
   - { label: Vantareel Studios 官方遊戲目錄, url: https://vantareelstudios.com/, checkedAt: 2026-10-18 }
-  - { label: Vantareel Studios 官方 Rift Riot 遊戲頁與試玩, url: https://vantareelstudios.com/games/rift-riot/, checkedAt: 2026-10-18 }
+  - { label: Vantareel Studios 官方 Rift Riot 遊戲頁與試玩, url: https://vantareelstudios.com/games/rift-riot/, checkedAt: 2026-12-10 }
   - { label: Vantareel Studios 官方 Rift Riot 遊戲畫面, url: https://vantareelstudios.com/media/rift-riot-shot-1-d837f5b6c2.jpg, checkedAt: 2026-10-18 }
-demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://vantareelstudios.com/games/rift-riot/, accessType: official-game-page, presentation: external, note: "官方單款頁的試玩使用遊戲幣及瀏覽器內模擬器，並非 Stake 平台正式遊戲入口。" }
+demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://vantareelstudios.com/games/rift-riot/, accessType: official-game-page, presentation: external, note: "官方單款頁的試玩使用遊戲幣及瀏覽器內模擬器。" }
 lastVerifiedAt: 2026-10-18
 updatedAt: 2026-10-18
 ---

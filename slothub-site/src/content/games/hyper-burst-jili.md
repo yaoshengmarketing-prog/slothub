@@ -19,7 +19,7 @@ status: published
 source: { label: JILI 官方 HYPER BURST 遊戲頁, url: "https://jiligames.com/PlusIntro/14?showGame=false", checkedAt: 2026-10-30 }
 sources:
   - { label: JILI 官方 HYPER BURST Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/14?showGame=false", checkedAt: 2026-10-30 }
-  - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", checkedAt: 2026-10-30 }
+  - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/14?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
