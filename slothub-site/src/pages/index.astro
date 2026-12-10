@@ -1,4 +1,5 @@
 ---
+import PublicImage from "../components/PublicImage.astro";
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchHub from '../components/SearchHub';
@@ -35,7 +36,7 @@ const schema={'@context':'https://schema.org','@type':'WebSite',name:'Slot Hub',
   <section class="home-hot-games shell" aria-labelledby="home-hot-games-title">
     <header class="home-hot-games__head"><div><p class="eyebrow">TAIWAN GAME DISCOVERY</p><h2 id="home-hot-games-title">台灣熱門老虎機</h2></div><p>從台灣遊戲大廳常見的已收錄遊戲開始，點開資料頁查看玩法與原廠來源。</p></header>
     <div class="home-hot-games__grid">{hotGames.map((game) => <a class="home-hot-games__card" href={game.url}>
-      <span class="home-hot-games__image">{game.image ? <img src={game.image.src} alt="" loading="lazy" /> : <span aria-hidden="true">{game.name.slice(0, 1)}</span>}</span>
+      <span class="home-hot-games__image">{game.image ? <PublicImage src={game.image.src} alt="" loading="lazy" /> : <span aria-hidden="true">{game.name.slice(0, 1)}</span>}</span>
       <span class="home-hot-games__body"><strong>{game.name}</strong><span>{game.providerName}</span></span>
     </a>)}</div>
     <a class="home-hot-games__more" href="/games/">瀏覽完整遊戲庫 →</a>

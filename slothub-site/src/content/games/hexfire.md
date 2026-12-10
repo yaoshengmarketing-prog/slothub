@@ -12,7 +12,7 @@ rtpVariants: [96]
 features: [cascading, bonus-buy]
 bonusFeatures: [Cascading, Bonus Buy]
 bonusBuy: true
-image: { src: /assets/games/hexfire-color-drop.webp, alt: Stake Engine 官方 Hexfire 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/1531378bd09241ac451037cab3d0f92b630507c58c98e158d820b4e7396c6efa?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/hexfire-color-drop.webp, alt: "Color Drop《Hexfire》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/1531378bd09241ac451037cab3d0f92b630507c58c98e158d820b4e7396c6efa?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Hexfire 同款頁, url: https://stake.com/casino/games/colordrop-hexfire, checkedAt: 2026-10-15 }
