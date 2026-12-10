@@ -21,7 +21,7 @@ paylines: "30"
 features: [multiplier, bonus-buy]
 bonusFeatures: [Dual-Shooter Mechanic, Sticky Multipliers, Symbol Purge, Grand Showdown, Whole Hog Buy]
 bonusBuy: true
-image: { src: /assets/games/double-barrel-iciq.png, alt: Stake 平台 Double Barrel 同款遊戲圖, sourceUrl: "https://mediumrare.imgix.net/82305e0b07f8a5cfe8fcd2975d5cba64864f391381011113f3c876a3e5e02d94?w=300&h=400&fit=min&auto=format", retrievedAt: 2026-10-18 }
+image: { src: /assets/games/double-barrel-iciq.png, alt: "ICIQ《Double Barrel》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/82305e0b07f8a5cfe8fcd2975d5cba64864f391381011113f3c876a3e5e02d94?w=300&h=400&fit=min&auto=format", retrievedAt: 2026-10-18 }
 editorialFeatured: false
 status: published
 source: { label: ICIQ 官方 Double Barrel 單款頁, url: https://www.iciq.com/games/double-barrel, checkedAt: 2026-10-18 }

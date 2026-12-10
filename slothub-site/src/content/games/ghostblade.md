@@ -21,7 +21,7 @@ bonusFeatures: [Tumbling Reels, Free Spins, Super Free Spins, Blade Slash, Globa
 bonusBuy: true
 minBet: 0.10
 maxBet: 1000
-image: { src: /assets/games/ghostblade-pocket-play.webp, alt: Stake Engine 官方 Ghostblade 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/0dbceca61d2d27b6b33d253815c1bc3f3e53af16828c29938e516ea9320df699?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/ghostblade-pocket-play.webp, alt: "Pocket Play《Ghostblade》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/0dbceca61d2d27b6b33d253815c1bc3f3e53af16828c29938e516ea9320df699?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Ghostblade 同款頁, url: https://stake.com/casino/games/pocket-ghostblade, checkedAt: 2026-10-14 }
