@@ -19,8 +19,15 @@ const conceptLinks = guideConceptLinks(relationships, entry.id);
 const categoryLabels = { beginner: 'BEGINNER', mechanics: 'MECHANICS', data: 'DATA', terms: 'TERMS', fishing: 'FISHING' } as const;
 const levelLabels = { beginner: 'BEGINNER GUIDE', intermediate: 'INTERMEDIATE GUIDE', advanced: 'ADVANCED GUIDE' } as const;
 const titleSegments = entry.data.title.split(/(怎麼看[？?])/u).filter(Boolean);
+const schema = {
+  '@type': 'Article',
+  name: entry.data.title,
+  headline: entry.data.title,
+  datePublished: entry.data.publishedAt.toISOString().slice(0, 10),
+  dateModified: entry.data.updatedAt.toISOString().slice(0, 10),
+};
 ---
-<BaseLayout title={`${entry.data.title}｜Slot Hub`} description={entry.data.description} canonicalPath={guideUrl(entry.id)} ogType="article">
+<BaseLayout title={`${entry.data.title}｜Slot Hub`} description={entry.data.description} canonicalPath={guideUrl(entry.id)} ogType="article" schema={schema} breadcrumbSection={{ name: '教學與知識', path: '/guide/' }}>
   <article class="article-shell">
     <header class="guide-reading-intro">
       <p class="guide-reading-eyebrow"><b>{categoryLabels[entry.data.category]}</b><i aria-hidden="true"></i>{levelLabels[entry.data.level]}</p>

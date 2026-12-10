@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
+import { SITE } from '../../consts';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
@@ -211,19 +212,24 @@ const freeGame = buildFreeGameDisplay(
 );
 const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
 const pageDescription = entry.data.seoDescription ?? entry.data.summary;
+const canonicalPath = gameUrl(entry.id);
 const schema = {
-  '@context': 'https://schema.org', '@type': 'VideoGame', name: displayName,
+  '@type': 'VideoGame',
+  name: displayName,
+  inLanguage: undefined,
   alternateName: displayName !== originalName ? originalName : undefined,
-  description: pageDescription, url: absoluteUrl(gameUrl(entry.id)),
   image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
-  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
-  gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
-  datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
-  dateModified: formatDate(entry.data.updatedAt),
+  datePublished: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : undefined,
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    url: absoluteUrl(canonicalPath),
+    inLanguage: SITE.lang,
+    dateModified: formatDate(entry.data.updatedAt),
+  },
 };
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
-<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
+<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
   <article class="game-file-page shell">
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
 

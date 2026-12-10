@@ -5,6 +5,7 @@ import GuidedExplorerPilot from '../../components/GuidedExplorerPilot';
 import { loadPublishedGameCatalog } from '../../lib/game-catalog';
 import { createGuideRelationshipIndex, explorerGuideLinks } from '../../lib/guide-relationship-catalog';
 import { gamesIndexUrl } from '../../lib/urls';
+import { itemList } from '../../lib/structured-data';
 import { GUIDED_EXPLORER_MECHANISMS } from '../../lib/guided-explorer-pilot.mjs';
 import { selectRecentlyVerifiedGames } from '../../lib/recently-verified-games.mjs';
 import { winMechanismLabels } from '../../lib/taxonomy';
@@ -15,6 +16,11 @@ const providerCount = new Set(games.map((game) => game.provider)).size;
 const relationships = createGuideRelationshipIndex(await getCollection('guides'), games);
 const relationshipLinks = explorerGuideLinks(relationships);
 const recentlyVerifiedGames = selectRecentlyVerifiedGames(games);
+const recentlyVerifiedTitle = '最近核對的遊戲資料';
+const schema = {
+  '@type': 'CollectionPage',
+  mentions: itemList(recentlyVerifiedGames.map((game) => ({ name: game.name, path: game.url })), recentlyVerifiedTitle),
+};
 const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
   year: 'numeric',
   month: '2-digit',
@@ -22,7 +28,7 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
   timeZone: 'Asia/Taipei',
 });
 ---
-<BaseLayout title="老虎機遊戲庫｜依廠商、玩法與功能找遊戲｜Slot Hub" description="搜尋 Slot Hub 已收錄的老虎機，依遊戲名稱、廠商、主要玩法、功能及已取得的數據條件縮小範圍，再查看單款資料、來源與相關教學。" canonicalPath="/games/">
+<BaseLayout title="老虎機遊戲庫｜依廠商、玩法與功能找遊戲｜Slot Hub" description="搜尋 Slot Hub 已收錄的老虎機，依遊戲名稱、廠商、主要玩法、功能及已取得的數據條件縮小範圍，再查看單款資料、來源與相關教學。" canonicalPath="/games/" schema={schema}>
   <section class="games-v3-intro shell">
     <p class="eyebrow">GAME LIBRARY</p>
     <div><h1>老虎機遊戲庫</h1><p>依遊戲名稱、廠商、玩法或功能，找到想了解的老虎機，再查看遊戲規格、資料來源與相關教學。也可以將感興趣的遊戲加入比較，並排查閱差異。</p></div>
@@ -32,7 +38,7 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
 
   <section class="games-recent-verified shell" aria-labelledby="recently-verified-title">
     <header class="games-v3-section-head">
-      <div><p class="eyebrow">RECENTLY VERIFIED</p><h2 id="recently-verified-title">最近核對的遊戲資料</h2></div>
+      <div><p class="eyebrow">RECENTLY VERIFIED</p><h2 id="recently-verified-title">{recentlyVerifiedTitle}</h2></div>
       <p>依 Slot Hub 最近一次回讀來源的日期排列。這不是新作、熱門或資料最完整排行；日期只表示該筆資料最近何時完成核對。</p>
     </header>
     <div class="games-recent-verified__grid">
