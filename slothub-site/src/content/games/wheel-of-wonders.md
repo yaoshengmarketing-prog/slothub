@@ -23,7 +23,7 @@ bonusBuy: true
 minBet: 0.1
 maxBet: 1000
 releaseDate: 2026-04-14
-image: { src: /assets/games/wheel-of-wonders-gg-gaming.webp, alt: Stake Engine 官方 Wheel of Wonders 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/c4d7a586e243173adadaad524a6cdddf7ba7af6d332e4c627cf20e088a0de309?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/wheel-of-wonders-gg-gaming.webp, alt: "GG Gaming《Wheel of Wonders》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/c4d7a586e243173adadaad524a6cdddf7ba7af6d332e4c627cf20e088a0de309?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Wheel of Wonders 同款頁, url: https://stake.com/casino/games/gggaming-wheel-of-wonders, checkedAt: 2026-10-15 }

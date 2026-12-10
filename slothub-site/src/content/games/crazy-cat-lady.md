@@ -12,7 +12,7 @@ rtpVariants: [96.5]
 features: [bonus-buy]
 bonusFeatures: [Bonus Buy, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/crazy-cat-lady-heatcheck.webp, alt: Stake Engine 官方 Crazy Cat Lady 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/a27b2c880beec2f93097bd45e79050b13c8729d70b3f33ad277692daf397182e?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/crazy-cat-lady-heatcheck.webp, alt: "Heatcheck《Crazy Cat Lady》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/a27b2c880beec2f93097bd45e79050b13c8729d70b3f33ad277692daf397182e?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Heatcheck 官方網站 Crazy Cat Lady 介紹, url: https://heatcheck.fun/, checkedAt: 2026-10-18 }

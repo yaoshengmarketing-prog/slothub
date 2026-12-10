@@ -21,7 +21,7 @@ bonusFeatures: [Expanding Wild, Multiplier Wild, Wild Bomb, Golden Wild Bomb, Sp
 bonusBuy: true
 minBet: 0.1
 maxBet: 750
-image: { src: /assets/games/waylanders-forge-valkyrie.webp, alt: Stake Engine 官方 Waylanders Forge 遊戲圖, sourceUrl: https://studio.engine.io/api/asset/image/019c9895-cf20-725e-8fdb-c47989b2fed3, retrievedAt: 2026-10-14 }
+image: { src: /assets/games/waylanders-forge-valkyrie.webp, alt: "Valkyrie《Waylanders Forge》遊戲圖", sourceUrl: https://studio.engine.io/api/asset/image/019c9895-cf20-725e-8fdb-c47989b2fed3, retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Valkyrie Studio 官方 Waylanders Forge 遊戲頁, url: https://valkyriestudio.gg/game/waylanders-forge, checkedAt: 2026-10-18 }

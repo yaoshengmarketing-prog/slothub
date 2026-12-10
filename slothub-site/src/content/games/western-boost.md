@@ -10,7 +10,7 @@ summary: Rainfall Gaming 的西部主題老虎機；Stake 精確同款頁確認 
 rtp: 96.01
 rtpVariants: [96.01]
 features: [cascading]
-image: { src: /assets/games/western-boost-rainfall-gaming.webp, alt: Stake Engine 官方 Western Boost 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/d0aaf964a7c07ebf289c22dd51cf5bba858bc20cd290af2421130fc0c5106609?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/western-boost-rainfall-gaming.webp, alt: "Rainfall Gaming《Western Boost》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/d0aaf964a7c07ebf289c22dd51cf5bba858bc20cd290af2421130fc0c5106609?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Western Boost 同款頁, url: https://stake.com/casino/games/rainfallgaming-western-boost, checkedAt: 2026-10-15 }
