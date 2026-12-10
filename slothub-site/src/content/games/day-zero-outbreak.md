@@ -20,7 +20,7 @@ bonusFeatures: [Wild Extend, Cross, Brain multipliers, Berserk Spin]
 bonusBuy: true
 minBet: 0.01
 releaseDate: 2026-09-22
-image: { src: /assets/games/day-zero-outbreak-donut.webp, alt: Stake Engine 官方 Day Zero Outbreak 遊戲圖, sourceUrl: https://studio.engine.io/api/asset/image/01a0bac4-1e59-7974-ade6-512011c0403f, retrievedAt: 2026-10-14 }
+image: { src: /assets/games/day-zero-outbreak-donut.webp, alt: "Donut Gaming《Day Zero Outbreak》遊戲圖", sourceUrl: https://studio.engine.io/api/asset/image/01a0bac4-1e59-7974-ade6-512011c0403f, retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Donut Gaming 官方作品目錄, url: https://donut.game/, checkedAt: 2026-10-14 }

@@ -12,7 +12,7 @@ rtpVariants: [96.01]
 features: [bonus-buy]
 bonusFeatures: [Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/coins-and-cauldrons-meta-gaming.webp, alt: Stake Engine 官方 Coins and Cauldrons 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/52b71e9ef5dcf5f2658955baf9de5fdf60c3a5c12dba5e651fd30814a4855f6b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/coins-and-cauldrons-meta-gaming.webp, alt: "Meta Gaming《Coins and Cauldrons》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/52b71e9ef5dcf5f2658955baf9de5fdf60c3a5c12dba5e651fd30814a4855f6b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Meta Gaming 官方遊戲列表, url: https://metagamingslots.com/games/, checkedAt: 2026-10-18 }

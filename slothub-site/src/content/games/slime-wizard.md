@@ -22,7 +22,7 @@ bonusFeatures: [Slime Wild, Magic Bonus, Super Bonus, Hidden Bonus, Extra Chance
 bonusBuy: true
 minBet: 0.01
 releaseDate: 2026-09-17
-image: { src: /assets/games/slime-wizard-partyhat-play.webp, alt: Stake Engine 官方 Slime Wizard 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/8e20a13df72e5d4980fd28ccca2f2c0039a15b5a4a57e64506011d5f3b94088a?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/slime-wizard-partyhat-play.webp, alt: "Partyhat Play《Slime Wizard》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/8e20a13df72e5d4980fd28ccca2f2c0039a15b5a4a57e64506011d5f3b94088a?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Slime Wizard 同款頁, url: https://stake.com/casino/games/partyhatplay-slime-wizard, checkedAt: 2026-10-14 }

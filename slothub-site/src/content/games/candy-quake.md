@@ -10,7 +10,7 @@ summary: Toucan Royale 的糖果主題老虎機；Stake 精確同款頁確認 95
 rtp: 95.52
 rtpVariants: [95.52]
 features: [cascading]
-image: { src: /assets/games/candy-quake-toucan-royale.webp, alt: Stake 平台 Candy Quake 同款遊戲圖, sourceUrl: "https://mediumrare.imgix.net/43d0945ca590deaa46ab6bc3cdb01942e27c1152b75573ea9506c5d14cb759e7?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/candy-quake-toucan-royale.webp, alt: "Toucan Royale《Candy Quake》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/43d0945ca590deaa46ab6bc3cdb01942e27c1152b75573ea9506c5d14cb759e7?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Candy Quake 同款頁, url: https://stake.com/casino/games/toucanroyale-candy-quake, checkedAt: 2026-10-15 }
