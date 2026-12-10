@@ -11,7 +11,6 @@ summary: Pragmatic Play 官方 Floating Dragon Megaways™ Hold&Spin 單款頁�
 features: [hold-and-spin, respins, free-spins, multiplier, cash-collection, wild, scatter, cascading, bonus-buy]
 bonusFeatures: ["官方單款頁列為 6x6 盤面與最高 236196 種得獎方式；遊戲內規則列為 147456 種", Free Spins collect instant-win prizes and upgrade overall multiplier, Four Collect symbols retrigger Free Spins, Hold and Spin awards three respins, Each new instant-win prize retriggers respins, Maximum win 20000x]
 gameId: "vswaysfltdrg"
-rtpVariants: [96.70]
 rtp: 96.7
 volatility: "high"
 volatilityOriginal: "High volatility"

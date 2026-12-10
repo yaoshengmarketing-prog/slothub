@@ -10,10 +10,9 @@ subtypes: [video-slots]
 summary: Pragmatic Play 官方 Dwarf & Dragon 是五軸四列的矮人與巨龍主題老虎機。符號可能分裂並使其價值加倍；龍蛋 Wild 可帶倍數，三至五個 Bonus 符號啟動免費旋轉。
 features: [wild, multiplier, free-spins, symbol-splitting, bonus-buy, scatter]
 bonusFeatures: [splitting symbols double their value, golden dragon egg Wilds can carry 2x 3x 5x or 10x multipliers, three to five Bonus symbols award ten to twenty five Free Spins, Free Spins can retrigger]
-freeGameTrigger: "落下 3、4 或 5 個 Bonus Symbols，分別獲得 10、15 或 25 次免費旋轉。回合內出現 3、4 或 5 個以上 Bonus 符號，可分別再加 10、15 或 25 次。"
+freeGameTrigger: "主遊戲出現 3、4 或至少 5 個 Bonus 符號，分別觸發 10、15 或 25 次免費旋轉。一般免費旋轉期間，3、4 或至少 5 個 Bonus 符號分別追加 10、15 或 25 次。透過購買功能進入的免費旋轉期間，2、3、4 或至少 5 個 Bonus 符號分別追加 3、10、15 或 25 次。"
 gameId: "vswaysspltsym"
 rtp: 95.54
-rtpVariants: [95.54]
 volatility: "high"
 volatilityOriginal: "high volatility"
 reels: "5"

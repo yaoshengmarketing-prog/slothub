@@ -10,7 +10,6 @@ summary: Pragmatic Play 官方 Dragon Kingdom – Eyes of Fire™ 是 3×3、五
 features: [wild, multiplier]
 bonusFeatures: [Progressive Feature]
 gameId: "vs5drmystery"
-rtpVariants: [96.50]
 rtp: 96.5
 volatility: "low"
 volatilityOriginal: "Low volatility"

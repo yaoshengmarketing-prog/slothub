@@ -11,7 +11,6 @@ features: [wild, free-spins, multiplier, bonus-buy]
 bonusFeatures: [ten paylines, each of five bell symbols links to a matching bell above the grid, rung bells can randomly trigger Free Spins, activated bells turn into Wilds in the bonus, each bonus Wild carries a double multiplier, further activated bells can award five more spins]
 gameId: "vs10ddcbells"
 rtp: 96.05
-rtpVariants: [96.05]
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "5"

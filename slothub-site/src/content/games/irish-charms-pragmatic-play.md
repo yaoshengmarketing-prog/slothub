@@ -10,7 +10,6 @@ summary: Pragmatic Play 官方 Irish Charms™ 單款頁描述愛爾蘭幸運主
 features: [wild]
 bonusFeatures: [All 7 symbols are Wild, Beer Mug symbol pays anywhere, Official page describes a prize of up to 6000 coins]
 gameId: "cs3irishcharms"
-rtpVariants: [96.96]
 rtp: 96.96
 maxWinLabelOriginal: "up to 6,000 coins"
 reels: "3"

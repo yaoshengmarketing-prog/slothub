@@ -15,7 +15,6 @@ bonusFeatures: [forty paylines, Wilds transform high-paying symbols into more Wi
 freeGameTrigger: "至少 3 個 Scatter 觸發免費旋轉回合；官網介紹列為 8 個迷你轉輪各可給予最多 3 次免費旋轉；遊戲內規則則列為 3×3 轉輪，每格隨機給予 1、2 或 3 次並加總。遊戲內規則註明此功能不能重新觸發。"
 gameId: "vs40infwild"
 rtp: 96.09
-rtpVariants: [96.09]
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "5"

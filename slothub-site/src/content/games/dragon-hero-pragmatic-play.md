@@ -11,7 +11,6 @@ summary: Pragmatic Play 官方 Dragon Hero™ 採 5x4 盤面，龍符號每次�
 features: [wild, scatter, free-spins, sticky-symbols, bonus-buy]
 bonusFeatures: [5x4 grid, Each Dragon can place up to three random Wilds, Three Scatters trigger at least six Free Spins, Pre-bonus wheels can increase Free Spins, Dragons stay during bonus and award Wilds every spin]
 gameId: "vs20drgbless"
-rtpVariants: [96.00]
 rtp: 96
 volatility: "high"
 volatilityOriginal: "High volatility"

@@ -11,7 +11,6 @@ features: [wild, cascading, free-spins, respins, multiplier, hold-and-spin, cash
 bonusFeatures: [six reels with randomly unlocked top rows and up to 147456 ways, winning symbols disappear and cascade, three or more Scatters unlock Free Spins, "遊戲內規則為每收集 4 個女士符號重觸發並提高倍率；單款頁另寫為 3 個", Hold and Spin begins with three respins reset by cash awards]
 gameId: "vswaysfltdrgny"
 rtp: 96.7
-rtpVariants: [96.70]
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "6 軸，上方另有 3 列可隨機鎖定或解鎖的符號"

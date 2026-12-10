@@ -12,7 +12,6 @@ features: [wild, free-spins, multiplier, bonus-buy, scatter]
 bonusFeatures: [5x3 grid with ten paylines, "含 Wild 的得獎組合乘以 2 倍，全部由 Wild 組成時除外", two Scatters award a random prize, three to five Scatters trigger ten to twenty Free Spins, bonus wins receive a randomly selected multiplier up to ten times, Wilds and Scatters can extend Free Spins]
 gameId: "vs10luckfort"
 rtp: 96.05
-rtpVariants: [96.05]
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "5"
