@@ -17,17 +17,22 @@ maxWinMultiplier: 10000
 maxWinLabelOriginal: "CQ9 game_equity maximum_win: 10000"
 features: [wild, free-spins, respins, multiplier]
 bonusFeatures: [Wild up to 5x per official news, Spin Again option, Burning Ball reward in Free Games]
+winMechanism: "ways-to-win"
+winCount: 243
+paylines: "243 Ways"
 image: { src: /assets/games/baseball-fever-cq9.jpg, alt: CQ9 Baseball Fever 官方橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/TMo6fwJE.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
-source: { label: CQ9 Gaming 官方 Baseball Fever 單款新聞, url: https://www.cq9gaming.com/news/detail/212, checkedAt: 2026-10-30 }
+source: { label: CQ9 Gaming 官方 Baseball Fever 單款新聞, url: https://www.cq9gaming.com/news/detail/212, checkedAt: 2026-12-10 }
 sources:
-  - { label: "CQ9 Gaming 官方 Baseball Fever 單款新聞（Slot 與玩法）", url: https://www.cq9gaming.com/news/detail/212, checkedAt: 2026-10-30 }
+  - { label: "CQ9 Gaming 官方 Baseball Fever 單款新聞（Slot 與玩法）", url: https://www.cq9gaming.com/news/detail/212, checkedAt: 2026-12-10 }
   - { label: "CQ9 Gaming 官方遊戲目錄（230、RTP、波動與最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
-  - { label: "CQ9 Gaming 官方 Baseball Fever 精確遊戲入口（ID 230）", url: https://h5c.cqgame.games/h5/230/, checkedAt: 2026-10-30 }
-  - { label: "CQ9 Gaming 官方 Baseball Fever 橫式背景圖片", url: https://images.hfyali.com/cherry/background/TMo6fwJE.jpg, checkedAt: 2026-10-30 }
-  - { label: "CQ9 Gaming 官方 Baseball Fever 標題圖", url: https://images.hfyali.com/cherry/icon/1zBo9gh3.png, checkedAt: 2026-10-30 }
+  - { label: "CQ9 Gaming 官方 Baseball Fever 精確遊戲入口（ID 230）", url: https://h5c.cqgame.games/h5/230/, checkedAt: 2026-12-10 }
+  - { label: "CQ9 Gaming 官方 Baseball Fever 橫式背景圖片", url: https://images.hfyali.com/cherry/background/TMo6fwJE.jpg, checkedAt: 2026-12-10 }
+  - { label: "CQ9 Gaming 官方 Baseball Fever 標題圖", url: https://images.hfyali.com/cherry/icon/1zBo9gh3.png, checkedAt: 2026-12-10 }
+  - {"label":"CQ9 Gaming 現行官方單款資料","url":"https://demo.cqgame.games/en/Game/Detail?game_id=230","checkedAt":"2026-12-10"}
+  - {"label":"CQ9 Gaming 官方單款目錄 API（數值、功能與圖片映射）","url":"https://gapi.cypghg.com/api/frontend/game/game_info?game_id=230","checkedAt":"2026-12-10"}
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested }
-lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+lastVerifiedAt: 2026-12-10
+updatedAt: 2026-12-10
 ---
