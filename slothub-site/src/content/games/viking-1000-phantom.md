@@ -21,7 +21,7 @@ features: [free-spins, wild, scatter, multiplier, cascading, bonus-buy, sticky-s
 bonusFeatures: [Bonus Mode, Viking Spins, Sticky Wild multipliers, Volatility Switch]
 bonusBuy: true
 releaseDate: 2026-04-01
-image: { src: /assets/games/viking-1000-phantom.webp, alt: Stake Engine 官方 Viking 1000 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/e983ce0c3fb011aaa4e95aa53dfb2ffda1c8d137a3ff950aa8282d3e8bc13e00?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/viking-1000-phantom.webp, alt: "Phantom Interactive《Viking 1000》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/e983ce0c3fb011aaa4e95aa53dfb2ffda1c8d137a3ff950aa8282d3e8bc13e00?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Viking 1000 同款頁, url: https://stake.com/casino/games/phantom-viking-1000, checkedAt: 2026-10-14 }

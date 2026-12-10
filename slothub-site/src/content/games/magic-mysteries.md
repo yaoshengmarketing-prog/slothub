@@ -11,7 +11,7 @@ rtp: 96.7
 rtpVariants: [96.7]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/magic-mysteries-xposed-studios.webp, alt: Stake Engine 官方 Magic Mysteries 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/bffb56bb0d707f6b5cbe6fa45ef9f5b35ba21b297da3cbd46cc3fe8f2639b130?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/magic-mysteries-xposed-studios.webp, alt: "Xposed Studios《Magic Mysteries》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/bffb56bb0d707f6b5cbe6fa45ef9f5b35ba21b297da3cbd46cc3fe8f2639b130?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Magic Mysteries 同款頁, url: https://stake.com/casino/games/xposedstudios-magic-mysteries, checkedAt: 2026-10-14 }
