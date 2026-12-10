@@ -22,7 +22,7 @@ updatedAt: 2026-11-30
 | **只在對方給的網頁輸入過遊戲帳號密碼** | 從你平常用的入口改密碼。信箱或其他服務用同一組密碼的，一起換掉，能開兩步驟登入驗證的就打開。 |
 | **只點過連結，沒填資料、沒下載，或只是收到帶單訊息** | 關掉頁面，不回傳資料、不開下載檔。想確認或檢舉，可以撥 165。 |
 
-<picture><source media="(max-width: 640px)" srcset="/assets/guides/slot-scam-signs/disconnect-stop-report-mobile.svg" /><img src="/assets/guides/slot-scam-signs/disconnect-stop-report.svg" alt="手機疑似被遠端控制時的三步驟：先斷網，再用另一支電話請銀行停用網銀，最後撥 165 或報案，手機保持原狀" width="1600" height="900" loading="lazy" /></picture>
+<picture><source media="(max-width: 640px)" srcset="/assets/guides/slot-scam-signs/disconnect-stop-report-mobile.svg" width="900" height="1600" /><img src="/assets/guides/slot-scam-signs/disconnect-stop-report.svg" alt="手機疑似被遠端控制時的三步驟：先斷網，再用另一支電話請銀行停用網銀，最後撥 165 或報案，手機保持原狀" width="1600" height="900" loading="lazy" /></picture>
 
 ## 已經匯款：現在、今天、之後各做什麼
 

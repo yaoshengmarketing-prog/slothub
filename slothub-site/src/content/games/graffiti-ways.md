@@ -12,7 +12,7 @@ rtpVariants: [96.12]
 features: [bonus-buy]
 bonusFeatures: [Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/graffiti-ways-colorful-play.webp, alt: Stake Engine 官方 Graffiti Ways 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/996d51fceb3573a2fda3ec4bdd4ae81786ed71913431a456f973d5e2960b96a6?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/graffiti-ways-colorful-play.webp, alt: "Colorful Play《Graffiti Ways》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/996d51fceb3573a2fda3ec4bdd4ae81786ed71913431a456f973d5e2960b96a6?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Graffiti Ways 同款頁, url: https://stake.com/casino/games/colorfulplay-graffiti-ways, checkedAt: 2026-10-14 }
