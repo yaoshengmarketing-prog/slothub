@@ -47,7 +47,7 @@ assert.equal(bySlug.get('super-ace').volatilityOriginal, 'LOW-MED');
 assert.equal(bySlug.get('super-ace').volatilityNormalized, undefined);
 assert.equal(COMPARE_NORMALIZED_MISSING, '尚未建立統一值');
 assert.equal(COMPARE_ORIGINAL_MISSING, '未取得原廠標示');
-assert.equal(bySlug.get('storm-of-seth-2-awakening').maxWinLabelOriginal, 'Winning ratio');
+assert.equal(bySlug.get('storm-of-seth-2-awakening').maxWinLabelOriginal, 'Winning ratio: x81000');
 assert.doesNotMatch(bySlug.get('storm-of-seth-2-awakening').maxWinLabelOriginal, /total bet/i);
 assert.equal(bySlug.get('mahjong-ways').rtpVariants.length, 0);
 assert.equal(bySlug.get('mahjong-ways-2').rtpVariants.length, 0);

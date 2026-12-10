@@ -20,8 +20,8 @@ const representativeSlugs = [
 ];
 const representativePages = Object.fromEntries(await Promise.all(representativeSlugs.map(async (slug) => [slug, await load(slug)])));
 
-requireText(seth, ['戰神賽特', 'Storm of Seth', '第 1 代', '51,000×', '最高倍數標示</dt><dd>最高獎額'], 'Storm of Seth');
-requireText(seth2, ['戰神賽特2－覺醒之力', 'Storm of Seth 2: Awakening', '第 2 代', '81,000×', '最高倍數標示</dt><dd>最高倍數', 'href="/games/storm-of-seth/"', '原廠賠付說明</dt><dd>多路贏法'], 'Storm of Seth 2');
+requireText(seth, ['戰神賽特', 'Storm of Seth', '第 1 代', '51,000×', '最高倍數標示</dt><dd>中獎倍率 51000×</dd>'], 'Storm of Seth');
+requireText(seth2, ['戰神賽特2－覺醒之力', 'Storm of Seth 2: Awakening', '第 2 代', '81,000×', '最高倍數標示</dt><dd>81,000×</dd>', 'href="/games/storm-of-seth/"', '原廠賠付說明</dt><dd>多路贏法'], 'Storm of Seth 2');
 requireText(chaos, ['已收錄 RTP', '個已收錄數值', '96.30%', '92.40%', '88.40%'], 'Chaos Crew');
 requireText(sparse, ['Fortune Paw', '最高倍數', '盤面', '發行日期'], 'Fortune Paw');
 if (seth2.includes('賠線／Ways 數量')) failures.push('Storm of Seth 2: mechanism text must not render as win count');
