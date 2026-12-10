@@ -7,8 +7,8 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
-summary: "《小辣嬌－集鴻運》（Green Chilli）。3 個 Scatter 觸發帶黏著 Wild 的免費遊戲；6 個以上辣椒符號開啟 Hold and Win 獎勵回合。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
-freeGameTrigger: "收集3個Beauty-Scatter可獲得8次免費旋轉，並帶有Sticky Wild；免費旋轉期間，每個Sticky Wild符號都會在轉軸上凍結，且各轉軸出現一個或更多Sticky Wild可再獲得+5次旋轉。"
+summary: "《小辣嬌－集鴻運》（Green Chilli）。3 個以上 Beauty Scatter 觸發帶黏著 Wild 的免費遊戲；6 個以上辣椒符號開啟 Hold and Win 獎勵回合。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
+freeGameTrigger: "主遊戲出現 3 個以上 Beauty Scatter 可獲得 8 次免費旋轉，並帶有Sticky Wild；免費旋轉期間，每個Sticky Wild符號都會在轉軸上凍結，且各轉軸出現一個或更多Sticky Wild可再獲得+5次旋轉。"
 seoTitle: "小辣嬌－集鴻運老虎機｜官方目錄資料｜Slot Hub"
 seoDescription: "《小辣嬌－集鴻運》官方資料整理：3 個 Scatter 觸發帶黏著 Wild 的免費遊戲；6 個以上辣椒符號開啟 Hold and Win 獎勵回合。"
 features: [hold-and-spin, free-spins, wild, multiplier, respins, jackpot]

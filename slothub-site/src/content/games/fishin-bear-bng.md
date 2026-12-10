@@ -8,7 +8,7 @@ provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
 summary: "《棕熊釣客》（Fishin’ Bear）。熊 Wild 與魚形獎勵符號同時落下會觸發收集功能；免費遊戲另有黏著收集符號。RTP、波動度與整款遊戲最高倍數在已核對的官方資料中未確認。"
-freeGameTrigger: "免費旋轉會隨機啟動，可獲得8次或16次免費旋轉；免費旋轉可再觸發。"
+freeGameTrigger: "遊戲內規則寫明免費旋轉隨機啟動，給予 8 或 16 次免費旋轉，並可再次觸發。"
 seoTitle: "棕熊釣客老虎機｜官方目錄資料｜Slot Hub"
 seoDescription: "《棕熊釣客》官方資料整理：熊 Wild 與魚形獎勵符號同時落下會觸發收集功能；免費遊戲另有黏著收集符號。"
 features: [wild, cash-collection, free-spins, sticky-symbols, jackpot, bonus-buy]
@@ -44,3 +44,5 @@ updatedAt: 2026-12-10
 ## 來源與開發者
 
 這款遊戲同時列於 3 Oaks 與 BNG 官方遊戲目錄，兩邊各有單款頁。僅憑這兩份目錄無法判定原開發商，因此 Slot Hub 不指認原開發商，並列出兩邊官方頁作為來源。BNG 目錄標示 2024-03-28；3 Oaks 目錄標示 May 2024，兩者月份不同，本站不選用單一發行日期。
+
+原廠產品資料另描述進度槽填滿後觸發。原廠遊戲內規則描述隨機啟動，本文採用遊戲內規則。
