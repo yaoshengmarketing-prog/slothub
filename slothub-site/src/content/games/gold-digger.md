@@ -10,7 +10,7 @@ subtypes: [video-slots]
 summary: "《矮人礦坑》是 Boldplay 的採礦主題老虎機，採用 5 軸 3 列與 243 條得獎路線。原廠單款頁列出的 RTP 為 96.98%，最高倍數為 300 倍。"
 rtp: 96.98
 maxWinMultiplier: 300
-reels: "3×5"
+reels: "5"
 rows: 3
 winMechanism: ways-to-win
 winCount: 243
