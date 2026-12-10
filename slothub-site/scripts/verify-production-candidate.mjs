@@ -38,6 +38,25 @@ const xmlParser = new XMLParser({
   isArray: (name) => name === 'url' || name === 'xhtml:link',
 });
 
+function blocksSiteForDefaultCrawler(robots) {
+  const defaultRules = [];
+  let agents = [];
+  let hasRules = false;
+  for (const line of robots.split(/\r?\n/)) {
+    const [, directive, value] = /^\s*([\w-]+)\s*:\s*([^#]*)/u.exec(line) ?? [];
+    const rule = directive?.toLowerCase();
+    if (rule === 'user-agent') {
+      if (hasRules) agents = [];
+      agents.push(value.trim());
+      hasRules = false;
+    } else if (rule === 'allow' || rule === 'disallow') {
+      hasRules = true;
+      if (agents.includes('*') && /^\/\**$/u.test(value.trim())) defaultRules.push(rule);
+    }
+  }
+  return defaultRules.includes('disallow') && !defaultRules.includes('allow');
+}
+
 async function listFiles(directory) {
   const entries = await readdir(directory, { recursive: true, withFileTypes: true });
   return entries.filter((entry) => entry.isFile()).map((entry) => join(entry.parentPath, entry.name));
@@ -126,7 +145,7 @@ async function verifySite(directory, production, { entries, counts }) {
     'draftInSitemap', 'nonpublishedInSitemap', 'draftBuilt', 'nonpublishedBuilt', 'unexpectedSitemap',
     'duplicateSitemap', 'sitemapWithoutPage', 'invalidSitemapPath', 'noindexInSitemap', 'missingLastmod',
     'wrongLastmod', 'unexpectedLastmod', 'canonicalCount', 'canonicalUrl', 'canonicalWithoutPage',
-    'robotsPolicy', 'insecureSiteUrls', 'legacySiteUrls', 'insecureResources', 'invalidHreflang',
+    'robotsPolicy', 'robotsDisallowsSite', 'insecureSiteUrls', 'legacySiteUrls', 'insecureResources', 'invalidHreflang',
     'hreflangMismatch',
   ].map((key) => [key, 0]));
   const examples = [];
@@ -180,6 +199,7 @@ async function verifySite(directory, production, { entries, counts }) {
   const robots = await readFile(join(directory, 'robots.txt'), 'utf8');
   const directives = [...robots.matchAll(/^\s*Sitemap:[^\S\r\n]*([^\r\n#]+)/gim)].map((match) => match[1].trim());
   if (directives.length !== 1 || directives[0] !== sitemapUrl) record('robotsSitemap', JSON.stringify(directives));
+  if (blocksSiteForDefaultCrawler(robots)) record('robotsDisallowsSite', 'User-agent: * is blocked from crawling the site');
   checkSiteUrls(robots, 'robots.txt');
   const sitemapFiles = files.filter((file) => /^sitemap.*\.xml$/i.test(relative(directory, file)));
   if (sitemapFiles.length !== 1 || sitemapFiles[0] !== join(directory, 'sitemap.xml')) {
