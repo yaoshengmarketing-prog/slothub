@@ -12,10 +12,6 @@ maxWinMultiplier: 4200
 maxWinLabelOriginal: "Maximum Win 4200X"
 paylines: 2025~32400 Ways
 bonusFeatures: [Wilds, Multipliers]
-volatility: "medium"
-releasePeriod: "2023"
-winMechanism: "ways-to-win"
-features: ["wild","cascading","multiplier"]
 image: { src: /assets/games/caishen-coming-jdb.webp, alt: Slots Launch 所標示 JDB Caishen Coming 的同款圖片，圖面 4700X 與官方 4200X 規格不同, sourceUrl: "https://assets.slotslaunch.com/7505/caishen-coming.jpg", retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -25,12 +21,7 @@ sources:
   - { label: JDB Gaming 官方天降財神單款頁（中文別名）, url: "https://www.jdbgaming.com/cn/games/slot/caishen-coming", checkedAt: 2026-10-30 }
   - { label: Slots Launch Caishen Coming by JDB 同款頁與圖片歸屬, url: "https://slotslaunch.com/jdb-gaming/caishen-coming", checkedAt: 2026-10-30 }
   - { label: Slots Launch Caishen Coming 圖片（圖面數字有衝突）, url: "https://assets.slotslaunch.com/7505/caishen-coming.jpg", checkedAt: 2026-10-30 }
-  - { label: "JDB Gaming 官方單款頁（本次回查 HTTP 403；欄位依 2026-10-30 官方擷取紀錄整理）", url: "https://www.jdbgaming.com/en/games/slot/caishen-coming", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://slotslaunch.com/jdb-gaming/caishen-coming", accessType: platform-game-page, platformName: Slots Launch, sameGameEvidence: "Slots Launch 精確頁與圖片標示 Caishen Coming 與 JDB Gaming，但圖片 4700X 與 JDB 官方最高 4200X 不同；數據以官方為準。", presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-12-10
+updatedAt: 2026-10-30
 ---
-
-## 來源核對說明
-
-本頁新增欄位依 2026 年 10 月 30 日保存的 JDB 官方資料整理。2026 年 12 月 10 日回查官方單款頁時收到 HTTP 403，未能重新確認現行免費遊戲與獎勵規則、官方圖片及試玩載入結果；缺少可靠證據的欄位維持留空。
