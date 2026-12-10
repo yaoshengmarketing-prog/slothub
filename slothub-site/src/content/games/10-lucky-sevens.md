@@ -10,8 +10,6 @@ rtp: 96.14
 rtpVariants: [96.14]
 freeGameTrigger: "第 2、3 或 4 軸出現 7 百搭時，百搭擴張至整軸並鎖定，其餘輪軸重新旋轉。購買重新旋轉功能時，會從第 2 軸出現百搭的旋轉開始。"
 volatilityOriginal: "Low"
-maxWinMultiplier: 3131
-maxWinLabelOriginal: "Simulated maximum payout: 3,131x total bet"
 volatility: low
 volatilityNormalized: low
 reels: "5"

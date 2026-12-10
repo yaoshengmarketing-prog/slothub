@@ -10,8 +10,6 @@ rtp: 96.21
 rtpVariants: [96.21]
 freeGameTrigger: "分散符號可在任意位置組成分散獎。遊戲另有猜牌功能，猜中紅色或黑色時獎金加倍，最多可使用 5 次。"
 volatilityOriginal: "Very High"
-maxWinMultiplier: 3000
-maxWinLabelOriginal: "Simulated maximum payout: 3,000x total bet"
 volatility: very-high
 volatilityNormalized: very-high
 reels: "6"
@@ -22,8 +20,6 @@ paylines: "40 條固定賠線"
 features: [wild, scatter]
 bonusFeatures: ["堆疊符號", "分散符號得獎", "猜牌加倍"]
 gameId: "327"
-minBet: 0.4
-maxBet: 0.4
 releaseDate: 2022-03-22
 image: { src: /assets/games/40-super-heated-sevens.jpg, alt: "40 Super Heated Sevens 官方作品圖", sourceUrl: "https://gameart.net/wp-content/uploads/2022/03/40SHS_main_web.jpg", retrievedAt: 2026-12-09 }
 status: published

@@ -10,8 +10,6 @@ rtp: 96.41
 rtpVariants: [96.41]
 freeGameTrigger: "出現至少 3 個星星分散符號會觸發 10 次免費遊戲。免費遊戲中再次出現至少 3 個星星會追加 10 次。啟用購買獎勵時，可直接進入免費遊戲。"
 volatilityOriginal: "Low/medium"
-maxWinMultiplier: 5000
-maxWinLabelOriginal: "Simulated maximum payout: 5,000x total bet"
 reels: "5"
 rows: 4
 winMechanism: paylines
@@ -21,8 +19,6 @@ features: [wild, scatter, free-spins, bonus-buy]
 bonusFeatures: ["擴張百搭", "星星分散符號", "免費遊戲可再觸發", "購買免費遊戲", "猜牌加倍"]
 bonusBuy: true
 gameId: "371"
-minBet: 1
-maxBet: 1
 releaseDate: 2023-01-31
 image: { src: /assets/games/100-lucky-sevens.jpg, alt: "100 Lucky Sevens 官方作品圖", sourceUrl: "https://gameart.net/wp-content/uploads/2023/01/100LS_main_web.jpg", retrievedAt: 2026-12-09 }
 status: published

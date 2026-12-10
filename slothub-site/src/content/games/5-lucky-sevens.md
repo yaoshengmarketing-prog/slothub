@@ -10,8 +10,6 @@ rtp: 96.11
 rtpVariants: [96.11]
 freeGameTrigger: "第 2、3 或 4 軸出現 7 百搭時，百搭擴張至整軸並鎖定，其餘輪軸重新旋轉。購買重新旋轉功能時，會從第 2 軸出現百搭的旋轉開始。"
 volatilityOriginal: "Low"
-maxWinMultiplier: 1951
-maxWinLabelOriginal: "Simulated maximum payout: 1,951x total bet"
 volatility: low
 volatilityNormalized: low
 reels: "5"
@@ -23,8 +21,6 @@ features: [wild, scatter, respins, bonus-buy, sticky-symbols]
 bonusFeatures: ["擴張百搭", "鎖定百搭", "重新旋轉", "美元與鈴鐺分散獎", "購買重新旋轉功能", "猜牌加倍"]
 bonusBuy: true
 gameId: "397"
-minBet: 0.05
-maxBet: 0.05
 releaseDate: 2023-12-12
 image: { src: /assets/games/5-lucky-sevens.jpg, alt: "5 Lucky Sevens 官方作品圖", sourceUrl: "https://gameart.net/wp-content/uploads/2023/11/5LS_main_web_1300x867.jpg", retrievedAt: 2026-12-09 }
 status: published

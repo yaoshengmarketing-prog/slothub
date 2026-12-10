@@ -10,8 +10,6 @@ rtp: 96.65
 rtpVariants: [96.65]
 freeGameTrigger: "7 的分散符號可在輪軸任意位置形成分散獎，與賠線獎金相加。遊戲另有猜牌功能，猜中顏色時獎金為 2 倍，猜中花色時為 4 倍。"
 volatilityOriginal: "Low"
-maxWinMultiplier: 1500
-maxWinLabelOriginal: "Simulated maximum payout: 1,500x total bet"
 volatility: low
 volatilityNormalized: low
 reels: "5"

@@ -38,7 +38,7 @@ sources:
   - { label: "GameArt 官方試玩版本設定", url: "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=421", checkedAt: 2026-12-10 }
   - { label: "GameArt 試玩版遊戲內規則", url: "https://hgdemo.gameart.io:8443/gameart/games/translations/20HotSuperFruits/en/en-strings-20HotSuperFruits.json", checkedAt: 2026-12-10 }
   - { label: "GameArt 發布稿所連試玩版本設定（歐元投注範圍）", url: "https://hg4dev.gahypergaming.com/rgs/views/gameart/gameartdemo.js?game=421", checkedAt: 2026-12-10 }
-demo: {"status":"available","checkedAt":"2026-12-10","iframeStatus":"not-tested","url":"https://hg4dev.gahypergaming.com/rgs/views/gameart/gameartdemo.js?game=421","accessType":"direct-demo","presentation":"external"}
+demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://hg4dev.gahypergaming.com/rgs/views/gameart/gameartdemo.js?game=421","accessType":"direct-demo","presentation":"external"}
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
