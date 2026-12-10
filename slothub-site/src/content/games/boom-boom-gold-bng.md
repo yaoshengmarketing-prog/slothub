@@ -22,10 +22,11 @@ editorialFeatured: false
 status: published
 source: { label: "BNG 官方 Boom! Boom! Gold! 單款資料", url: https://bng.games/game/boom_gold/, checkedAt: 2026-11-28 }
 sources:
+  - { label: "BNG 官方單款 API（名稱、作品身分與玩法）", url: "https://bng.games/api/games/boom_gold", checkedAt: 2026-12-10 }
   - { label: "BNG 官方 Boom! Boom! Gold! 單款頁", url: https://bng.games/game/boom_gold/, checkedAt: 2026-11-28 }
   - { label: "BNG 官方單款 API（身份、介紹與圖片路徑）", url: https://bng.games/api/games/boom_gold, checkedAt: 2026-11-28 }
   - { label: BNG 官方遊戲圖片, url: https://bng.games/media/public/boom_gold/boom_gold_banner_zjqjo.jpg, checkedAt: 2026-11-28 }
 demo: { status: not-verified, checkedAt: 2026-11-28, iframeStatus: not-tested, note: "官方單款 /play/ 入口僅以 HTTP GET 檢查（HTTP 200, text/html; charset=utf-8）；未目視確認實際載入。" }
 lastVerifiedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-10
 ---

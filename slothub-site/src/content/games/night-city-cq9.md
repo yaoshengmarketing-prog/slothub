@@ -1,9 +1,10 @@
 ---
 name: Night City
+seoTitle: "不夜城（CQ9 Gaming）｜官方玩法資料｜Slot Hub"
 originalName: Night City
-displayNameZhHant: 不夜城
+displayNameZhHant: "不夜城（CQ9 Gaming）"
 aliases: [不夜城]
-relatedGames: []
+relatedGames: ["night-city-jili"]
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
@@ -25,6 +26,7 @@ status: published
 freeGameTrigger: 任意位置出現 4、5 或 6 個 Free Game 圖標，觸發 10 場免費遊戲，並贏得總遊戲金額（不含額外投注）2、5 或 100 倍；免費遊戲中同樣條件可反覆再得 5 場，最多 100 場。
 source: { label: CQ9 Gaming 官方 Night City 遊戲目錄卡片, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
 sources:
+  - { label: "CQ9 Gaming 官方 Night City 介紹（同名作品身分）", url: "https://www.cq9gaming.com/news/detail/208", checkedAt: 2026-12-10 }
   - { label: "CQ9 Gaming 官方遊戲目錄（229、玩法、RTP、波動及最高倍數）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 229 精確遊戲入口", url: https://h5c.cqgame.games/h5/229/, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 229 guest Demo（美國出口唯讀核對）", url: "https://h5c.cqgame.games/h5/229/?language=en&token=guest", checkedAt: 2026-10-30 }
@@ -32,5 +34,5 @@ sources:
   - { label: "CQ9 Gaming 官方 229 標題圖", url: https://images.hfyali.com/cherry/icon/jfVswt3J.png, checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/229/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-10
 ---

@@ -1,5 +1,7 @@
 ---
 name: Boom Boom Gold（LLAMA Games）
+seoTitle: "Boom Boom Gold（LLAMA Games）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "Boom Boom Gold（LLAMA Games）"
 originalName: Boom Boom Gold
 aliases: []
 relatedGames: [boom-boom-gold-bng]
@@ -29,5 +31,5 @@ sources:
   - { label: LLAMA Games 官方 Boom Boom Gold 遊戲圖, url: https://www.llamagames.com/logos/Boom-Boom-Gold.png, checkedAt: 2026-10-15 }
 demo: { status: not-verified, checkedAt: 2026-10-15, iframeStatus: not-tested, presentation: external, note: "The exact official page exposes a Play Demo control, but its destination has not yet been opened and same-game identity is therefore not asserted." }
 lastVerifiedAt: 2026-10-15
-updatedAt: 2026-10-15
+updatedAt: 2026-12-10
 ---
