@@ -8,7 +8,7 @@ const videos = items.filter(item => item.kind === 'video');
   <h2 id="gm-title">遊戲畫面與影片</h2>
   <div class="gm-grid">
     {images.map(item => <figure>
-      <button type="button" class="gm-image" data-image-id={item.id} data-image-type={item.imageType} aria-label={`放大${item.title}`}><img src={item.src} alt={item.alt} loading="lazy" /></button>
+      <button type="button" class="gm-image" data-image-id={item.id} data-image-type={item.imageType} aria-label={`放大${item.title}`}><img src={item.src} alt={item.alt} width={item.width} height={item.height} loading="lazy" /></button>
       <figcaption>
         <strong>{item.title}</strong>
         <small>{item.imageType}{item.imageType !== '完整盤面圖' && ' · 非完整盤面'}</small>
@@ -18,7 +18,7 @@ const videos = items.filter(item => item.kind === 'video');
         <small>內容核對：{item.checkedAt}</small>
       </figcaption>
       <dialog aria-label={`${item.title}放大`} data-dialog-id={item.id}>
-        <button type="button" class="gm-close">關閉圖片</button><img src={item.src} alt={item.alt} loading="lazy" />
+        <button type="button" class="gm-close">關閉圖片</button><img src={item.src} alt={item.alt} width={item.width} height={item.height} loading="lazy" />
       </dialog>
     </figure>)}
     {videos.map(item => <div class="gm-video">

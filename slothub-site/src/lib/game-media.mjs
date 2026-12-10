@@ -23,6 +23,8 @@ export function projectGameMedia(gameSlug, ids = [], data = registry, { localTes
     return [{ id: item.id, kind: item.kind, imageType: item.imageType, title: item.title,
       purpose: item.purpose, scopeNote: item.scopeNote, alt: item.alt,
       src: item.kind === 'image' ? item.src : undefined,
+      width: item.kind === 'image' ? item.width : undefined,
+      height: item.kind === 'image' ? item.height : undefined,
       source: { publisher: source.publisher, url: source.url },
       url: item.kind === 'video' ? item.url : undefined,
       playerUrl: item.presentation === 'click-to-load' ? vimeoPlayerUrl(item.videoId) : undefined,
