@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現或收集3個或更多SCATTER符號可觸發免費旋轉功能。 在回合期間，如果免費旋轉中出現或收集3 、4、5個或更多SCATTER符號，即可重新觸發功能並分別獲得5、10或15次額外免費旋轉。回合從 15 次免費旋轉開始；再觸發所需的 Scatter 必須在同一次免費旋轉中出現或收集，收集倍率會保留至回合結束。"
+freeGameTrigger: "同一轉出現或收集至少 3 個 Scatter，觸發 15 次免費旋轉。免費旋轉期間，同一轉出現或收集 3、4 或至少 5 個 Scatter，分別追加 5、10 或 15 次。收集倍率保留至回合結束。"
 name: Diamond Cascade™
 originalName: Diamond Cascade™
 aliases: [Diamond Cascade]
@@ -33,3 +33,5 @@ demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested, n
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
+
+本文採原廠遊戲內規則，先依賠付線計獎，再套用同色相鄰符號消除，每收集 20 個符號便隨機增加或相乘得獎倍率。原廠產品介紹與發行稿則描述群集派彩與固定增加 1 倍。
