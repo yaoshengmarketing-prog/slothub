@@ -7,7 +7,7 @@ relatedGames: ["big-catch-bonanza-perfect-haul-netgame"]
 provider: "netgame-entertainment"
 primaryType: "slots"
 subtypes: ["video-slots"]
-summary: "釣魚題材的 Bonus Buy 版本。遊戲內規則列為 5 軸 4 列，採 12 條賠線，並提供免費旋轉。"
+summary: "釣魚題材的 Bonus Buy 版本。採 12 條賠線。原廠單款規格列 5 軸 3 列，遊戲內規則列 5 軸 4 列，兩者的適用版本待確認。本作提供免費旋轉。"
 freeGameTrigger: "同一轉出現 3、4 或 5 個 Scatter，分別觸發 10、15 或 20 次免費旋轉。免費旋轉期間，第 2 至第 5 軸可出現漁夫 Wild，並收取同轉所有魚符號的金額。每累計落下 4 個漁夫 Wild，可獲得 10 次額外免費旋轉，最多追加 3 次，收集金額依序乘以 2、3、10 倍。額外場次在目前場次結束後開始。獎勵購買分別提供 10、15 或 20 次免費旋轉，所需金額為總投注的 90、165 或 260 倍。"
 rtp: 96.23
 maxWinMultiplier: 12000
@@ -28,6 +28,5 @@ sources: [{"label":"NetGame 官方 Big Catch Bonanza Bonus Buy 單款頁","url":
 demo: {"status":"not-verified","checkedAt":"2026-12-10","iframeStatus":"not-tested","note":"已核對原廠 Demo 啟動資料、遊戲識別碼與遊戲內規則，實際試玩畫面尚待核實。"}
 lastVerifiedAt: "2026-12-10"
 updatedAt: "2026-12-10"
-rows: 4
 volatilityNormalized: "high"
 ---
