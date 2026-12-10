@@ -1,6 +1,6 @@
 {
   "provider": "Play'n GO",
-  "harvestedAt": "2026-12-09",
+  "harvestedAt": "2026-12-10",
   "catalogSources": [
     "https://www.playngo.com/games"
   ],
@@ -22,7 +22,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -40,7 +41,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -58,7 +60,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -76,7 +79,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -94,7 +98,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -112,7 +117,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -130,7 +136,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -148,7 +155,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -166,7 +174,8 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
     },
     {
       "queueIds": [
@@ -184,12 +193,31 @@
       "demoUrl": null,
       "demoStatus": "not-verified",
       "zhNames": [],
-      "matchConfidence": "high"
+      "matchConfidence": "high",
+      "demoCheckedAt": "2026-12-10"
+    },
+    {
+      "queueIds": [
+        "Q05500"
+      ],
+      "officialName": "Buildin' Bucks",
+      "officialPageUrl": "https://www.playngo.com/games/buildin%27-bucks",
+      "officialImageUrl": "https://wsh4cfcctixmqqzl.public.blob.vercel-storage.com/games/673/hero-desktop/0-6382cdd0d80a9b25",
+      "officialImageSha256": "cdb1c2e2acffbfc720d1f2f7fd7360d2ad2040aafc73ac09546edd2e040c1729",
+      "officialCatalogId": "673",
+      "releaseDate": "2024-09-12",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [],
+      "matchConfidence": "high",
+      "matchNote": "含撇號的正式單款路徑回 HTTP 200，原廠識別資料與公告相符。繁中名稱待核對，本 PR 範圍限既有草稿。"
     }
   ],
   "unmatchedQueueIds": [
-    "Q05499",
-    "Q05500"
+    "Q05499"
   ],
   "attempts": [
     {
@@ -200,7 +228,8 @@
         "https://www.playngo.com/games/bug-party"
       ],
       "httpStatus": 404,
-      "demoStatus": "not-verified"
+      "demoStatus": "not-verified",
+      "recheckedAt": "2026-12-10"
     },
     {
       "queueId": "Q05500",
@@ -211,7 +240,11 @@
         "https://www.playngo.com/games/buildin-bucks-slot"
       ],
       "httpStatus": 404,
-      "demoStatus": "not-verified"
+      "demoStatus": "not-verified",
+      "matchedPageUrl": "https://www.playngo.com/games/buildin%27-bucks",
+      "matchedPageHttpStatus": 200,
+      "officialReleaseUrl": "https://www.playngo.com/post/buildin-bucks",
+      "recheckedAt": "2026-12-10"
     }
   ],
   "existingMatches": [
@@ -221,7 +254,8 @@
       "officialPageUrl": "https://www.playngo.com/games/book-of-dead",
       "siteSlug": "rich-wilde-and-the-book-of-dead",
       "matchConfidence": "high",
-      "matchNote": "原廠長名入口重導至 Book of Dead，現有頁亦以其為正式別名。"
+      "matchNote": "原廠長名入口重導至 Book of Dead，現有頁亦以其為正式別名。",
+      "recheckedAt": "2026-12-10"
     }
   ]
 }
