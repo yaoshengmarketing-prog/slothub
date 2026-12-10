@@ -34,7 +34,7 @@ function coreFeatures(game: Game) {
 
 function CompareArtwork({ game }: { game: Game }) {
   if (game.image) {
-    return <div className="compare-image"><img src={game.image.src} alt={game.image.alt} /></div>;
+    return <div className="compare-image"><img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} /></div>;
   }
   return <div className="compare-image compare-image-placeholder" role="img" aria-label={`${game.name} 尚無圖片`}>SH</div>;
 }

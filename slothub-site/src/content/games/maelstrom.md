@@ -23,7 +23,7 @@ bonusBuy: true
 minBet: 0.1
 maxBet: 1000
 releaseDate: 2026-08-14
-image: { src: /assets/games/maelstrom-hyper-play.webp, alt: Stake Engine 官方 Maelstrom 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/4807d3671147e918b5180f6f81452ae7fb799a459aceec98a1ce46f0824eecc3?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/maelstrom-hyper-play.webp, alt: "Hyper Play《Maelstrom》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/4807d3671147e918b5180f6f81452ae7fb799a459aceec98a1ce46f0824eecc3?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Maelstrom 同款頁, url: https://stake.com/casino/games/hyper-maelstrom, checkedAt: 2026-10-15 }

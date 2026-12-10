@@ -22,7 +22,7 @@ bonusFeatures: [Bonus, Super, Hidden, Doll, Multiplier Wilds, Ante, Feature Buy,
 bonusBuy: true
 minBet: 0.01
 maxBet: 1000
-image: { src: /assets/games/the-last-contestant-madlab-gaming.webp, alt: Stake Engine 官方 The Last Contestant 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/f53d938fbca7aba0f3547b0c25199f3aba0978b18348eb7d60ff6570c1df8f63?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/the-last-contestant-madlab-gaming.webp, alt: "MadLab Gaming《The Last Contestant》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/f53d938fbca7aba0f3547b0c25199f3aba0978b18348eb7d60ff6570c1df8f63?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 The Last Contestant 同款頁, url: https://stake.com/casino/games/madlabgaming-the-last-contestant, checkedAt: 2026-10-14 }
