@@ -18,7 +18,6 @@ maxWinLabelOriginal: "CQ9 game_equity maximum_win: 10000"
 features: [wild, free-spins, respins, multiplier]
 bonusFeatures: [Wild up to 5x per official news, Spin Again option, Burning Ball reward in Free Games]
 winMechanism: "ways-to-win"
-winCount: 243
 paylines: "243 Ways"
 image: { src: /assets/games/baseball-fever-cq9.jpg, alt: CQ9 Baseball Fever 官方橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/TMo6fwJE.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false

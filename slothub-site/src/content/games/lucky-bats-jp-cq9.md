@@ -15,7 +15,6 @@ volatilityNormalized: high
 features: ["free-spins","jackpot"]
 bonusFeatures: [Dragon Gate, Up to 100 Free Games, Up to 50x total-bet score described in official copy]
 winMechanism: "ways-to-win"
-winCount: 243
 paylines: "243 Ways"
 jackpotType: "other"
 image: { src: /assets/games/lucky-bats-jp-cq9.jpg, alt: CQ9 Lucky Bats JP 官方橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/IZCHs2VZ.jpg, retrievedAt: 2026-10-30 }

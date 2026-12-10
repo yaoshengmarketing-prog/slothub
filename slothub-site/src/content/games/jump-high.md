@@ -7,19 +7,13 @@ relatedGames: []
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "CQ9 Gaming 的 243 Ways 老虎機，Free Game 內的獎勵倍數按每場免費旋轉遞增；現行官方目錄列出 RTP 96.18%、High 波動與整局最高 5,000 倍，官方規則圖示為 5 軸 3 列盤面。"
+summary: "CQ9 Gaming 的 243 路老虎機。官方 Help 的規則圖示為 5 軸 3 列，免費遊戲的獎勵倍數按每次旋轉遞增。"
 freeGameTrigger: "5 個轉輪都出現金球時，觸發 12 場免費遊戲；5、6 或 7 顆金球時，獎勵倍數分別從 1、2 或 3 倍起，每場依序加 1、2 或 3 倍。免費遊戲中 5 個轉輪再次都出現金球，可再獲得 12 場。 5、6 或 7 顆金球對應的倍數上限分別為 50、100 或 150 倍，免費遊戲累計最多 50 場。"
 winMechanism: ways-to-win
 winCount: 243
 paylines: 243 Ways
 features: ["free-spins","multiplier","wild","scatter"]
 bonusFeatures: [243 Ways mechanic, Free Game, Accumulating Multiplier in Free Game]
-rtp: 96.18
-volatility: "high"
-volatilityOriginal: "High"
-volatilityNormalized: "high"
-maxWinMultiplier: 5000
-maxWinLabelOriginal: "CQ9 game_equity maximum_win: 5000"
 reels: "5"
 rows: 3
 image: { src: /assets/games/jump-high.png, alt: Jump High 官方遊戲目錄縮圖, sourceUrl: https://images.hfyali.com/cherry/icon/PCddPyrH.png, retrievedAt: 2026-08-29 }
@@ -32,7 +26,7 @@ sources:
   - { label: CQ9 Gaming 官方遊戲目錄, url: https://site.cq9gaming.com/en/games, checkedAt: 2026-08-29 }
   - { label: CQ9 Gaming 官方目錄縮圖（原始 200×200 PNG；未裁切、未轉檔）, url: https://images.hfyali.com/cherry/icon/PCddPyrH.png, checkedAt: 2026-12-10 }
   - {"label":"CQ9 Gaming 現行官方單款資料","url":"https://demo.cqgame.games/en/Game/Detail?game_id=52","checkedAt":"2026-12-10"}
-  - {"label":"CQ9 Gaming 官方單款目錄 API（數值、功能與圖片映射）","url":"https://gapi.cypghg.com/api/frontend/game/game_info?game_id=52","checkedAt":"2026-12-10"}
+  - {"label":"CQ9 官方單款 API（直接請求未回傳數值）","url":"https://gapi.cypghg.com/api/frontend/game/game_info?game_id=52","checkedAt":"2026-12-10"}
   - {"label":"CQ9 Gaming 官方遊戲規則","url":"https://help.cqgame.games/?gameid=52&language=en","checkedAt":"2026-12-10"}
   - {"label":"CQ9 Gaming 官方規則 API（觸發、追加場數與計分）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=52&lang=en","checkedAt":"2026-12-10"}
   - {"label":"CQ9 Gaming 官方規則盤面與中獎示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-10"}

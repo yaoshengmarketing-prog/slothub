@@ -692,11 +692,13 @@
   "restrictedRules": [
     {
       "url": "https://h5c.cqgame.games/h5/1010/app.js?dd3da33",
-      "status": 403
+      "status": 403,
+      "verification": "access-restricted; existing fields retained"
     },
     {
       "url": "https://h5c.cqgame.games/h5/230/js/app.24c95.js",
-      "status": 403
+      "status": 403,
+      "verification": "access-restricted; existing fields retained"
     }
   ],
   "sameNameCheck": "比對全站 name、originalName、displayNameZhHant，未找到其他 Provider 的完全同名遊戲。",
@@ -709,13 +711,6 @@
       "officialApiUrl": "https://gapi.cypghg.com/api/frontend/game/game_info?game_id=52",
       "checkedAt": "2026-12-10",
       "name": "Jump High",
-      "metrics": {
-        "rtp": "96.18",
-        "maximum_win": "5000",
-        "volatility": {
-          "en": "High"
-        }
-      },
       "catalogPresentTime": "2017-07-25 21:35:02",
       "catalogPresentTimeNote": "目錄排序用時間，不視為已核實發售日期；部分與官方新聞日期不同。",
       "ruleSource": "https://help.cqgame.games/api-proxy/frontend/help/?game_id=52&lang=en",
@@ -754,6 +749,17 @@
         "line_content": {
           "data": "<p>Player will win prize with any <span style='color:#ffff1a'>3</span> or more the same symbols appearing on the continuous reels from leftmost to right.</p>"
         }
+      },
+      "historicalMetrics": {
+        "rtp": "96.18",
+        "maximum_win": "5000",
+        "volatility": {
+          "en": "High"
+        }
+      },
+      "metricVerification": {
+        "status": "unverified",
+        "response": "TOKEN NOT EXIST"
       }
     },
     {
