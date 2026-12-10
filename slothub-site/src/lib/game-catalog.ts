@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { gameUrl } from './urls';
 import { dataTopicSearchTerms, featureLabels, featureSearchTerms, winMechanismLabels, winMechanismSearchTerms } from './taxonomy';
 import type { SearchItem } from './search.js';
+import { publicImageDimensions } from './public-image-dimensions';
 
 export type CatalogProvider = CollectionEntry<'providers'>;
 
@@ -20,7 +21,7 @@ export type GameCatalogItem = {
   primaryType: string;
   subtypes: string[];
   summary: string;
-  image?: { src: string; alt: string };
+  image?: { src: string; alt: string; width?: number; height?: number };
   rtp?: number;
   rtpVariants: number[];
   volatilityOriginal?: string;
@@ -138,13 +139,19 @@ export function projectPublishedGames(
     });
 }
 
-export async function loadPublishedGameCatalog() {
+export async function loadPublishedGameCatalog({ includeImageDimensions = false } = {}) {
   const [gameEntries, providerEntries] = await Promise.all([
     getCollection('games'),
     getCollection('providers'),
   ]);
   const providers = providerEntries.filter((provider) => provider.data.status === 'published');
-  return { games: projectPublishedGames(gameEntries, providers), providers };
+  const games = projectPublishedGames(gameEntries, providers);
+  if (includeImageDimensions) {
+    await Promise.all(games.map(async (game: GameCatalogItem) => {
+      if (game.image) Object.assign(game.image, await publicImageDimensions(game.image.src));
+    }));
+  }
+  return { games, providers };
 }
 
 export function toGameSearchItem(game: GameCatalogItem): SearchItem {

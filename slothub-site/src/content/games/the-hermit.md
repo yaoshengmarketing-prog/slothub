@@ -12,7 +12,7 @@ rtpVariants: [96.01]
 features: [bonus-buy]
 bonusFeatures: [Bonus Buy, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/the-hermit-comeback.webp, alt: Stake Engine 官方 The Hermit 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/4c773a394f4ec8d94040ab900f4f4f001a5624703ef44db57271f36f4ffcce21?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/the-hermit-comeback.webp, alt: "Comeback《The Hermit》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/4c773a394f4ec8d94040ab900f4f4f001a5624703ef44db57271f36f4ffcce21?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 The Hermit 同款頁, url: https://stake.com/casino/games/comeback-the-hermit, checkedAt: 2026-10-14 }
