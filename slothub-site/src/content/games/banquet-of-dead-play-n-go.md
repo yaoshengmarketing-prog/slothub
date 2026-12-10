@@ -10,7 +10,7 @@ summary: "Dead 系列作品以 Nitocris 女王墓室為主題，玩家沿著墓�
 features: ["scatter", "free-spins"]
 reels: "5"
 winMechanism: "paylines"
-freeGameTrigger: "一般給獎符號可觸發免費旋轉，並會隨機選出一般給獎符號作為免費旋轉中的特殊擴張符號，Scatter 不在選取範圍內。免費旋轉開始時給予 7 次，期間出現至少 3 個 Scatter 會再給予 3 次，最多共 25 次。"
+freeGameTrigger: "依原廠單款頁，一般給獎符號可啟動免費旋轉。獎勵會隨機選出一般給獎符號作為免費旋轉中的特殊擴張符號，Scatter 不在選取範圍內。免費旋轉開始時給予 7 次，期間出現至少 3 個 Scatter 會再給予 3 次，最多共 25 次。"
 bonusFeatures: ["Expanding Symbols 擴張符號", "Symbol Removal 符號移除", "Gamble Round 猜牌回合"]
 gameId: "728"
 image: {"src": "/assets/games/banquet-of-dead-play-n-go.webp", "alt": "Banquet of Dead 官方遊戲圖", "sourceUrl": "https://wsh4cfcctixmqqzl.public.blob.vercel-storage.com/games/728/hero-desktop/0-48ff0a7ff7b487e3", "retrievedAt": "2026-12-09"}
