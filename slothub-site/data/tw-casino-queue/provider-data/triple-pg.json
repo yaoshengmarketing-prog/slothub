@@ -1,0 +1,53 @@
+{
+  "provider": "QT:Triple PG",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://www.triple-pg.com/games/"
+  ],
+  "catalogStatus": {
+    "httpStatus": 403,
+    "detail": "原廠目錄直接 GET 回 HTTP 403，無可讀目錄。"
+  },
+  "games": [],
+  "unmatchedQueueIds": [
+    "Q06545",
+    "Q06546",
+    "Q06547"
+  ],
+  "attempts": [
+    {
+      "queueId": "Q06545",
+      "candidateTitle": "TPG 777",
+      "attempts": [
+        {
+          "url": "https://www.triple-pg.com/games/tpg-777/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06546",
+      "candidateTitle": "狂怒水牛",
+      "attempts": [
+        {
+          "url": "https://www.triple-pg.com/games/raging-buffalo/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06547",
+      "candidateTitle": "金石器時代",
+      "attempts": [
+        {
+          "url": "https://www.triple-pg.com/games/golden-stone-age/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    }
+  ],
+  "skipNote": "連續三筆出現查核卡點，依 README 換下一家。下一筆 Q06548。"
+}

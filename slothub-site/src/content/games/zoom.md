@@ -7,6 +7,7 @@ relatedGames: []
 provider: thunderkick
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
+playSummary: "落下 Zoom 符號會觸發重轉，展開 Zoom 區域並顯示巨型符號。原廠也提到多個 Zoom 符號可進一步擴展畫面效果。"
 summary: Thunderkick 的 6×4、64 Pay Ways 老虎機；官方頁記錄 96.2% RTP、Low 波動度，以及由 Zoom 符號觸發的 Respin、Zoom area 與 Giant Symbol。
 rtp: 96.2
 volatility: low
@@ -29,5 +30,5 @@ sources:
   - { label: Thunderkick 官方 Zoom Banner（未裁切）, url: https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_zoom.jpg, checkedAt: 2026-09-16 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.thunderkick.com/games/zoom/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-16
-updatedAt: 2026-09-16
+updatedAt: 2026-12-09
 ---
