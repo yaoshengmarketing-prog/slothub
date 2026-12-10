@@ -20,7 +20,7 @@ winMechanism: cluster-pays
 features: [cascading, free-spins, scatter, multiplier, bonus-buy]
 bonusFeatures: [Free Spins, Cluster Multipliers, Ante Bet, Bonus Buy, Volatility Switch]
 bonusBuy: true
-image: { src: /assets/games/supersize-sidequest-studios.webp, alt: Stake Engine 官方 Supersize 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/65f1bc177f65e47a2008f528e78509bd9ef06d7956940883d11f896f6b526825?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/supersize-sidequest-studios.webp, alt: "Sidequest Studios《Supersize》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/65f1bc177f65e47a2008f528e78509bd9ef06d7956940883d11f896f6b526825?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Supersize 同款頁, url: https://stake.com/casino/games/sidequest-supersize, checkedAt: 2026-10-14 }

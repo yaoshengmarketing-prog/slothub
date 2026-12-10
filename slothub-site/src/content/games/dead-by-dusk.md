@@ -23,7 +23,7 @@ bonusFeatures: [Expanding Wilds, Free Spins, VS Symbol Multipliers, Bonus Buy, V
 bonusBuy: true
 minBet: 0.10
 maxBet: 1000
-image: { src: /assets/games/dead-by-dusk-high-noon-studios.webp, alt: Stake Engine Dead by Dusk 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/b5afc9d037fef7c0f00103509773d07bbabbfe115830270e3be9b205bf7f85ee?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/dead-by-dusk-high-noon-studios.webp, alt: "High Noon Studios《Dead by Dusk》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/b5afc9d037fef7c0f00103509773d07bbabbfe115830270e3be9b205bf7f85ee?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: High Noon Studios 官方 Dead by Dusk 遊戲頁, url: https://highnoonstudios.io/games/dead-by-dusk, checkedAt: 2026-10-18 }
