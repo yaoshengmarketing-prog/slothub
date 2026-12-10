@@ -1,0 +1,69 @@
+{
+  "provider": "Galaxsys",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://galaxsys.co/games/",
+    "https://galaxsys.co/games/demo/",
+    "https://galaxsys.co/games/all/all/"
+  ],
+  "catalogAccess": {
+    "status": "source-geo-blocked",
+    "httpStatus": 403,
+    "fullCatalogCompared": false,
+    "note": "官網遊戲目錄、Demo 目錄、sitemap 與單款頁均受限，未將候選索引當作已完成目錄收集。"
+  },
+  "games": [
+    {
+      "queueIds": [
+        "Q02674"
+      ],
+      "officialName": "Olympian Legends",
+      "officialPageUrl": "https://galaxsys.co/games/Olympian-Legends/",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "奧林匹斯傳奇"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "目錄索引中的名稱只能作為候選。原廠單款頁直連 HTTP 403，尚未核實 Game ID、圖片及版本；Demo not-verified。"
+    },
+    {
+      "queueIds": [
+        "Q02675"
+      ],
+      "officialName": "Guardians of Glory",
+      "officialPageUrl": "https://galaxsys.co/games/Guardians-of-Glory/",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "榮耀守護者"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "目錄索引中的名稱只能作為候選。原廠單款頁直連 HTTP 403，尚未核實 Game ID、圖片及版本；Demo not-verified。"
+    },
+    {
+      "queueIds": [
+        "Q02676"
+      ],
+      "officialName": "Gates of Asgard: Nine Realms",
+      "officialPageUrl": "https://galaxsys.co/games/Gates-of-Asgard%3A-Nine-Realms/",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "阿斯加德之門"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "目錄索引中的名稱只能作為候選。原廠單款頁直連 HTTP 403，尚未核實 Game ID、圖片及版本；Demo not-verified。"
+    }
+  ],
+  "skipNote": "Q02674、Q02675、Q02676 連續三筆 source-geo-blocked。原廠候選單款頁皆回 HTTP 403，未核實官方圖與版本，依佇列規則換下一家。"
+}
