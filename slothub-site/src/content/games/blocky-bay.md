@@ -11,7 +11,7 @@ rtp: 96.07
 rtpVariants: [96.07]
 features: [cascading, bonus-buy]
 bonusBuy: true
-image: { src: /assets/games/blocky-bay-true-labs.webp, alt: Stake 平台 Blocky Bay 同款遊戲圖, sourceUrl: "https://mediumrare.imgix.net/7dfd06803433c58ad1b99b8c544e8dd81bf8c2514dd4e2ec657a66976177c69d?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/blocky-bay-true-labs.webp, alt: "True Labs《Blocky Bay》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/7dfd06803433c58ad1b99b8c544e8dd81bf8c2514dd4e2ec657a66976177c69d?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Blocky Bay 同款頁, url: https://stake.com/casino/games/truelabs-blocky-bay, checkedAt: 2026-10-15 }
