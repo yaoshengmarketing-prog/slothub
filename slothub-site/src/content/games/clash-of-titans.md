@@ -23,7 +23,7 @@ bonusBuy: true
 minBet: 0.1
 maxBet: 1000
 releaseDate: 2026-05-04
-image: { src: /assets/games/clash-of-titans-black-coffee-studios.webp, alt: Stake Engine 官方 Clash of Titans 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/6b73e75079d776da8bb951719ccbe190137725b40ce1f5c3405953477f64034b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/clash-of-titans-black-coffee-studios.webp, alt: "Black Coffee Studios《Clash of Titans》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/6b73e75079d776da8bb951719ccbe190137725b40ce1f5c3405953477f64034b?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Clash of Titans 同款頁, url: https://stake.com/casino/games/blackcoffeestudios-clash-of-titans, checkedAt: 2026-10-14 }

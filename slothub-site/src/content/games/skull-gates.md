@@ -23,7 +23,7 @@ bonusBuy: true
 minBet: 0.1
 maxBet: 1000
 releaseDate: 2026-08-07
-image: { src: /assets/games/skull-gates-glass-cannon.webp, alt: Stake Engine 官方 Skull Gates 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/2a90bda7fbd8f24d2ce36883dc9fda5baa7386024f05340eb68ead458add507a?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/skull-gates-glass-cannon.webp, alt: "Glass Cannon《Skull Gates》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/2a90bda7fbd8f24d2ce36883dc9fda5baa7386024f05340eb68ead458add507a?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Skull Gates 同款頁, url: https://stake.com/casino/games/glasscannon-skull-gates, checkedAt: 2026-10-14 }
