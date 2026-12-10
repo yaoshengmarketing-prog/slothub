@@ -23,7 +23,7 @@ bonusBuy: true
 minBet: 0.01
 maxBet: 500
 releaseDate: 2026-09-11
-image: { src: /assets/games/haunted-duels-evoslot.webp, alt: Stake Engine 官方 Haunted Duels 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/bf3eee6b406b314845f332040481b56941fe36981b4e71d90490e5ae8b04d426?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/haunted-duels-evoslot.webp, alt: "Evoslot《Haunted Duels》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/bf3eee6b406b314845f332040481b56941fe36981b4e71d90490e5ae8b04d426?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Haunted Duels 同款頁, url: https://stake.com/casino/games/evoslot-haunted-duels, checkedAt: 2026-10-14 }

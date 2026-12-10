@@ -11,7 +11,7 @@ rtp: 96.7
 rtpVariants: [96.7]
 features: [bonus-buy]
 bonusBuy: true
-image: { src: /assets/games/druids-brew-2-ornate-square.webp, alt: Stake 平台 Druids Brew 2 同款遊戲圖, sourceUrl: "https://mediumrare.imgix.net/5f3a629739d663a8345169cce95c6f461ceb2dba71a142ea95fc053f274169b2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/druids-brew-2-ornate-square.webp, alt: "Ornate Square《Druids Brew 2》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/5f3a629739d663a8345169cce95c6f461ceb2dba71a142ea95fc053f274169b2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Ornate Square 官方網站遊戲列表, url: https://ornatesquare.com/, checkedAt: 2026-10-18 }
