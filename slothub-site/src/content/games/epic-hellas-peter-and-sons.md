@@ -9,7 +9,7 @@ primaryType: "slots"
 subtypes: ["video-slots"]
 summary: "原廠以古希臘為題，採固定賠線，並列出 Hold & Win 功能。"
 playSummary: "免費旋轉會放大第 2、3、4 軸。中間輪軸的特殊大型符號可增加免費旋轉次數，或啟動金幣獎勵遊戲。"
-freeGameTrigger: "金幣達到門檻時啟動金幣獎勵遊戲，起始有 3 次重轉。每出現一枚新金幣，重轉計數便會重設。"
+freeGameTrigger: "出現 Scatter 符號可觸發 5 次免費旋轉。"
 rtp: 96.15
 volatility: "high"
 volatilityOriginal: "HIGH"
@@ -35,3 +35,5 @@ demo: {"status": "not-verified", "checkedAt": "2026-12-10", "iframeStatus": "not
 lastVerifiedAt: "2026-12-10"
 updatedAt: "2026-12-10"
 ---
+
+**金幣重轉**　金幣達到門檻時啟動金幣獎勵遊戲，起始有 3 次重轉。每出現一枚新金幣，重轉計數便會重設。

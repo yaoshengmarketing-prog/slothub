@@ -32,4 +32,7 @@ sources: [{"label": "Peter & Sons 官方 Kaiser 單款頁", "url": "https://pete
 demo: {"status": "not-verified", "checkedAt": "2026-12-10", "iframeStatus": "not-tested", "note": "原廠同款試玩入口回應 HTTP 200，仍待核實遊戲畫面。"}
 lastVerifiedAt: "2026-12-10"
 updatedAt: "2026-12-10"
+maxWinLabelOriginal: "2,000x"
 ---
+
+原廠單款頁的 Max Payout 欄列 2,000 倍，遊戲介紹則列 2,333 倍。本站採 Max Payout 欄的數值。
