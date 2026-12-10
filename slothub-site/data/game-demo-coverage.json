@@ -1,12 +1,12 @@
 {
   "version": 2,
   "generatedAt": "2026-12-02T16:22:33.070Z",
-  "checkedAt": "2026-12-05",
-  "gameCount": 1987,
+  "checkedAt": "2026-12-09",
+  "gameCount": 1988,
   "providerCount": 373,
-  "sourcePageCount": 4246,
+  "sourcePageCount": 4249,
   "counts": {
-    "not-verified": 768,
+    "not-verified": 769,
     "available": 1215,
     "access-restricted": 4
   },
@@ -55067,6 +55067,25 @@
         }
       ],
       "evidence": "Official same-game entry: redirect HTTP 302; destination playback not checked."
+    },
+    {
+      "slug": "three-musketeers-simpleplay",
+      "name": "Three Musketeers",
+      "provider": "simpleplay",
+      "status": "not-verified",
+      "checkedAt": "2026-12-09",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.simpleplay.com/Slot/Three-Musketeers",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A045/en-US/desktop",
+          "httpStatus": 302
+        }
+      ],
+      "evidence": "Official detail identified the same game by EG-SLOT-A045. Its demo launcher returned HTTP 302. Playable screen not verified."
     }
   ]
 }
