@@ -20,6 +20,10 @@ paylines: "1 line"
 features: [multiplier]
 minBet: 0.25
 maxBet: 45
+bonusFeatures:
+  - "官方完整功能章節列出 Ingot Bet 與倍率軸，未列免費旋轉。Ingot Bet 1 不啟用倍率軸，Ingot Bet 2 可出現 x1 或 x2，Ingot Bet 3 可出現 x1、x2 或 x3，套用於該次得獎金額。"
+  - "本次回查的官方單款頁列 RTP 95.35%，官方 Game Information PDF 的介紹與總覽表則列 94.14%。本頁保留 PDF 版本的既有 94.14%，兩者的版本對應尚未確認，故不填 RTP 變體清單。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.25 至 45.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "24"
 image: { src: /assets/games/win-win-won-pg-soft.png, alt: "PG SOFT Win Win Won 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/9c696452-4280-4bda-813b-3e2f1d479991.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

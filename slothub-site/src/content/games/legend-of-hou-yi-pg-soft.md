@@ -20,6 +20,9 @@ paylines: "30 lines"
 features: [free-spins, wild, scatter, multiplier]
 minBet: 0.3
 maxBet: 150
+bonusFeatures:
+  - "免費旋轉期間不會出現 Scatter，因此不以 Scatter 再次觸發免費旋轉。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 150.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "34"
 image: { src: /assets/games/legend-of-hou-yi-pg-soft.png, alt: "PG SOFT Legend of Hou Yi 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/70877e60-6c00-4a72-8067-fb3be5dd8942.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

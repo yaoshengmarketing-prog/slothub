@@ -17,6 +17,9 @@ rows: 6
 features: [cascading, respins]
 minBet: 0.3
 maxBet: 750
+bonusFeatures:
+  - "本作採 6 × 6 寶石盤面。當 Respin Gem 出現且沒有其他可結算的得獎組合時，盤面上的寶石會移除，再補入新寶石；這是重轉機制，並非 Scatter 觸發的免費旋轉。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 750.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "2"
 image: { src: /assets/games/gem-saviour-pg-soft.png, alt: "PG SOFT Gem Saviour 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/e723e07e-6c22-4a94-8f48-6d4d15946950.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

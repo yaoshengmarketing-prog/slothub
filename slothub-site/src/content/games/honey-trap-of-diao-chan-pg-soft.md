@@ -20,6 +20,9 @@ paylines: "30 lines"
 features: [free-spins, wild, scatter, multiplier]
 minBet: 0.3
 maxBet: 30
+bonusFeatures:
+  - "免費旋轉期間不會出現 Scatter。貂蟬模式的 Wild 會擴展至整軸；董卓模式出現 Wild 時，該次獎金會套用倍率。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 30.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "1"
 image: { src: /assets/games/honey-trap-of-diao-chan-pg-soft.png, alt: "PG SOFT Honey Trap of Diao Chan 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/32ec9501-c19f-4eb3-bdcd-7bfd9e80888d.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

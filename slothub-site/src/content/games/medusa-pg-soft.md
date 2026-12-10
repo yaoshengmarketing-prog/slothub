@@ -1,6 +1,7 @@
 ---
 name: "Medusa"
 originalName: "Medusa"
+displayNameZhHant: "Medusa（PG SOFT）"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
@@ -20,6 +21,11 @@ paylines: "30 lines"
 features: [free-spins, wild, scatter]
 minBet: 0.3
 maxBet: 150
+bonusFeatures:
+  - "免費旋轉中，轉軸旋轉時可能在第 2、3、4 軸加入 3 個 Wild。Medusa 與 Poseidon 符號會累積至特殊能量條，達成里程碑後另給獎勵。"
+  - "官方單款頁及 PDF 介紹段均列 RTP 95.29%，但同份 PDF 的總覽表列 96.29%。本頁保留與官方單款頁一致的 95.29%，尚不把這項文件差異視為已確認的 RTP 版本。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 150.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
+  - "本站另收錄 Medusa（JILI Games），與本頁的 PG SOFT 作品為不同遊戲。"
 gameId: "7"
 image: { src: /assets/games/medusa-pg-soft.png, alt: "PG SOFT Medusa 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/1d618b78-04f1-4033-ac90-0e6059bd9c98.png", retrievedAt: 2026-11-01 }
 seoTitle: "Medusa（PG SOFT）｜玩法與官方資料｜Slot Hub"

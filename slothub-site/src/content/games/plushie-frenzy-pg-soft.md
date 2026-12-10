@@ -20,6 +20,10 @@ paylines: "30 lines"
 features: [free-spins, wild, scatter, respins, sticky-symbols]
 minBet: 0.3
 maxBet: 300
+bonusFeatures:
+  - "第 2、3、4 軸出現 3 個 Scatter，會啟動獎勵功能，開始時給予 10 次免費旋轉。玩家選擇 3 種不同玩偶後，這些玩偶符號會在免費旋轉中轉為 Wild；此獎勵功能可以再次觸發。"
+  - "Plushie Respin 則是另一項功能，可能在沒有中獎、也沒有 Scatter 的旋轉隨機觸發。選定玩偶會保留在原位並進行重轉，直到沒有新的玩偶出現；此功能不能再次觸發，也不在免費旋轉中啟動。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 300.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "25"
 image: { src: /assets/games/plushie-frenzy-pg-soft.png, alt: "PG SOFT Plushie Frenzy 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/a707340a-23c1-44d8-ad74-25798211dc8c.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false

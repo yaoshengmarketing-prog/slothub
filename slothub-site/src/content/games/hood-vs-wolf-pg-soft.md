@@ -20,6 +20,9 @@ paylines: "30 lines"
 features: [free-spins, wild]
 minBet: 0.3
 maxBet: 375
+bonusFeatures:
+  - "兩種角色功能均進行 3 回合猜拳。Wolf 每贏 1 回合獲得的免費旋轉，每次有 1 個隨機框格；Hood 每贏 1 回合獲得的免費旋轉，每次有 5 個隨機框格。符合條件的符號落入框格時，會產生或轉換 Wild。"
+  - "官方 Game Information 的預設投注範圍為 EUR 0.30 至 375.00，本頁最低與最高投注欄位依此填寫，並非新臺幣金額。"
 gameId: "18"
 image: { src: /assets/games/hood-vs-wolf-pg-soft.png, alt: "PG SOFT Hood vs Wolf 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/6156447d-0627-413f-9ae9-7d2b2cd29f43.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
