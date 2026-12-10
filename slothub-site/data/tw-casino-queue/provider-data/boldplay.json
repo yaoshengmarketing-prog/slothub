@@ -1,0 +1,643 @@
+{
+  "provider": "Boldplay",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://www.boldplay.com/games",
+    "https://www.boldplay.com/sitemap.xml",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=1&perPage=20",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=2&perPage=20",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=3&perPage=20",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=4&perPage=20",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=5&perPage=20",
+    "https://www.boldplay.com/doclify/documents/paginated?q=%5B%5B%22sys.collection%22%2C%22eq%22%2C%22games%22%5D%2C%5B%22isHidden%22%2C%22not%22%2Ctrue%5D%5D&order=%5B%5B%22position%22%2C%22desc%22%5D%5D&include=%5B%22game.category%22%5D&page=6&perPage=20"
+  ],
+  "catalogAudit": {
+    "pages": 6,
+    "listed": 112,
+    "distinct": 112,
+    "queueRowsCompared": 6,
+    "method": "原廠站內前端使用的免登入 GET，逐頁保存公開顯示條目，排除隱藏資料。"
+  },
+  "catalog": [
+    {
+      "officialName": "Gold Digger",
+      "officialPageUrl": "https://www.boldplay.com/games/gold-digger",
+      "catalogId": "02zL4lzTvDbfGVpfm1HTRC"
+    },
+    {
+      "officialName": "Football Legend",
+      "officialPageUrl": "https://www.boldplay.com/games/football-legend",
+      "catalogId": "02zL5RqGVwgBuCZJ0lweNx"
+    },
+    {
+      "officialName": "Looking For Gophers",
+      "officialPageUrl": "https://www.boldplay.com/games/looking-for-gophers",
+      "catalogId": "02zL4nJDYKkUBa4Uw8XXBZ"
+    },
+    {
+      "officialName": "Dino Days",
+      "officialPageUrl": "https://www.boldplay.com/games/dino-days",
+      "catalogId": "02xiVRJRCMfaDmQF0BTjZv"
+    },
+    {
+      "officialName": "Toy Box",
+      "officialPageUrl": "https://www.boldplay.com/games/toy-box",
+      "catalogId": "02vntok4dIYVXO3yB9HigF"
+    },
+    {
+      "officialName": "Sweet Splash",
+      "officialPageUrl": "https://www.boldplay.com/games/sweet-splash",
+      "catalogId": "02vPDtfA6tmUEmEQr2O2dy"
+    },
+    {
+      "officialName": "80 Day Escapade",
+      "officialPageUrl": "https://www.boldplay.com/games/80-day-escapade",
+      "catalogId": "02vE1r4HQb8RLSubiL2RRr"
+    },
+    {
+      "officialName": "Lucky Cushions",
+      "officialPageUrl": "https://www.boldplay.com/games/lucky-cushions",
+      "catalogId": "02vE1lGXVBp9Xo74GbasDK"
+    },
+    {
+      "officialName": "Paddy's Pints",
+      "officialPageUrl": "https://www.boldplay.com/games/paddys-pints",
+      "catalogId": "02vE1d3HHEMo0xq273Zvsn"
+    },
+    {
+      "officialName": "Three Card Poker",
+      "officialPageUrl": "https://www.boldplay.com/games/three-card-poker",
+      "catalogId": "02vE1YQzMF1o6cy8XvCvKI"
+    },
+    {
+      "officialName": "Wood Dragon",
+      "officialPageUrl": "https://www.boldplay.com/games/wood-dragon",
+      "catalogId": "02vC6dfhD95iQWQK2l5U4Q"
+    },
+    {
+      "officialName": "Icy Cool",
+      "officialPageUrl": "https://www.boldplay.com/games/icy-cool",
+      "catalogId": "02ufqN1R8Evwjm6PUwDgNL"
+    },
+    {
+      "officialName": "Brute Force",
+      "officialPageUrl": "https://www.boldplay.com/games/brute-force",
+      "catalogId": "02uVYXHkjWajMHg5uuabgg"
+    },
+    {
+      "officialName": "Cam Carter and the Wheel of Wonder",
+      "officialPageUrl": "https://www.boldplay.com/games/camcarterww",
+      "catalogId": "02tfjjwajFiesIw8K9pvFJ"
+    },
+    {
+      "officialName": "Splatzz",
+      "officialPageUrl": "https://www.boldplay.com/games/splatzz",
+      "catalogId": "02tKz8mJoaNR69HNphBFGC"
+    },
+    {
+      "officialName": "Speed Heist",
+      "officialPageUrl": "https://www.boldplay.com/games/speed-heist",
+      "catalogId": "02tHbwWAHXgQ7TLTYZg0QW"
+    },
+    {
+      "officialName": "Cakeshop Cascade",
+      "officialPageUrl": "https://www.boldplay.com/games/cakeshop-cascade",
+      "catalogId": "02tGVFOfIssrCrTuqSBc9V"
+    },
+    {
+      "officialName": "9 Planet Shockers™",
+      "officialPageUrl": "https://www.boldplay.com/games/9planetshockers",
+      "catalogId": "02i5uUFpxfu2sDWlzvBn2Y"
+    },
+    {
+      "officialName": "American Roulette",
+      "officialPageUrl": "https://www.boldplay.com/games/aroulette",
+      "catalogId": "02siBaGh3xgYEb6Dx2Jb1n"
+    },
+    {
+      "officialName": "Surfing Beauties Video Bingo",
+      "officialPageUrl": "https://www.boldplay.com/games/surfing-beauties-vb",
+      "catalogId": "02r0zC0PAeMqyMP4mGZmt6"
+    },
+    {
+      "officialName": "Warriors & Warlocks",
+      "officialPageUrl": "https://www.boldplay.com/games/warriors-and-warlocks",
+      "catalogId": "02roQa7PpjzUl5bENOZmXQ"
+    },
+    {
+      "officialName": "Cyborg City",
+      "officialPageUrl": "https://www.boldplay.com/games/cyborg-city",
+      "catalogId": "02roQJpBIaWxqeyzMwCWS1"
+    },
+    {
+      "officialName": "Biker Santa: Bells Angels",
+      "officialPageUrl": "https://www.boldplay.com/games/biker-santa-bells-angels",
+      "catalogId": "02qWm42JSi8pk4wB2JLb0P"
+    },
+    {
+      "officialName": "Wildscapes",
+      "officialPageUrl": "https://www.boldplay.com/games/wildscapes",
+      "catalogId": "02qWlvcaOXPgBaZpcPOhUS"
+    },
+    {
+      "officialName": "Holmes & Moriarty",
+      "officialPageUrl": "https://www.boldplay.com/games/holmes-and-moriarty",
+      "catalogId": "02qWlrmnbuW9gBdWWCb8ar"
+    },
+    {
+      "officialName": "Cam Carter and the Cursed Caves",
+      "officialPageUrl": "https://www.boldplay.com/games/cam-carter-cursed-caves",
+      "catalogId": "02qLFnVdy2xCsGahzUVP6A"
+    },
+    {
+      "officialName": "Surfing Beauties",
+      "officialPageUrl": "https://www.boldplay.com/games/surfing-beauties",
+      "catalogId": "02mtN7BJbBbi36FanKpvnD"
+    },
+    {
+      "officialName": "Classic Spins",
+      "officialPageUrl": "https://www.boldplay.com/games/classic-spins",
+      "catalogId": "02mtNOHbkQzIkoPuTBpJaq"
+    },
+    {
+      "officialName": "Star Dragon",
+      "officialPageUrl": "https://www.boldplay.com/games/star-dragon",
+      "catalogId": "02mtPzbJjgmpjRs0zbX05y"
+    },
+    {
+      "officialName": "Silver Hook",
+      "officialPageUrl": "https://www.boldplay.com/games/silver-hook",
+      "catalogId": "02mtNgldl1Bsur5iHupmam"
+    },
+    {
+      "officialName": "Reef Adventures",
+      "officialPageUrl": "https://www.boldplay.com/games/reef-adventures",
+      "catalogId": "02mtQX5KuQeBut5F6S9BHN"
+    },
+    {
+      "officialName": "White Buffalo Miracles",
+      "officialPageUrl": "https://www.boldplay.com/games/white-buffalo-miracles",
+      "catalogId": "02mtNT0huoAxA6IXLoSe7K"
+    },
+    {
+      "officialName": "Mad Scientist",
+      "officialPageUrl": "https://www.boldplay.com/games/mad-scientist",
+      "catalogId": "02mtQObN3argjhaSJLgOX4"
+    },
+    {
+      "officialName": "Carnaval do Rio",
+      "officialPageUrl": "https://www.boldplay.com/games/carnaval-do-rio",
+      "catalogId": "02mtNBiSEJTcyQP0AtPjko"
+    },
+    {
+      "officialName": "Queen Hera",
+      "officialPageUrl": "https://www.boldplay.com/games/queen-hera",
+      "catalogId": "02mtQTKeRR5wcGBDZKnihf"
+    },
+    {
+      "officialName": "Tiger Fortune",
+      "officialPageUrl": "https://www.boldplay.com/games/tiger-fortune",
+      "catalogId": "02mtQIKzdH5GR2DehUNe8u"
+    },
+    {
+      "officialName": "Dark Potions",
+      "officialPageUrl": "https://www.boldplay.com/games/dark-potions",
+      "catalogId": "02mtQCwC2FZvGkXbTOXtSa"
+    },
+    {
+      "officialName": "Wild Joker",
+      "officialPageUrl": "https://www.boldplay.com/games/wild-joker",
+      "catalogId": "02mtPVLQgtHBZVA6hT72HU"
+    },
+    {
+      "officialName": "Bow Wow™",
+      "officialPageUrl": "https://www.boldplay.com/games/bowwow",
+      "catalogId": "02mqdcGmAiIq5ZS05dXvmr"
+    },
+    {
+      "officialName": "10-Hand Video Poker",
+      "officialPageUrl": "https://www.boldplay.com/games/video-poker",
+      "catalogId": "02njzhq0AQAUVNLOW5YV7B"
+    },
+    {
+      "officialName": "Mummified Mysteries™",
+      "officialPageUrl": "https://www.boldplay.com/games/mummified-mysteries",
+      "catalogId": "02mtNl6AfZlsfUTs7ZwVpo"
+    },
+    {
+      "officialName": "Pretty Diamonds™",
+      "officialPageUrl": "https://www.boldplay.com/games/prettydiamonds",
+      "catalogId": "02m34PYnX1625Lz01lX5iP"
+    },
+    {
+      "officialName": "Creatures of Atlantis™",
+      "officialPageUrl": "https://www.boldplay.com/games/creatures-of-atlantis",
+      "catalogId": "02lzkQ25SPSKjedPxUx27E"
+    },
+    {
+      "officialName": "Swift Blades™",
+      "officialPageUrl": "https://www.boldplay.com/games/swiftblades",
+      "catalogId": "02m349wCG8HuE3W8BPj0Wj"
+    },
+    {
+      "officialName": "1 Don House Supersweep™",
+      "officialPageUrl": "https://www.boldplay.com/games/1donhousesupersweep",
+      "catalogId": "02kaSEUKxyShrzsRw44VIw"
+    },
+    {
+      "officialName": "Knights of Alturia™",
+      "officialPageUrl": "https://www.boldplay.com/games/knightsofalturia",
+      "catalogId": "02kaQxAT09gySZgnNWqLvb"
+    },
+    {
+      "officialName": "Toro Bravo™",
+      "officialPageUrl": "https://www.boldplay.com/games/torobravo",
+      "catalogId": "02kaRjBILSSyL83bZ6BuIp"
+    },
+    {
+      "officialName": "Arriba™",
+      "officialPageUrl": "https://www.boldplay.com/games/arriba",
+      "catalogId": "02kaRp9nZZKIwrZu5aaCGA"
+    },
+    {
+      "officialName": "Wood Dragon Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/wood-dragon-scratch",
+      "catalogId": "02vO97QhN3ZI5grF0RP4dy"
+    },
+    {
+      "officialName": "Gold Saloon Superpot™",
+      "officialPageUrl": "https://www.boldplay.com/games/goldsaloonsuperpot",
+      "catalogId": "02kaRX27xwmXseAaC8Z1Uq"
+    },
+    {
+      "officialName": "Gold Metal Ox™",
+      "officialPageUrl": "https://www.boldplay.com/games/goldmetalox",
+      "catalogId": "02kaRNc1euUK1txiKRQXTG"
+    },
+    {
+      "officialName": "Shinobi Supersweep™",
+      "officialPageUrl": "https://www.boldplay.com/games/shinobi",
+      "catalogId": "02jsA5H6WxEBxtKczxxbaw"
+    },
+    {
+      "officialName": "Aapo's Quest™",
+      "officialPageUrl": "https://www.boldplay.com/games/aaposquest",
+      "catalogId": "02iXxCnnfQrfzSeecLDSDp"
+    },
+    {
+      "officialName": "Icy Cool Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/icy-cool-scratch",
+      "catalogId": "02ufqY842ano8BN5rYj57t"
+    },
+    {
+      "officialName": "500 BC Sparta Supersweep™",
+      "officialPageUrl": "https://www.boldplay.com/games/500bcsparta",
+      "catalogId": "02kaQZU3t4iUQa5wLbTPUv"
+    },
+    {
+      "officialName": "Book of Amduat™",
+      "officialPageUrl": "https://www.boldplay.com/games/bookofamduat",
+      "catalogId": "02i9VepEg5ytBJxnFjZ0LB"
+    },
+    {
+      "officialName": "Brute Force Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/brute-force-scratch",
+      "catalogId": "02ufoiDNHdW2yUfeh0RPCv"
+    },
+    {
+      "officialName": "Cam Carter and the Wheel of Wonder Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/camcarterww-scratch",
+      "catalogId": "02u4fTNaQWIusqXCsdD4bO"
+    },
+    {
+      "officialName": "Splatzz Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/splatzz-scratch",
+      "catalogId": "02tz5ln43vVudB4cKYylb7"
+    },
+    {
+      "officialName": "Swan House™",
+      "officialPageUrl": "https://www.boldplay.com/games/swanhouse",
+      "catalogId": "02iXQKcYyYbj3vc2PJk5s6"
+    },
+    {
+      "officialName": "Speed Heist Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/speed-heist-scratch",
+      "catalogId": "02tKz0cYQ6VVc1clFtisx9"
+    },
+    {
+      "officialName": "Eirik the Viking™",
+      "officialPageUrl": "https://www.boldplay.com/games/eiriktheviking",
+      "catalogId": "02js6FVAWo0OGBVtsADpaF"
+    },
+    {
+      "officialName": "Cakeshop Cascade Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/cakeshop-cascade-scratch",
+      "catalogId": "02tHasV2CcxNp1QbldMas5"
+    },
+    {
+      "officialName": "Fruit Bar™",
+      "officialPageUrl": "https://www.boldplay.com/games/fruitbar",
+      "catalogId": "02js74RNtrNrVp6d25JkvZ"
+    },
+    {
+      "officialName": "Warriors & Warlocks Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/warriors-and-warlocks-scratch",
+      "catalogId": "02roQdmlZ2a5SlxUeO9nFD"
+    },
+    {
+      "officialName": "Cyborg City Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/cyborg-city-scratch",
+      "catalogId": "02roQYwRWLJlFCJGiEzMy3"
+    },
+    {
+      "officialName": "Biker Santa: Bells Angels Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/bells-angels-scratch",
+      "catalogId": "02qWm54pyqTM3ZTKaHY05R"
+    },
+    {
+      "officialName": "European Roulette",
+      "officialPageUrl": "https://www.boldplay.com/games/eroulette",
+      "catalogId": "02js7uYFnPTlWprFIwjDZD"
+    },
+    {
+      "officialName": "Wildscapes Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/wildscapes-scratch",
+      "catalogId": "02qWlz4dsXZKUdQIRzmaMR"
+    },
+    {
+      "officialName": "Holmes & Moriarty Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/holmes-and-moriarty-scratch",
+      "catalogId": "02qWltI6hnOQCguVw0azbQ"
+    },
+    {
+      "officialName": "Cam Carter and the Cursed Caves Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/cam-carter-cursed-caves-scratch",
+      "catalogId": "02qLFofanUisJXoydhWuJl"
+    },
+    {
+      "officialName": "Surfing Beauties Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/surfing-beauties-scratch",
+      "catalogId": "02nrebahgjWRxphhk7tCUn"
+    },
+    {
+      "officialName": "Baccarat",
+      "officialPageUrl": "https://www.boldplay.com/games/baccarat",
+      "catalogId": "02js9CHvTol2e9POFudza2"
+    },
+    {
+      "officialName": "1000 Rainbows Superpot™",
+      "officialPageUrl": "https://www.boldplay.com/games/1000rainbows",
+      "catalogId": "02js8qrYiGO35sRpSoaI66"
+    },
+    {
+      "officialName": "Gold Creek Superpays™",
+      "officialPageUrl": "https://www.boldplay.com/games/goldcreek",
+      "catalogId": "02iai6MXDQgiQxmShaZT1F"
+    },
+    {
+      "officialName": "Classic Spins Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/classic-spins-scratch",
+      "catalogId": "02o0xB0bye0m27bK2NkTJT"
+    },
+    {
+      "officialName": "Silver Hook Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/silver-hook-scratch",
+      "catalogId": "02o0wxvANVtbOQ5iZvz4w6"
+    },
+    {
+      "officialName": "Star Dragon Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/star-dragon-scratch",
+      "catalogId": "02o0wt29x6ZrifIR9mkCTW"
+    },
+    {
+      "officialName": "Blackjack",
+      "officialPageUrl": "https://www.boldplay.com/games/blackjack",
+      "catalogId": "02kaWNF72jCzZIvqshUw8c"
+    },
+    {
+      "officialName": "Christmas Fairies",
+      "officialPageUrl": "https://www.boldplay.com/games/christmasfairies",
+      "catalogId": "02kaMNZ96VtPMh6ChXfMqe"
+    },
+    {
+      "officialName": "White Buffalo Miracles Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/white-buffalo-miracles-scratch",
+      "catalogId": "02o0x6sXvPqHIBSnRkWudy"
+    },
+    {
+      "officialName": "Mad Scientist Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/mad-scientist-scratch",
+      "catalogId": "02o0wba63xcPTvdqc0jHTp"
+    },
+    {
+      "officialName": "Queen Hera Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/queen-hera-scratch",
+      "catalogId": "02o0wXjvImZPtiJKitdwSv"
+    },
+    {
+      "officialName": "Carnaval do Rio Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/carnaval-do-rio-scratch",
+      "catalogId": "02o0xEhvtgB1zoD2JFN8cP"
+    },
+    {
+      "officialName": "Tiger Fortune Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/tigerfortunescratch",
+      "catalogId": "02o0wn3fltqWcOrGVqhEfT"
+    },
+    {
+      "officialName": "Reef Adventures Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/reefadventures",
+      "catalogId": "02o0wTrIzGJlwodZKBV8XJ"
+    },
+    {
+      "officialName": "Dark Potions Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/dark-potions-scratch",
+      "catalogId": "02nrf2XpIPWqBGSrCrgwa5"
+    },
+    {
+      "officialName": "Wild Joker Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/wild-joker-scratch",
+      "catalogId": "02nrewvLwl2BGfDgL0oQpW"
+    },
+    {
+      "officialName": "Mummified Mysteries Scratch™",
+      "officialPageUrl": "https://www.boldplay.com/games/mummifiedmysteriesscratch",
+      "catalogId": "02nreRZiAkYLMlU85djvhR"
+    },
+    {
+      "officialName": "Bow Wow Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/bowwowscratch",
+      "catalogId": "02nre5i0ukQsZ3hn48oV8n"
+    },
+    {
+      "officialName": "Pretty Diamonds™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/prettydiamondsscratch",
+      "catalogId": "02mapAP65k2IBxuEjRZKYt"
+    },
+    {
+      "officialName": "Swift Blades Scratch™",
+      "officialPageUrl": "https://www.boldplay.com/games/swiftbladesscratch",
+      "catalogId": "02m34mIGfXwwum6fDvmcd3"
+    },
+    {
+      "officialName": "Creatures of Atlantis™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/creaturesofatlantisscratch",
+      "catalogId": "02m32HF9RoxBhrHivbbh0h"
+    },
+    {
+      "officialName": "Knights of Alturia™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/knightsofalturiascratch",
+      "catalogId": "02lnpRxRd63VrfLWK9L4NB"
+    },
+    {
+      "officialName": "Keno",
+      "officialPageUrl": "https://www.boldplay.com/games/keno",
+      "catalogId": "02ljj629oKYKrITOzaYBLl"
+    },
+    {
+      "officialName": "1 Don House Supersweep™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/1donhousesupersweepscratch",
+      "catalogId": "02l2hM3W88uwtYYVtnhLyq"
+    },
+    {
+      "officialName": "Toro Bravo™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/torobravoscratch",
+      "catalogId": "02l2hFMukpbEjx9OZv6l0j"
+    },
+    {
+      "officialName": "Gold Saloon Superpot™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/goldsaloonsuperpotscratch",
+      "catalogId": "02l2h9HbfywpM0azZVvWUw"
+    },
+    {
+      "officialName": "Gold Metal Ox™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/goldmetaloxscratch",
+      "catalogId": "02l2geC9aTwx9AUIFcHRhp"
+    },
+    {
+      "officialName": "Arriba™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/arribascratch",
+      "catalogId": "02l2gWiush4XIy1WBeKPbS"
+    },
+    {
+      "officialName": "500 BC Sparta Supersweep™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/500bcspartascratch",
+      "catalogId": "02l2gCMkisPKCaFfhruUKv"
+    },
+    {
+      "officialName": "Christmas Fairies™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/christmasfairiesscratch",
+      "catalogId": "02kpcxHp7xOSF1zaVxxg4Q"
+    },
+    {
+      "officialName": "Shinobi Supersweep™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/shinobiscratch",
+      "catalogId": "02ked36ahaUe47uXShTBPH"
+    },
+    {
+      "officialName": "1000 Rainbows Superpot™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/1000rainbowssuperpotscratch",
+      "catalogId": "02kecYp6XWazuLneMjZoY1"
+    },
+    {
+      "officialName": "Gold Creek Superpays™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/goldcreeksuperpaysscratch",
+      "catalogId": "02keagY2CZaGW198fnrCez"
+    },
+    {
+      "officialName": "Fruit Bar™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/fruitbarscratch",
+      "catalogId": "02keaPpDHuWCEkcZUUfLEk"
+    },
+    {
+      "officialName": "Eirik the Viking™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/eirikthevikingscratch",
+      "catalogId": "02keYnGXBkeUbq6mac2qRy"
+    },
+    {
+      "officialName": "Fabulous Fairies™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/fabulousfairiesscratch",
+      "catalogId": "02keXtbiNvgD7nUDVwtXEa"
+    },
+    {
+      "officialName": "Aapo's Quest™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/aaposquestscratch",
+      "catalogId": "02kdhy8JWwfoOIAAqDumKu"
+    },
+    {
+      "officialName": "Swan House™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/swanhousescratch",
+      "catalogId": "02kcp01pNbBZry9wMgCWS6"
+    },
+    {
+      "officialName": "9 Planet Shockers™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/9-planet-shockers-scratch",
+      "catalogId": "02kck2oPkw79fqwTE1q9YF"
+    },
+    {
+      "officialName": "Book of Amduat™ Scratch",
+      "officialPageUrl": "https://www.boldplay.com/games/book-of-amduat-scratch",
+      "catalogId": "02kcizkvGhPsnzMT7B7TOU"
+    }
+  ],
+  "queueComparison": [
+    {
+      "queueId": "Q03385",
+      "queueTitle": "矮人礦坑",
+      "match": "verified",
+      "matchNote": "官方 Gold Digger 單款與原圖相符，原廠已公布 RTP 與最高倍數；波動度等級未公布。"
+    },
+    {
+      "queueId": "Q03501",
+      "queueTitle": "三國隆中對",
+      "match": "blocked",
+      "matchNote": "name-uncertain: Boldplay 官方目錄六頁 HTTP 200，共 112 款；缺三國隆中對與原廠單款標題、Game ID 或畫面對照。"
+    },
+    {
+      "queueId": "Q03502",
+      "queueTitle": "摸金",
+      "match": "blocked",
+      "matchNote": "name-uncertain: Boldplay 官方目錄六頁 HTTP 200；有探險主題作品，缺摸金與特定 Boldplay 單款 Game ID 或原畫面對照。"
+    },
+    {
+      "queueId": "Q03503",
+      "queueTitle": "王者榮耀",
+      "match": "blocked",
+      "matchNote": "name-uncertain: Boldplay 官方目錄六頁 HTTP 200，共 112 款；缺王者榮耀與原廠單款標題、Game ID 或畫面對照。"
+    },
+    {
+      "queueId": "Q03504",
+      "queueTitle": "西遊猴王再臨",
+      "match": "unresolved",
+      "matchNote": "無官方中文名、Game ID 或畫面證實同款。依三筆連續 blocked 規則留待後續。"
+    },
+    {
+      "queueId": "Q03505",
+      "queueTitle": "財神發發",
+      "match": "unresolved",
+      "matchNote": "無官方中文名、Game ID 或畫面證實同款。依三筆連續 blocked 規則留待後續。"
+    }
+  ],
+  "games": [
+    {
+      "queueIds": [
+        "Q03385"
+      ],
+      "officialName": "Gold Digger",
+      "officialPageUrl": "https://www.boldplay.com/games/gold-digger",
+      "officialImageUrl": "https://dc94muelwqb2c.cloudfront.net/matrix-studios/02i5uqWHRTUbXd95E6Zdll/20d5cb34-f7c4-4752-aa18-cb128447efad.png?w=600&h=600&fit=cover&format=jpeg",
+      "rtp": 96.98,
+      "volatility": null,
+      "maxWin": 300,
+      "demoUrl": null,
+      "zhNames": [
+        "矮人礦坑"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "官方詳情頁與目錄指出 Gold Digger 為採礦／尋寶作品，站內沿用已核對的台灣大廳名稱。單款頁 200，官方圖 200 且位元組等同既有圖。RTP 96.98%、最高 300 倍、5 軸 3 列及 243 路線均見單款頁。官方頁顯示試玩控件，沒有驗證直接啟動後的畫面。",
+      "imageSha256": "5243caef2e055d047a993aec4c275c7d6a1a752650f1ab42c4df1d8b089f8913",
+      "demoStatus": "not-verified"
+    }
+  ],
+  "skipNote": "Q03501、Q03502、Q03503 連續三筆 name-uncertain。已比對原廠公開目錄全部 112 款，未核實對應單款，依規則切換遊戲商。"
+}
