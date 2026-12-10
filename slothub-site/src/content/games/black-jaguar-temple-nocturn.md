@@ -12,6 +12,7 @@ winMechanism: cluster-pays
 features: [cascading, free-spins, multiplier, bonus-buy]
 bonusBuy: true
 editorialFeatured: false
+image: { src: /assets/games/black-jaguar-temple-nocturn.webp, alt: "Nocturn Play 官方《Black Jaguar Temple》遊戲畫面", sourceUrl: "https://nocturnplay.com/assets/games/jaguar-noir/cap-v2-desktop-1.webp", retrievedAt: 2026-12-10 }
 status: published
 source: { label: Nocturn Play 官方 Black Jaguar Temple 單款頁, url: https://nocturnplay.com/games/jaguar-noir/, checkedAt: 2026-10-19 }
 sources:
