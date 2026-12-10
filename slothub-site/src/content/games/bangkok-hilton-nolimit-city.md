@@ -14,7 +14,7 @@ releaseDate: "2025-10-28"
 features: ["scatter", "free-spins", "respins"]
 image: {"src": "/assets/games/bangkok-hilton-nolimit-city.png", "alt": "Nolimit City 官方 Bangkok Hilton 封面", "sourceUrl": "https://fan-cdn.nolimitcity.com/Share_image_Bangkok_Hilton_90a70b2918.png", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
-status: "draft"
+status: "published"
 source: {"label": "Nolimit City 官方 Bangkok Hilton 單款頁", "url": "https://nolimitcity.com/games/bangkok-hilton", "checkedAt": "2026-12-09"}
 sources: [{"label": "Nolimit City 官方 Bangkok Hilton 單款頁", "url": "https://nolimitcity.com/games/bangkok-hilton", "checkedAt": "2026-12-09"}, {"label": "Nolimit City 官方 Bangkok Hilton 封面", "url": "https://fan-cdn.nolimitcity.com/Share_image_Bangkok_Hilton_90a70b2918.png", "checkedAt": "2026-12-09"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-09", "iframeStatus": "not-tested", "note": "已核對原廠單款頁，尚未核實 Demo 遊戲畫面。"}

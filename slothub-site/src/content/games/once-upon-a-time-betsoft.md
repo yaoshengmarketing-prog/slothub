@@ -17,7 +17,7 @@ winCount: 30
 features: ["wild", "free-spins"]
 image: {"src": "/assets/games/once-upon-a-time-betsoft.jpg", "alt": "Betsoft 官方 Once Upon A Time 封面", "sourceUrl": "https://betsoft.com/wp-content/uploads/2022/06/once-upon-a-time-thumbnail-bg-min.jpg", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
-status: "draft"
+status: "published"
 source: {"label": "Betsoft 官方 Once Upon A Time 單款頁", "url": "https://betsoft.com/games/once-upon-a-time/", "checkedAt": "2026-12-09"}
 sources: [{"label": "Betsoft 官方 Once Upon A Time 單款頁", "url": "https://betsoft.com/games/once-upon-a-time/", "checkedAt": "2026-12-09"}, {"label": "Betsoft 官方 Once Upon A Time 作品圖", "url": "https://betsoft.com/wp-content/uploads/2022/06/once-upon-a-time-thumbnail-bg-min.jpg", "checkedAt": "2026-12-09"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-09", "iframeStatus": "not-tested", "note": "原廠單款頁有試玩按鈕，實際遊戲畫面尚未驗證。"}

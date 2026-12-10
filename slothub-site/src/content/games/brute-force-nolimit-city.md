@@ -14,7 +14,7 @@ releaseDate: "2024-10-08"
 features: ["wild", "multiplier", "scatter", "free-spins"]
 image: {"src": "/assets/games/brute-force-nolimit-city.png", "alt": "Nolimit City 官方 Brute Force 封面", "sourceUrl": "https://fan-cdn.nolimitcity.com/bruteforce_shareimage_b9e39393be.png", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
-status: "draft"
+status: "published"
 source: {"label": "Nolimit City 官方 Brute Force 單款頁", "url": "https://nolimitcity.com/games/brute-force", "checkedAt": "2026-12-09"}
 sources: [{"label": "Nolimit City 官方 Brute Force 單款頁", "url": "https://nolimitcity.com/games/brute-force", "checkedAt": "2026-12-09"}, {"label": "Nolimit City 官方 Brute Force 封面", "url": "https://fan-cdn.nolimitcity.com/bruteforce_shareimage_b9e39393be.png", "checkedAt": "2026-12-09"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-09", "iframeStatus": "not-tested", "note": "已核對原廠單款頁，尚未核實 Demo 遊戲畫面。"}

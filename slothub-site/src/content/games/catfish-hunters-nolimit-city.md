@@ -14,7 +14,7 @@ releaseDate: "2026-03-17"
 features: ["wild", "multiplier"]
 image: {"src": "/assets/games/catfish-hunters-nolimit-city.jpg", "alt": "Nolimit City 官方 Catfish Hunters 封面", "sourceUrl": "https://fan-cdn.nolimitcity.com/Share_Image_Catfish_Hunters_c923fb3890.jpg", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
-status: "draft"
+status: "published"
 source: {"label": "Nolimit City 官方 Catfish Hunters 單款頁", "url": "https://nolimitcity.com/games/catfish-hunters", "checkedAt": "2026-12-09"}
 sources: [{"label": "Nolimit City 官方 Catfish Hunters 單款頁", "url": "https://nolimitcity.com/games/catfish-hunters", "checkedAt": "2026-12-09"}, {"label": "Nolimit City 官方 Catfish Hunters 封面", "url": "https://fan-cdn.nolimitcity.com/Share_Image_Catfish_Hunters_c923fb3890.jpg", "checkedAt": "2026-12-09"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-09", "iframeStatus": "not-tested", "note": "已核對原廠單款頁，尚未核實 Demo 遊戲畫面。"}

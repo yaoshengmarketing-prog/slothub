@@ -18,7 +18,7 @@ winCount: 20
 features: ["wild", "respins"]
 image: {"src": "/assets/games/back-to-venus-betsoft.jpg", "alt": "Betsoft 官方 Back to Venus 封面", "sourceUrl": "https://betsoft.com/wp-content/uploads/2022/06/back-to-venus-thumbnail-800x510-min.jpg", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
-status: "draft"
+status: "published"
 source: {"label": "Betsoft 官方 Back to Venus 單款頁", "url": "https://betsoft.com/games/back-to-venus/", "checkedAt": "2026-12-09"}
 sources: [{"label": "Betsoft 官方 Back to Venus 單款頁", "url": "https://betsoft.com/games/back-to-venus/", "checkedAt": "2026-12-09"}, {"label": "Betsoft 官方 Back to Venus 作品圖", "url": "https://betsoft.com/wp-content/uploads/2022/06/back-to-venus-thumbnail-800x510-min.jpg", "checkedAt": "2026-12-09"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-09", "iframeStatus": "not-tested", "note": "原廠單款頁有試玩按鈕，實際遊戲畫面尚未驗證。"}
