@@ -23,7 +23,7 @@ bonusFeatures: [Expanding Wilds, Win Multipliers, Bonus Rounds, Bonus Buy, Volat
 bonusBuy: true
 minBet: 0.10
 maxBet: 1000
-image: { src: /assets/games/spinobi-reload-gaming.webp, alt: Stake Engine 官方 Spinobi 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/dd259ceba827efe7bd7fd8e0fb3a794a69d360459622937755e4992f216c8dd6?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/spinobi-reload-gaming.webp, alt: "Reload Gaming《Spinobi》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/dd259ceba827efe7bd7fd8e0fb3a794a69d360459622937755e4992f216c8dd6?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Spinobi 同款頁, url: https://stake.com/casino/games/reloadgaming-spinobi, checkedAt: 2026-10-14 }
