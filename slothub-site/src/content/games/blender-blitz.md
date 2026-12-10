@@ -23,7 +23,7 @@ maxWinLabelOriginal: "maximum win potential of 25,000x"
 reels: 5x3
 rows: 3
 winCount: 243
-freeGameTrigger: "免費旋轉持續到獲得 Super Spin 或生命用盡；未獲勝的旋轉會失去 1 條生命，第 5 軸的 Extra Life 符號可依符號標示增加 1 至 3 條生命。"
+freeGameTrigger: "原廠公開資料尚未確認精確觸發門檻。免費旋轉持續到獲得 Super Spin 或生命用盡；未獲勝的旋轉會失去 1 條生命，第 5 軸的 Extra Life 符號可依符號標示增加 1 至 3 條生命。"
 releaseDate: 2022-06-21
 image: { src: /assets/games/blender-blitz.png, alt: Blender Blitz 官方遊戲縮圖, sourceUrl: "https://clientarea.relax-gaming.com/gameassets/blenderblitz/thumbnail2x/snxcp45vuL6e7mrbYZDw/Thumbnail_BlenderBlitz_600x600.png", retrievedAt: 2026-09-23 }
 editorialFeatured: false
