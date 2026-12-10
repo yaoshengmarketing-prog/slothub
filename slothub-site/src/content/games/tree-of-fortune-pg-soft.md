@@ -27,5 +27,5 @@ sources:
   - { label: "PG SOFT 官方 Tree Of Fortune 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/7a503550-716c-4464-a7d5-c6ca7c74a482.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-01
-updatedAt: 2026-12-10
+updatedAt: 2026-11-01
 ---
