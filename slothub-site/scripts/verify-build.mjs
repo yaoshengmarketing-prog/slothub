@@ -19,7 +19,7 @@ const schemaTypes = new Set([
 const unsupportedClaims = new Set([
   'aggregateRating', 'rating', 'review', 'reviews', 'offers',
 ]);
-const unsupportedGameClaims = new Set(['dateModified', 'gamePlatform', 'inLanguage', 'publisher']);
+const unsupportedGameClaims = new Set(['dateModified', 'inLanguage']);
 
 function expectedSchema(path) {
   if (path === '/') return { type: 'WebSite' };
@@ -117,6 +117,15 @@ function validateNode(value, at, pageUrl, links, report) {
     const type = value['@type'];
     if (!schemaTypes.has(type)) report('invalid-type', `${at}.@type is missing or unsupported`);
     if (type === 'BreadcrumbList' || type === 'ItemList') validateList(value, at, pageUrl, links, report);
+    if (type === 'VideoGame') {
+      if (value.gamePlatform !== 'Web') report('invalid-game-platform', at + '.gamePlatform must be Web');
+      if (value.publisher !== undefined && (value.publisher?.['@type'] !== 'Organization' || !isText(value.publisher.name) || !httpsUrl(value.publisher.url))) {
+        report('invalid-publisher', at + '.publisher must identify a provider Organization');
+      }
+      if (new URL(pageUrl).pathname === '/games/gold-digger/' && value.publisher?.name !== 'Boldplay') {
+        report('missing-publisher', at + '.publisher must identify Boldplay');
+      }
+    }
     for (const [key, field] of Object.entries(value)) {
       const here = `${at}.${key}`;
       if (unsupportedClaims.has(key) || (type === 'VideoGame' && unsupportedGameClaims.has(key))) {
