@@ -1,25 +1,35 @@
 ---
-freeGameTrigger: "出現或收集3個或更多SCATTER符號可觸發免費旋轉功能。 在回合期間，如果免費旋轉中出現或收集3 、4、5個或更多SCATTER符號，即可重新觸發功能並分別獲得5、10或15次額外免費旋轉。"
+freeGameTrigger: "出現或收集3個或更多SCATTER符號可觸發免費旋轉功能。 在回合期間，如果免費旋轉中出現或收集3 、4、5個或更多SCATTER符號，即可重新觸發功能並分別獲得5、10或15次額外免費旋轉。回合從 15 次免費旋轉開始；再觸發所需的 Scatter 必須在同一次免費旋轉中出現或收集，收集倍率會保留至回合結束。"
 name: Diamond Cascade™
 originalName: Diamond Cascade™
 aliases: [Diamond Cascade]
 relatedGames: []
 provider: pragmatic-play
 primaryType: slots
-subtypes: [video-slots, cluster-pays, cascading-reels]
-summary: Pragmatic Play 官方 Diamond Cascade™ 以相同底色的珠寶符號形成至少五個相連符號得獎，得獎後會消除並補入新符號。每收集二十個符號可增加 1x 倍率；至少三個鑽石 Scatter 可啟動免費旋轉。
-features: [scatter, cascading, free-spins, multiplier]
-bonusFeatures: [clusters of five or more jewels with the same background colour, cascading wins, every twenty collected symbols adds x1 multiplier until clusters end, three or more diamond Scatters trigger Free Spins with Colour Tumble multiplier]
+subtypes: [video-slots, cascading-reels]
+summary: Pragmatic Play 官方 Diamond Cascade™ 先依賠付線計獎，再由至少五個水平或垂直相鄰、底色相同的符號觸發 Colour Tumble 消除與補入。每收集二十個符號，會隨機增加或相乘得獎倍率；至少三個鑽石 Scatter 可啟動免費旋轉。
+features: [scatter, cascading, free-spins, multiplier, bonus-buy, wild]
+bonusFeatures: [先依賠付線計獎，再消除至少五個水平或垂直相鄰且底色相同的符號, cascading wins, 每收集二十個符號隨機增加或相乘得獎倍率，基本遊戲每轉重置為 1 倍，免費旋轉期間保留至回合結束, three or more diamond Scatters trigger Free Spins with Colour Tumble multiplier]
 gameId: "vs50dmdcascade"
+rtpVariants: [96.06]
+reels: "5x5"
+rows: 5
+winMechanism: "paylines"
+bonusBuy: true
+releasePeriod: "2023-07"
 image: { src: /assets/games/diamond-cascade-pragmatic-play.png, alt: Pragmatic Play 官方 Diamond Cascade™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/07/Diamond-Cascade_339x180-300x159-1.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Diamond Cascade™ 單款頁, url: "https://www.pragmaticplay.com/en/games/diamond-cascade/", checkedAt: 2026-11-05 }
+source: { label: Pragmatic Play 官方 Diamond Cascade™ 單款頁, url: "https://www.pragmaticplay.com/en/games/diamond-cascade/", checkedAt: 2026-12-10 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/diamond-cascade/", checkedAt: 2026-11-05 }
-  - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
-  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/07/Diamond-Cascade_339x180-300x159-1.png", checkedAt: 2026-11-05 }
-demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/diamond-cascade/", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/07/Diamond-Cascade_339x180-300x159-1.png", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 原廠遊戲規則文字, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs50dmdcascade/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 官方發行新聞, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-offers-up-shining-chances-to-win-with-diamond-cascade/", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 原廠英文遊戲規則與介紹文字, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs50dmdcascade/desktop/game/game004.json?key=17ae5bca63388aff4926187347a15c81", checkedAt: 2026-12-10 }
+  - { label: Pragmatic Play 原廠 Demo 入口（HTTP 與遊戲身分核對）, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50dmdcascade&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", checkedAt: 2026-12-10 }
+demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested, note: "2026-12-10 原廠入口經重新導向回傳 HTTP 200，HTML 標題與 Game ID 相符；內建瀏覽器無法連線，尚未確認可操作遊戲畫面，維持未驗證。" }
+lastVerifiedAt: 2026-12-10
+updatedAt: 2026-12-10
 ---
