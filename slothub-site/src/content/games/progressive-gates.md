@@ -22,7 +22,7 @@ bonusBuy: true
 minBet: 0.1
 maxBet: 1000
 releaseDate: 2026-05-08
-image: { src: /assets/games/progressive-gates-creative-city.webp, alt: Stake Engine 官方 Progressive Gates 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/4425fe835a414cceb20a748ddf8f12062101de57e75355a6f3ec47c088bbfb22?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/progressive-gates-creative-city.webp, alt: "Creative City《Progressive Gates》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/4425fe835a414cceb20a748ddf8f12062101de57e75355a6f3ec47c088bbfb22?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Progressive Gates 同款頁, url: https://stake.com/casino/games/creativecity-progressive-gates, checkedAt: 2026-10-14 }
