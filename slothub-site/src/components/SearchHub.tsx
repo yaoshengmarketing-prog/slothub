@@ -2,8 +2,34 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { rankSearch } from '../lib/search.js';
 import type { SearchItem as Item } from '../lib/search.js';
 import { readSearchQuery, searchStateUrl, writeCanonicalHistory } from '../lib/core-flow-state.mjs';
-export default function SearchHub({items, compact=false, urlState=false, placeholder='例如：Chaos Crew、Slotmill、RTP'}:{items:Item[];compact?:boolean;urlState?:boolean;placeholder?:string}) {
+type SearchHubProps = ({ items: Item[]; catalogUrl?: never } | { items?: never; catalogUrl: string }) & {
+  compact?: boolean;
+  urlState?: boolean;
+  placeholder?: string;
+};
+
+export default function SearchHub({items, catalogUrl, compact=false, urlState=false, placeholder='例如：Chaos Crew、Slotmill、RTP'}:SearchHubProps) {
   const [q,setQ]=useState('');
+  const [loadedItems, setLoadedItems] = useState<Item[]>();
+  const [catalogFailed, setCatalogFailed] = useState(false);
+  const catalog = items ?? loadedItems;
+  const loadingCatalog = useRef(false);
+  const loadCatalog = async () => {
+    if (!catalogUrl || catalog || loadingCatalog.current) return;
+    loadingCatalog.current = true;
+    setCatalogFailed(false);
+    try {
+      const response = await fetch(catalogUrl);
+      if (!response.ok) throw new Error(`Search catalog returned ${response.status}`);
+      const data = await response.json();
+      if (!Array.isArray(data)) throw new Error('Invalid search catalog');
+      setLoadedItems(data);
+    } catch {
+      setCatalogFailed(true);
+    } finally {
+      loadingCatalog.current = false;
+    }
+  };
   const replaceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => {
     if (!urlState) return;
@@ -22,6 +48,7 @@ export default function SearchHub({items, compact=false, urlState=false, placeho
   }, [urlState]);
   const updateQuery = (value:string) => {
     setQ(value);
+    if (value.trim()) void loadCatalog();
     if (!urlState) return;
     if (replaceTimer.current) clearTimeout(replaceTimer.current);
     replaceTimer.current = setTimeout(() => writeCanonicalHistory(window, searchStateUrl(value), 'replace'), 250);
@@ -52,7 +79,7 @@ export default function SearchHub({items, compact=false, urlState=false, placeho
     event.preventDefault();
     event.currentTarget.form?.requestSubmit();
   };
-  const results=useMemo(()=>rankSearch(items,q,8),[q,items]);
+  const results=useMemo(()=>catalog ? rankSearch(catalog,q,8) : [],[q,catalog]);
   const hasQuery = q.trim().length > 0;
   const resultGroups = useMemo(() => [
     { id: 'games', title: '遊戲', items: results.filter((item) => item.kind === '遊戲') },
@@ -68,10 +95,10 @@ export default function SearchHub({items, compact=false, urlState=false, placeho
   }[kind]);
   return <div className={`search-hub ${compact?'compact':''}`}>
     <label htmlFor="site-search">搜尋遊戲、廠商或教學</label>
-    <form className="search-field" action="/search/" method="get" onSubmit={submit}><span aria-hidden="true">⌕</span><input id="site-search" name="q" value={q} onChange={e=>updateQuery(e.target.value)} onKeyDown={submitFromInput} placeholder={placeholder} autoComplete="off"/><button className="button primary" type="submit">搜尋</button></form>
+    <form className="search-field" action="/search/" method="get" onSubmit={submit}><span aria-hidden="true">⌕</span><input id="site-search" name="q" value={q} onFocus={catalogUrl ? loadCatalog : undefined} onChange={e=>updateQuery(e.target.value)} onKeyDown={submitFromInput} placeholder={placeholder} autoComplete="off"/><button className="button primary" type="submit">搜尋</button></form>
     {!hasQuery && !compact && <div className="search-start-guide"><p>可以輸入繁中名稱、原文名稱、別名、遊戲廠商或想了解的概念。</p><nav aria-label="其他找遊戲入口"><a href="/games/">依條件找遊戲</a><a href="/providers/">從遊戲廠商開始</a><a href="/slots/">從玩法與資料開始</a><a href="/guide/">瀏覽全部教學</a></nav></div>}
     {hasQuery && <div className="search-results" aria-label="搜尋結果" aria-live="polite">
-      {results.length ? <>
+      {!catalog ? <p className="search-result-summary">{catalogFailed ? '暫時無法載入搜尋資料，請按「搜尋」查看完整結果。' : '正在載入搜尋資料…'}</p> : results.length ? <>
         <p className="search-result-summary">找到 {results.length} 筆與「{q.trim()}」相關的結果</p>
         {resultGroups.map((group) => <section className="search-result-group" aria-labelledby={`search-group-${group.id}`} key={group.id}>
           <h2 id={`search-group-${group.id}`}>{group.title}<small>{group.items.length}</small></h2>
