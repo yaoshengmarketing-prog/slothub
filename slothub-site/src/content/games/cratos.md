@@ -23,7 +23,7 @@ bonusFeatures: [Meteor Wilds, Free Spins, Ante Bet, Meteor Storm, Wrath of Crato
 bonusBuy: true
 minBet: 0.10
 maxBet: 1000
-image: { src: /assets/games/cratos-daedalus.webp, alt: Stake Engine 官方 Cratos 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/1c439574e29bdb2b0af9e7f066ac34554acd7ef4f13d4001d98b5c6b290df690?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/cratos-daedalus.webp, alt: "Daedalus《Cratos》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/1c439574e29bdb2b0af9e7f066ac34554acd7ef4f13d4001d98b5c6b290df690?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Cratos 同款頁, url: https://stake.com/casino/games/daedalus-cratos, checkedAt: 2026-10-14 }
