@@ -29,4 +29,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtpVariants: [96.22, 94.16, 92.35]
+volatilityOriginal: "5/5"
+volatilityNormalized: very-high
+releaseDate: 2026-08-18
 ---

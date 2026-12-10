@@ -11,8 +11,6 @@ reels: "6"
 rows: 5
 winMechanism: cluster-pays
 bonusBuy: true
-maxWinMultiplier: 20000
-maxWinLabelOriginal: "20,000 times the total stake"
 jackpotType: fixed
 features: [free-spins, wild, scatter, multiplier, cascading, cash-collection, jackpot, bonus-buy]
 gameId: "2195"
@@ -32,3 +30,5 @@ updatedAt: 2026-12-10
 ---
 
 Super Cascades 會移除參與中獎的普通圖示，讓新圖示落入空位。Golden Squares 可揭示不同硬幣、籃子、幸運草及彩蛋。
+
+原廠公開單款頁沒有列出整款最高倍數，現有規則模板的倍數欄為變數，仍待核實。
