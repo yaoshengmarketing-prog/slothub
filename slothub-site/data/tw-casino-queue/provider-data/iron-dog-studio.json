@@ -1,0 +1,65 @@
+{
+  "provider": "QT:Iron Dog Studio",
+  "harvestedAt": "2026-12-09",
+  "catalogSources": [
+    "https://www.1x2network.com/product-category/iron-dog-studio/"
+  ],
+  "catalogStatus": {
+    "httpStatus": 403,
+    "detail": "原廠目錄直接 GET 回 HTTP 403，無可讀目錄。"
+  },
+  "games": [],
+  "unmatchedQueueIds": [
+    "Q06098",
+    "Q06099",
+    "Q06100"
+  ],
+  "attempts": [
+    {
+      "queueId": "Q06098",
+      "candidateTitle": "Blirix 工作室",
+      "attempts": [
+        {
+          "url": "https://www.1x2network.com/product/blirix-workshop/",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.1x2network.com/product/blirix/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06099",
+      "candidateTitle": "一百萬年",
+      "attempts": [
+        {
+          "url": "https://www.1x2network.com/product/one-million-years/",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.1x2network.com/product/1-million-years/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06100",
+      "candidateTitle": "傑克Megaways",
+      "attempts": [
+        {
+          "url": "https://www.1x2network.com/product/jack-megaways/",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.1x2network.com/product/jack-and-the-beanstalk-megaways/",
+          "httpStatus": 403
+        }
+      ],
+      "demoStatus": "not-verified"
+    }
+  ],
+  "skipNote": "連續三筆出現查核卡點，依 README 換下一家。下一筆 Q06101，另 Q05671 等候 #274。"
+}
