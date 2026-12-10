@@ -16,7 +16,6 @@ reels: "3"
 rows: 3
 winMechanism: "paylines"
 features: ["respins","multiplier","cash-collection","jackpot"]
-freeGameTrigger: "由左至右出現 3 個金幣符號時，觸發 Lock and Respin（鎖定重轉）。"
 editorialFeatured: false
 status: published
 source: { label: JILI 官方 Lucky Caramelo 遊戲頁, url: "https://jiligames.com/PlusIntro/709?showGame=false", checkedAt: 2026-12-10 }
@@ -32,3 +31,5 @@ updatedAt: 2026-12-10
 ---
 
 由左至右出現 3 個金幣符號時，會觸發 Lock and Respin（鎖定重轉）。獎勵遊戲中有機會啟動倍率框與雙倍收集；MULTI 進度條最高為 32 倍，TWIN 進度條則讓獎勵金幣加倍。
+
+**重轉觸發**　由左至右出現 3 個金幣符號時，觸發 Lock and Respin（鎖定重轉）。
