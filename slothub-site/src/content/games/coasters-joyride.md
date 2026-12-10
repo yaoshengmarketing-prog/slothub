@@ -11,7 +11,7 @@ rtp: 96.7
 rtpVariants: [96.7]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/coasters-joyride-butter.webp, alt: Stake Engine 官方 Coasters Joyride 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/20c677033f855da0430c99d65593c25838f380556f7a90f59c1ec2770ed16ec1?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/coasters-joyride-butter.webp, alt: "Butter《Coasters Joyride》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/20c677033f855da0430c99d65593c25838f380556f7a90f59c1ec2770ed16ec1?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Coasters Joyride 同款頁, url: https://stake.com/casino/games/butter-coasters-joyride, checkedAt: 2026-10-14 }

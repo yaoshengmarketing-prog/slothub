@@ -11,7 +11,7 @@ rtp: 95.5
 rtpVariants: [95.5]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/bagged-and-tagged-alpha-male-gaming.webp, alt: Stake Engine 官方 Bagged and Tagged 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/9de6c2eb5e32c9d291e71ac980b348b66d67d4fe6a57c44f57666bd11132bf20?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/bagged-and-tagged-alpha-male-gaming.webp, alt: "Alpha Male Gaming《Bagged and Tagged》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/9de6c2eb5e32c9d291e71ac980b348b66d67d4fe6a57c44f57666bd11132bf20?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Bagged and Tagged 同款頁, url: https://stake.com/casino/games/alphamalegaming-bagged-and-tagged, checkedAt: 2026-10-14 }

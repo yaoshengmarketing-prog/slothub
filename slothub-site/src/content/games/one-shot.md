@@ -11,7 +11,7 @@ rtp: 96.02
 rtpVariants: [96.02]
 features: [cascading, bonus-buy]
 bonusBuy: true
-image: { src: /assets/games/one-shot-pixelpanic.webp, alt: Stake 平台 One Shot 同款遊戲圖, sourceUrl: "https://mediumrare.imgix.net/ef61eef00c313e5a5d9105ecfd28c2e1604cefc73fe55f231913c816e5ac0148?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
+image: { src: /assets/games/one-shot-pixelpanic.webp, alt: "PixelPanic《One Shot》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/ef61eef00c313e5a5d9105ecfd28c2e1604cefc73fe55f231913c816e5ac0148?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-15 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 One Shot 同款頁, url: https://stake.com/casino/games/pixelpanic-one-shot, checkedAt: 2026-10-15 }

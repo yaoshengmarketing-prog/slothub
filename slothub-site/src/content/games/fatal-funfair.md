@@ -11,7 +11,7 @@ rtp: 96.7
 rtpVariants: [96.7]
 features: []
 bonusFeatures: []
-image: { src: /assets/games/fatal-funfair-maverick-studios.webp, alt: Stake Engine 官方 Fatal Funfair 遊戲圖, sourceUrl: "https://mediumrare.imgix.net/11f8d3bcc6a6c7de6b5423d985d76d218781bc1efcdff5d7b5f137b0008987a2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
+image: { src: /assets/games/fatal-funfair-maverick-studios.webp, alt: "Maverick Studios《Fatal Funfair》遊戲圖", sourceUrl: "https://mediumrare.imgix.net/11f8d3bcc6a6c7de6b5423d985d76d218781bc1efcdff5d7b5f137b0008987a2?auto=format&fit=min&h=600&w=800", retrievedAt: 2026-10-14 }
 editorialFeatured: false
 status: published
 source: { label: Stake 精確 Fatal Funfair 同款頁, url: https://stake.com/casino/games/maverickstudios-fatal-funfair, checkedAt: 2026-10-14 }
