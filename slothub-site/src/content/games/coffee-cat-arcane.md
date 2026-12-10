@@ -24,7 +24,7 @@ source: { label: Arcane Aces 官方 Coffee Cat 單款頁, url: https://www.bigdu
 sources:
   - { label: Arcane Aces 官方 Coffee Cat 單款頁（玩法、RTP、波動度與最高倍數）, url: https://www.bigduckingwings.com/games/coffee-cat/, checkedAt: 2026-10-10 }
   - { label: Arcane Aces 官方作品圖, url: https://www.bigduckingwings.com/assets/games/coffee-cat.jpg, checkedAt: 2026-10-10 }
-demo: { status: not-verified, checkedAt: 2026-10-10, iframeStatus: not-tested, note: "The official exact game page identifies a Stake-only release but gives no verified same-game playable destination; no Stake URL is guessed." }
+demo: {"status":"not-verified","checkedAt":"2026-10-10","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-10
 updatedAt: 2026-10-10
 ---

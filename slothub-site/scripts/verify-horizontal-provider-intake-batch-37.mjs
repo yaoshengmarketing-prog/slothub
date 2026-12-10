@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFile, stat } from 'node:fs/promises';
 import { parse } from 'yaml';
 
+const provenance = JSON.parse(await readFile(new URL('../data/internal-casino-provenance.json', import.meta.url), 'utf8'));
+
 const batch = [
   ['funky-games', 'happy-hour-fruit-slot'],
   ['kiss-gaming', 'jungle-treasure'],
@@ -26,7 +28,8 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
   assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
-  assert.ok(game.sources.length >= 2, `${gameSlug}: page and image evidence are required`);
+  const sources = [...(game.sources ?? []), ...(provenance.games[gameSlug]?.sources ?? [])];
+  assert.ok(sources.length >= 2, `${gameSlug}: page and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(image.size > 10_000, `${gameSlug}: image asset is unexpectedly small`);

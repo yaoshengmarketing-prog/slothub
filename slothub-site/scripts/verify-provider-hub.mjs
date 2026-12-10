@@ -93,7 +93,12 @@ for (const item of index) {
   assert.ok(detailHtml.includes(`以下只整理 Slot Hub 目前收錄、歸類於此 Provider 的 ${item.sampleSize} 款遊戲`), `${item.providerSlug}: disclosure missing`);
   assert.ok(detailHtml.includes(`/games/?provider=${item.providerSlug}`), `${item.providerSlug}: exact Provider CTA missing`);
   assert.ok(detailHtml.includes('Provider 資料更新：'), `${item.providerSlug}: update label missing`);
-  assert.ok(detailHtml.includes(item.provider.source.url.replaceAll('&', '&amp;')), `${item.providerSlug}: Provider source missing`);
+  if (item.provider.source) {
+    assert.ok(detailHtml.includes(item.provider.source.url.replaceAll('&', '&amp;')), item.providerSlug + ': Provider source missing');
+  }
+  if (item.provider.officialUrl === '') {
+    assert.ok(/<span class="provider-primary-link"[^>]*>\?{10}<\/span>/.test(detailHtml), item.providerSlug + ': missing official URL placeholder');
+  }
   assert.ok(!detailHtml.includes('PP 王者電子'), `${item.providerSlug}: search alias leaked into public identity`);
   assert.equal((detailHtml.match(/<a\b(?![^>]*\bhref=)[^>]*>/g) ?? []).length, 0, `${item.providerSlug}: detail has fake anchors`);
 

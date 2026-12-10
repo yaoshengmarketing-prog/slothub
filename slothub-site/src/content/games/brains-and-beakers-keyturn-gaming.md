@@ -26,9 +26,8 @@ source: { label: KeyTurn Gaming 官方 Brains and Beakers 單款頁, url: https:
 sources:
   - { label: KeyTurn Gaming 官方遊戲目錄, url: https://keyturngaming.com/games, checkedAt: 2026-10-18 }
   - { label: KeyTurn Gaming 官方單款頁（盤面、功能與最高倍數；RTP 為 96%）, url: https://keyturngaming.com/games/brains-and-beakers, checkedAt: 2026-10-18 }
-  - { label: Stake 同款遊戲頁（RTP 為 96.20%，與官方頁不同）, url: https://stake.com/casino/games/keyturngaming-brains-and-beakers, checkedAt: 2026-10-18 }
   - { label: KeyTurn Gaming 官方同款作品圖, url: https://keyturngaming.com/games/brains-and-beakers/tile.png, checkedAt: 2026-10-18 }
-demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://stake.com/casino/games/keyturngaming-brains-and-beakers, accessType: platform-game-page, platformName: Stake, presentation: external, note: "Stake exact page identifies Brains and Beakers and Keyturn Gaming with matching artwork. This is a third-party game page; availability varies by region." }
+demo: {"status":"not-verified","checkedAt":"2026-10-18","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-18
 updatedAt: 2026-10-18
 ---

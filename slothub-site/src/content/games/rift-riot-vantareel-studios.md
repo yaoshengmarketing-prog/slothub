@@ -26,7 +26,7 @@ sources:
   - { label: Vantareel Studios 官方遊戲目錄, url: https://vantareelstudios.com/, checkedAt: 2026-10-18 }
   - { label: Vantareel Studios 官方 Rift Riot 遊戲頁與試玩, url: https://vantareelstudios.com/rift-riot, checkedAt: 2026-10-18 }
   - { label: Vantareel Studios 官方 Rift Riot 遊戲畫面, url: https://vantareelstudios.com/media/rift-riot-shot-1-d837f5b6c2.jpg, checkedAt: 2026-10-18 }
-demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://vantareelstudios.com/rift-riot, accessType: official-game-page, presentation: external, note: "官方單款頁的試玩使用遊戲幣及瀏覽器內模擬器，並非 Stake 平台正式遊戲入口。" }
+demo: {"status":"available","checkedAt":"2026-10-18","iframeStatus":"not-tested","url":"https://vantareelstudios.com/rift-riot","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-10-18
 updatedAt: 2026-10-18
 ---

@@ -185,7 +185,7 @@ const similarReasonLabel = (reason: { type: string; value: string | number }) =>
     : `同為 ${Number(reason.value).toLocaleString()} 路`
   : displayFeature(String(reason.value));
 
-const sources = entry.data.sources.length ? entry.data.sources : [entry.data.source];
+const sources = entry.data.sources.length ? entry.data.sources : entry.data.source ? [entry.data.source] : [];
 const isProviderOfficialLink = (url: string) => {
   if (!provider?.data.officialUrl) return false;
   try {
@@ -199,14 +199,13 @@ const isProviderOfficialLink = (url: string) => {
     const official = new URL(provider.data.officialUrl);
     if (isCatalogOverlap && (target.hostname === 'bng.games' || target.hostname === 'asia.bng.games')) return true;
     const host = official.hostname.replace(/^www\./, '');
-    if (host === 'stake.com') return target.origin === official.origin && target.pathname === official.pathname;
     return target.hostname.replace(/^www\./, '') === host || target.hostname.endsWith(`.${host}`);
   } catch { return false; }
 };
 const officialSources = sources.filter((source) => isProviderOfficialLink(source.url));
 const freeGame = buildFreeGameDisplay(
   entry.data,
-  [...officialSources, ...(isProviderOfficialLink(entry.data.source.url) ? [entry.data.source] : [])],
+  [...officialSources, ...(entry.data.source && isProviderOfficialLink(entry.data.source.url) ? [entry.data.source] : [])],
   featureStatements,
   isCatalogOverlap ? entry.body : undefined,
 );
@@ -217,7 +216,7 @@ const schema = {
   alternateName: displayName !== originalName ? originalName : undefined,
   description: pageDescription, url: absoluteUrl(gameUrl(entry.id)),
   image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
-  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
+  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl || undefined } : undefined,
   gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
   datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
   dateModified: formatDate(entry.data.updatedAt),
@@ -240,13 +239,13 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         <div class="game-file-meta">
           {provider && <>
             <a class="game-provider-hub-link" href={providerUrl(entry.data.provider)}>{isCatalogOverlap ? '目錄資料' : '廠商資料'}：{provider.data.name}</a>
-            <a
+            {provider.data.officialUrl ? <a
               class="game-provider-official-link"
               href={provider.data.officialUrl}
               target="_blank"
               rel="nofollow noopener noreferrer"
               aria-label={isCatalogOverlap ? '前往 3 Oaks 官方遊戲目錄（新分頁）' : `前往 ${provider.data.name} 官方網站（新分頁）`}
-            >{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '廠商官網 ↗'}</a>
+            >{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '廠商官網 ↗'}</a> : <span class="game-provider-official-link">??????????</span>}
           </>}
           {entry.data.seriesNameZhHant && <span>{entry.data.seriesNameZhHant}{entry.data.installment ? ` · 第 ${entry.data.installment} 代` : ''}</span>}
           {entry.data.lastVerifiedAt && <span>最後核對 {formatDate(entry.data.lastVerifiedAt)}</span>}

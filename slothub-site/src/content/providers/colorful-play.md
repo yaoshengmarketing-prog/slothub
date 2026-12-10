@@ -9,9 +9,9 @@ serviceMarkets: []
 marketTags: [international, online]
 languages: [English]
 gameTypes: [slots, other]
-summary: Colorful Play 是透過 Stake Engine 發行作品的線上遊戲工作室；Stake 的工作室目錄將其多數作品列為老虎機，並另有 Burst Games。
-officialUrl: https://stake.com/casino/group/colorful-play
+summary: "Colorful Play 是線上遊戲工作室；第三方平台的工作室目錄將其多數作品列為老虎機，並另有 Burst Games。"
+officialUrl: "https://x.com/Colorful_Play"
 status: published
-source: { label: Stake 官方 Colorful Play 工作室目錄, url: https://stake.com/casino/group/colorful-play, checkedAt: 2026-10-14 }
+source: {"label":"Colorful Play 官方帳號","url":"https://x.com/Colorful_Play","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-14
 ---

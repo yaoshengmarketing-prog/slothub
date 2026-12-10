@@ -1,30 +1,40 @@
-import { createHash } from 'node:crypto';
+﻿import { createHash } from 'node:crypto';
+import { decodeHTML } from 'entities';
 
-const bannedText = new RegExp(['slot-demo\\.tw', 'rg' + 'slot', 'rg' + 'go', 'Join\\?ag='].join('|'), 'i');
+const casinoDomains = [
+  'stake.com', 'stake.us', 'caesarspalaceonline.com', 'caesars.com', 'myfavoritecasinogames.com',
+  'casino-api-stage.clawbuster.com', 'bc.game', 'bet365', 'olbg.com', 'olybet.dev',
+  'livebet.com', 'yesplay.bet', 'retrobet.com', 'keytocasinos.com', 'leovegas.com',
+  'roobet.com', 'rollbit.com', 'shuffle.com', 'duelbits.com', 'gamdom.com', 'bitstarz.com',
+  'betway.com', '888casino.com', 'unibet.com',
+];
+const bannedText = new RegExp(
+  [...casinoDomains.map((domain) => domain.replaceAll('.', '\\.')), 'slot-demo\\.tw',
+    'rg' + 'slot', 'rg' + 'go', 'Join\\?ag=', 'kertn\\.net', 'pragmaticplay\\.fun'].join('|'), 'i',
+);
 const guidePath = '/guide/slot-demo-vs-real-money/';
 
-export function checkBuiltHtml(html, allowedStudioUrls, casinoHostHashes, existingExternalUrls = new Set()) {
-  const errors = [];
-  const scrubbed = html
-    .replaceAll(guidePath, '')
-    .replace(/https:\/\/stake\.com\/casino\/group\/[a-z0-9-]+/gi, (url) => {
-      if (allowedStudioUrls.has(url)) return '';
-      errors.push(`unauthorized studio directory: ${url}`);
-      return url;
-    });
-  if (bannedText.test(scrubbed)) errors.push('prohibited text in generated HTML');
+export function isBannedCasinoHost(hostname) {
+  const host = hostname.toLowerCase().replace(/\.$/, '');
+  return casinoDomains.some((domain) => domain === 'bet365'
+    ? host.split('.').includes('bet365')
+    : host === domain || host.endsWith('.' + domain));
+}
 
-  for (const [, raw] of html.matchAll(/\bhref=["'](https?:\/\/[^"']+)["']/gi)) {
-    const url = URL.parse(raw.replaceAll('&amp;', '&'));
-    if (!url) continue;
-    const host = url.hostname.toLowerCase().replace(/^www\./, '');
-    if (host === 'stake.com') {
-      if (!allowedStudioUrls.has(url.href) && !existingExternalUrls.has(url.href)) errors.push(`unauthorized external link: ${url.href}`);
-      continue;
-    }
-    const labels = host.split('.');
-    if (!existingExternalUrls.has(url.href) && labels.some((_, index) => casinoHostHashes.has(createHash('sha256').update(labels.slice(index).join('.')).digest('hex')))) {
-      errors.push(`prohibited external link: ${url.href}`);
+export function checkBuiltHtml(html, casinoHostHashes) {
+  const errors = [];
+  const decoded = decodeHTML(html);
+  if (bannedText.test(decoded.replaceAll(guidePath, ''))) errors.push('prohibited text in generated HTML');
+
+  for (const [, doubleQuoted, singleQuoted, unquoted] of html.matchAll(/\shref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) {
+    const raw = decodeHTML(doubleQuoted ?? singleQuoted ?? unquoted).trim();
+    const url = URL.parse(raw, 'https://www.slothub.com.tw');
+    if (!url || !['https:', 'http:'].includes(url.protocol)) continue;
+    const labels = url.hostname.toLowerCase().replace(/\.$/, '').split('.');
+    if (isBannedCasinoHost(url.hostname) || labels.some((_, index) =>
+      casinoHostHashes.has(createHash('sha256').update(labels.slice(index).join('.')).digest('hex')),
+    )) {
+      errors.push('prohibited external link: ' + url.href);
     }
   }
   return errors;

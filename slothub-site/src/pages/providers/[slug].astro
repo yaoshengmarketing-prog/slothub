@@ -24,7 +24,7 @@ type ProviderPresentation = {
     officialUrl: string;
     parentOrganization?: string;
     updatedAt: Date;
-    source: { label: string; url: string };
+    source?: { label: string; url: string };
     logo?: { src: string; alt: string; sourceUrl: string; retrievedAt: Date };
   };
   games: ProviderGame[];
@@ -73,7 +73,7 @@ const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
         <h1>{provider.name}</h1>
         <p>{provider.summary}</p>
         {provider.parentOrganization && <p class="provider-parent"><strong>母組織：</strong>{provider.parentOrganization}</p>}
-        <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '官方網站 ↗'}</a>
+        {provider.officialUrl ? <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '官方網站 ↗'}</a> : <span class="provider-primary-link">??????????</span>}
       </div>
     </header>
 
@@ -185,8 +185,8 @@ const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
       <p class="eyebrow">SOURCES</p>
       <h2 id="provider-sources-title">Provider 資料來源</h2>
       <ul>
-        <li><a href={provider.officialUrl} rel="nofollow">官方網站 ↗</a></li>
-        <li><a href={provider.source.url} rel="nofollow">{provider.source.label} ↗</a></li>
+        {provider.officialUrl && <li><a href={provider.officialUrl} rel="nofollow">官方網站 ↗</a></li>}
+        {provider.source && <li><a href={provider.source.url} rel="nofollow">{provider.source.label} ↗</a></li>}
         {provider.logo && <li><a href={provider.logo.sourceUrl} rel="nofollow">Logo 來源 ↗</a>（取得日期 {provider.logo.retrievedAt.toISOString().slice(0, 10)}）</li>}
       </ul>
       <p><strong>Provider 資料更新：</strong>{updatedDate}</p>

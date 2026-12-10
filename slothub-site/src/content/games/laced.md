@@ -32,7 +32,7 @@ sources:
   - { label: "Shady Lady 官方 Laced 遊戲頁", url: "https://shadylady.io/games/laced", checkedAt: 2026-12-10 }
   - { label: "Shady Lady 官方遊戲目錄", url: "https://shadylady.io/", checkedAt: 2026-12-09 }
   - { label: "Shady Lady 官方 Laced 圖片", url: "https://cdn.sanity.io/images/hsr8vni3/production/f045af6c1d5bb9327c3ec3a4ff597dfb589ea2f5-580x312.png", checkedAt: 2026-12-10 }
-demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: https://stake.com/casino/games/shadylady-laced, accessType: platform-game-page, platformName: Stake, presentation: external, note: "This is a verified exact same-game Stake platform page, not an official Shady Lady direct Demo." }
+demo: {"status":"not-verified","checkedAt":"2026-10-14","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
