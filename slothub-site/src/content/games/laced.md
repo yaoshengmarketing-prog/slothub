@@ -38,3 +38,5 @@ demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
+
+原廠單款遊戲頁列出 96.12%、94.04% 與 91.92% 三種 RTP 設定，未指定台灣佇列對應哪一種。原廠標示的波動度區間為高。Burning Buds 會燒灼 Bud 符號，並揭開相同的神秘符號。
