@@ -1,6 +1,6 @@
 {
   "provider": "SimplePlay",
-  "harvestedAt": "2026-12-05",
+  "harvestedAt": "2026-12-09",
   "catalogSources": [
     "https://www.simpleplay.com/SlotGames",
     "https://www.simpleplay.com/SlotGames?culture=zh-CN&ui-culture=zh-CN",
@@ -12,7 +12,7 @@
   "catalogAudit": {
     "slotCatalogCount": 65,
     "queueRowsCompared": 84,
-    "exactProductMatches": 10,
+    "exactProductMatches": 11,
     "language": "Bilingual product titles verified by Game ID; zh-CN converted with OpenCC s2twp."
   },
   "catalog": [
@@ -537,7 +537,7 @@
       "queueId": "Q02687",
       "queueTitle": "三劍客",
       "gameId": "EG-SLOT-A045",
-      "match": "catalog-title-candidate"
+      "match": "exact-product"
     },
     {
       "queueId": "Q02688",
@@ -1151,6 +1151,30 @@
       "releaseDate": "2019-07-01",
       "imageSha256": "924ebf09b3a3a9e12b87100034a25e61d003e7bb02e8d25b70ba5a55541f63ed",
       "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q02687"
+      ],
+      "officialName": "Three Musketeers",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Three-Musketeers",
+      "officialImageUrl": "https://www.simpleplay.com/Source/cbacd045-5e60-429b-8562-a39d997863fc.jpg",
+      "rtp": 96.09,
+      "volatility": "Very High",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "三劍客",
+        "三剑客"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "雙語官方單款頁 HTTP 200，Game ID、RTP、波動與 2020-08-27 上市日期一致。官方目錄圖 HTTP 200，384×165 JPEG，已目視核對。Demo 精確啟動頁 HTTP 302，未核實遊戲畫面。",
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Three-Musketeers?culture=zh-CN&ui-culture=zh-CN",
+      "gameId": "EG-SLOT-A045",
+      "releaseDate": "2020-08-27",
+      "imageSha256": "e5c0d92ccb482e36f3b5c95f9ae8b461af60a6d65a9075beffa895afd2f394f8",
+      "demoStatus": "not-verified"
     }
-  ]
+  ],
+  "skipNote": "Q02688、Q02689、Q02690 連續三款 name-uncertain。兩語官方老虎機目錄可見，但未建立豬八戒、幸運金鑽、上海教父與原廠單款 Game ID 的對應。"
 }
