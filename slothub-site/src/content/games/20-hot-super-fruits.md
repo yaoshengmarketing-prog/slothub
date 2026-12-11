@@ -6,6 +6,7 @@ aliases: ["20 Hot Super Fruits"]
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩的一般遊戲 RTP 為 96.29%，購買功能的 RTP 為 97.49%。發布稿所連的試玩版本，一般投注範圍為 0.20 至 100.00 歐元。發行稿公布最高獎額可達 3,000 倍，官方試玩版本的規則資料另列模擬最高派彩為投注額的 2,600 倍。"
 summary: GameArt 的 5×3、20 賠線水果老虎機；官方發布稿確認 Expanding Wild、最多三次 Additional Respins、Buy Feature、Gamble Feature 與最高 3000x。
 rtp: 96.29
 rtpVariants: [96.29]
@@ -42,5 +43,3 @@ demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested"
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩的一般遊戲 RTP 為 96.29%，購買功能的 RTP 為 97.49%。發布稿所連的試玩版本，一般投注範圍為 0.20 至 100.00 歐元。發行稿公布最高獎額可達 3,000 倍，官方試玩版本的規則資料另列模擬最高派彩為投注額的 2,600 倍。

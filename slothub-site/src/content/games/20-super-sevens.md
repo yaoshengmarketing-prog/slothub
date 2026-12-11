@@ -5,6 +5,7 @@ displayNameZhHant: "20超級七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩的一般遊戲 RTP 為 96.65%，投注範圍為 0.20 至 100.00 歐元。原廠規則所列的 1,500 倍為試玩版本的模擬最高派彩。"
 summary: "採用 5 軸 3 列，原廠列出 20 條固定賠線。百搭可替代一般符號。分散符號可在盤面任意位置得獎，並與連線獎項分別計算。"
 rtp: 96.65
 rtpVariants: [96.65]
@@ -36,5 +37,3 @@ demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩的一般遊戲 RTP 為 96.65%，投注範圍為 0.20 至 100.00 歐元。原廠規則所列的 1,500 倍為試玩版本的模擬最高派彩。

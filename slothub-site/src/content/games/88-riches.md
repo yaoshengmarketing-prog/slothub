@@ -5,6 +5,7 @@ displayNameZhHant: "88發"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩設定明列 RTP 95.64% 及 94.03% 兩種版本。單款頁的 96% 未標示指標名稱。單款頁另列 200 倍的最高彩金，全遊戲最高倍數尚無可核對的官方標示。"
 summary: "採用 5 軸 4 列與 50 條賠線。第 1、2、3 軸同時出現太極符號時，會觸發 10 次免費遊戲。免費遊戲中的金龍會鎖定至整段免費遊戲結束，並替代分散符號以外的符號。"
 rtp: 95.64
 rtpVariants: [95.64, 94.03]
@@ -33,5 +34,3 @@ demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩設定明列 RTP 95.64% 及 94.03% 兩種版本。單款頁的 96% 未標示指標名稱。單款頁另列 200 倍的最高彩金，全遊戲最高倍數尚無可核對的官方標示。

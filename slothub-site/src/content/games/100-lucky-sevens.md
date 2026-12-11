@@ -5,6 +5,7 @@ displayNameZhHant: "100個幸運七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩的一般遊戲 RTP 為 96.41%，購買獎勵功能的 RTP 為 96.64%，一般投注固定為 1.00 歐元。原廠規則所列的 5,000 倍為試玩版本的模擬最高派彩。2023 年的原廠發行路線圖另列 RTP 96.7% 與 Medium 波動度。"
 summary: "採用 5 軸 4 列與 100 條固定賠線。出現至少 3 個星星會觸發 10 次免費遊戲，免費遊戲中可再觸發。百搭只在第 2 至第 4 軸出現，依遊戲內規則，有機會得獎時會擴張覆蓋整軸。"
 rtp: 96.41
 rtpVariants: [96.41]
@@ -33,5 +34,3 @@ demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩的一般遊戲 RTP 為 96.41%，購買獎勵功能的 RTP 為 96.64%，一般投注固定為 1.00 歐元。原廠規則所列的 5,000 倍為試玩版本的模擬最高派彩。2023 年的原廠發行路線圖另列 RTP 96.7% 與 Medium 波動度。

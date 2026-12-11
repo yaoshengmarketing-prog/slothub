@@ -5,6 +5,7 @@ displayNameZhHant: "5個幸運七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩的一般遊戲 RTP 為 96.11%，購買功能的 RTP 為 96.28%，一般投注固定為 0.05 歐元。原廠規則所列的 1,951 倍為試玩版本的模擬最高派彩。"
 summary: "採用 5 軸 3 列，原廠列出 5 條固定賠線。第 2 至第 4 軸的百搭可擴張並觸發重新旋轉。美元符號可出現在所有輪軸，鈴鐺只出現在第 1、3、5 軸。"
 rtp: 96.11
 rtpVariants: [96.11]
@@ -36,5 +37,3 @@ demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩的一般遊戲 RTP 為 96.11%，購買功能的 RTP 為 96.28%，一般投注固定為 0.05 歐元。原廠規則所列的 1,951 倍為試玩版本的模擬最高派彩。

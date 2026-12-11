@@ -5,6 +5,7 @@ displayNameZhHant: "10個幸運七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
+playSummary: "官方試玩的一般遊戲 RTP 為 96.14%，投注範圍為 0.10 至 100.00 歐元。原廠規則所列的 3,131 倍為試玩版本的模擬最高派彩。"
 summary: "採用 5 軸 3 列，原廠列出 10 條固定賠線。第 2 至第 4 軸的 7 是可擴張並保留在原位的百搭符號，出現時會觸發重新旋轉。官方亦列有購買獎勵功能。"
 rtp: 96.14
 rtpVariants: [96.14]
@@ -38,5 +39,3 @@ demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---
-
-官方試玩的一般遊戲 RTP 為 96.14%，投注範圍為 0.10 至 100.00 歐元。原廠規則所列的 3,131 倍為試玩版本的模擬最高派彩。
