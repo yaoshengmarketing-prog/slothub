@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
+import { isCasinoHost } from './built-ban-check.mjs';
 
 const queueDirectory = new URL('../data/tw-casino-queue/', import.meta.url);
 const gamesDirectory = new URL('../src/content/games/', import.meta.url);
@@ -135,15 +135,7 @@ function checkHttpsUrl(value, location) {
 function containsCasinoUrl(content, casinoHostHashes) {
   for (const [, candidate] of content.matchAll(/(?=(https?:\/\/[^\s"'<>]+))/gi)) {
     const url = URL.parse(candidate.replace(/[),.;\]}，。]+$/u, ''));
-    const hostname = url?.hostname.toLowerCase().replace(/^www\./, '').replace(/\.$/, '');
-    if (!hostname) continue;
-
-    const labels = hostname.split('.');
-    for (const [index] of labels.entries()) {
-      const domain = labels.slice(index).join('.');
-      const hash = createHash('sha256').update(domain).digest('hex');
-      if (casinoHostHashes.has(hash)) return true;
-    }
+    if (url?.hostname && isCasinoHost(url.hostname, casinoHostHashes)) return true;
   }
   return false;
 }

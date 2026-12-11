@@ -37,7 +37,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   reels: z.string().optional(), rows: z.number().int().positive().optional(),
   winMechanism: winMechanism.optional(), winCount: z.number().int().positive().optional(),
   paylines: z.string().optional(), features: z.array(feature).default([]), bonusFeatures: z.array(z.string()).default([]), bonusBuy: z.boolean().optional(),
-  jackpotType: jackpotType.optional(), minBet: z.number().nonnegative().optional(), maxBet: z.number().positive().optional(), releaseDate: z.coerce.date().optional(), releasePeriod: z.string().regex(/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/).optional(), gameId: z.string().optional(),
+  jackpotType: jackpotType.optional(), minBet: z.number().nonnegative().optional(), maxBet: z.number().positive().optional(), betCurrency: z.string().regex(/^[A-Z]{3}$/).optional(), releaseDate: z.coerce.date().optional(), releasePeriod: z.string().regex(/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/).optional(), gameId: z.string().optional(),
   mediaIds: z.array(z.string().min(1)).default([]),
   metricEvidenceIds: z.array(z.string().min(1)).default([]),
   sources: z.array(source).default([]), lastVerifiedAt: z.coerce.date().optional(), demo: gameDemo.optional(),

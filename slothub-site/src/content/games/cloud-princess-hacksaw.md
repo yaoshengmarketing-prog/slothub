@@ -7,18 +7,27 @@ provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
 summary: "Hacksaw Gaming 官方介紹：每次旋轉的獎項會先累積在 Total Win Bar，再由當次啟動的 Multiplier 圖示作用於總獎金。"
+reels: "6"
+rows: 5
+winMechanism: pay-anywhere
+bonusBuy: true
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "10,000 times your bet"
+features: [free-spins, scatter, multiplier, cascading, bonus-buy]
 gameId: "1602"
 image: { src: /assets/games/cloud-princess-hacksaw.jpg, alt: "Hacksaw Gaming 官方 Cloud Princess 遊戲圖", sourceUrl: "https://www-live.hacksawgaming.com/casino_thumbnails/1602.jpg", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
-source: { label: "Hacksaw Gaming 官方 Cloud Princess 單款頁", url: "https://www.hacksawgaming.com/games/cloud-princess", checkedAt: 2026-11-29 }
+source: { label: "Hacksaw Gaming 官方 Cloud Princess 單款頁", url: "https://www.hacksawgaming.com/games/cloud-princess", checkedAt: 2026-12-10 }
 sources:
-  - { label: "Hacksaw Gaming 官方 Cloud Princess 玩法", url: "https://www.hacksawgaming.com/games/cloud-princess", checkedAt: 2026-11-29 }
-  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
-  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1602.jpg", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方 Cloud Princess 玩法", url: "https://www.hacksawgaming.com/games/cloud-princess", checkedAt: 2026-12-10 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-12-10 }
+  - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1602.jpg", checkedAt: 2026-12-10 }
+  - { label: "Hacksaw Gaming 官方遊戲規則（英文）", url: "https://static-live.hacksawgaming.com/1602/1.47.0/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2026-12-10 }
+
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: 2026-12-10
+updatedAt: 2026-12-10
 ---
 
-普通、加法與特殊 Multiplier 圖示依官方規則相加或相乘；官方另設獎勵回合。頁面只說明圖示倍率上限，沒有公布整款最高獎金。
+普通、Super 與 Epic Multiplier 圖示會先相加，再乘上當次總獎金；官方另設獎勵回合。官方遊戲規則列出的整款最高獎金為投注額的 10,000 倍。

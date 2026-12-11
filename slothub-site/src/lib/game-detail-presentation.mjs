@@ -91,6 +91,7 @@ export function buildGameDetailPresentation(game) {
       jackpotType: game.jackpotType,
       minBet: game.minBet,
       maxBet: game.maxBet,
+      betCurrency: game.betCurrency,
       releaseDate: game.releaseDate,
       releasePeriod: game.releasePeriod,
       gameId: game.gameId,

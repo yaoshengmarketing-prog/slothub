@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubProjection } from '../../lib/provider-hub.mjs';
 import { buildRecordedRtpPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
 import { gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
+import { itemList } from '../../lib/structured-data';
 import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib/taxonomy';
 
 type ProviderGame = {
@@ -54,12 +55,23 @@ const updatedDate = provider.updatedAt.toISOString().slice(0, 10);
 const isJili = providerSlug === 'jili-games';
 const isCatalogOverlap = providerSlug === 'bng-3-oaks-catalog';
 const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
+const gameName = (game: ProviderGame) => game.displayNameZhHant ?? game.originalName ?? game.name;
+const schema = {
+  '@type': isCatalogOverlap ? 'CollectionPage' : 'WebPage',
+  name: provider.name,
+  dateModified: updatedDate,
+  mainEntity: isCatalogOverlap
+    ? (hasGames ? itemList(games.map((game) => ({ name: gameName(game), path: gameUrl(game.slug) }))) : undefined)
+    : { '@type': 'Organization', name: provider.name },
+};
 ---
 
 <BaseLayout
   title={entry.data.seoTitle ?? `${provider.name}｜${isCatalogOverlap ? '官方目錄資料' : '遊戲廠商'}｜Slot Hub`}
   description={entry.data.seoDescription ?? provider.summary}
   canonicalPath={providerUrl(providerSlug)}
+  schema={schema}
+  breadcrumbSection={{ name: '遊戲廠商', path: '/providers/' }}
 >
   <article class={`detail-page shell provider-detail-v2${isJili ? ' provider-jili-pilot' : ''}`}>
     <a class="back-link" href="/providers/">← 返回 Provider 清單</a>
@@ -73,7 +85,7 @@ const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
         <h1>{provider.name}</h1>
         <p>{provider.summary}</p>
         {provider.parentOrganization && <p class="provider-parent"><strong>母組織：</strong>{provider.parentOrganization}</p>}
-        {provider.officialUrl ? <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '官方網站 ↗'}</a> : <span class="provider-primary-link">??????????</span>}
+        {provider.officialUrl ? <a class="inline-link provider-primary-link" href={provider.officialUrl} rel="nofollow">{isCatalogOverlap ? '3 Oaks 官方目錄 ↗' : '官方網站 ↗'}</a> : <span class="provider-primary-link">此工作室未設官網</span>}
       </div>
     </header>
 
@@ -105,7 +117,7 @@ const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
           {games.map((game) => (
             <a href={gameUrl(game.slug)} data-jili-chinese={game.displayNameZhHant ? 'true' : 'false'} data-jili-free={gameBySlug.get(game.slug)?.data.features.includes('free-spins') ? 'true' : 'false'}>
               <span class="bilingual-list-title">
-                <strong>{game.displayNameZhHant ?? game.originalName ?? game.name}</strong>
+                <strong>{gameName(game)}</strong>
                 {game.displayNameZhHant && <small>{game.originalName ?? game.name}</small>}
               </span>
               {isJili ? <span class="provider-game-rtp">{gameBySlug.get(game.slug)?.data.volatilityOriginal ? `原廠波動：${gameBySlug.get(game.slug)?.data.volatilityOriginal}` : '波動標示未取得'} <span aria-hidden="true">→</span></span> : <span class="provider-game-rtp">

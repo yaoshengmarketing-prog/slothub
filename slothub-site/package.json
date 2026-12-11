@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "verify:build": "node scripts/verify-build.mjs && node scripts/test-built-ban-check.mjs && node scripts/verify-built-ban-check.mjs",
+    "verify:build": "node scripts/verify-build.mjs && node scripts/test-built-ban-check.mjs && node scripts/verify-built-ban-check.mjs && npm run verify:html-size",
+    "verify:html-size": "node scripts/verify-html-size.mjs",
     "verify:game-detail": "node scripts/verify-game-detail.mjs",
     "verify:game-demos": "node scripts/verify-game-demos.mjs",
     "verify:provider-official-urls": "node scripts/verify-provider-official-urls.mjs",
@@ -28,7 +29,7 @@
     "verify:game-detail-presentation": "node scripts/verify-game-detail-presentation.mjs",
     "verify:p1-expansion": "node scripts/verify-p1-expansion.mjs",
     "verify:domain-migration": "node scripts/verify-domain-migration.mjs",
-    "verify:production-candidate": "node scripts/verify-production-candidate.mjs && node scripts/verify-game-media.mjs --built && node scripts/verify-payout-mechanism-demo.mjs --built && node scripts/verify-game-diagram-links.mjs --built && node scripts/verify-densho-multiplier-storyboard.mjs --built && npm run verify:recorded-rtp && npm run verify:provider-hub",
+    "verify:production-candidate": "npm run verify:html-size && node scripts/verify-production-candidate.mjs && node scripts/verify-game-media.mjs --built && node scripts/verify-payout-mechanism-demo.mjs --built && node scripts/verify-game-diagram-links.mjs --built && node scripts/verify-densho-multiplier-storyboard.mjs --built && npm run verify:recorded-rtp && npm run verify:provider-hub",
     "verify:fourth-batch": "node scripts/verify-fourth-game-batch.mjs",
     "verify:fifth-batch": "node scripts/verify-fifth-game-batch.mjs",
     "verify:sixth-batch": "node scripts/verify-sixth-game-batch.mjs",
@@ -99,6 +100,7 @@
     "@astrojs/check": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "parse5": "8.1.1",
     "typescript": "6.0.3",
     "wrangler": "latest"
   }

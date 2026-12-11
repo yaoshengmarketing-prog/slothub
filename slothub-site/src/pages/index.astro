@@ -4,16 +4,12 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchHub from '../components/SearchHub';
 import { loadPublishedGameCatalog } from '../lib/game-catalog';
-import { buildPublishedSearchCatalog } from '../lib/search-catalog';
-import { createGuideRelationshipIndex, relationshipSearchItems } from '../lib/guide-relationship-catalog';
 import { rankTaiwanHotGames } from '../lib/tw-hot-games';
 import queueCsv from '../../data/tw-casino-queue/queue.csv?raw';
 const { games, providers: providerEntries } = await loadPublishedGameCatalog();
 const hotGames = rankTaiwanHotGames(games, queueCsv).slice(0, 24);
 const searchExamples = hotGames.filter((game) => /[\u3400-\u9fff]/u.test(game.name)).slice(0, 2).map((game) => game.name);
 const guides=(await getCollection('guides')).filter(x=>x.data.status==='published');
-const relationships=createGuideRelationshipIndex(guides,games);
-const searchItems=buildPublishedSearchCatalog(games,providerEntries,guides,relationshipSearchItems(relationships));
 const intentRoutes = [
   { index: '01', title: '我知道遊戲名稱', description: '搜尋繁中名稱、原文名稱、別名或廠商。', href: '/search/', action: '開啟搜尋' },
   { index: '02', title: '我只記得遊戲廠商', description: `從 ${providerEntries.length} 家已收錄廠商找到旗下遊戲。`, href: '/providers/', action: '查看遊戲廠商' },
@@ -22,14 +18,14 @@ const intentRoutes = [
 ] as const;
 const pageTitle = '老虎機電子遊戲資料庫｜RTP、波動度、玩法與遊戲廠商｜Slot Hub';
 const pageDescription = 'Slot Hub 是老虎機電子遊戲資料庫，整理遊戲廠商、玩法、RTP、波動度、最高倍數、版本與資料來源；並收錄吃角子老虎機、角子機及拉霸機等相關名稱，可用時提供官方 Demo／試玩入口，以及搜尋、篩選與比較功能。';
-const schema={'@context':'https://schema.org','@type':'WebSite',name:'Slot Hub',url:'https://www.slothub.com.tw/',description:pageDescription,inLanguage:'zh-Hant-TW'};
+const schema = { '@type': 'WebSite', name: 'Slot Hub' };
 ---
 <BaseLayout title={pageTitle} description={pageDescription} schema={schema}>
   <section class="home-v3-stage shell">
     <div class="hero-kicker"><span>GAME DATA / KNOWLEDGE / DISCOVERY</span><i>資料持續核對</i></div>
     <div class="home-v3-head">
       <div class="home-v3-copy"><p class="eyebrow">SLOT HUB</p><h1>用你記得的線索，<br/><em>找到並看懂<span class="keep">老虎機。</span></em></h1><p>搜尋名稱、從廠商開始，或先看懂某個玩法。Slot Hub 會保留來源、版本與未知欄位，不替你猜獲利結果。</p></div>
-      <div class="home-v3-search" id="home-search"><SearchHub items={searchItems} placeholder={`例如：${searchExamples.join('、')}`} compact client:load/><dl class="home-v3-counts"><div><dt>遊戲</dt><dd>{games.length}</dd></div><div><dt>廠商</dt><dd>{providerEntries.length}</dd></div><div><dt>教學</dt><dd>{guides.length}</dd></div></dl></div>
+      <div class="home-v3-search" id="home-search"><SearchHub catalogUrl="/search-catalog.json" placeholder={`例如：${searchExamples.join('、')}`} compact client:load/><dl class="home-v3-counts"><div><dt>遊戲</dt><dd>{games.length}</dd></div><div><dt>廠商</dt><dd>{providerEntries.length}</dd></div><div><dt>教學</dt><dd>{guides.length}</dd></div></dl></div>
     </div>
   </section>
 

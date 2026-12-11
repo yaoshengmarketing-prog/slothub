@@ -10,7 +10,74 @@
     "httpStatus": 200,
     "detail": "原廠首頁及繁中產品、試玩頁可讀；三筆台灣名稱無法從官方內容核對遊戲 ID 或單款身分。"
   },
-  "games": [],
+  "games": [
+    {
+      "queueIds": [
+        "Q03253"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "克羅諾斯"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "AFA 原廠繁中產品與 Demo 目錄均 HTTP 200，未找到精確名稱或可交叉核對的官方 Game ID。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://afagaming.com/zh/tw-feature/",
+        "https://afagaming.com/zh/tw-demo/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03254"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "克羅諾斯x時間牢籠"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "AFA 原廠繁中產品與 Demo 目錄均 HTTP 200，未找到精確名稱或可交叉核對的官方 Game ID。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://afagaming.com/zh/tw-feature/",
+        "https://afagaming.com/zh/tw-demo/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03255"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "全能皇權"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "AFA 原廠繁中產品與 Demo 目錄均 HTTP 200，未找到精確名稱或可交叉核對的官方 Game ID。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://afagaming.com/zh/tw-feature/",
+        "https://afagaming.com/zh/tw-demo/"
+      ]
+    }
+  ],
   "unmatchedQueueIds": [
     "Q03250",
     "Q03251",
@@ -39,5 +106,5 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "Q03250–Q03252 連續三筆缺原廠名稱與 ID 對照，依 README C 換下一家。"
+  "skipNote": "Q03253、Q03254、Q03255 連續三款 name-uncertain，本輪切換遊戲商。"
 }

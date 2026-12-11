@@ -14,6 +14,11 @@ const bannedText = new RegExp(
 );
 const guidePath = '/guide/slot-demo-vs-real-money/';
 
+export function isCasinoHost(hostname, casinoHostHashes) {
+  const labels = hostname.toLowerCase().replace(/^www\./, '').replace(/\.$/, '').split('.');
+  return labels.some((_, index) => casinoHostHashes.has(createHash('sha256').update(labels.slice(index).join('.')).digest('hex')));
+}
+
 export function isBannedCasinoHost(hostname) {
   const host = hostname.toLowerCase().replace(/\.$/, '');
   return casinoDomains.some((domain) => domain === 'bet365'
@@ -30,10 +35,7 @@ export function checkBuiltHtml(html, casinoHostHashes) {
     const raw = decodeHTML(doubleQuoted ?? singleQuoted ?? unquoted).trim();
     const url = URL.parse(raw, 'https://www.slothub.com.tw');
     if (!url || !['https:', 'http:'].includes(url.protocol)) continue;
-    const labels = url.hostname.toLowerCase().replace(/\.$/, '').split('.');
-    if (isBannedCasinoHost(url.hostname) || labels.some((_, index) =>
-      casinoHostHashes.has(createHash('sha256').update(labels.slice(index).join('.')).digest('hex')),
-    )) {
+    if (isBannedCasinoHost(url.hostname) || isCasinoHost(url.hostname, casinoHostHashes)) {
       errors.push('prohibited external link: ' + url.href);
     }
   }
