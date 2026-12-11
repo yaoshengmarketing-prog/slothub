@@ -138,14 +138,38 @@
       "checkedAt": "2026-12-03",
       "evidence": "Kendoo's exact Hot Chilli Joker game page returned HTTP 200 and matches the stored 3x3, Joker's Madness, Chilli Bonus, Sticky Coin, Mystery and Collect features. Its official release news returned HTTP 200 and claims the game. BNG entries are catalog evidence only.",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/hot-chilli-joker", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/play/hot_chilli_joker/", "httpStatus": 200 }
+        {
+          "requestedUrl": "https://kendoo.com/games/hot-chilli-joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/play/hot_chilli_joker/",
+          "httpStatus": 200
+        }
       ]
     },
     {
@@ -965,8 +989,14 @@
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-03",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/3-fortune-trees", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo", "httpStatus": 200 },
+        {
+          "requestedUrl": "https://kendoo.com/games/3-fortune-trees",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo",
+          "httpStatus": 200
+        },
         {
           "requestedUrl": "https://bng.games/game/3_fortune_trees/",
           "finalUrl": "https://bng.games/game/3_fortune_trees/",
@@ -2634,7 +2664,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 非洲 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 非洲 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_34.html",
@@ -2642,7 +2672,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=34&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -2938,7 +2969,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 阿里巴巴 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 阿里巴巴 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_7.html",
@@ -2946,7 +2977,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=7&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -11968,13 +12000,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
-      "evidence": "Official RSG exact zh-TW and en-US game detail pages returned HTTP 200 and confirmed title and Game ID 5001. Built-in browser host was unavailable, so playable Demo rendering was not verified and no Demo URL is published.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG exact zh-TW and en-US game detail pages returned HTTP 200 and confirmed title and Game ID 5001. Built-in browser host was unavailable, so playable Demo rendering was not verified and no Demo URL is published. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_5001.html",
           "httpStatus": 200,
           "notes": "Official exact single-game page and artwork source returned 200; gameplay not verified."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=5001&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
@@ -14435,7 +14471,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 龍行天下 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 龍行天下 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_90.html",
@@ -14443,7 +14479,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=90&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -16113,7 +16150,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 能量外星人 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 能量外星人 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_2001.html",
@@ -16121,7 +16158,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=2001&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -17693,7 +17731,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 烈焰轉輪 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 烈焰轉輪 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_15.html",
@@ -17701,7 +17739,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=15&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -19008,11 +19047,15 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
-      "evidence": "RSG official single-game page identifies 迦羅寶石4 as a slot and links the exact game; the page returned HTTP 200.",
+      "checkedAt": "2026-12-10",
+      "evidence": "RSG official single-game page identifies 迦羅寶石4 as a slot and links the exact game; the page returned HTTP 200. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_125.html",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=125&lang=zh-TW",
           "httpStatus": 200
         }
       ]
@@ -20341,13 +20384,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3002.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=3002&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
@@ -25025,7 +25072,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 嘻哈金剛 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 嘻哈金剛 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_60.html",
@@ -25033,7 +25080,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=60&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -35841,13 +35889,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=3001&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
