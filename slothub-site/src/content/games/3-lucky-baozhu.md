@@ -26,7 +26,7 @@ sources:
   - { label: JILI 官方功能圖 1, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/CJ4P8f1kpSqT2rI5L7iy05yWIRdDXyBMxtPBtfiQ.png", checkedAt: 2026-12-10 }
   - { label: JILI 官方功能圖 2, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fn1lTbOPV9msD0ObUwRqmoiWaV3agZqe5QqOhs3q.png", checkedAt: 2026-12-10 }
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6E1oQfwmIlAUF7mNhc5c5cprFzsx1fDR3WfX5nKs.png", checkedAt: 2026-12-10 }
-demo: { status: not-verified, checkedAt: 2026-10-29, iframeStatus: not-tested, note: "2026-12-10 官方 TryGame 入口回 HTTP 503，試玩畫面待核實。" }
+demo: { status: not-verified, url: "https://jiligames.com/PlusIntro/563?showGame=true", checkedAt: 2026-10-29, iframeStatus: not-tested, note: "2026-12-10 官方 TryGame 入口回 HTTP 503，試玩畫面待核實。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
 ---

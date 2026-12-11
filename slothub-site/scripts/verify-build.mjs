@@ -1,6 +1,233 @@
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, readdir, stat } from 'node:fs/promises';
+import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse } from 'parse5';
 
 const root = new URL('../dist/', import.meta.url);
+const siteOrigin = 'https://www.slothub.com.tw';
+const schemaContext = 'https://schema.org';
+const indexLists = new Map([
+  ['games', 'mentions'],
+  ['guide', 'mainEntity'],
+  ['providers', 'mainEntity'],
+  ['tools', 'mainEntity'],
+]);
+const schemaTypes = new Set([
+  'AboutPage', 'Article', 'BreadcrumbList', 'CollectionPage', 'ItemList', 'ListItem',
+  'Organization', 'SearchResultsPage', 'VideoGame', 'WebPage', 'WebSite',
+]);
+const unsupportedClaims = new Set([
+  'aggregateRating', 'rating', 'review', 'reviews', 'offers',
+]);
+const unsupportedGameClaims = new Set(['dateModified', 'inLanguage']);
+
+function expectedSchema(path) {
+  if (path === '/') return { type: 'WebSite' };
+  if (path === '/404.html') return { type: null };
+  const [, section, slug] = path.split('/');
+  if (slug && ['games', 'guide', 'providers', 'tools'].includes(section)) {
+    const breadcrumb = `/${section}/`;
+    if (section === 'games') return { type: 'VideoGame', breadcrumb };
+    if (section === 'guide') return { type: 'Article', breadcrumb };
+    if (path === '/providers/bng-3-oaks-catalog/') {
+      return { type: 'CollectionPage', breadcrumb };
+    }
+    if (section === 'providers') return { type: 'WebPage', breadcrumb, mainEntity: 'Organization' };
+    return { type: 'WebPage', breadcrumb };
+  }
+  const list = indexLists.get(section);
+  if (list) return { type: 'CollectionPage', [list]: 'ItemList' };
+  if (path === '/about/') return { type: 'AboutPage' };
+  if (path === '/search/') return { type: 'SearchResultsPage' };
+  return { type: 'WebPage' };
+}
+
+function isRecord(value) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
+function isText(value) {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function httpsUrl(value) {
+  if (typeof value !== 'string' || !value.startsWith('https://') || /[\s\\]/u.test(value)) return null;
+  const url = URL.parse(value);
+  return url && !url.username && !url.password ? url : null;
+}
+
+function isCanonicalUrl(value) {
+  const url = httpsUrl(value);
+  return url?.origin === siteOrigin && value === `${siteOrigin}${url.pathname}`;
+}
+
+function isIsoDate(value) {
+  if (typeof value !== 'string' || value !== value.trim()) return false;
+  const date = value.match(/^(\d{4}-\d{2}-\d{2})(?:T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d))?$/u)?.[1];
+  if (!date) return false;
+  const parsed = new Date(`${date}T00:00:00Z`);
+  return Number.isFinite(+parsed) && parsed.toISOString().slice(0, 10) === date;
+}
+
+function htmlMetadata(html, pageUrl) {
+  const scripts = [];
+  const links = new Set();
+  function visit(node) {
+    if (node.tagName === 'script' && node.attrs.some(({ name, value }) =>
+      name === 'type' && value.trim().toLowerCase() === 'application/ld+json'
+    )) {
+      scripts.push(node.childNodes.map((child) => child.value).join(''));
+    }
+    if (node.tagName === 'a') {
+      const href = node.attrs.find(({ name }) => name === 'href')?.value;
+      if (href) links.add(URL.parse(href, pageUrl)?.href);
+    }
+    for (const child of node.content?.childNodes ?? node.childNodes ?? []) visit(child);
+  }
+  visit(parse(html, { scriptingEnabled: false }));
+  return { scripts, links };
+}
+
+function validateList(node, at, pageUrl, links, report) {
+  const breadcrumb = node['@type'] === 'BreadcrumbList';
+  const key = breadcrumb ? 'item' : 'url';
+  const items = node.itemListElement;
+  if (!Array.isArray(items) || items.length < (breadcrumb ? 2 : 1)) {
+    report('invalid-list', `${at}.itemListElement has too few entries or is not an array`);
+    return;
+  }
+  items.forEach((item, index) => {
+    const here = `${at}.itemListElement[${index}]`;
+    if (item?.['@type'] !== 'ListItem' || !isText(item.name) || !isText(item[key])) {
+      report('invalid-list', `${here} must be a named ListItem with ${key}`);
+    }
+    if (item?.position !== index + 1) {
+      report('list-position', `${here}.position must equal ${index + 1}`);
+    }
+    if (isText(item?.[key]) && !links.has(item[key]) && !(breadcrumb && item[key] === pageUrl)) {
+      report('unlinked-list-item', `${here} does not point to a link on the page`);
+    }
+  });
+}
+
+function validateNode(value, at, pageUrl, links, report) {
+  if (Array.isArray(value)) {
+    value.forEach((item, index) => validateNode(item, `${at}[${index}]`, pageUrl, links, report));
+  } else if (isRecord(value)) {
+    const type = value['@type'];
+    if (!schemaTypes.has(type)) report('invalid-type', `${at}.@type is missing or unsupported`);
+    if (type === 'BreadcrumbList' || type === 'ItemList') validateList(value, at, pageUrl, links, report);
+    if (type === 'VideoGame') {
+      if (value.gamePlatform !== 'Web') report('invalid-game-platform', at + '.gamePlatform must be Web');
+      if (value.publisher !== undefined && (value.publisher?.['@type'] !== 'Organization' || !isText(value.publisher.name) || !httpsUrl(value.publisher.url))) {
+        report('invalid-publisher', at + '.publisher must identify a provider Organization');
+      }
+      if (new URL(pageUrl).pathname === '/games/gold-digger/' && value.publisher?.name !== 'Boldplay') {
+        report('missing-publisher', at + '.publisher must identify Boldplay');
+      }
+    }
+    for (const [key, field] of Object.entries(value)) {
+      const here = `${at}.${key}`;
+      if (unsupportedClaims.has(key) || (type === 'VideoGame' && unsupportedGameClaims.has(key))) {
+        report('unsupported-claim', `${here} claims details beyond the verified page content`);
+      }
+      if (['url', '@id', 'image', 'item'].includes(key)) {
+        const valid = type === 'Organization' && key === 'url' ? httpsUrl(field) : isCanonicalUrl(field);
+        if (!valid) report('invalid-url', `${here} must be an absolute canonical URL`);
+      }
+      if (key === 'sameAs' && !httpsUrl(field)) report('invalid-url', `${here} must be an absolute HTTPS URL`);
+      if (key === 'mainEntityOfPage' && (field?.['@type'] !== 'WebPage' || field.url !== pageUrl)) {
+        report('page-url-mismatch', `${here} must identify the current WebPage`);
+      }
+      if (/^date[A-Z]/u.test(key) && !isIsoDate(field)) report('invalid-date', `${here} must be an ISO date`);
+      validateNode(field, here, pageUrl, links, report);
+    }
+  } else if (
+    value === null ||
+    (typeof value === 'number' && !Number.isFinite(value)) ||
+    (typeof value === 'string' && /^(?:\s*|NaN|undefined|[+-]?Infinity)$/iu.test(value.trim()))
+  ) {
+    report('invalid-value', `${at} contains a blank or invalid value`);
+  }
+}
+
+async function verifyStructuredData() {
+  const directory = fileURLToPath(root);
+  const entries = await readdir(directory, { recursive: true, withFileTypes: true });
+  const pages = entries.filter((entry) => entry.isFile() && entry.name.endsWith('.html'));
+  const findings = [];
+  const counts = new Map();
+  const rootTypes = new Map();
+  const affectedPages = new Set();
+  let scriptCount = 0;
+  let pagesWithScripts = 0;
+  for (const file of pages) {
+    const filePath = join(file.parentPath, file.name);
+    const output = relative(directory, filePath).replaceAll('\\', '/');
+    const path = `/${output.replace(/(^|\/)index\.html$/u, '$1')}`;
+    const pageUrl = new URL(path, siteOrigin).href;
+    const expected = expectedSchema(path);
+    const { scripts, links } = htmlMetadata(await readFile(filePath, 'utf8'), pageUrl);
+    const report = (category, message) => {
+      counts.set(category, (counts.get(category) ?? 0) + 1);
+      affectedPages.add(output);
+      findings.push(`${output}: [${category}] ${message}`);
+    };
+    const nodes = [];
+    scriptCount += scripts.length;
+    if (scripts.length) pagesWithScripts++;
+    for (const [index, script] of scripts.entries()) {
+      const at = `JSON-LD block ${index + 1}`;
+      let node;
+      try {
+        node = JSON.parse(script);
+      } catch (error) {
+        report('invalid-json', `${at}: ${error.message}`);
+        continue;
+      }
+      if (!isRecord(node)) {
+        report('invalid-root', `${at} must contain a schema object`);
+        continue;
+      }
+      nodes.push(node);
+      const type = typeof node['@type'] === 'string' ? node['@type'] : '(invalid)';
+      rootTypes.set(type, (rootTypes.get(type) ?? 0) + 1);
+      if (node['@context'] !== schemaContext) report('invalid-context', `${at}.@context must be ${schemaContext}`);
+      if (type !== 'BreadcrumbList') {
+        if (type !== expected.type) report('unexpected-page-type', `${at} has unexpected @type ${type}`);
+        if (node.url !== pageUrl) report('page-url-mismatch', `${at}.url must be ${pageUrl}`);
+        if (!isText(node.name ?? node.headline)) report('missing-name', `${at} needs a name or headline`);
+      }
+      validateNode(node, at, pageUrl, links, report);
+    }
+
+    const primary = nodes.filter((node) => node['@type'] === expected.type);
+    if (expected.type && primary.length !== 1) {
+      report('page-schema-count', `expected one ${expected.type} schema, found ${primary.length}`);
+    }
+    for (const field of ['mainEntity', 'mentions']) {
+      if (expected[field] && primary[0]?.[field]?.['@type'] !== expected[field]) {
+        report('missing-entity', `${expected.type}.${field} must be a ${expected[field]}`);
+      }
+    }
+    const breadcrumbs = nodes.filter((node) => node['@type'] === 'BreadcrumbList');
+    if (breadcrumbs.length !== Number(Boolean(expected.breadcrumb))) {
+      report('breadcrumb-count', `expected ${Number(Boolean(expected.breadcrumb))} BreadcrumbList, found ${breadcrumbs.length}`);
+    }
+    if (breadcrumbs.length && expected.breadcrumb) {
+      const items = breadcrumbs[0].itemListElement;
+      if (Array.isArray(items) && (items.at(-2)?.item !== new URL(expected.breadcrumb, siteOrigin).href || items.at(-1)?.item !== pageUrl)) {
+        report('breadcrumb-route', 'breadcrumb must end with the section and current page URLs');
+      }
+    }
+  }
+
+  console.log(`JSON-LD: ${pages.length} HTML files, ${pagesWithScripts} with markup, ${scriptCount} blocks, ${findings.length} errors across ${affectedPages.size} files.`);
+  console.log('JSON-LD root types:', Object.fromEntries(rootTypes));
+  if (counts.size) console.log('JSON-LD findings:', Object.fromEntries(counts));
+  return findings;
+}
+
 const expectedPages = [
   'index.html',
   '404.html',
@@ -64,7 +291,6 @@ const checks = [
   [home.includes(`<title>${approvedHomeTitle}</title>`), 'Homepage approved title has drifted'],
   [home.includes(`<meta name="description" content="${approvedHomeDescription}">`), 'Homepage approved meta description has drifted'],
   [home.includes('property="og:title"'), 'Open Graph title is missing'],
-  [home.includes('application/ld+json'), 'Structured data is missing'],
   [(home.match(/data-home-intent-route=/g) ?? []).length === 4, 'Homepage must expose all four find-game intents'],
   [home.includes('<span class="keep">老虎機。</span>'), 'Homepage approved H1 must keep 老虎機 together'],
   [home.includes('data-home-beginner-guide') && home.includes('/guide/slot-beginners-guide/'), 'Homepage beginner entry is missing'],
@@ -93,6 +319,12 @@ const checks = [
 
 for (const [passed, message] of checks) {
   if (!passed) failures.push(message);
+}
+
+const jsonLdFailures = await verifyStructuredData();
+failures.push(...jsonLdFailures.slice(0, 20));
+if (jsonLdFailures.length > 20) {
+  failures.push(`${jsonLdFailures.length - 20} more JSON-LD errors (see category totals above)`);
 }
 
 if (failures.length) {
