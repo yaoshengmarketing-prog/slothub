@@ -11,7 +11,7 @@ volatility: high
 volatilityOriginal: Advanced
 volatilityNormalized: high
 maxWinMultiplier: 3000
-maxWinLabelOriginal: Winning ratio
+maxWinLabelOriginal: "Winning ratio: x3000"
 reels: 5x3
 rows: 3
 winMechanism: paylines

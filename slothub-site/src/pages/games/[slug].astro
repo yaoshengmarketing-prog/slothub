@@ -3,6 +3,7 @@ import PublicImage from "../../components/PublicImage.astro";
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
+import { SITE } from '../../consts';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
@@ -141,11 +142,12 @@ const demoLinkText = isDirectDemo ? '前往原廠免費試玩' : '前往原廠�
 const demoAccessLabel = isDirectDemo ? '原廠免費試玩' : '原廠遊戲介紹頁';
 const minBet = presentation.full.minBet;
 const maxBet = presentation.full.maxBet;
-const betRange = minBet !== undefined && maxBet !== undefined
+const betRangeAmount = minBet !== undefined && maxBet !== undefined
   ? `${formatNumber(minBet)} ～ ${formatNumber(maxBet)}`
   : minBet !== undefined ? `最低 ${formatNumber(minBet)}`
   : maxBet !== undefined ? `最高 ${formatNumber(maxBet)}`
   : undefined;
+const betRange = betRangeAmount && [presentation.full.betCurrency, betRangeAmount].filter(Boolean).join(' ');
 const fullSpecs = [
   { label: isCatalogOverlap ? '官方目錄波動度' : '原廠波動度', value: presentation.full.volatilityOriginal, guidePlacement: 'full-volatility' as const },
   { label: 'Slot Hub 統一波動度', value: volatility, note: volatility ? '編輯統一顯示，不是產業共同量表。' : undefined },
@@ -212,19 +214,26 @@ const freeGame = buildFreeGameDisplay(
 );
 const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
 const pageDescription = entry.data.seoDescription ?? entry.data.summary;
+const canonicalPath = gameUrl(entry.id);
 const schema = {
-  '@context': 'https://schema.org', '@type': 'VideoGame', name: displayName,
-  alternateName: displayName !== originalName ? originalName : undefined,
-  description: pageDescription, url: absoluteUrl(gameUrl(entry.id)),
-  image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
+  '@type': 'VideoGame',
   publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl } : undefined,
-  gamePlatform: 'Web', inLanguage: 'zh-Hant-TW',
-  datePublished: entry.data.releaseDate ? formatDate(entry.data.releaseDate) : undefined,
-  dateModified: formatDate(entry.data.updatedAt),
+  gamePlatform: 'Web',
+  name: displayName,
+  inLanguage: undefined,
+  alternateName: displayName !== originalName ? originalName : undefined,
+  image: entry.data.image ? absoluteUrl(entry.data.image.src) : undefined,
+  datePublished: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : undefined,
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    url: absoluteUrl(canonicalPath),
+    inLanguage: SITE.lang,
+    dateModified: formatDate(entry.data.updatedAt),
+  },
 };
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
-<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={gameUrl(entry.id)} schema={schema}>
+<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
   <article class="game-file-page shell">
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
 

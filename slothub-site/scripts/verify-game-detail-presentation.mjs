@@ -236,13 +236,21 @@ const mahjongTrigger = published.find((record) => record.slug === 'mahjong-ways'
 assert.ok(mahjongTrigger, 'Mahjong Ways must carry the recorded official free-game rule');
 assert.ok(mahjongHtml.includes(`<strong>免費遊戲：</strong>${mahjongTrigger}</p>`), 'Mahjong Ways: recorded free-game rule not rendered');
 assert.doesNotMatch(mahjongHtml, /詳細觸發條件仍在對照官方規則確認中。/);
-for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5-joker-hold-the-spin', 'fire-spin-rsg']) {
+for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5-joker-hold-the-spin']) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
   const row = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
   assert.ok(row?.startsWith(noRecord), `${slug}: unsupported free-game feature`);
   assert.match(row, />原廠遊戲頁 ↗<\/a>/);
   assert.doesNotMatch(row, />官方規則 ↗<\/a>/);
 }
+// Fire Spin now records matching official symbol/expanding-reel help. That
+// source must not be interpreted as evidence of a free-game feature.
+const fireSpinHtml = await readFile(join(distGamesDirectory, 'fire-spin-rsg', 'index.html'), 'utf8');
+const fireSpinRow = fireSpinHtml.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
+assert.ok(fireSpinRow?.startsWith(noRecord), 'Fire Spin: symbol/reel help must not imply free games');
+assert.match(fireSpinRow, /href="https:\/\/gameresource3\.rsg-games\.com\/WebUI3\/help\/FireSpin\/js\/lang\.bundle\.js"/);
+assert.match(fireSpinRow, />官方規則 ↗<\/a>/);
+assert.doesNotMatch(fireSpinRow, />原廠遊戲頁 ↗<\/a>/);
 const stormHtml = await readFile(join(distGamesDirectory, 'storm-of-seth', 'index.html'), 'utf8');
 const stormTrigger = published.find((record) => record.slug === 'storm-of-seth')?.data.freeGameTrigger?.trim();
 assert.ok(stormTrigger, 'Storm of Seth must carry the recorded official free-game rule');

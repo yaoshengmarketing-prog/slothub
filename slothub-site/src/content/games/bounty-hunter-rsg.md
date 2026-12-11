@@ -1,13 +1,14 @@
 ---
 freeGameTrigger: "任意出現 3 個免費遊戲符號，觸發 10 場免費遊戲；每多 1 個符號增加 2 場。免費遊戲期間可再次觸發，最多 200 場；首輪贏分乘數從 8 倍起遞增，最高 1024 倍。"
 name: 賞金獵人
-displayNameZhHant: 賞金獵人
+seoTitle: "賞金獵人（RSG）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "賞金獵人（RSG）"
 aliases: []
-relatedGames: []
+relatedGames: ["bounty-gold-pragmatic-play"]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: RSG 官方單款頁確認《賞金獵人》為老虎機，標示3600 路及最高 5000 倍。
+summary: "RSG 官方單款頁確認《賞金獵人》為老虎機，標示3600 路及最高 5000 倍。此款與 Pragmatic Play 的《賞金獵人》（Bounty Gold）是不同遊戲。"
 winMechanism: ways-to-win
 winCount: 3600
 paylines: 3600路
@@ -23,5 +24,5 @@ sources:
   - { label: RSG 官方《賞金獵人》作品圖, url: https://www.rsg-games.com/assets/images/games/131/slot-BountyHunter-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_131.html", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-10
 ---
