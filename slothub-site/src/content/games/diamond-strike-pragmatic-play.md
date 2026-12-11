@@ -9,7 +9,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Diamond Strike® 單款頁描述 3×5、15 條賠線；鑽石 Wild 可在所有轉輪堆疊，免費旋轉時會加入更多鑽石。三個金色 7 符號可觸發 Jackpot Bonus Game，官方稱該獎勵遊戲最高可達投注的 1000 倍。官方頁列示 RTP 97.02%。
-rtp: 96.96
+rtp: 97.02
 maxWinMultiplier: 1246
 winMechanism: paylines
 winCount: 15

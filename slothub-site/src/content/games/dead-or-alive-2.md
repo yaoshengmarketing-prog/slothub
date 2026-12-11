@@ -35,6 +35,6 @@ sources:
   - { label: "NetEnt 官方 2019 年新聞稿（極高波動度）", url: https://www.netent.com/en/wp-content/uploads/sites/2/2019/04/netent-netent-heads-back-to-the-wild-west-with-dead-or-alive-2-the-sequel-to-one-its-most-iconic-games-190424.pdf, checkedAt: 2026-12-10 }
   - { label: NetEnt 官方頁載入的 Dead or Alive 2 原始 2560×820 splash poster（未裁切、未轉檔）, url: https://fan-cdn.nolimitcity.com/dead_or_alive_2_ne_fansite_splashpost_2560x820px_870a5e759f.jpg, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://netent.com/games/dead-or-alive-2","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-12-10
+lastVerifiedAt: 2026-09-03
 updatedAt: 2026-12-10
 ---

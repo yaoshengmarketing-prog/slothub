@@ -1,11 +1,13 @@
 ---
 name: Night City
+seoTitle: "夜上海（JILI）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "夜上海（JILI）"
 aliases: []
-relatedGames: []
+relatedGames: ["night-city-cq9"]
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-summary: JILI 官方將 Night City 列為 Slot，標示最高 3,000 倍、243 ways、Free Game 與 Expanding Wild。
+summary: "JILI 官方將 Night City 列為 Slot，標示最高 3,000 倍、243 ways、Free Game 與 Expanding Wild。此款與 CQ9 Gaming 的《不夜城》（Night City）是不同遊戲。"
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 3000
 maxWinLabelOriginal: "MAX WIN: 3000X"
@@ -24,6 +26,6 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/37?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/37?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 freeGameTrigger: 每個轉軸都出現超過 1 個 Orb Scatter 符號時，進入免費回合。
 ---

@@ -1,13 +1,14 @@
 ---
 name: Zeus
+seoTitle: "宙斯（CQ9 Gaming）｜官方玩法資料｜Slot Hub"
 originalName: Zeus
-displayNameZhHant: 宙斯
+displayNameZhHant: "宙斯（CQ9 Gaming）"
 aliases: []
-relatedGames: []
+relatedGames: ["zeus-jili"]
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 64 收錄 Zeus（宙斯），標示 RTP 96.18%、Medium 波動及整體最高 3,000 倍。官方描述稱主遊戲有堆疊 WILD，免費遊戲中可隨機出現一至九個 WILD 並設有再次觸發機制。美國出口唯讀 Demo 的頁籤標題雖是 Welcome，畫布顯示 ZEUS、243WAYS 與五欄三列轉輪；未實際旋轉或投注。
+summary: "CQ9 Gaming 官方 Slot 目錄以遊戲 ID 64 收錄 Zeus（宙斯），標示 RTP 96.18%、Medium 波動及整體最高 3,000 倍。官方描述稱主遊戲有堆疊 WILD，免費遊戲中可隨機出現一至九個 WILD 並設有再次觸發機制。美國出口唯讀 Demo 的頁籤標題雖是 Welcome，畫布顯示 ZEUS、243WAYS 與五欄三列轉輪；未實際旋轉或投注。此款與 JILI 的《宙斯》（Zeus）是不同遊戲。"
 freeGameTrigger: "由最左轉輪起連續出現 3、4 或 5 個分散圖標，觸發 8 場免費遊戲並分別贏得總押注 5、10 或 50 倍，可再觸發，最多 100 場；免費遊戲中第 2、3、4 轉輪隨機落下 1～9 個百搭。"
 rtp: 96.18
 volatility: medium
@@ -31,5 +32,5 @@ sources:
   - { label: "CQ9 Gaming 官方 64 標題圖", url: https://images.hfyali.com/cherry/icon/GnXe0qaD.png, checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/64/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-10
 ---

@@ -11,7 +11,7 @@ rtp: 95.29
 volatility: medium-high
 volatilityOriginal: "Medium to High"
 volatilityNormalized: medium-high
-reels: "3×5"
+reels: "5×3"
 rows: 3
 winMechanism: paylines
 winCount: 30
