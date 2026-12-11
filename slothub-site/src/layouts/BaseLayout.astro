@@ -1,6 +1,7 @@
 ---
 import { SITE } from '../consts';
 import { absoluteUrl } from '../lib/urls';
+import { breadcrumbList, type SchemaLink } from '../lib/structured-data';
 import globalStylesHref from '../styles/global.css?url';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -10,7 +11,8 @@ interface Props {
   description: string;
   canonicalPath?: string;
   ogType?: 'website' | 'article';
-  schema?: Record<string, unknown> | Record<string, unknown>[];
+  schema?: (Record<string, unknown> & { name?: string }) | false;
+  breadcrumbSection?: SchemaLink;
   robots?: string;
 }
 
@@ -19,14 +21,30 @@ const {
   description,
   canonicalPath = Astro.url.pathname,
   ogType = 'website',
-  schema = [],
+  schema = {},
+  breadcrumbSection,
   robots,
 } = Astro.props;
 
 const canonical = absoluteUrl(canonicalPath);
 const ogImage = absoluteUrl('/og-default.png');
 const ogImageAlt = 'Slot Hub 老虎機資料庫，四格彩色字母拼出 SLOT';
-const schemas = Array.isArray(schema) ? schema : [schema];
+const context = { '@context': 'https://schema.org' };
+const schemas: Record<string, unknown>[] = schema === false ? [] : [{
+  ...context,
+  '@type': 'WebPage',
+  name: title,
+  description,
+  inLanguage: SITE.lang,
+  ...schema,
+  url: canonical,
+}];
+if (breadcrumbSection && schema !== false) {
+  schemas.push({
+    ...context,
+    ...breadcrumbList(breadcrumbSection, { name: schema.name ?? title, path: canonicalPath }),
+  });
+}
 const isPreview = SITE.environment !== 'production';
 ---
 
@@ -70,7 +88,7 @@ const isPreview = SITE.environment !== 'production';
     <meta name="twitter:image:alt" content={ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#6757d9" />
-    {schemas.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
+    {schemas.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要內容</a>

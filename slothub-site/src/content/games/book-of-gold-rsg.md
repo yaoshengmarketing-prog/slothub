@@ -1,12 +1,13 @@
 ---
 name: 黃金之書
-displayNameZhHant: 黃金之書
+seoTitle: "黃金之書（RSG）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "黃金之書（RSG）"
 aliases: []
-relatedGames: []
+relatedGames: ["book-of-gold-jili"]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: RSG 官方單款頁確認《黃金之書》為老虎機，標示10線及最高 5000 倍。
+summary: "RSG 官方單款頁確認《黃金之書》為老虎機，標示10線及最高 5000 倍。此款與 JILI 的《黃金之書》是不同遊戲。"
 freeGameTrigger: 出現 3 本黃金之書時，進入免費遊戲。
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "最大倍數 5000X"
@@ -20,5 +21,5 @@ sources:
   - { label: RSG 官方《黃金之書》作品圖, url: https://www.rsg-games.com/assets/images/games/61/slot-BookOfGold-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=61&lang=zh-TW", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-10
 ---
