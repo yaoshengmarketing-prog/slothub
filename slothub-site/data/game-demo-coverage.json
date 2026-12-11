@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-02T16:22:33.070Z",
-  "checkedAt": "2026-12-10",
-  "gameCount": 2006,
-  "providerCount": 373,
-  "sourcePageCount": 4277,
+  "generatedAt": "2026-12-11T03:12:29.581Z",
+  "checkedAt": "2026-12-11",
+  "gameCount": 2032,
+  "providerCount": 374,
+  "sourcePageCount": 4359,
   "counts": {
-    "not-verified": 787,
+    "access-restricted": 4,
     "available": 1215,
-    "access-restricted": 4
+    "not-verified": 813
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -17,13 +17,69 @@
     "unknownLabel": "尚未核實精確入口"
   },
   "entries": [
-    { "slug": "royal-express-hold-and-win", "name": "Royal Express: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/royal_express/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "sugar-teddy-x1000", "name": "Sugar Teddy x1000", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/sugar_teddy/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "golden-penny-2-x1000", "name": "X1000 Golden Penny 2", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/golden_penny_2/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "thunder-coins-xxl-hold-and-win", "name": "Thunder Coins XXL: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/thunder_coins_xxl/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "crown-strike-hold-and-win", "name": "Crown Strike: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/crown_strike/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "thunder-coins-xxl-multicoin", "name": "Thunder Coins XXL: Multicoin", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/thunder_coins_xxl_multicoin/ returned HTTP 200 HTML; playable rendering was not verified." },
-    { "slug": "3-royal-coins-hold-and-win", "name": "3 Royal Coins: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/3_royal_coins/ returned HTTP 200 HTML; playable rendering was not verified." },
+    {
+      "slug": "royal-express-hold-and-win",
+      "name": "Royal Express: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/royal_express/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "sugar-teddy-x1000",
+      "name": "Sugar Teddy x1000",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/sugar_teddy/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "golden-penny-2-x1000",
+      "name": "X1000 Golden Penny 2",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/golden_penny_2/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "thunder-coins-xxl-hold-and-win",
+      "name": "Thunder Coins XXL: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/thunder_coins_xxl/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "crown-strike-hold-and-win",
+      "name": "Crown Strike: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/crown_strike/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "thunder-coins-xxl-multicoin",
+      "name": "Thunder Coins XXL: Multicoin",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/thunder_coins_xxl_multicoin/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
+    {
+      "slug": "3-royal-coins-hold-and-win",
+      "name": "3 Royal Coins: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "BNG exact /play/3_royal_coins/ returned HTTP 200 HTML; playable rendering was not verified."
+    },
     {
       "slug": "fire-temple-hold-and-win",
       "name": "Fire Temple: Hold and Win",
@@ -55182,6 +55238,300 @@
         }
       ],
       "evidence": "Official detail identified the same game by EG-SLOT-A045. Its demo launcher returned HTTP 302. Playable screen not verified."
+    },
+    {
+      "slug": "crown-and-diamonds-hold-and-win",
+      "name": "Crown and Diamonds: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "buffalo-power-2-hold-and-win",
+      "name": "Buffalo Power 2: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "buffalo-power-hold-and-win",
+      "name": "Buffalo Power: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "lion-gems-3-pots-hold-and-win",
+      "name": "Lion Gems 3 Pots: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "super-pink-joker-hold-and-win",
+      "name": "Super Pink Joker: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "4-chili-amigos-hold-and-win",
+      "name": "4 Chili Amigos: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "evidence": "Playson exact game page content and BNG distributor API checked; playable Demo rendering not verified."
+    },
+    {
+      "slug": "merry-giftmas",
+      "name": "Merry Giftmas: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "4-scarab-coins",
+      "name": "4 Scarab Coins: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "rhino-coins-hit-the-bonus",
+      "name": "Rhino Coins: Hit the Bonus",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "more-energy-coins",
+      "name": "More Energy Coins: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "pink-clovers-xxxl",
+      "name": "Pink Clovers XXXL: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "tornado-power",
+      "name": "Tornado Power: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "3-supercharged-diamonds",
+      "name": "3 Supercharged Diamonds: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "4-chili-pots",
+      "name": "4 Chili Pots: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "3-thunder-coins",
+      "name": "3 Thunder Coins: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "4-pots-riches-super-wheel",
+      "name": "4 Pots Riches: Super Wheel",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official exact game page and BNG distributor API were checked; playable Demo rendering was not verified."
+    },
+    {
+      "slug": "win-win-win-gr",
+      "name": "WIN WIN WIN",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10004",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "one-piece-2-gr",
+      "name": "ONE PIECE 2",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10032",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "ninja-warrior-gr",
+      "name": "Ninja Warrior",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10028",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "power-hitter-gr",
+      "name": "Power Hitter",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10035",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "legend-of-shenlong-gr",
+      "name": "Legend of Shenlong",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10034",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "new-flame-phoenix-gr",
+      "name": "New Flame Phoenix",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10016",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "eye-of-egypt-gr",
+      "name": "Eye of Egypt",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10022",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "chicken-farm-gr",
+      "name": "Chicken Farm",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10036",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "triple-monkey-gr",
+      "name": "Triple Monkey",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10007",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "cute-panda-gr",
+      "name": "Cute Panda",
+      "provider": "gaming-revolution",
+      "status": "not-verified",
+      "checkedAt": "2026-12-11",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://www.gaming-revolution.net/zh-TW/games/10003",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
     },
     {
       "slug": "fairy-gate-quickspin",
