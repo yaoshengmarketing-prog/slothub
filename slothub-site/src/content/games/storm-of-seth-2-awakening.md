@@ -17,7 +17,7 @@ volatility: high
 volatilityOriginal: Advanced
 volatilityNormalized: high
 maxWinMultiplier: 81000
-maxWinLabelOriginal: Winning ratio
+maxWinLabelOriginal: "Winning ratio: x81000"
 reels: 6x5
 rows: 5
 winMechanism: other

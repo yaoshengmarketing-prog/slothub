@@ -45,11 +45,14 @@ assertExactFilter({ features: ['free-spins', 'wild'] }, (game) => ['free-spins',
 assertExactFilter({ features: ['free-spins', 'wild', 'scatter'] }, (game) => ['free-spins', 'wild', 'scatter'].every((feature) => game.features.includes(feature)), 'Three Features must use AND');
 assertExactFilter({ provider: 'pg-soft', mechanism: 'ways-to-win', features: ['wild', 'cascading'], rtpMin: 96.5 }, (game) => game.provider === 'pg-soft' && game.winMechanism === 'ways-to-win' && ['wild', 'cascading'].every((feature) => game.features.includes(feature)) && game.rtp >= 96.5, 'Cross-facet conditions must use AND');
 
-for (const [field, patch, missingSlug] of [
-  ['rtp', { rtpMin: 96 }, 'jump-high'],
-  ['volatilityNormalized', { volatility: 'high' }, 'big-bass-bonanza'],
-  ['maxWinMultiplier', { maxWinMin: 5000 }, 'reactoonz'],
+for (const [field, patch] of [
+  ['rtp', { rtpMin: 96 }],
+  ['volatilityNormalized', { volatility: 'high' }],
+  ['maxWinMultiplier', { maxWinMin: 5000 }],
 ]) {
+  const missingGame = games.find((game) => game[field] === undefined);
+  assert.ok(missingGame, `${field} exclusion test requires a missing-value record`);
+  const missingSlug = missingGame.slug;
   const results = filterAndSortGames(games, state(patch));
   assert.ok(results.every((game) => game[field] !== undefined), `${field} filter cannot treat missing values as zero`);
   assert.ok(!results.some((game) => game.slug === missingSlug), `${missingSlug} must be excluded when ${field} is filtered`);

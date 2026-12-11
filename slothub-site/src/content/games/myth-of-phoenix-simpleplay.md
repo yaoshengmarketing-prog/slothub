@@ -11,7 +11,7 @@ rtp: 95.24
 volatility: medium
 volatilityOriginal: "Medium"
 volatilityNormalized: medium
-reels: "4×5"
+reels: "5×4"
 rows: 4
 winMechanism: paylines
 winCount: 50
