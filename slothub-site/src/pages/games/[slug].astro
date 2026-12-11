@@ -216,7 +216,7 @@ const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 const canonicalPath = gameUrl(entry.id);
 const schema = {
   '@type': 'VideoGame',
-  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl || undefined } : undefined,
+  publisher: provider && !isCatalogOverlap ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl || absoluteUrl(providerUrl(provider.id)) } : undefined,
   gamePlatform: 'Web',
   name: displayName,
   inLanguage: undefined,
