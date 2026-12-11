@@ -7,6 +7,7 @@
     "https://asia.bng.games/api/games"
   ],
   "catalogHttp": "2026-11-28 terminal read-only GET: homepage and /api/games HTTP 200; 213 available, 10 upcoming per official API; BNG single-game endpoints and original images checked individually. 2026-11-29 English and Asian Chinese /api/games plus eleven exact single-game API endpoints each returned HTTP 200; ten mapped BNG game banners returned HTTP 200 with verified image bytes. The remaining bilingual match, 3pots_extra, is credited to Playson in the BNG description and remains blocked for provider attribution. Built-in browser access host unavailable. No IP change or paid browser used. 2026-12-02: seven exact BNG English and Asian Chinese APIs and single-game pages returned HTTP 200; official banners returned HTTP 200 with JPEG or valid PNG bytes. Three further bilingual BNG APIs returned HTTP 200 but credit Playson; corresponding Playson pages returned HTTP 403 on the current network. No paid browser or IP switch. 2026-12-05: the official English and Asian Chinese catalog APIs each returned HTTP 200 with 222 entries, paired by Game ID. The three batch items were checked against bilingual exact APIs and official JPEGs.",
+  "batch20261211SourceAccess": "Six exact BNG API endpoints and official banner images returned valid content via direct HTTPS. Playson exact game-page content was available via public web index; direct terminal GET to Crown and Diamonds returned HTTP 403, and subsequent direct requests failed DNS. This did not affect identity because the exact Playson game pages were readable in indexed results. No IP change or paid browser used; playable Demo remains not-verified.",
   "publishedGameAudit": {
     "checkedAt": "2026-11-28",
     "scope": "28 published BNG queue games from PR #39, #41 and #43",
@@ -2278,6 +2279,78 @@
       "matchNote": "2026-12-10 Playson 官方 /game/energy-joker-hold-and-win 確認原開發商、5×3 與 5 線；BNG 官方 API 與中文目錄配對 energy_joker，官方圖片核實 PNG 位元組。3 Oaks 同 ID API HTTP 404。"
     },
     {
+      "queueIds": ["Q00316"],
+      "officialName": "Crown and Diamonds: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/crown_n_diamonds/",
+      "officialImageUrl": "https://bng.games/media/public/crown_n_diamonds/crown_n_diamonds_banner_hsogu.png",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["皇冠寶鑽: 集鴻運", "皇冠宝钻: 集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms originating studio, title, 2023-08-24 release and 3x3/5-line gameplay; BNG exact API confirms distributor ID, title and banner. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "crown_n_diamonds", "releaseDate": "2023-08-24", "imageSha256": "8b87db542d721844c9aa5486ea533f2b7ae51830e93a443d5fbc6bdbe6a59ebe", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/crown-and-diamonds-hold-and-win"
+    },
+    {
+      "queueIds": ["Q00319"],
+      "officialName": "Buffalo Power 2: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/buffalo_power_2/",
+      "officialImageUrl": "https://bng.games/media/public/buffalo_power_2/buffalo_power_2_banner_hffxv.png",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["蠻牛向錢衝2:集鴻運", "蛮牛向钱冲2:集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms originating studio, title, 2023-05-25 release and gameplay; BNG exact API confirms distributor ID, title and banner. The Playson 5000x figure is a Jackpot, not a whole-game cap. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "buffalo_power_2", "releaseDate": "2023-05-25", "imageSha256": "852e9367889f189861ac19014f49c192c0b40f3f1927a13bfa88fe2c751d5089", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/buffalo-power-2-hold-and-win"
+    },
+    {
+      "queueIds": ["Q00320"],
+      "officialName": "Buffalo Power: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/buffalo_power/",
+      "officialImageUrl": "https://bng.games/media/public/buffalo_power/buffalo_power_banner_ocybk.png",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["蠻牛向錢衝: 集鴻運", "蛮牛向钱冲: 集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms originating studio, title, 2020-07-02 release and 3 Scatter/8 Free Spins rule; BNG exact API confirms distributor ID, title and banner and itself credits Playson. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "buffalo_power", "releaseDate": "2020-07-02", "imageSha256": "c3e5761fc3ea0c24d704416bed5891384b1a7836a0e37818117b38e58589b6a0", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/buffalo-power-hold-and-win"
+    },
+    {
+      "queueIds": ["Q00405"],
+      "officialName": "Lion Gems 3 Pots: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/lion_gems_3pots/",
+      "officialImageUrl": "https://bng.games/media/public/lion_gems_3pots/lion_gems_3pots_banner_ebkmb.jpg",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["獅王3寶鑽: 集鴻運", "狮王3宝钻: 集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page and release news confirm originating studio, 2025-06-19 release, 5x4/30 lines and 3 Scatter/8 Free Spins. BNG exact API confirms distributor ID, title and banner. The 5000x Grand Jackpot is not a whole-game cap. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "lion_gems_3pots", "releaseDate": "2025-06-19", "imageSha256": "a7cc5e781f2b14a07e444ef2a03cf01fdc605bbdb6e50f2a774e41a5a69bd32a", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/lion-gems-3-pots-hold-and-win"
+    },
+    {
+      "queueIds": ["Q00407"],
+      "officialName": "Super Pink Joker: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/super_pink_joker/",
+      "officialImageUrl": "https://bng.games/media/public/super_pink_joker/super_pink_joker_banner_bxpbs.jpg",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["超級粉紅小丑:集鴻運", "超级粉红小丑:集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms originating studio, 2025-07-10 release, 5x3/5 lines and bonus multiplier up to 10x; BNG exact API confirms distributor ID, title and banner. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "super_pink_joker", "releaseDate": "2025-07-10", "imageSha256": "535d8a43d3c2911191a031602ed7c5b5b7278d21d9c16b07c575c3e378e21d7e", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/super-pink-joker-hold-and-win"
+    },
+    {
+      "queueIds": ["Q00410"],
+      "officialName": "4 Chili Amigos: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/chili_amigos_4/",
+      "officialImageUrl": "https://bng.games/media/public/chili_amigos_4/chili_amigos_4_banner_omqkq.jpg",
+      "rtp": null, "volatility": null, "maxWin": null, "demoUrl": null,
+      "zhNames": ["4辣椒嘉年華:集鴻運", "4辣椒嘉年华:集鸿运"],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms originating studio, 2026-04-30 release, base game 5x3/25 lines and Super Bonus 5x5. BNG exact API confirms distributor ID, title and banner. The 10000x Super Jackpot is not a whole-game cap. Official image bytes and SHA-256 verified 2026-12-11. Playable Demo not verified.",
+      "gameId": "chili_amigos_4", "releaseDate": "2026-04-30", "imageSha256": "fa1cff52fcc2bd436b41f589f9313905512deff0c650dab47c1d87e1d4297e68", "demoStatus": "not-verified",
+      "originalStudio": "playson", "originalStudioPageUrl": "https://playson.com/game/4-chili-amigos-hold-and-win"
+    },
+    {
       "queueIds": [
         "Q00283"
       ],
@@ -4227,6 +4300,246 @@
         "https://playson.com/sitemap.xml",
         "https://playson.com/games/sunny-fruits-2/"
       ]
+    },
+    {
+      "queueIds": [
+        "Q00325"
+      ],
+      "officialName": "Merry Giftmas: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/merry_giftmas/",
+      "officialImageUrl": "https://bng.games/media/public/merry_giftmas/merry_giftmas_banner_bpnre.png",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "驚奇禮物夜: 集鴻運",
+        "惊奇礼物夜: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2024-11-21; BNG exact API confirms distributor game ID merry_giftmas, title and banner. BNG catalog release date 2025-05-09 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "merry_giftmas",
+      "releaseDate": "2024-11-21",
+      "imageSha256": "a18294a2dbce5b13f51323002b1bf5ca1be5e11f25f971f51355fb632653b2d3",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/merry-giftmas-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00350"
+      ],
+      "officialName": "4 Scarab Coins: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/4_scarab_coins/",
+      "officialImageUrl": "https://bng.games/media/public/4_scarab_coins/4_scarab_coins_banner_sspfc.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4聖甲蟲傳奇: 集鴻運",
+        "4圣甲虫传奇: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-03-26; BNG exact API confirms distributor game ID 4_scarab_coins, title and banner. BNG catalog release date 2026-07-30 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "4_scarab_coins",
+      "releaseDate": "2026-03-26",
+      "imageSha256": "9006ffd3fa92d2000be908797678b514df9b9b45dd3a7be777275254c80706e4",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/4-scarab-coins-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00354"
+      ],
+      "officialName": "Rhino Coins: Hit the Bonus",
+      "officialPageUrl": "https://bng.games/game/rhino_coins/",
+      "officialImageUrl": "https://bng.games/media/public/rhino_coins/rhino_coins_banner_kyhpw.jpg",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "荒野犀金: 擊紅利",
+        "荒野犀金: 击红利"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-04-16; BNG exact API confirms distributor game ID rhino_coins, title and banner. BNG catalog release date 2026-10-01 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "rhino_coins",
+      "releaseDate": "2026-04-16",
+      "imageSha256": "01052d0d6df66bc1f745d9ac902f0cd37b48d81f56fc20c0b80fde65d3e388af",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/rhino-coins-hit-the-bonus"
+    },
+    {
+      "queueIds": [
+        "Q00355"
+      ],
+      "officialName": "More Energy Coins: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/more_energy_coins/",
+      "officialImageUrl": "https://bng.games/media/public/more_energy_coins/more_energy_coins_banner_gwdls.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂聚能金幣: 集鴻運",
+        "疯狂聚能金币: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2025-11-13; BNG exact API confirms distributor game ID more_energy_coins, title and banner. BNG catalog release date 2026-04-02 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "more_energy_coins",
+      "releaseDate": "2025-11-13",
+      "imageSha256": "90851e0ddaafad9649bdc85e3310dbf0afe193727c57501d0cc09e1f1548ae70",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/more-energy-coins-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00361"
+      ],
+      "officialName": "Pink Clovers XXXL: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/pink_clovers_xxxl/",
+      "officialImageUrl": "https://bng.games/media/public/pink_clovers_xxxl/pink_clovers_xxxl_banner_whwep.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "粉紅四葉草 XXXL: 集鴻運",
+        "粉红四叶草 XXXL: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-06-11; BNG exact API confirms distributor game ID pink_clovers_xxxl, title and banner. BNG catalog release date 2026-08-27 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "pink_clovers_xxxl",
+      "releaseDate": "2026-06-11",
+      "imageSha256": "dc77fdcc6fb7ce42eb40790fa457d42e9e59bc39a0ae91523de5e0dc81946d4b",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/pink-clovers-xxxl-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00364"
+      ],
+      "officialName": "Tornado Power: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/tornado_power/",
+      "officialImageUrl": "https://bng.games/media/public/tornado_power/tornado_power_banner_scjvr.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "風暴狂潮: 集鴻運",
+        "风暴狂潮: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2025-12-04; BNG exact API confirms distributor game ID tornado_power, title and banner. BNG catalog release date 2026-06-04 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "tornado_power",
+      "releaseDate": "2025-12-04",
+      "imageSha256": "518906af58c611ebd90c640b4a31ef23ae40b3a9e95d89fcdf1467e570b712ae",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/tornado-power-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00366"
+      ],
+      "officialName": "3 Supercharged Diamonds: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/supercharged_diamonds_3/",
+      "officialImageUrl": "https://bng.games/media/public/supercharged_diamonds_3/supercharged_diamonds_3_banner_egtbt.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "3超能寶鑽: 集鴻運",
+        "3超能宝钻: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-05-14; BNG exact API confirms distributor game ID supercharged_diamonds_3, title and banner. BNG catalog release date 2026-08-20 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "supercharged_diamonds_3",
+      "releaseDate": "2026-05-14",
+      "imageSha256": "02f41ccef992109327095b0793557d5e98bcd82552c2cb4c1ec25a37f84ac366",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/3-supercharged-diamonds-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00367"
+      ],
+      "officialName": "4 Chili Pots: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/four_chili_pots/",
+      "officialImageUrl": "https://bng.games/media/public/four_chili_pots/four_chili_pots_banner_rqcgw.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4寶辣椒鍋: 集鴻運",
+        "4宝辣椒锅: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-07-16; BNG exact API confirms distributor game ID four_chili_pots, title and banner. BNG catalog release date 2026-10-29 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "four_chili_pots",
+      "releaseDate": "2026-07-16",
+      "imageSha256": "ec59700b5ed34c9722c83e1425b7b3d1558d8a1d50a2803d27902bf4f871ca28",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/4-chili-pots-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00370"
+      ],
+      "officialName": "3 Thunder Coins: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/thunder_coins_three/",
+      "officialImageUrl": "https://bng.games/media/public/thunder_coins_three/thunder_coins_three_banner_jdnjw.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": 10000,
+      "demoUrl": null,
+      "zhNames": [
+        "3閃電金幣: 集鴻運",
+        "3闪电金币: 集鸿运"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-06-25; BNG exact API confirms distributor game ID thunder_coins_three, title and banner. BNG catalog release date 2026-10-08 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "thunder_coins_three",
+      "releaseDate": "2026-06-25",
+      "imageSha256": "b33715677da7d330b9eed0e006452bf351a41b521e6ee0d2889a8ce24b98cda1",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/3-thunder-coins-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00372"
+      ],
+      "officialName": "4 Pots Riches: Super Wheel",
+      "officialPageUrl": "https://bng.games/game/four_pots_riches_super_wheel/",
+      "officialImageUrl": "https://bng.games/media/public/four_pots_riches_super_wheel/four_pots_riches_super_wheel_banner_nwnqb.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4鍋富翁超級輪盤",
+        "4锅富翁: 超级轮盘"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson official single-game page confirms the originating studio and release date 2026-06-18; BNG exact API confirms distributor game ID four_pots_riches_super_wheel, title and banner. BNG catalog release date 2026-11-05 is a different publication date. Official image bytes and SHA-256 verified. Playable Demo not verified.",
+      "gameId": "four_pots_riches_super_wheel",
+      "releaseDate": "2026-06-18",
+      "imageSha256": "34274428bd5493b60c623458916540ae90aa099ed40bbc749dc3a24c0c8fa66c",
+      "demoStatus": "not-verified",
+      "originalStudio": "playson",
+      "originalStudioPageUrl": "https://playson.com/game/4-pots-riches-super-wheel"
     }
   ],
   "batch22Audit": {
