@@ -1,14 +1,15 @@
 ---
 freeGameTrigger: "出現 6 個或更多 MONEY 符號，觸發 MONEY RESPIN；開始時有 3 次 respin，每當出現至少 1 個新 MONEY 符號，次數重置為 3。"
 name: Bounty Gold
-displayNameZhHant: 賞金獵人
+seoTitle: "賞金獵人（Pragmatic Play）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "賞金獵人（Pragmatic Play）"
 originalName: Bounty Gold
 aliases: ["Bounty Gold™","Bounty Gold"]
-relatedGames: []
+relatedGames: ["bounty-hunter-rsg"]
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: Pragmatic Play 官方 Bounty Gold 是西部主題的 3×5 遊戲。綠色與金色百搭符號可協助組成得獎線；Money Respin 中的金錢符號有預設數值，回合結束時依官方說明結算金錢符號與可能的頭獎。官方單款頁列出 RTP 96.50%。
+summary: "Pragmatic Play 官方 Bounty Gold 是西部主題的 3×5 遊戲。綠色與金色百搭符號可協助組成得獎線；Money Respin 中的金錢符號有預設數值，回合結束時依官方說明結算金錢符號與可能的頭獎。官方單款頁列出 RTP 96.50%。此款與 RSG 的《賞金獵人》是不同遊戲。"
 maxWinMultiplier: 5000
 volatility: high
 volatilityNormalized: high
@@ -27,5 +28,5 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/BOUNTY-GOLD_EN_339x180.png", checkedAt: 2026-11-09 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25btygold&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=EN&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-09, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-09
-updatedAt: 2026-11-09
+updatedAt: 2026-12-10
 ---

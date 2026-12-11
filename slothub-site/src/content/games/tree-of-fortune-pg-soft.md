@@ -1,10 +1,13 @@
 ---
 name: "Tree Of Fortune"
+relatedGames: ["tree-of-fortune-knockout"]
+seoTitle: "Tree Of Fortune（PG SOFT）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "Tree Of Fortune（PG SOFT）"
 originalName: "Tree Of Fortune"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
-summary: "PG SOFT 官方單款頁確認 Tree Of Fortune 是電子遊戲，列 RTP 95.01%、Medium 波動度及最高可贏 5,000 倍。官方長述明列 30 線，紅包盛開可給免費旋轉，搖樹與金色紅包另有獎勵功能。"
+summary: "PG SOFT 官方單款頁確認 Tree Of Fortune 是電子遊戲，列 RTP 95.01%、Medium 波動度及最高可贏 5,000 倍。官方長述明列 30 線，紅包盛開可給免費旋轉，搖樹與金色紅包另有獎勵功能。此款與 Knockout Labs 的 Tree of Fortune 是不同遊戲。"
 freeGameTrigger: "財富樹上的紅包完全盛開時，可獲得免費旋轉。"
 rtp: 95.01
 volatilityOriginal: Medium

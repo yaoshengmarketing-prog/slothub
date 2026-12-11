@@ -1,5 +1,8 @@
 ---
 name: "Medusa"
+relatedGames: ["medusa-jili"]
+seoTitle: "Medusa（PG SOFT）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "Medusa（PG SOFT）"
 originalName: "Medusa"
 provider: pg-soft
 primaryType: slots
