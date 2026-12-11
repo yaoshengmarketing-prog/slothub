@@ -1,10 +1,13 @@
 ---
 name: "Dragon Legend"
+relatedGames: ["dragon-legend-rsg"]
+seoTitle: "Dragon Legend（PG SOFT）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "Dragon Legend（PG SOFT）"
 originalName: "Dragon Legend"
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-summary: "PG SOFT 官方單款頁確認 Dragon Legend 是電子遊戲，列 RTP 97.15%、Medium 波動度及最高可贏 3,000 倍。官方說明指出成對 Koi 可獎勵免費旋轉並使贏分加倍，3 個 Bonus 圖示可觸發輪盤獎勵。官方未明列賠線或 Ways 數，本站保留缺值。"
+summary: "PG SOFT 官方單款頁確認 Dragon Legend 是電子遊戲，列 RTP 97.15%、Medium 波動度及最高可贏 3,000 倍。官方說明指出成對 Koi 可獎勵免費旋轉並使贏分加倍，3 個 Bonus 圖示可觸發輪盤獎勵。官方未明列賠線或 Ways 數，本站保留缺值。此款與 RSG 的《魔龍傳奇》（Dragon Legend）是不同遊戲。"
 rtp: 97.15
 volatility: medium
 volatilityOriginal: Medium
@@ -23,5 +26,5 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
 releaseDate: 2018-08-10
 lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-10
 ---

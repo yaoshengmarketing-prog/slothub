@@ -11,7 +11,7 @@ rtp: 96.42
 volatility: high
 volatilityOriginal: "High"
 volatilityNormalized: high
-reels: "4×5"
+reels: "5×4"
 rows: 4
 winMechanism: ways-to-win
 winCount: 1024
