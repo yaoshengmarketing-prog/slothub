@@ -21,7 +21,7 @@ volatility: high
 volatilityOriginal: Advanced
 volatilityNormalized: high
 maxWinMultiplier: 51000
-maxWinLabelOriginal: Max Win
+maxWinLabelOriginal: "中獎倍率 x51000"
 winMechanism: other
 paylines: Scatter Pays（8 個以上）
 features: [free-spins, scatter, multiplier, bonus-buy]
