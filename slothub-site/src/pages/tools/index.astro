@@ -1,14 +1,19 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { compareUrl, gamesIndexUrl, searchUrl } from '../../lib/urls';
+import { itemList } from '../../lib/structured-data';
 const tools = [
   { code: '名稱與關鍵字', title: '全站搜尋', text: '記得遊戲名稱、原文名稱、廠商或概念時，直接找到對應資料與教學。', href: searchUrl(), action: '開始搜尋' },
   { code: '玩法與條件', title: '完整遊戲篩選', text: '不確定名稱時，依主要玩法、功能與目前已有的資料縮小結果。', href: gamesIndexUrl(), action: '前往遊戲庫' },
   { code: '最多三款', title: '比較遊戲', text: '選好候選後並排查看資料；未知欄位仍維持未知，不會自動補齊。', href: compareUrl(), action: '開始比較' },
   { code: '每局與多局', title: '淨輸贏計算器', text: '輸入每局押注和畫面顯示的贏分，計算單局與多局淨結果。', href: '/tools/net-result-calculator/', action: '開始計算' },
 ];
+const schema = {
+  '@type': 'CollectionPage',
+  mainEntity: itemList(tools.map((tool) => ({ name: tool.title, path: tool.href }))),
+};
 ---
-<BaseLayout title="遊戲搜尋、探索與計算工具｜Slot Hub" description="使用 Slot Hub 的搜尋、遊戲探索、比較及淨輸贏計算工具。" canonicalPath="/tools/">
+<BaseLayout title="遊戲搜尋、探索與計算工具｜Slot Hub" description="使用 Slot Hub 的搜尋、遊戲探索、比較及淨輸贏計算工具。" canonicalPath="/tools/" schema={schema}>
   <section class="tools-v3-stage shell"><div><p class="eyebrow">TOOLS</p><h1>工具總覽</h1><p>搜尋遊戲、依條件探索、比較候選資料，也能自行核算畫面贏分扣除押注後的淨結果。</p></div><p>遊戲資料缺少的欄位會明確保留未知；計算器只處理你輸入的金額。</p></section>
   <section class="tools-v3-list shell tool-grid" aria-label="Slot Hub 工具">{tools.map((tool) => <a href={tool.href}><span>{tool.code}</span><h2>{tool.title}</h2><p>{tool.text}</p><b>{tool.action} →</b></a>)}</section>
 </BaseLayout>

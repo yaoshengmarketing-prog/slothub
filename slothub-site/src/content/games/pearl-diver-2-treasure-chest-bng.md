@@ -7,22 +7,35 @@ relatedGames: []
 provider: bng
 primaryType: slots
 subtypes: [video-slots]
+reels: "5"
+rows: 3
+winMechanism: "paylines"
+bonusBuy: true
+jackpotType: "fixed"
 freeGameTrigger: "主遊戲出現 3、4 或 5 個 Diver 符號，分別觸發 10、15 或 20 次 Free Spins；Free Spins 中出現 2、3、4 或 5 個 Diver，分別追加 5、10、15 或 20 次，可重新觸發。"
 summary: "BNG《採珠潛水員2：藏寶箱》（Pearl Diver 2: Treasure Chest）。採珠潛水員續作的免費遊戲中，潛水員會收集珍珠獎值與寶箱彩金。每軸的金珍珠進度表集滿後，原廠說明可增加免費旋轉並保證下一轉該軸出現潛水員。RTP、波動度與整款遊戲最高倍數未確認。原廠介紹 Treasure Chest Grand Jackpot 1,000 倍與單次旋轉可達 4,000 倍的特定情境；未將兩者明定為整款遊戲最高倍數。"
 seoTitle: "採珠潛水員2：藏寶箱老虎機｜BNG 官方玩法資料｜Slot Hub"
 seoDescription: "BNG《採珠潛水員2：藏寶箱》官方資料整理：採珠潛水員續作的免費遊戲中，潛水員會收集珍珠獎值與寶箱彩金。每軸的金珍珠進度表集滿後，原廠說明可增加免費旋轉並保證下一轉該軸出現潛水員。"
-features: [free-spins, wild, cash-collection, jackpot]
+features: ["free-spins", "wild", "cash-collection", "jackpot", "scatter", "bonus-buy"]
 releaseDate: 2022-03-10
 gameId: pearl_diver_2
 image: { src: /assets/games/pearl-diver-2-treasure-chest-bng.jpg, alt: "Pearl Diver 2: Treasure Chest 官方遊戲圖片", sourceUrl: https://bng.games/media/public/pearl_diver_2/pearl_diver_2_banner_mrbnk.jpg, retrievedAt: 2026-11-28 }
 editorialFeatured: false
 status: published
-source: { label: "BNG 官方 Pearl Diver 2: Treasure Chest 單款資料", url: https://bng.games/game/pearl_diver_2/, checkedAt: 2026-11-28 }
+source: { label: "BNG 官方 Pearl Diver 2: Treasure Chest 單款資料", url: https://bng.games/game/pearl_diver_2/, checkedAt: 2026-12-10 }
 sources:
-  - { label: "BNG 官方 Pearl Diver 2: Treasure Chest 單款頁", url: https://bng.games/game/pearl_diver_2/, checkedAt: 2026-11-28 }
-  - { label: BNG 官方單款 API（身份、介紹與圖片路徑）, url: https://bng.games/api/games/pearl_diver_2, checkedAt: 2026-11-28 }
-  - { label: BNG 官方遊戲圖片, url: https://bng.games/media/public/pearl_diver_2/pearl_diver_2_banner_mrbnk.jpg, checkedAt: 2026-11-28 }
-demo: { status: not-verified, checkedAt: 2026-11-28, iframeStatus: not-tested, note: "原廠精確 /play/ 單款入口由終端機 GET 轉至官方 HTML，但無法目視確認遊戲載入；維持未驗證。" }
-lastVerifiedAt: 2026-11-28
-updatedAt: 2026-11-28
+  - { label: "BNG 官方 Pearl Diver 2: Treasure Chest 單款頁", url: https://bng.games/game/pearl_diver_2/, checkedAt: 2026-12-10 }
+  - { label: BNG 官方單款 API（身份、介紹與圖片路徑）, url: https://bng.games/api/games/pearl_diver_2, checkedAt: 2026-12-10 }
+  - { label: BNG 官方遊戲圖片, url: https://bng.games/media/public/pearl_diver_2/pearl_diver_2_banner_mrbnk.jpg, checkedAt: 2026-12-10 }
+  - { label: "BNG 官方亞洲站中文單款頁", url: https://asia.bng.games/game/pearl_diver_2/, checkedAt: 2026-12-10 }
+  - { label: "BNG 官方遊戲內規則入口", url: https://bng.games/play/pearl_diver_2/, checkedAt: 2026-12-10 }
+demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "原廠精確 /play/ 單款入口由終端機 GET 轉至官方 HTML，但無法目視確認遊戲載入；維持未驗證。 2026-12-10：官方入口可連線且遊戲 ID 相符，但尚未確認實際遊戲畫面完成載入。" }
+lastVerifiedAt: 2026-12-10
+updatedAt: 2026-12-10
 ---
+
+## 免費旋轉中的收集功能
+
+Diver 同時具有 Wild 與 Scatter 的作用；出現至少 3 個 Diver 可進入免費旋轉，免費旋轉可以再次觸發。免費旋轉中，Diver 與至少一個珍珠或寶箱同時出現時，會收集珍珠及寶箱獎值；若有多個 Diver，每個都會各自執行收集。
+
+每軸收集 3 顆金珍珠、填滿進度表後，會增加 1 次免費旋轉，並保證下一次旋轉在該軸出現 Diver，該軸進度隨後重新累積。官方規則另列出購買免費旋轉的功能。寶箱彩金與特定單次旋轉情境的獎值，均不當作整款遊戲的最高倍數。

@@ -7,7 +7,7 @@ relatedGames: []
 provider: "wazdan"
 primaryType: "slots"
 subtypes: ["video-slots"]
-summary: "以 BAR 與 7 為主要符號的經典主題作品，原廠頁列有可調整的 Volatility Levels。"
+summary: "以 BAR 與 7 為主要符號的經典主題作品，原廠頁列有可調整的 Volatility Levels。每次轉動中獎後，可選擇開啟 Unique Gamble 加倍小遊戲。"
 features: ["other"]
 image: {"src": "/assets/games/bars7s-wazdan.webp", "alt": "BARs&7s 官方遊戲圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/Bars7s_icon_600x450_webp90.webp", "retrievedAt": "2026-12-09"}
 editorialFeatured: false
@@ -31,5 +31,4 @@ rows: 3
 winMechanism: "paylines"
 paylines: "8 條賠線"
 winCount: 8
-freeGameTrigger: "每次轉動中獎後，可選擇開啟 Unique Gamble 加倍小遊戲。"
 ---

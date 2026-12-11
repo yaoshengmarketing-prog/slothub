@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubIndex } from '../../lib/provider-hub.mjs';
 import { providerUrl } from '../../lib/urls';
+import { itemList } from '../../lib/structured-data';
 import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib/taxonomy';
 
 type ProviderIndexItem = {
@@ -25,12 +26,17 @@ const providers = buildProviderHubIndex(providerEntries, gameEntries, {
   mechanismLabels: winMechanismLabels,
   featureLabels,
 }) as ProviderIndexItem[];
+const schema = {
+  '@type': 'CollectionPage',
+  mainEntity: itemList(providers.map(({ providerSlug, provider }) => ({ name: provider.name, path: providerUrl(providerSlug) }))),
+};
 ---
 
 <BaseLayout
   title="遊戲廠商｜Slot Hub"
   description="瀏覽 Slot Hub 已整理的遊戲開發商及目前收錄的遊戲資料。"
   canonicalPath="/providers/"
+  schema={schema}
 >
   <section class="page-hero shell">
     <p class="eyebrow">PROVIDER INDEX</p>
