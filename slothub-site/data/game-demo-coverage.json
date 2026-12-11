@@ -2,11 +2,11 @@
   "version": 2,
   "generatedAt": "2026-12-02T16:22:33.070Z",
   "checkedAt": "2026-12-10",
-  "gameCount": 1996,
+  "gameCount": 2006,
   "providerCount": 373,
-  "sourcePageCount": 4273,
+  "sourcePageCount": 4277,
   "counts": {
-    "not-verified": 777,
+    "not-verified": 787,
     "available": 1215,
     "access-restricted": 4
   },
@@ -17,6 +17,40 @@
     "unknownLabel": "尚未核實精確入口"
   },
   "entries": [
+    { "slug": "royal-express-hold-and-win", "name": "Royal Express: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/royal_express/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "sugar-teddy-x1000", "name": "Sugar Teddy x1000", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/sugar_teddy/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "golden-penny-2-x1000", "name": "X1000 Golden Penny 2", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/golden_penny_2/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "thunder-coins-xxl-hold-and-win", "name": "Thunder Coins XXL: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/thunder_coins_xxl/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "crown-strike-hold-and-win", "name": "Crown Strike: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/crown_strike/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "thunder-coins-xxl-multicoin", "name": "Thunder Coins XXL: Multicoin", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/thunder_coins_xxl_multicoin/ returned HTTP 200 HTML; playable rendering was not verified." },
+    { "slug": "3-royal-coins-hold-and-win", "name": "3 Royal Coins: Hold and Win", "provider": "playson", "status": "not-verified", "iframeStatus": "not-tested", "checkedAt": "2026-12-10", "evidence": "BNG exact /play/3_royal_coins/ returned HTTP 200 HTML; playable rendering was not verified." },
+    {
+      "slug": "fire-temple-hold-and-win",
+      "name": "Fire Temple: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official game page identifies the original studio; BNG distributor exact API and image were checked. BNG exact /play/fire_temple/ returned HTTP 200 and redirected to a temporary token launcher; playable rendering was not verified."
+    },
+    {
+      "slug": "royal-joker-hold-and-win",
+      "name": "Royal Joker: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official game page identifies the original studio; BNG distributor exact API and image were checked. BNG exact /play/royal_joker/ returned HTTP 200 and redirected to a temporary token launcher; playable rendering was not verified."
+    },
+    {
+      "slug": "energy-joker-hold-and-win",
+      "name": "Energy Joker: Hold and Win",
+      "provider": "playson",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-10",
+      "evidence": "Playson official game page identifies the original studio; BNG distributor exact API and image were checked. BNG exact /play/energy_joker/ returned HTTP 200 and redirected to a temporary token launcher; playable rendering was not verified."
+    },
     {
       "slug": "stick-em-hacksaw",
       "name": "Stick'Em",
@@ -104,14 +138,38 @@
       "checkedAt": "2026-12-03",
       "evidence": "Kendoo's exact Hot Chilli Joker game page returned HTTP 200 and matches the stored 3x3, Joker's Madness, Chilli Bonus, Sticky Coin, Mystery and Collect features. Its official release news returned HTTP 200 and claims the game. BNG entries are catalog evidence only.",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/hot-chilli-joker", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/", "httpStatus": 200 },
-        { "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg", "httpStatus": 200 },
-        { "requestedUrl": "https://bng.games/play/hot_chilli_joker/", "httpStatus": 200 }
+        {
+          "requestedUrl": "https://kendoo.com/games/hot-chilli-joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/hot-chilli-joker-slot-spicy-hold-and-win-action-by-kendoo",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/game/hot_chilli_joker/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://asia.bng.games/api/games/hot_chilli_joker",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/media/public/hot_chilli_joker/hot_chilli_joker_banner_pszzs.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://bng.games/play/hot_chilli_joker/",
+          "httpStatus": 200
+        }
       ]
     },
     {
@@ -931,8 +989,14 @@
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-03",
       "inspectedUrls": [
-        { "requestedUrl": "https://kendoo.com/games/3-fortune-trees", "httpStatus": 200 },
-        { "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo", "httpStatus": 200 },
+        {
+          "requestedUrl": "https://kendoo.com/games/3-fortune-trees",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://kendoo.com/news/3-fortune-trees-slot-hold-and-win-gameplay-by-kendoo",
+          "httpStatus": 200
+        },
         {
           "requestedUrl": "https://bng.games/game/3_fortune_trees/",
           "finalUrl": "https://bng.games/game/3_fortune_trees/",
@@ -992,7 +1056,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Terminal read-only GET verified the BNG catalog, exact single-game API, official artwork bytes and the precise /play/ path. The /play/ response redirected to official HTML; browser host was unavailable, so actual game rendering was not verified and no Demo URL is published.",
       "inspectedUrls": [
         {
@@ -1365,7 +1429,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description and image SHA256 verified by terminal GET. Exact /play/ path returned HTTP 200, text/html; charset=utf-8; playable rendering was not visually verified.",
       "inspectedUrls": [
         {
@@ -2600,7 +2664,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 非洲 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 非洲 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_34.html",
@@ -2608,7 +2672,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=34&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -2904,7 +2969,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 阿里巴巴 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 阿里巴巴 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_7.html",
@@ -2912,7 +2977,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=7&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -3769,7 +3835,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -3793,7 +3859,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -3817,7 +3883,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -3928,7 +3994,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -4292,7 +4358,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -4482,7 +4548,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -4506,7 +4572,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -4903,7 +4969,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "Official game/source page exposes a free demo action",
       "inspectedUrls": [
         {
@@ -6545,7 +6611,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-10",
       "evidence": "Official Relax Gaming product page was opened and identifies Bill & Coin 2 Dream Drop.",
       "inspectedUrls": [
         {
@@ -6564,7 +6630,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-10",
       "evidence": "Official Relax Gaming product page was opened and identifies Bill & Coin Dream Drop.",
       "inspectedUrls": [
         {
@@ -6725,7 +6791,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -6871,7 +6937,7 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-10",
       "evidence": "Official Relax Gaming product page was opened and identifies Blender Blitz.",
       "inspectedUrls": [
         {
@@ -7138,7 +7204,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-10",
       "inspectedUrls": [
         {
           "requestedUrl": "https://asia.bng.games/game/sticky_piggy/",
@@ -10426,7 +10492,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG English and Asian Chinese APIs matched the exact game slug and artwork. Exact /play/ path redirected to HTTP 200 HTML; actual gameplay was not visually verified.",
       "inspectedUrls": [
         {
@@ -11089,7 +11155,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-10",
       "inspectedUrls": [
         {
           "requestedUrl": "https://asia.bng.games/game/coin_princess_x1000/",
@@ -11934,13 +12000,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
-      "evidence": "Official RSG exact zh-TW and en-US game detail pages returned HTTP 200 and confirmed title and Game ID 5001. Built-in browser host was unavailable, so playable Demo rendering was not verified and no Demo URL is published.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG exact zh-TW and en-US game detail pages returned HTTP 200 and confirmed title and Game ID 5001. Built-in browser host was unavailable, so playable Demo rendering was not verified and no Demo URL is published. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_5001.html",
           "httpStatus": 200,
           "notes": "Official exact single-game page and artwork source returned 200; gameplay not verified."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=5001&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
@@ -13682,8 +13752,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Ding Dong Christmas Bells™, ten paylines, five linked bell symbols, random Free Spins and bonus Wilds with double multipliers. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs10ddcbells. Direct official Demo request returned HTTP 200 and title Ding Dong Christmas Bells; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 25EBD9FCA786A7F0307C857D423F7F7ED8A3599CC4E12240E99EE7B47D5E1256. Same-provider exact name, official path and symbol absent from existing game records. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Ding Dong Christmas Bells™, ten paylines, five linked bell symbols, random Free Spins and bonus Wilds with double multipliers. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs10ddcbells. Direct official Demo request returned HTTP 200 and title Ding Dong Christmas Bells; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 25EBD9FCA786A7F0307C857D423F7F7ED8A3599CC4E12240E99EE7B47D5E1256. Same-provider exact name, official path and symbol absent from existing game records. No paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/ding-dong-christmas-bells/",
@@ -14401,7 +14471,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 龍行天下 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 龍行天下 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_90.html",
@@ -14409,7 +14479,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=90&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -14515,8 +14586,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-07",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Dragon Hero; Official page confirms 5x4 grid, dragons placing up to three Wilds, three Scatters triggering at least six Free Spins, held dragon positions in bonus, and RTP 96.00%. Codex in-app browser verified exact official page and Demo intro; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vs20drgbless. Codex in-app browser on 2026-11-07 observed exact Dragon Hero intro screen from official direct Demo URL but gameplay controls did not load; marked not-verified. Exact official image URL maps through page og:image; image/png SHA256 FA0C8E952744442AA91F7C7B7CB463F484429962BDB937548DDE4AFCE16103DF, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Dragon Hero; Official page confirms 5x4 grid, dragons placing up to three Wilds, three Scatters triggering at least six Free Spins, held dragon positions in bonus, and RTP 96.00%. Codex in-app browser verified exact official page and Demo intro; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vs20drgbless. Codex in-app browser on 2026-11-07 observed exact Dragon Hero intro screen from official direct Demo URL but gameplay controls did not load; marked not-verified. Exact official image URL maps through page og:image; image/png SHA256 FA0C8E952744442AA91F7C7B7CB463F484429962BDB937548DDE4AFCE16103DF, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/dragon-hero/",
@@ -14620,11 +14691,11 @@
       "provider": "pragmatic-play",
       "status": "available",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-10",
+      "checkedAt": "2026-12-10",
       "url": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5drmystery&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
       "accessType": "direct-demo",
       "presentation": "external",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Dragon Kingdom – Eyes of Fire™; Official page confirms a 3x3 grid, 5 paylines, a Progressive Feature without detailed trigger rules, and RTP 96.50%. Codex in-app browser opened exact official page, art and direct Demo. Fresh official HTML returned HTTP 200 with matching gameSymbol and og:image; browser-downloaded image/png SHA matched. No 403, IP restriction or paid browser use. Official HTML includes gameSymbol vs5drmystery. Codex in-app browser opened exact official Demo on 2026-11-10 and visibly showed Pragmatic Play startup logo, Dragon Kingdom Eyes of Fire title, three-by-three dragon reels, Pragmatic Play branding at screen bottom and spin control. No spin, bet, login or age submission. Exact official image URL maps through page og:image; image/png SHA256 99F74B56F0348FEF82D6740AB3FE608DF7623E7615B811DEAFAB1A39A0E39F5D, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Dragon Kingdom – Eyes of Fire™; Official page confirms a 3x3 grid, 5 paylines, a Progressive Feature without detailed trigger rules, and RTP 96.50%. Codex in-app browser opened exact official page, art and direct Demo. Fresh official HTML returned HTTP 200 with matching gameSymbol and og:image; browser-downloaded image/png SHA matched. No 403, IP restriction or paid browser use. Official HTML includes gameSymbol vs5drmystery. Codex in-app browser opened exact official Demo on 2026-11-10 and visibly showed Pragmatic Play startup logo, Dragon Kingdom Eyes of Fire title, three-by-three dragon reels, Pragmatic Play branding at screen bottom and spin control. No spin, bet, login or age submission. Exact official image URL maps through page og:image; image/png SHA256 99F74B56F0348FEF82D6740AB3FE608DF7623E7615B811DEAFAB1A39A0E39F5D, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/dragon-kingdom-eyes-of-fire/",
@@ -14743,7 +14814,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -15056,8 +15127,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-08",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Drill that Gold; Official page confirms gold-mining theme and maximum 5000x; RTP label has no displayed numeric value, so RTP remains missing. Codex in-app browser verified exact official title, page facts and og:image; official artwork visibly says Drill that Gold. No paid browser used. Official HTML includes gameSymbol vs20drtgold. Codex in-app browser opened matching official Drill That Gold Demo but only the loading screen was observed; playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 884FDAF11612D0FED9B9F770A24424EA61150FF185730F28AC633AD9876B72DF, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Drill that Gold; Official page confirms gold-mining theme and maximum 5000x; RTP label has no displayed numeric value, so RTP remains missing. Codex in-app browser verified exact official title, page facts and og:image; official artwork visibly says Drill that Gold. No paid browser used. Official HTML includes gameSymbol vs20drtgold. Codex in-app browser opened matching official Drill That Gold Demo but only the loading screen was observed; playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 884FDAF11612D0FED9B9F770A24424EA61150FF185730F28AC633AD9876B72DF, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/drill-that-gold/",
@@ -15259,8 +15330,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-04",
-      "evidence": "Official Pragmatic Play exact page identifies Dwarf & Dragon, a 5x4 layout, splitting symbols, multiplier Wilds and Bonus symbol Free Spins. Official page iframe redirects to html5Game.do with exact gameSymbol vswaysspltsym and matching title in Codex in-app browser; playable reels were not observed. Official 339x180 title artwork visually checked in Codex in-app browser, SHA256 C240AB62E90322A41A080A301C8A98631F2D77F90AD512FCE1F7216AB0CF5D29. Same-provider name, official path and symbol absent from existing records.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official Pragmatic Play exact page identifies Dwarf & Dragon, a 5x4 layout, splitting symbols, multiplier Wilds and Bonus symbol Free Spins. Official page iframe redirects to html5Game.do with exact gameSymbol vswaysspltsym and matching title in Codex in-app browser; playable reels were not observed. Official 339x180 title artwork visually checked in Codex in-app browser, SHA256 C240AB62E90322A41A080A301C8A98631F2D77F90AD512FCE1F7216AB0CF5D29. Same-provider name, official path and symbol absent from existing records. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/dwarf-dragon/",
@@ -16079,7 +16150,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 能量外星人 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 能量外星人 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_2001.html",
@@ -16087,7 +16158,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=2001&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -17659,7 +17731,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 烈焰轉輪 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 烈焰轉輪 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_15.html",
@@ -17667,7 +17739,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=15&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -17948,7 +18021,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -18231,8 +18304,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-07",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Floating Dragon Megaways; Official page confirms 6x6 Megaways grid with up to 236,196 ways, Free Spins collecting instant wins and raising overall multiplier, four Collect symbols retriggering Free Spins, Hold and Spin awarding three respins renewed for each instant-win prize, maximum win 20,000x, and RTP 96.70%. Official page calls it Floating Dragon Megaways Hold&Spin while exact Demo uses Floating Dragon Hold & Spin Megaways. Codex in-app browser verified exact official page and playable Demo visual state; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vswaysfltdrg. Codex in-app browser on 2026-11-07 opened exact gameSymbol vswaysfltdrg Demo titled Floating Dragon Hold & Spin Megaways matching official page and artwork; playable reels and balance/stake controls were not yet observed, so Demo remains not-verified. Exact official image URL maps through page og:image; image/png SHA256 4C88DDEF4F4642FEA8288AB0B33464494E4385F9BB918A72EA51E738E0DE828E, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Floating Dragon Megaways; Official page confirms 6x6 Megaways grid with up to 236,196 ways, Free Spins collecting instant wins and raising overall multiplier, four Collect symbols retriggering Free Spins, Hold and Spin awarding three respins renewed for each instant-win prize, maximum win 20,000x, and RTP 96.70%. Official page calls it Floating Dragon Megaways Hold&Spin while exact Demo uses Floating Dragon Hold & Spin Megaways. Codex in-app browser verified exact official page and playable Demo visual state; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vswaysfltdrg. Codex in-app browser on 2026-11-07 opened exact gameSymbol vswaysfltdrg Demo titled Floating Dragon Hold & Spin Megaways matching official page and artwork; playable reels and balance/stake controls were not yet observed, so Demo remains not-verified. Exact official image URL maps through page og:image; image/png SHA256 4C88DDEF4F4642FEA8288AB0B33464494E4385F9BB918A72EA51E738E0DE828E, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/floating-dragon-megaways/",
@@ -18262,8 +18335,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Floating Dragon New Year Festival Ultra Megaways™ Hold & Spin, six reels with up to 147456 ways, cascades, Free Spins and Hold & Spin bonus with retriggered cash-symbol respins. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vswaysfltdrgny. Direct official Demo request returned HTTP 200 and title Floating Dragon New Year Festival Ultra Megaways Hold & Spin; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 5B80E44E707066C1588F0833F4266EDCD1481626538D8A5ED8B5DB66EF8E30B6. Exact name, official path and symbol absent from existing game records; related Floating Dragon titles have distinct pages and symbols. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Floating Dragon New Year Festival Ultra Megaways™ Hold & Spin, six reels with up to 147456 ways, cascades, Free Spins and Hold & Spin bonus with retriggered cash-symbol respins. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vswaysfltdrgny. Direct official Demo request returned HTTP 200 and title Floating Dragon New Year Festival Ultra Megaways Hold & Spin; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 5B80E44E707066C1588F0833F4266EDCD1481626538D8A5ED8B5DB66EF8E30B6. Exact name, official path and symbol absent from existing game records; related Floating Dragon titles have distinct pages and symbols. No paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/floating-dragon-new-year-festival-ultra-megaways-hold-spin/",
@@ -18974,11 +19047,15 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
-      "evidence": "RSG official single-game page identifies 迦羅寶石4 as a slot and links the exact game; the page returned HTTP 200.",
+      "checkedAt": "2026-12-10",
+      "evidence": "RSG official single-game page identifies 迦羅寶石4 as a slot and links the exact game; the page returned HTTP 200. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_125.html",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=125&lang=zh-TW",
           "httpStatus": 200
         }
       ]
@@ -20307,13 +20384,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3002.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=3002&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
@@ -21107,8 +21188,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Gem Saviour, pgid 2, as Video Slots with RTP 96.82%, Medium volatility and maximum x1000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Gem Saviour, pgid 2, as Video Slots with RTP 96.82%, Medium volatility and maximum x1000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/15/",
@@ -21868,7 +21949,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -22923,8 +23004,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Good Luck & Good Fortune, 5x3 grid, ten paylines, Wild multipliers and three or more Scatters triggering Free Spins. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs10luckfort. Direct official Demo request returned HTTP 200 and title Good Luck & Good Fortune; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 43FF681D71E19672A20021D73E12A64142A80204B76A9E51692946B33D61CBBB. Same-provider name, official path and exact symbol absent from existing game records. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Good Luck & Good Fortune, 5x3 grid, ten paylines, Wild multipliers and three or more Scatters triggering Free Spins. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs10luckfort. Direct official Demo request returned HTTP 200 and title Good Luck & Good Fortune; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 43FF681D71E19672A20021D73E12A64142A80204B76A9E51692946B33D61CBBB. Same-provider name, official path and exact symbol absent from existing game records. No paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/good-luck-good-fortune/",
@@ -23197,7 +23278,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -23473,7 +23554,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -23489,7 +23570,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG exact game page, API identity, description, and image bytes verified by terminal GET. Precise playable demo rendering was not verified.",
       "inspectedUrls": [
         {
@@ -24285,8 +24366,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Hawaiian Tiki, pgid 1381200, as Video Slots with RTP 96.76%, Medium volatility and maximum x2500. Official pi:4 icon was downloaded, decoded and visually reviewed: golden tiki face, tropical leaves and PG mark. Exact official Try Now returned HTTP 200, 5644-byte Redirecting... shell without independently playable exact Demo; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Hawaiian Tiki, pgid 1381200, as Video Slots with RTP 96.76%, Medium volatility and maximum x2500. Official pi:4 icon was downloaded, decoded and visually reviewed: golden tiki face, tropical leaves and PG mark. Exact official Try Now returned HTTP 200, 5644-byte Redirecting... shell without independently playable exact Demo; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/131/",
@@ -24991,7 +25072,7 @@
       "presentation": "external",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
-      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 嘻哈金剛 reels and spin control.",
+      "evidence": "RSG official page links the exact game; opened TryGame in a browser and visually confirmed 嘻哈金剛 reels and spin control. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_60.html",
@@ -24999,7 +25080,8 @@
         },
         {
           "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=60&lang=zh-TW",
-          "visualResult": "playable-reels"
+          "visualResult": "playable-reels",
+          "httpStatus": 200
         }
       ]
     },
@@ -25230,8 +25312,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Honey Trap of Diao Chan, pgid 1, as Video Slots with RTP 96.96%, High volatility and maximum x100000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Honey Trap of Diao Chan, pgid 1, as Video Slots with RTP 96.96%, High volatility and maximum x100000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/1/",
@@ -25285,8 +25367,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Hood vs Wolf, pgid 18, as Video Slots with RTP 95.39%, Medium volatility and maximum x4000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Hood vs Wolf, pgid 18, as Video Slots with RTP 95.39%, Medium volatility and maximum x4000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/18/",
@@ -26165,8 +26247,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Infective Wild™; forty paylines, Wilds transform high-paying symbols into additional Wilds, and three or more Scatters start Free Spins where Wilds remain for the round. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs40infwild. Direct official Demo request returned HTTP 200 and title Infective Wild; playable reels were not observed. Exact catalog official artwork URL containing a trademark character returned image/png through percent-encoded request, was visually inspected from downloaded bytes, SHA256 75EB2BFCE9AB960982D001286EE6921AF52417983A67807A548A2502B5A8D46C. Same-provider exact name, official path and symbol absent from existing game records. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Infective Wild™; forty paylines, Wilds transform high-paying symbols into additional Wilds, and three or more Scatters start Free Spins where Wilds remain for the round. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs40infwild. Direct official Demo request returned HTTP 200 and title Infective Wild; playable reels were not observed. Exact catalog official artwork URL containing a trademark character returned image/png through percent-encoded request, was visually inspected from downloaded bytes, SHA256 75EB2BFCE9AB960982D001286EE6921AF52417983A67807A548A2502B5A8D46C. Same-provider exact name, official path and symbol absent from existing game records. No paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/infective-wild/",
@@ -26313,11 +26395,11 @@
       "provider": "pragmatic-play",
       "status": "available",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-10",
       "url": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=cs3irishcharms&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD",
       "accessType": "direct-demo",
       "presentation": "external",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Irish Charms™; Official page describes Irish lucky symbols and a prize up to 6000 coins, with all 7 symbols Wild and Beer Mug paying anywhere. RTP 96.96%. Coin prize not converted to wager multiplier. Direct official Demo showed three reels and matching title. Codex in-app browser showed the exact official page, matching og:image artwork and direct Demo game screen on 2026-11-12. No age confirmation submitted. Official HTML includes gameSymbol cs3irishcharms. Codex in-app browser opened exact direct Demo on 2026-11-12: redirect to html5Game.do title Irish Charms and symbol cs3irishcharms; visible three-reel game screen showed matching Irish Charms branding, Wild 7 and 6000-coin prize table. No spin, bet, login or age submission. Exact official image URL maps through page og:image; image/png SHA256 B22C79894B8990E02B4B3963A9C13B470FDA5858A56722442068DF8977AE98BC, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Irish Charms™; Official page describes Irish lucky symbols and a prize up to 6000 coins, with all 7 symbols Wild and Beer Mug paying anywhere. RTP 96.96%. Coin prize not converted to wager multiplier. Direct official Demo showed three reels and matching title. Codex in-app browser showed the exact official page, matching og:image artwork and direct Demo game screen on 2026-11-12. No age confirmation submitted. Official HTML includes gameSymbol cs3irishcharms. Codex in-app browser opened exact direct Demo on 2026-11-12: redirect to html5Game.do title Irish Charms and symbol cs3irishcharms; visible three-reel game screen showed matching Irish Charms branding, Wild 7 and 6000-coin prize table. No spin, bet, login or age submission. Exact official image URL maps through page og:image; image/png SHA256 B22C79894B8990E02B4B3963A9C13B470FDA5858A56722442068DF8977AE98BC, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10 audit: exact official product page, official image, direct demo redirect/title and in-game rules resources returned HTTP 200. Built-in browser host unavailable; native Chrome activation also failed. No interactive demo revalidation completed; existing availability classification retained, with earlier visual evidence preserved.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/irish-charms-slot/",
@@ -26754,8 +26836,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-07",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Jasmine Dreams™; Official page confirms a 5x3 grid, a Wild that can expand into a reel, three Scatters awarding six Free Spins, nudging Wild reels during the bonus, a growing overall multiplier and RTP 96.48%. Codex in-app browser on 2026-11-07 verified the exact official page title and gameplay text and inspected the Demo intro; no paid browser used in this run. Official HTML includes gameSymbol vs20mvwild. Codex in-app browser on 2026-11-07 reached exact official Demo title and symbol but only observed an intro overlay without playable controls; Demo remains not-verified and no public link is exposed. Exact official image URL maps through page og:image; image/png SHA256 4B6BEEE28542AC215F310028D584985539588F406887D229FAC2DEC788877983, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Jasmine Dreams™; Official page confirms a 5x3 grid, a Wild that can expand into a reel, three Scatters awarding six Free Spins, nudging Wild reels during the bonus, a growing overall multiplier and RTP 96.48%. Codex in-app browser on 2026-11-07 verified the exact official page title and gameplay text and inspected the Demo intro; no paid browser used in this run. Official HTML includes gameSymbol vs20mvwild. Codex in-app browser on 2026-11-07 reached exact official Demo title and symbol but only observed an intro overlay without playable controls; Demo remains not-verified and no public link is exposed. Exact official image URL maps through page og:image; image/png SHA256 4B6BEEE28542AC215F310028D584985539588F406887D229FAC2DEC788877983, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/jasmine-dreams/",
@@ -26777,7 +26859,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser on 2026-11-07 reached exact official Demo title and symbol but only observed an intro overlay without playable controls; Demo remains not-verified and no public link is exposed."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "jaws-of-justice-hacksaw",
@@ -27341,8 +27424,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-07",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title John Hunter and the Book of Tut Respin; Official page confirms random Mystery symbol expansion during base spins triggering repeatable respins, three Book Scatters triggering ten Free Spins, bonus expanding symbol chosen by player and causing further respins, three more Books retriggering Free Spins, maximum win 4,000x, and RTP 96.50%. Codex in-app browser verified exact official page and playable Demo visual state; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vs10tut. Codex in-app browser on 2026-11-07 opened gameSymbol vs10tut Demo titled Book Of Tut Respin, a short title matching the exact official John Hunter and the Book of Tut Respin page; playable reels and controls were not yet observed, so Demo remains not-verified. Exact official image URL maps through page og:image; image/png SHA256 FCE5E8CC9167DD153C2956C5D38A1DF75274B5608E047B130E28E751A41E8F1F, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title John Hunter and the Book of Tut Respin; Official page confirms random Mystery symbol expansion during base spins triggering repeatable respins, three Book Scatters triggering ten Free Spins, bonus expanding symbol chosen by player and causing further respins, three more Books retriggering Free Spins, maximum win 4,000x, and RTP 96.50%. Codex in-app browser verified exact official page and playable Demo visual state; official artwork bytes visually inspected locally. No paid browser used. Official HTML includes gameSymbol vs10tut. Codex in-app browser on 2026-11-07 opened gameSymbol vs10tut Demo titled Book Of Tut Respin, a short title matching the exact official John Hunter and the Book of Tut Respin page; playable reels and controls were not yet observed, so Demo remains not-verified. Exact official image URL maps through page og:image; image/png SHA256 FCE5E8CC9167DD153C2956C5D38A1DF75274B5608E047B130E28E751A41E8F1F, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/john-hunter-and-the-book-of-tut-respin/",
@@ -27364,7 +27447,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser on 2026-11-07 opened gameSymbol vs10tut Demo titled Book Of Tut Respin, a short title matching the exact official John Hunter and the Book of Tut Respin page; playable reels and controls were not yet observed, so Demo remains not-verified."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "john-hunter-da-vincis-treasure-pragmatic-play",
@@ -27903,8 +27987,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Juicy Fruits Multihold™, 5x5 grid, twenty paylines, multiplier Wilds, three or more Scatters awarding Free Spins and four unlockable bonus boards. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs50jfmulthold. Direct official Demo request returned HTTP 200 and title Juicy Fruits Multihold; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 2DBDA851F4280B7B202E98B5984DFD9849728BE35155204905C310D3EDBB0593. Same-provider name, official path and exact symbol absent from existing game records. Catalog item 307 Gates of Olympus 1000 already published-existing and skipped. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Juicy Fruits Multihold™, 5x5 grid, twenty paylines, multiplier Wilds, three or more Scatters awarding Free Spins and four unlockable bonus boards. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs50jfmulthold. Direct official Demo request returned HTTP 200 and title Juicy Fruits Multihold; playable reels were not observed. Official image URL was cross-checked to catalog and page metadata, returned image/png, was visually inspected from downloaded bytes, SHA256 2DBDA851F4280B7B202E98B5984DFD9849728BE35155204905C310D3EDBB0593. Same-provider name, official path and exact symbol absent from existing game records. Catalog item 307 Gates of Olympus 1000 already published-existing and skipped. No paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/juicy-fruits-multihold/",
@@ -27926,7 +28010,8 @@
           "httpStatus": 200,
           "notes": "Direct official Demo returned HTML title Juicy Fruits Multihold; playable reels not observed"
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "juicy-fruits-pragmatic-play",
@@ -28055,11 +28140,11 @@
       "name": "跳高高",
       "provider": "cq9-gaming",
       "status": "available",
-      "url": "https://site.cq9gaming.com/guides/52",
+      "url": "https://demo.cqgame.games/en/Game/Detail?game_id=52",
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-10",
       "evidence": "《跳高高Jump High》",
       "inspectedUrls": [
         {
@@ -28618,8 +28703,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-06",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Kingdom of The Dead™; Official page confirms Egyptian 5x3 grid, 10 paylines, three Scatters open a choice of two Free Spins rounds with constant or changing expanding special symbols, and RTP 96.07%. Codex in-app browser showed the exact official page title, gameplay and RTP, and mapped its embedded gameSymbol to the official Demo. Official HTML includes gameSymbol vs10kingofdth. Codex in-app browser opened exact official Demo URL and observed Kingdom of the Dead titled intro with a spin-style control, but no playable reel and stake interface without activating it; playable Demo remains unverified. Exact official image URL maps through page og:image; image/png SHA256 BCE93404CD3D980C457FBBDEC35A41AB2ADBAA5C78B3F78EF157379BD93A58F3, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Kingdom of The Dead™; Official page confirms Egyptian 5x3 grid, 10 paylines, three Scatters open a choice of two Free Spins rounds with constant or changing expanding special symbols, and RTP 96.07%. Codex in-app browser showed the exact official page title, gameplay and RTP, and mapped its embedded gameSymbol to the official Demo. Official HTML includes gameSymbol vs10kingofdth. Codex in-app browser opened exact official Demo URL and observed Kingdom of the Dead titled intro with a spin-style control, but no playable reel and stake interface without activating it; playable Demo remains unverified. Exact official image URL maps through page og:image; image/png SHA256 BCE93404CD3D980C457FBBDEC35A41AB2ADBAA5C78B3F78EF157379BD93A58F3, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/kingdom-of-the-dead/",
@@ -28641,7 +28726,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser opened exact official Demo URL and observed Kingdom of the Dead titled intro with a spin-style control, but no playable reel and stake interface without activating it; playable Demo remains unverified."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "kingdom-wardens",
@@ -29215,8 +29301,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-06",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Lamp Of Infinity™; Official page confirms 5x3 grid, 30 paylines, three Scatters award eight Free Spins, x2 multiplier, Wild reels 3 to 5, cascades on first two reels, retrigger and RTP 96.07%. Codex in-app browser showed the exact official page title, gameplay and RTP, and mapped its embedded gameSymbol to the official Demo. Official HTML includes gameSymbol vs20lampinf. Codex in-app browser opened exact official Demo URL and observed only Lamp Of Infinity titled intro screen; reels and controls were not visible, so playable Demo remains unverified. Direct HTTP returned 200 with matching HTML title. Exact official image URL maps through page og:image; image/png SHA256 6F88268830BEEFB4DFB4B3A89C1A7F6DCA77E0302CDFF7A2A5F42B01802C99FD, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Lamp Of Infinity™; Official page confirms 5x3 grid, 30 paylines, three Scatters award eight Free Spins, x2 multiplier, Wild reels 3 to 5, cascades on first two reels, retrigger and RTP 96.07%. Codex in-app browser showed the exact official page title, gameplay and RTP, and mapped its embedded gameSymbol to the official Demo. Official HTML includes gameSymbol vs20lampinf. Codex in-app browser opened exact official Demo URL and observed only Lamp Of Infinity titled intro screen; reels and controls were not visible, so playable Demo remains unverified. Direct HTTP returned 200 with matching HTML title. Exact official image URL maps through page og:image; image/png SHA256 6F88268830BEEFB4DFB4B3A89C1A7F6DCA77E0302CDFF7A2A5F42B01802C99FD, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/lamp-of-infinity/",
@@ -29238,7 +29324,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser opened exact official Demo URL and observed only Lamp Of Infinity titled intro screen; reels and controls were not visible, so playable Demo remains unverified. Direct HTTP returned 200 with matching HTML title."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "lamp-of-wonder-bng",
@@ -29621,8 +29708,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Legend of Hou Yi, pgid 34, as Video Slots with RTP 95.78%, Low volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Legend of Hou Yi, pgid 34, as Video Slots with RTP 95.78%, Low volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/22/",
@@ -29906,7 +29993,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-10",
       "inspectedUrls": [
         {
           "requestedUrl": "https://asia.bng.games/game/little_farm/",
@@ -29925,8 +30012,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-08",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Little Gem; Official page confirms Hold & Spin respins, maximum win 2460x and RTP 96.70%. Codex in-app browser verified exact official title, page facts and og:image; official artwork visibly says Little Gem Hold and Spin. No paid browser used. Official HTML includes gameSymbol vs5littlegem. Codex in-app browser opened the matching official Little Gem Hold and Spin Demo but only the loading screen was observed; playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 0374B923C9EE10B6E6337AD7CD7A9604D1EBB3BA7066FFD9214B83DBC15CA3B7, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Little Gem; Official page confirms Hold & Spin respins, maximum win 2460x and RTP 96.70%. Codex in-app browser verified exact official title, page facts and og:image; official artwork visibly says Little Gem Hold and Spin. No paid browser used. Official HTML includes gameSymbol vs5littlegem. Codex in-app browser opened the matching official Little Gem Hold and Spin Demo but only the loading screen was observed; playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 0374B923C9EE10B6E6337AD7CD7A9604D1EBB3BA7066FFD9214B83DBC15CA3B7, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/little-gem/",
@@ -29948,7 +30035,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser opened the matching official Little Gem Hold and Spin Demo but only the loading screen was observed; playable reels were not verified."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "little-match-girl-rsg",
@@ -29998,8 +30086,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-05",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Lobster Bob’s Crazy Crab Shack™; three or more golden crab symbols may award up to x2000, and three or more Free Spins symbols may award up to thirty spins with x2 or x3 multiplier. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs20lobcrab. Direct official Demo request returned HTTP 200 and title Lobster Bob's Crazy Crab Shack; playable reels were not observed. Exact official image URL is linked as page og:image; artwork was visually checked and matches the title. Image/png SHA256 97417CDAA825FF59F54E31A04602447402940CC8C859E21907785EA2321ED6FF. Same-provider exact title, official path and symbol absent; Sea Food and Win It is a distinct game. No paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Lobster Bob’s Crazy Crab Shack™; three or more golden crab symbols may award up to x2000, and three or more Free Spins symbols may award up to thirty spins with x2 or x3 multiplier. Codex in-app browser failed locally before navigation; same official HTML was read directly, including embedded gameSymbol vs20lobcrab. Direct official Demo request returned HTTP 200 and title Lobster Bob's Crazy Crab Shack; playable reels were not observed. Exact official image URL is linked as page og:image; artwork was visually checked and matches the title. Image/png SHA256 97417CDAA825FF59F54E31A04602447402940CC8C859E21907785EA2321ED6FF. Same-provider exact title, official path and symbol absent; Sea Food and Win It is a distinct game. No paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/lobster-bobs-crazy-crab-shack/",
@@ -30021,7 +30109,8 @@
           "httpStatus": 200,
           "notes": "Direct official Demo returned HTML title Lobster Bob’s Crazy Crab Shack™; playable reels not observed"
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "lobster-bobs-sea-food-and-win-it-pragmatic-play",
@@ -30029,8 +30118,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-04",
-      "evidence": "Official Pragmatic Play English page confirms the title and gameSymbol of Lobster Bob’s Sea Food and Win It, but its gameplay copy incorrectly describes Ice Lobster. Official Indonesian page for the same game supplies the matching 5x3 sequel, Hold and Spinner Crab Coins and Free Spins multipliers. Official English page iframe redirects to html5Game.do with exact gameSymbol vs20lobseafd and matching title in Codex in-app browser; playable reels were not observed. Official 339x180 title artwork visually checked in Codex in-app browser, SHA256 C837F08A2AF7F0D07D613BF92C46946539D6AEB9BBF628CA81FF95404CB7BE16. Same-provider name, official path and symbol absent from existing records.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official Pragmatic Play English page confirms the title and gameSymbol of Lobster Bob’s Sea Food and Win It, but its gameplay copy incorrectly describes Ice Lobster. Official Indonesian page for the same game supplies the matching 5x3 sequel, Hold and Spinner Crab Coins and Free Spins multipliers. Official English page iframe redirects to html5Game.do with exact gameSymbol vs20lobseafd and matching title in Codex in-app browser; playable reels were not observed. Official 339x180 title artwork visually checked in Codex in-app browser, SHA256 C837F08A2AF7F0D07D613BF92C46946539D6AEB9BBF628CA81FF95404CB7BE16. Same-provider name, official path and symbol absent from existing records. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/lobster-bobs-sea-food-and-win-it/",
@@ -30057,7 +30146,8 @@
           "httpStatus": 200,
           "notes": "Exact official embedded Demo redirected to html5Game.do with matching title in Codex in-app browser; playable reels not observed"
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "lobster-house-pragmatic-play",
@@ -30203,7 +30293,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG English and Asian Chinese APIs matched the exact game slug and artwork. Exact /play/ path redirected to HTTP 200 HTML; actual gameplay was not visually verified.",
       "inspectedUrls": [
         {
@@ -31232,7 +31322,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-10",
       "inspectedUrls": [
         {
           "requestedUrl": "https://asia.bng.games/game/lucky_penny_2/",
@@ -32575,8 +32665,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-02",
-      "evidence": "Official Pragmatic Play SLOTS catalog and exact game page identify Master Gems. Official Pragmatic Play POP page: dynamite Wilds on reel three can trigger a win multiplier when participating in a win, from 2x up to 100x. Exact iframe gameSymbol vs1mjokfp opened matching Master Gems Demo loading view in Codex in-app browser; playable reels and embedding not tested.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official Pragmatic Play SLOTS catalog and exact game page identify Master Gems. Official Pragmatic Play POP page: dynamite Wilds on reel three can trigger a win multiplier when participating in a win, from 2x up to 100x. Exact iframe gameSymbol vs1mjokfp opened matching Master Gems Demo loading view in Codex in-app browser; playable reels and embedding not tested. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/master-gems/",
@@ -32598,7 +32688,8 @@
           "httpStatus": 200,
           "notes": "Exact embedded gameSymbol URL opened matching Demo loading view in Codex in-app browser"
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "master-joker-pragmatic-play",
@@ -32915,8 +33006,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Medusa, pgid 7, as Video Slots with RTP 95.29%, Medium volatility and maximum x400. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Medusa, pgid 7, as Video Slots with RTP 95.29%, Medium volatility and maximum x400. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/10/",
@@ -33336,8 +33427,8 @@
       "provider": "pragmatic-play",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-08",
-      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Might of Ra; Official page confirms six reels, three adjacent symbols pay, Ra wilds, scarab bonus scatter, collect ankhs to add up to 24 wild symbols, and RTP 96.49%. Codex in-app browser previously checked the exact official page; official artwork bytes visually inspected and title says Might of Ra. No paid browser used. Official HTML includes gameSymbol vs50mightra. Codex in-app browser prechecked matching official Might of Ra Demo but playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 00D2F9048C65A0FB5FD0BDFBA94244108F7A5005FF78EF27B601F34CE5341997, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Exact official Pragmatic Play page returned HTTP 200 with title Might of Ra; Official page confirms six reels, three adjacent symbols pay, Ra wilds, scarab bonus scatter, collect ankhs to add up to 24 wild symbols, and RTP 96.49%. Codex in-app browser previously checked the exact official page; official artwork bytes visually inspected and title says Might of Ra. No paid browser used. Official HTML includes gameSymbol vs50mightra. Codex in-app browser prechecked matching official Might of Ra Demo but playable reels were not verified. Exact official image URL maps through page og:image; image/png SHA256 00D2F9048C65A0FB5FD0BDFBA94244108F7A5005FF78EF27B601F34CE5341997, artwork title visually checked. Same-provider exact title, official path and symbol absent. No external paid browser used. 2026-12-10: official page and matching demo HTML returned HTTP 200; game title and symbol match. Interactive canvas loading was not verified because the built-in browser host was unavailable. Existing demo availability status retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pragmaticplay.com/en/games/might-of-ra/",
@@ -33359,7 +33450,8 @@
           "httpStatus": 200,
           "notes": "Codex in-app browser prechecked matching official Might of Ra Demo but playable reels were not verified."
         }
-      ]
+      ],
+      "note": "官方單款頁與同款 Demo HTML 均回應 200，標題與遊戲識別碼相符；本次未完成互動畫面載入驗證。"
     },
     {
       "slug": "mighty-kong-pragmatic-play",
@@ -34488,8 +34580,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Mr. Hallow-Jackpot!, pgid 35, as Video Slots with RTP 95.86%, Medium volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Mr. Hallow-Jackpot!, pgid 35, as Video Slots with RTP 95.86%, Medium volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/21/",
@@ -35807,13 +35899,17 @@
       "provider": "rsg",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
-      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed.",
+      "checkedAt": "2026-12-10",
+      "evidence": "Official RSG zh-TW catalog and exact game detail identify the fishing game, Game ID, maximum and artwork. Exact TryGame path redirected to HTTP 200 game HTML; gameplay was not visually confirmed. 2026-12-10: read-only GET confirmed exact official detail, TryGame redirect and same-game client HTML (HTTP 200); client resource directory matches game ID. Built-in browser host unavailable, so no fresh rendered-game verification; existing status/access type retained.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.rsg-games.com/zh-TW/games_detail_3001.html",
           "httpStatus": 200,
           "notes": "Official exact fishing game page returned HTTP 200."
+        },
+        {
+          "requestedUrl": "https://www.rsg-games.com/TryGame?gameid=3001&lang=zh-TW",
+          "httpStatus": 200
         }
       ]
     },
@@ -36785,7 +36881,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-10",
       "evidence": "Terminal read-only GET verified the BNG catalog, exact single-game API, official artwork bytes and the precise /play/ path. The /play/ response redirected to official HTML; browser host was unavailable, so actual game rendering was not verified and no Demo URL is published.",
       "inspectedUrls": [
         {
@@ -37834,8 +37930,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Plushie Frenzy, pgid 25, as Video Slots with RTP 94.82%, Medium volatility and maximum x10000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Plushie Frenzy, pgid 25, as Video Slots with RTP 94.82%, Medium volatility and maximum x10000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/14/",
@@ -38196,7 +38292,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG English and Asian Chinese APIs matched the exact game slug and artwork. Exact /play/ path redirected to HTTP 200 HTML; actual gameplay was not visually verified.",
       "inspectedUrls": [
         {
@@ -40945,7 +41041,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG English and Asian Chinese APIs matched the exact game slug and artwork. Exact /play/ path redirected to HTTP 200 HTML; actual gameplay was not visually verified.",
       "inspectedUrls": [
         {
@@ -42636,7 +42732,7 @@
       "provider": "bng",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-10",
       "evidence": "Official BNG English and Asian Chinese APIs matched the exact game slug and artwork. Exact /play/ path redirected to HTTP 200 HTML; actual gameplay was not visually verified.",
       "inspectedUrls": [
         {
@@ -49015,8 +49111,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Tree Of Fortune, pgid 26, as Video Slots with RTP 95.01%, Medium volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Tree Of Fortune, pgid 26, as Video Slots with RTP 95.01%, Medium volatility and maximum x5000. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/4/",
@@ -52306,8 +52402,8 @@
       "provider": "pg-soft",
       "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-11-01",
-      "evidence": "PG SOFT exact official game page and public Game Details API identify Win Win Won, pgid 24, as Video Slots with RTP 94.14%, High volatility and maximum x2600. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added.",
+      "checkedAt": "2026-12-10",
+      "evidence": "PG SOFT exact official game page and public Game Details API identify Win Win Won, pgid 24, as Video Slots with RTP 94.14%, High volatility and maximum x2600. Official pi:4 icon was downloaded and decoded. Exact official Try Now URL could not be loaded: TypeError: fetch failed; no public Demo link was added. 2026-12-10 回查：官方單款頁與官方圖片均回應 HTTP 200；精確 Try Now URL 以 PowerShell GET 回應 HTTP 200、標題 Redirecting...，含停放導流程式而非遊戲；Node fetch 另發生連線失敗。內建瀏覽器存取主機無法使用，維持 not-verified。以上原始證據保留為歷史紀錄。",
       "inspectedUrls": [
         {
           "requestedUrl": "https://www.pgsoft.com/en/games/9/",

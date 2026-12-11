@@ -1,11 +1,13 @@
 ---
 name: Zeus
+seoTitle: "宙斯（JILI）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "宙斯（JILI）"
 aliases: []
-relatedGames: []
+relatedGames: ["zeus-cq9"]
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-summary: JILI 官方將 Zeus 列為 Slot，標示 4096 至 38416 Ways、最高 10,000 倍，並介紹 4×5 消除盤面、Mystery Symbol、Scatter 與免費遊戲擴盤。
+summary: "JILI 官方將 Zeus 列為 Slot，標示 4096 至 38416 Ways、最高 10,000 倍，並介紹 4×5 消除盤面、Mystery Symbol、Scatter 與免費遊戲擴盤。此款與 CQ9 Gaming 的《宙斯》（Zeus）是不同遊戲。"
 volatilityOriginal: HIGH-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
@@ -24,6 +26,6 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/252?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/252?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 freeGameTrigger: 累積 3 個散佈符號時，進入免費遊戲；免費遊戲中持續收集散佈符號可擴大盤面並增加旋轉，額外旋轉沒有上限。
 ---

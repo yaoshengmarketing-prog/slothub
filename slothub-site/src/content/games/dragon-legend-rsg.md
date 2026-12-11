@@ -1,13 +1,14 @@
 ---
 name: 魔龍傳奇
-displayNameZhHant: 魔龍傳奇
+seoTitle: "魔龍傳奇（RSG）｜官方玩法資料｜Slot Hub"
+displayNameZhHant: "魔龍傳奇（RSG）"
 originalName: Dragon Legend
 aliases: [魔龙传奇]
-relatedGames: []
+relatedGames: ["dragon-legend-pg-soft"]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots, fixed-paylines, cascading-reels]
-summary: 20 條賠線搭配消除落下玩法，得獎後新符號會落下並累積倍數。出現 3 個魔龍之眼可啟動免費遊戲；原廠標示最高 300 倍。
+summary: "20 條賠線搭配消除落下玩法，得獎後新符號會落下並累積倍數。出現 3 個魔龍之眼可啟動免費遊戲；原廠標示最高 300 倍。此款為 RSG 的《魔龍傳奇》（Dragon Legend），與 PG SOFT 的同名作品不同。"
 playSummary: 20 條賠線上的得獎符號會消除，新符號落下並累積倍數。
 freeGameTrigger: 出現 3 個魔龍之眼，啟動免費遊戲。
 maxWinMultiplier: 300
@@ -28,5 +29,5 @@ sources:
   - { label: RSG 官方《魔龍傳奇》精確免費試玩入口（gameid 119）, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=119", checkedAt: 2026-10-14 }
 demo: { status: available, checkedAt: 2026-10-14, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=119", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-10
 ---
