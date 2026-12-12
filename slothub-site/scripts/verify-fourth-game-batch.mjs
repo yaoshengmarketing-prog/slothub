@@ -79,7 +79,12 @@ for (const slug of gameSlugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: expected multiple first-party sources`);
   assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
-  assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0, 10) === '2026-09-03'), `${slug}: stale source date`);
+  for (const source of game.sources) {
+    const isDeadOrAlive2PressRelease = slug === 'dead-or-alive-2' && source.url ===
+      'https://www.netent.com/en/wp-content/uploads/sites/2/2019/04/netent-netent-heads-back-to-the-wild-west-with-dead-or-alive-2-the-sequel-to-one-its-most-iconic-games-190424.pdf';
+    // The later volatility evidence was checked separately from the original intake.
+    assert.equal(String(source.checkedAt).slice(0, 10), isDeadOrAlive2PressRelease ? '2026-12-10' : '2026-09-03', `${slug}: unexpected source date`);
+  }
   assert.ok(game.sources.every((source) => /pgsoft\.com|netent\.com|nolimitcity\.com|relax-gaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }
 
