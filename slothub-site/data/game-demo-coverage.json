@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-11T03:12:29.581Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2032,
+  "gameCount": 2040,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
-    "available": 1138,
-    "not-verified": 890
+    "available": 1135,
+    "not-verified": 901
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -318,7 +318,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -335,12 +336,13 @@
       "slug": "100-blazing-clover",
       "name": "100 Blazing Clover",
       "provider": "jili-games",
-      "status": "available",
+      "status": "not-verified",
       "url": "https://jiligames.com/PlusIntro/591?showGame=true",
-      "accessType": "official-game-page",
-      "presentation": "external",
+      "accessType": null,
+      "presentation": null,
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
+      "auditNote": "2026-12-10: Official page title, API gid/name and image verified (HTTP 200). PlusTrial/591/en-us initially returned HTTP 200; a later GET returned HTTP 503 Service Temporarily Unavailable. Built-in browser host unavailable; interactive runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -577,7 +579,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -788,7 +791,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -832,7 +836,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official page title, API gid/name and image verified (HTTP 200). PlusTrial/472/en-us initially returned HTTP 200; a later GET returned HTTP 503 Service Temporarily Unavailable. Built-in browser host unavailable; interactive runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -854,7 +859,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -1168,12 +1174,13 @@
       "slug": "3-lucky-baozhu",
       "name": "3 Lucky Baozhu",
       "provider": "jili-games",
-      "status": "available",
+      "status": "not-verified",
       "url": "https://jiligames.com/PlusIntro/563?showGame=true",
-      "accessType": "official-game-page",
-      "presentation": "external",
+      "accessType": null,
+      "presentation": null,
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
+      "auditNote": "2026-12-10: Official page title, API gid/name and image verified (HTTP 200). PlusTrial/563/en-us initially returned HTTP 200; a later GET returned HTTP 503 Service Temporarily Unavailable. Built-in browser host unavailable; interactive runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -1212,12 +1219,13 @@
       "slug": "3-lucky-piggy",
       "name": "3 Lucky Piggy",
       "provider": "jili-games",
-      "status": "available",
+      "status": "not-verified",
       "url": "https://jiligames.com/PlusIntro/400?showGame=true",
-      "accessType": "official-game-page",
-      "presentation": "external",
+      "accessType": null,
+      "presentation": null,
       "iframeStatus": "not-tested",
       "checkedAt": "2026-10-29",
+      "auditNote": "2026-12-10: Official page title, API gid/name and image verified (HTTP 200). PlusTrial/400/en-us initially returned HTTP 200; a later GET returned HTTP 503 Service Temporarily Unavailable. Built-in browser host unavailable; interactive runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -1474,7 +1482,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes Play Now; actual playable reels were not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -30409,7 +30418,8 @@
       "accessType": "official-game-page",
       "presentation": "external",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-12-10",
+      "auditNote": "2026-12-10: Official game page title, API gid/name, image and trial redirect checked by read-only GET (HTTP 200). Built-in browser host unavailable; interactive game runtime not retested.",
       "evidence": "JILI official single-game page identifies the exact title and exposes its Play Now entry; gameplay itself was not claimed as visually verified.",
       "inspectedUrls": [
         {
@@ -55319,6 +55329,158 @@
         }
       ],
       "evidence": "The official detail page links a launcher for Game ID 133. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "fairy-gate-quickspin",
+      "name": "Fairy Gate",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/fairy-gate/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/fairygate/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "ivan-and-the-immortal-king-quickspin",
+      "name": "Ivan and the Immortal King",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/ivan-and-the-immortal-king/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/ivan/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "dinosaur-rage-quickspin",
+      "name": "Dinosaur Rage",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/dinosaur-rage/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/dinosaurrage/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "crystal-prince-quickspin",
+      "name": "Crystal Prince",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/crystal-prince/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/crystalprince/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "northern-sky-quickspin",
+      "name": "Northern Sky",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/northern-sky/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/northernsky/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "king-colossus-quickspin",
+      "name": "King Colossus",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/king-colossus/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/colossus/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "book-of-inferno-quickspin",
+      "name": "Book of Inferno",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/book-of-inferno/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/bookofinferno/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "sticky-bandits-wild-return-quickspin",
+      "name": "Sticky Bandits: Wild Return",
+      "provider": "quickspin",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://quickspin.com/slots/sticky-bandits-wild-return/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://d1oij17g4yikkz.cloudfront.net/mcasino/quickspin/wildreturn/index.html?moneymode=fun",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
     }
   ]
 }
