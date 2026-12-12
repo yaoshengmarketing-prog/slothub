@@ -3,6 +3,10 @@ const anchorPattern = /<a\b[^>]*>/gi;
 const hrefPattern = /\bhref\s*=\s*(["'])(.*?)\1/i;
 const relPattern = /\brel\s*=\s*(["'])(.*?)\1/i;
 
+export function isSiteHost(hostname) {
+  return siteHosts.has(hostname) || hostname.endsWith('.slothub-4cu.pages.dev');
+}
+
 function isOutbound(href) {
   let url;
   try {
@@ -11,7 +15,7 @@ function isOutbound(href) {
     return false;
   }
   if (!['http:', 'https:'].includes(url.protocol)) return false;
-  return !siteHosts.has(url.hostname) && !url.hostname.endsWith('.slothub-4cu.pages.dev');
+  return !isSiteHost(url.hostname);
 }
 
 function hasNofollow(anchor) {

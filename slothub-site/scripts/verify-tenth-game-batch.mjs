@@ -52,7 +52,10 @@ assert.match(money.paylines, /do not require connecting lines/);
 for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
-  assert.ok(game.sources.every((source) => /cq9gaming\.com|hfyali\.com|jiligames\.com|storage\.googleapis\.com/.test(source.url)), `${slug}: non-first-party source`);
+  assert.ok(game.sources.every(({ url }) =>
+    /cq9gaming\.com|hfyali\.com|jiligames\.com|storage\.googleapis\.com/.test(url)
+    || (game.provider === 'jili-games' && url.startsWith('https://wbgame.jlfafafa3.com/official-website/jili/img/games/'))
+  ), `${slug}: non-first-party source`);
   assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 4_000, `${slug}: image asset is unexpectedly small`);

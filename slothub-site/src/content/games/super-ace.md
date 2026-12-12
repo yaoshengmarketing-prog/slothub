@@ -22,14 +22,14 @@ paylines: "Official field label: Paylines; value: 1024 ways"
 features: [free-spins, multiplier]
 bonusFeatures: [Free Game, Free Spin, Accumulated multipliers through elimination, Free Game double multipliers, Golden Card, Golden Joker]
 releasePeriod: "2020-08"
-image: { src: /assets/games/super-ace-card.png, alt: Super Ace 官方作品圖, sourceUrl: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, retrievedAt: 2026-08-29 }
+image: { src: /assets/games/super-ace-card.png, alt: Super Ace 官方作品圖, sourceUrl: https://wbgame.jlfafafa3.com/official-website/jili/img/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, retrievedAt: 2026-08-29 }
 editorialFeatured: false
 status: published
 source: { label: JILI Games 官方 Super Ace 遊戲頁, url: "https://jiligames.com/PlusIntro/49?showGame=true", checkedAt: 2026-08-29 }
 sources:
   - { label: JILI Games 官方 Super Ace 遊戲頁（原廠波動度 LOW-MED、Paylines／1024 ways、Publish Time 2020.08）, url: "https://jiligames.com/PlusIntro/49?showGame=true", checkedAt: 2026-08-29 }
   - { label: JILI Games 官方 Super Ace 2 頁（原作繁中市場名稱與系列關係）, url: "https://jiligames.com/PlusIntro/542?showGame=true", checkedAt: 2026-08-29 }
-  - { label: JILI Games 官方作品圖（原始 260×380 PNG；完整主視覺等比例置入 1200×750 PNG 中性背景，未裁切 Logo 或文字）, url: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, checkedAt: 2026-08-29 }
+  - { label: JILI Games 官方作品圖（原始 260×380 PNG；完整主視覺等比例置入 1200×750 PNG 中性背景，未裁切 Logo 或文字）, url: https://wbgame.jlfafafa3.com/official-website/jili/img/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, checkedAt: 2026-12-10 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/49?showGame=false","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-29
 updatedAt: 2026-08-29
@@ -101,8 +101,8 @@ JILI 推出的超級王牌系列具有不同的遊戲機制。辨認版本時，
 
 - [JILI 超級王牌官方遊戲介紹](https://jiligames.com/PlusIntro/49?showGame=false)
 - [JILI 超級王牌官方產品資料](https://jiligames.com/api/games/49)
-- [JILI 超級王牌2官方遊戲介紹](https://jiligames.com/PlusIntro/542)
-- [JILI 超級王牌豪華版官方遊戲介紹](https://jiligames.com/PlusIntro/403)
+- [JILI 超級王牌2官方遊戲介紹](https://jiligames.com/PlusIntro/542?showGame=true)
+- [JILI 超級王牌豪華版官方遊戲介紹](https://jiligames.com/PlusIntro/403?showGame=false)
 - 資料整理日期：2026 年 12 月 4 日。
 
 ## 超級王牌常見問題
