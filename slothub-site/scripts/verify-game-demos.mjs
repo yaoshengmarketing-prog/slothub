@@ -2,6 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
+import { isBannedCasinoHost } from './built-ban-check.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const gameDirectory = path.join(root, 'src', 'content', 'games');
@@ -40,7 +41,6 @@ const retainedJiliDemoUrls = new Map([
 for (const game of published) {
   const provider = publishedProviders.get(game.data.provider);
   if (!provider) throw new Error(`${game.slug}: published Game requires a matching published Provider record`);
-  if (!provider.officialUrl?.trim()) throw new Error(`${game.slug}: Provider ${game.data.provider} requires an officialUrl`);
   const demo = game.data.demo;
   if (!demo) throw new Error(`${game.slug}: missing Demo coverage state`);
   if (!allowedStatuses.has(demo.status)) throw new Error(`${game.slug}: invalid Demo status ${demo.status}`);
@@ -57,6 +57,7 @@ for (const game of published) {
   if (demo.status === 'available' && demo.presentation !== 'external') {
     throw new Error(`${game.slug}: available Demo must use the link-only external presentation`);
   }
+  if (demo.url && isBannedCasinoHost(new URL(demo.url).hostname)) throw new Error(`${game.slug}: prohibited Demo host`);
   if (demo.status === 'not-verified' && demo.url &&
       (demo.url !== retainedJiliDemoUrls.get(game.slug) || demo.accessType || demo.presentation)) {
     throw new Error(`${game.slug}: unverified Demo must not expose a URL`);

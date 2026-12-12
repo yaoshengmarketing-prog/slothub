@@ -23,7 +23,7 @@ sources:
   - { label: Clawbuster 官方已發布遊戲目錄, url: https://clawbuster.com/games/, checkedAt: 2026-10-10 }
   - { label: Clawbuster 官方 Hades 3 Pots 單款頁（RTP、波動度、玩法與試玩入口）, url: https://clawbuster.com/games/hades-3-pots.html, checkedAt: 2026-10-10 }
   - { label: Clawbuster 官方 Hades 3 Pots 作品圖, url: https://clawbuster.com/assets/img/Hades-3-pots/webp/game-card-784x464.webp, checkedAt: 2026-10-10 }
-demo: { status: available, checkedAt: 2026-10-10, iframeStatus: not-tested, url: "https://casino-api-stage.clawbuster.com/v1/dev/testurl?game=HADES_POTS", accessType: direct-demo, presentation: external }
+demo: {"status":"not-verified","checkedAt":"2026-10-10","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-10
 updatedAt: 2026-10-10
 ---

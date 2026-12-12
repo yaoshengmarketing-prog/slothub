@@ -16,7 +16,6 @@ editorialFeatured: false
 status: published
 source: { label: Spinberry 官方 Tuna Overload 單款頁, url: "https://spinberry.com/pages/game.html?game=Tuna%20Overload", checkedAt: 2026-10-18 }
 sources:
-  - { label: LiveBet 平台同款資料（RTP 93.25%，版本可能不同）, url: https://www.livebet.com/casino/slots/spinberry/tuna-overload, checkedAt: 2026-10-18 }
   - { label: Spinberry 官方遊戲目錄, url: https://spinberry.com/pages/games.html, checkedAt: 2026-10-18 }
   - { label: Spinberry 官方 Tuna Overload 單款頁及試玩入口, url: "https://spinberry.com/pages/game.html?game=Tuna%20Overload", checkedAt: 2026-10-18 }
   - { label: Spinberry 官方 Tuna Overload 作品圖, url: https://spinberry.com/images/games/TunaOverload/TO_logo.webp, checkedAt: 2026-10-18 }

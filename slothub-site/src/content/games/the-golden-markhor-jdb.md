@@ -21,7 +21,7 @@ sources:
   - { label: JDB Gaming 官方發行新聞與玩法, url: "https://www.jdbgaming.com/en/news/games/the-golden-markhor", checkedAt: 2026-10-30 }
   - { label: JDB Gaming 官方黃金靈羊中文新聞, url: "https://www.jdbgaming.com/cn/news/games/the-golden-markhor", checkedAt: 2026-10-30 }
   - { label: JDB Gaming 官方 The Golden Markhor 遊戲圖片, url: "https://www.jdbgaming.com/upload_image/gamesCoverOne/gamesCoverOne_2075f843f03ec6dae4567985ce54bc7d.jpg", checkedAt: 2026-10-30 }
-demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "Slots Launch 的同名 JDB 款式標示 Coming Soon；BC.Game 有同名資料，但尚未核實匿名可用的試玩入口。" }
+demo: {"status":"not-verified","checkedAt":"2026-10-30","iframeStatus":"not-tested","presentation":"external"}
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
 ---
