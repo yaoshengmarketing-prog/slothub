@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-11T03:12:29.581Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2032,
+  "gameCount": 2040,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
     "available": 1215,
-    "not-verified": 813
+    "not-verified": 821
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -609,6 +609,14 @@
         {
           "requestedUrl": "https://gameart.net/wp-content/uploads/2024/03/20HSF_WebsiteNews_1270x398.jpg",
           "finalUrl": "https://gameart.net/wp-content/uploads/2024/03/20HSF_WebsiteNews_1270x398.jpg",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=421",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hg4dev.gahypergaming.com/rgs/views/gameart/gameartdemo.js?game=421",
           "httpStatus": 200
         }
       ],
@@ -55532,6 +55540,162 @@
         }
       ],
       "evidence": "Official detail page and first-party image checked; linked demo was not visually verified."
+    },
+    {
+      "slug": "100-lucky-sevens",
+      "name": "100 Lucky Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/100-lucky-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=371",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/gameart/games/stage/UB_100LuckySevens/main.js",
+          "httpStatus": 404
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 371. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "10-lucky-sevens",
+      "name": "10 Lucky Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/10-lucky-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=396",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 396. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "20-super-sevens",
+      "name": "20 Super Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/20-super-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=410",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 410. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "40-lucky-sevens",
+      "name": "40 Lucky Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/40-lucky-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=379",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 379. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "40-super-blazing-sevens",
+      "name": "40 Super Blazing Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/40-super-blazing-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=381",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 381. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "40-super-heated-sevens",
+      "name": "40 Super Heated Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/40-super-heated-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=327",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 327. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "5-lucky-sevens",
+      "name": "5 Lucky Sevens",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/5-lucky-sevens/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=397",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 397. Launcher HTTP 200; playable screen not verified."
+    },
+    {
+      "slug": "88-riches",
+      "name": "88 Riches",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-10",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/88-riches/",
+          "httpStatus": 200
+        },
+        {
+          "requestedUrl": "https://hgdemo.gameart.io:8443/rgs/views/gameart/gameartdemo.js?casino=1&game=133",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official detail page links a launcher for Game ID 133. Launcher HTTP 200; playable screen not verified."
     },
     {
       "slug": "fairy-gate-quickspin",
