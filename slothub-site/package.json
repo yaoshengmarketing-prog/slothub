@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "verify:build": "node scripts/verify-build.mjs && node scripts/test-built-ban-check.mjs && node scripts/verify-built-ban-check.mjs && npm run verify:html-size",
+    "verify:build": "node scripts/verify-build.mjs && node scripts/test-built-ban-check.mjs && node scripts/verify-built-ban-check.mjs && npm run verify:html-size && node scripts/verify-production-candidate.mjs --with-preview",
     "verify:html-size": "node scripts/verify-html-size.mjs",
     "verify:game-detail": "node scripts/verify-game-detail.mjs",
     "verify:game-demos": "node scripts/verify-game-demos.mjs",
@@ -99,8 +99,10 @@
     "@astrojs/check": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "fast-xml-parser": "5.11.1",
     "parse5": "8.1.1",
     "typescript": "6.0.3",
+    "ultrahtml": "1.7.0",
     "wrangler": "latest"
   }
 }

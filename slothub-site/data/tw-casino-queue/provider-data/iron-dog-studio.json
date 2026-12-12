@@ -8,7 +8,74 @@
     "httpStatus": 403,
     "detail": "原廠目錄直接 GET 回 HTTP 403，無可讀目錄。"
   },
-  "games": [],
+  "games": [
+    {
+      "queueIds": [
+        "Q05671"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "阿里巴熱火隊：薩爾薩百搭"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠 1X2 Network 的 Iron Dog Studio 目錄和候選單款路徑 HTTP 403，未能核實中文名、同款 ID 或圖片。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://www.1x2network.com/product-category/iron-dog-studio/",
+        "https://www.1x2network.com/product/alibaba-hot-fruits-salsa-wilds/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06101"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "傑基爾博士和海德先生"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠 1X2 Network 的 Iron Dog Studio 目錄和候選單款路徑 HTTP 403，未能核實中文名、同款 ID 或圖片。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://www.1x2network.com/product-category/iron-dog-studio/",
+        "https://www.1x2network.com/product/dr-jekyll-and-mr-hyde/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06102"
+      ],
+      "officialName": "未確認（依佇列名稱待核對）",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "培根銀行家"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠 1X2 Network 的 Iron Dog Studio 目錄和候選單款路徑 HTTP 403，未能核實中文名、同款 ID 或圖片。",
+      "checkedAt": "2026-12-11",
+      "candidateSources": [
+        "https://www.1x2network.com/product-category/iron-dog-studio/",
+        "https://www.1x2network.com/product/bacon-bankers/"
+      ]
+    }
+  ],
   "unmatchedQueueIds": [
     "Q06098",
     "Q06099",
@@ -61,5 +128,5 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "連續三筆出現查核卡點，依 README 換下一家。下一筆 Q06101，另 Q05671 等候 #274。"
+  "skipNote": "Q05671、Q06101、Q06102 連續三款 source-geo-blocked，本輪切換遊戲商。"
 }
