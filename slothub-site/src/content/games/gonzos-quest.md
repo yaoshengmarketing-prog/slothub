@@ -11,6 +11,8 @@ subtypes: [video-slots]
 freeGameTrigger: "第 1、2、3 轉輪出現 3 個 Free Fall Scatter 時觸發 10 次免費旋轉，Wild 可代替 Scatter；期間得分倍數最高 15 倍，出現 Free Fall Scatter 可再觸發。"
 summary: NetEnt 的 Gonzo’s Quest 原作以 20 條賠線判定得獎；Avalanche™ 會清除得獎圖示，再由上方符號落下補位。連續 Avalanche 可提高功能倍數；第 1、2、3 軸出現 3 個 Free Fall Scatter 時，可進入起始 10 次免費旋轉的 Free Fall。
 rtp: 95.97
+volatility: medium
+volatilityNormalized: medium
 maxWinMultiplier: 2200
 maxWinLabelOriginal: "Max payout: 2 200 x bet"
 reels: 5x3
@@ -37,5 +39,5 @@ sources:
   - { label: NetEnt 官方 CDN 橫幅（原始 2560×820 JPEG；未裁切、未轉檔）, url: https://fan-cdn.nolimitcity.com/gonzos_quest_ne_fansite_splashpost_2560x820px_f2768e9202.jpg, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://netent.com/games/gonzos-quest/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-29
-updatedAt: 2026-11-12
+updatedAt: 2026-12-10
 ---
