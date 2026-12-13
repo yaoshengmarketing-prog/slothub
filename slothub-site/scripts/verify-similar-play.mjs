@@ -8,8 +8,10 @@ import {
   SIMILAR_PLAY_DISTINCTIVE_FEATURES,
   SIMILAR_PLAY_EXCLUDED_FEATURES,
   buildSimilarPlayPresentation,
+  formatSimilarDifference,
   similarWinCountLabel,
 } from '../src/lib/similar-play.mjs';
+import { volatilityLabels, winMechanismLabels } from '../src/lib/taxonomy.ts';
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
 const providersDirectory = fileURLToPath(new URL('../src/content/providers/', import.meta.url));
@@ -17,6 +19,14 @@ const distGamesDirectory = fileURLToPath(new URL('../dist/games/', import.meta.u
 assert.equal(similarWinCountLabel('paylines'), '賠付線');
 assert.equal(similarWinCountLabel('ways-to-win'), '賠付組合數');
 assert.equal(similarWinCountLabel('megaways'), '賠付組合數');
+for (const [label, left, right, expected] of [
+  ['玩家回報率', '96.89%', '95.50%', '不同：玩家回報率 這款 96.89%／它 95.50%'],
+  ['波動度', '高波動', '中波動', '不同：波動度 這款 高波動／它 中波動'],
+  ['賠付方式', '賠付線', '多路贏法', '不同：賠付方式 這款 賠付線／它 多路贏法'],
+  ['賠付線', '20', '50', '不同：賠付線 這款 20／它 50'],
+  ['賠付組合數', '243', '729', '不同：賠付組合數 這款 243／它 729'],
+  ['最高倍數', '100 倍', '200 倍', '不同：最高倍數 這款 100 倍／它 200 倍'],
+]) assert.equal(formatSimilarDifference(label, left, right), expected);
 async function readRecord(directory, file) {
   const raw = await readFile(join(directory, file), 'utf8');
   const frontmatter = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
@@ -156,15 +166,22 @@ for (const game of published) {
     const card = cards.get(candidate.slug);
     assert.ok(card?.includes(`</a><button type="button" class="wave-favorite" data-favorite-slug="${candidate.slug}"`), `${candidate.slug}: favorite must be separate from the game link`);
     const { type, left, right } = difference;
+    const rows = [...card.matchAll(/<small>(不同[^<]*)<\/small>/g)].map(([, row]) => row);
+    assert.equal(rows.length, 1, `${candidate.slug}: exactly one difference`);
     if (type === 'provider') {
-      assert.ok(card.includes(`<small>不同廠商：它屬 ${right}</small>`), `${candidate.slug}: show only the other provider`);
-    }
-    if (type === 'maxWinMultiplier') {
-      const format = (value) => value.toLocaleString('zh-TW', { maximumFractionDigits: 20 });
-      assert.ok(card.includes(`<small>不同：最高倍數 這款 ${format(left)} 倍／它 ${format(right)} 倍</small>`), `${candidate.slug}: identify each multiplier`);
-    }
-    if (type === 'winCount' && game.winMechanism === 'paylines') {
-      assert.ok(card.includes('<small>不同：賠付線 '), `${candidate.slug}: payline count label`);
+      assert.equal(rows[0], `不同廠商：它屬 ${right}`, `${candidate.slug}: show only the other provider`);
+    } else {
+      const labels = { maxWinMultiplier: '最高倍數', rtp: '玩家回報率', volatility: '波動度',
+        winMechanism: '賠付方式', winCount: similarWinCountLabel(game.winMechanism) };
+      const formats = {
+        maxWinMultiplier: (value) => `${value.toLocaleString('zh-TW', { maximumFractionDigits: 20 })} 倍`,
+        rtp: (value) => `${value}%`,
+        volatility: (value) => `${volatilityLabels[value]}波動`,
+        winMechanism: (value) => ({ paylines: '賠付線', megaways: '變動多路賠付' }[value] ?? winMechanismLabels[value]),
+        winCount: (value) => value.toLocaleString('zh-TW'),
+      };
+      assert.match(rows[0], /^不同：[^／/]+ 這款 .+／它 .+$/, `${candidate.slug}: bare comparison pair`);
+      assert.equal(rows[0], `不同：${labels[type]} 這款 ${formats[type](left)}／它 ${formats[type](right)}`, `${candidate.slug}: label both values`);
     }
   }
   assert.ok(!html.includes('similarity-score'), `${game.slug}: similarity score rendered`);

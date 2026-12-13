@@ -911,3 +911,131 @@ html:has(.wave-list[open]) { overflow: hidden; }
   .wave-favorite:active .wave-heart { transform: none; }
   .wave-picker-result { animation-duration: .12s; }
 }
+
+.slots-v3-jump { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.wave-diagram-section { padding-block: clamp(32px, 5vw, 66px); scroll-margin-top: 84px; }
+.wave-diagram-heading { margin-bottom: clamp(18px, 3vw, 28px); }
+.wave-diagram-heading .eyebrow { margin-bottom: 8px; }
+.wave-diagram-heading h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.12; }
+.wave-diagram-heading > p:last-child { max-width: 65ch; line-height: 1.7; margin: 10px 0 0; }
+.wave-diagram-card {
+  --wave-diagram-surface: #292644;
+  --wave-diagram-border: #625488;
+  padding: clamp(12px, 3vw, 32px);
+  border: 1px solid var(--iris);
+  border-radius: 18px;
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 0 12px 32px #17182d26;
+}
+.wave-diagram-card button, .wave-screen-index summary {
+  min-height: 44px; padding: 6px 14px; border: 1px solid var(--wave-diagram-border); border-radius: 8px;
+  background: var(--wave-diagram-surface); color: inherit; font: inherit; font-weight: 750; cursor: pointer;
+}
+.wave-diagram-card :is(button, summary):focus-visible { outline: 3px solid var(--wave-amber); outline-offset: 3px; }
+.wave-diagram-card button:hover:not(:disabled) { border-color: var(--wave-amber); }
+.wave-diagram-card button:disabled { opacity: .7; cursor: default; }
+.wave-diagram-card button[aria-pressed="true"],
+.wave-diagram-card button[aria-selected="true"] {
+  color: var(--ink); background: var(--wave-amber); border-color: var(--wave-amber);
+}
+.wave-diagram-card .wave-diagram-primary { background: var(--coral); color: var(--ink); border-color: var(--coral); }
+.wave-diagram-footer { margin: 14px 0 0; color: var(--muted); font-size: .85rem; line-height: 1.6; }
+.wave-diagram-link { display: inline-block; margin-top: 10px; color: var(--iris); font-weight: 750; text-underline-offset: .18em; }
+.wave-lab-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: clamp(14px, 2vw, 24px); }
+.wave-lab-panel, .wave-screen-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(16px, 4vw, 46px); }
+.wave-lab-panel[hidden] { display: none; }
+.wave-lab-copy, .wave-screen-explanation { min-width: 0; }
+.wave-lab-copy h3, .wave-screen-explanation h3 { margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.65rem); line-height: 1.25; }
+.wave-lab-board {
+  padding: clamp(7px, 2vw, 22px);
+  border: 1px solid var(--wave-diagram-border);
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 42%, #39315b, #201e38 74%);
+}
+.wave-lab-board > svg, .wave-screen-art > svg { display: block; width: 100%; height: auto; }
+.wave-lab-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.wave-lab-slot { fill: var(--wave-diagram-surface); stroke: var(--wave-diagram-border); }
+.wave-lab-mark { fill: #44374f; stroke: #ffce76; stroke-width: 2.5; }
+.wave-lab-line { fill: none; stroke: #ff9c9a; stroke-width: 4; stroke-linecap: round; }
+.wave-lab-line.is-drawing { stroke-dasharray: 1; animation: wave-lab-trace .32s ease-out both; }
+.wave-lab-live { margin: 10px 0; }
+.wave-lab-live > p:last-child { min-block-size: 3em; margin: 0; color: var(--wave-amber); line-height: 1.5; }
+.wave-lab-indicator {
+  display: flex; align-items: center; flex-wrap: wrap; min-height: 44px; margin: 0 0 5px; font-weight: 750;
+}
+.wave-lab-indicator strong { padding-inline: 4px; color: var(--wave-amber); font-size: 1.65rem; line-height: 1; }
+.wave-lab-reset {
+  margin-inline-start: 8px; padding: 2px 8px; border-radius: 5px;
+  background: var(--wave-amber); color: var(--ink); font-size: .8rem; animation: wave-lab-flash .7s ease-out;
+}
+.wave-diagram-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.wave-lab-steps { display: grid; gap: 4px; margin: 12px 0 0; padding-inline-start: 1.5em; font-size: .87rem; line-height: 1.5; }
+.wave-lab-steps li { padding-inline-start: .35em; }
+.wave-lab-steps li[aria-current="step"] { color: var(--wave-amber); font-weight: 750; }
+.wave-lab-steps li[aria-current="step"]::marker { color: #ff9c9a; }
+.wave-diagram-note, .wave-lab-rule, .wave-lab-legend { margin: 10px 0 0; font-size: .84rem; line-height: 1.55; }
+.wave-diagram-note { color: var(--paper-deep); }
+.wave-lab-legend::before {
+  display: inline-block; width: .85em; height: .85em; margin-inline-end: .45em;
+  border: 2px solid #fff1cb; border-radius: 50%; background: #ffcf73; content: '';
+}
+.wave-lab-pop, .wave-lab-clear, .wave-lab-coin-land, .wave-lab-spin { transform-box: fill-box; transform-origin: center; }
+.wave-lab-pop { animation: wave-lab-pop .35s ease-out both; }
+.wave-lab-clear { animation: wave-lab-clear .2s ease-in both; }
+.wave-lab-drop { animation: wave-lab-drop .33s .16s ease-out both; }
+.wave-lab-idle, .wave-lab-spin { fill: #9385b8; }
+.wave-lab-spin { animation: wave-lab-spin .12s linear 3; }
+.wave-lab-coin-land { animation: wave-lab-pop .29s .18s ease-out both; }
+.wave-lab-fourth { visibility: hidden; animation: wave-lab-fourth .62s steps(1) both; }
+.wave-lab-settled { animation: wave-lab-settle .62s steps(1) both; }
+.wave-lab-settled .wave-lab-clear { animation-delay: .62s; }
+.wave-lab-settled .wave-lab-drop { animation-delay: .78s; }
+@keyframes wave-lab-trace { from { stroke-dashoffset: 1; } }
+@keyframes wave-lab-pop { from { opacity: .5; transform: scale(.72); } 68% { transform: scale(1.15); } }
+@keyframes wave-lab-clear { to { opacity: 0; transform: scale(1.35); } }
+@keyframes wave-lab-drop { from { opacity: .5; transform: translateY(var(--wave-drop)); } }
+@keyframes wave-lab-spin { from { transform: translateY(-13px) scaleY(2); opacity: .4; } to { transform: translateY(13px); opacity: .4; } }
+@keyframes wave-lab-fourth { from { visibility: visible; } }
+@keyframes wave-lab-settle { from { visibility: hidden; } }
+@keyframes wave-lab-flash { 45% { box-shadow: 0 0 14px #ffce76; } }
+
+.wave-screen-art { position: relative; min-width: 0; }
+.wave-screen-zone { fill: none; stroke: #ffce76; stroke-width: 3; filter: drop-shadow(0 0 4px #ffce76); }
+.wave-diagram-card .wave-screen-pin {
+  display: grid; place-items: center; position: absolute; transform: translate(-50%, -50%);
+  width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent;
+}
+.wave-screen-pin span, .wave-screen-number {
+  display: grid; place-items: center; width: 28px; aspect-ratio: 1; border-radius: 50%;
+  border: 2px solid var(--paper); background: var(--ink); color: var(--paper); font-weight: 850;
+}
+.wave-diagram-card .wave-screen-pin[aria-pressed="true"] { background: transparent; }
+.wave-screen-pin[aria-pressed="true"] span, .wave-screen-number { background: var(--wave-amber); color: var(--ink); border-color: var(--wave-amber); }
+.wave-screen-pin:hover span { border-color: #ffce76; }
+.wave-screen-pin:focus-visible { z-index: 1; }
+.wave-screen-explanation {
+  align-self: stretch; display: grid; align-content: center; justify-items: start; gap: 9px;
+  min-height: 13rem; padding: clamp(14px, 3vw, 32px);
+  border: 1px solid var(--wave-diagram-border); border-radius: 14px;
+  border-inline-start: 4px solid var(--coral); background: var(--wave-diagram-surface);
+}
+.wave-screen-explanation p { margin: 0; line-height: 1.65; }
+.wave-screen-index { margin-top: 14px; }
+.wave-screen-index summary { align-content: center; }
+.wave-screen-index ol { margin-block: 12px 0; padding-inline-start: 1.5em; }
+.wave-screen-index li { padding-inline-start: .35em; margin-block: 10px; }
+.wave-screen-index p { margin: 2px 0 0; color: var(--paper-deep); }
+@media (max-width: 760px) {
+  .wave-lab-panel, .wave-screen-layout { grid-template-columns: minmax(0, 1fr); }
+  .wave-lab-tabs button { padding-inline: 5px; font-size: .84rem; line-height: 1.3; }
+  .wave-lab-live > p:last-child { min-block-size: 4.5em; }
+}
+@media (max-width: 620px) {
+  .slots-v3-jump { grid-template-columns: repeat(5, minmax(max-content, 1fr)); overflow-x: auto; }
+  .slots-v3-jump a { padding-inline: 10px; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wave-diagram-card * { animation: none !important; }
+  .wave-lab-clear { visibility: hidden; }
+}

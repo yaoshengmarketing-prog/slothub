@@ -9,7 +9,7 @@ import { SITE } from '../../consts';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
-import { buildSimilarPlayPresentation, similarWinCountLabel } from '../../lib/similar-play.mjs';
+import { buildSimilarPlayPresentation, formatSimilarDifference, similarWinCountLabel } from '../../lib/similar-play.mjs';
 import { waveFeatureLabel, waveMechanismLabel, waveMultiplierLabel, waveRtpLabel } from '../../lib/wave-game-labels';
 import { buildGameDetailPresentation, formatRecordedRtp, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../../lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature } from '../../lib/game-detail-display.mjs';
@@ -194,11 +194,12 @@ const similarReasonLabel = (reason: { type: string; value: string | number }) =>
     : `${Number(reason.value).toLocaleString()} 種賠付組合`
   : waveFeatureLabel(String(reason.value));
 const differenceLabels = {
-  rtp: '玩家回報率', volatility: '波動度',
+  maxWinMultiplier: '最高倍數', rtp: '玩家回報率', volatility: '波動度',
   winMechanism: '賠付方式', winCount: similarWinCountLabel(entry.data.winMechanism),
 };
 const similarMechanismName = (value: string) => value === 'paylines' ? '賠付線' : waveMechanismLabel(value);
 const differenceValue = (type: string, value: string | number) => {
+  if (type === 'maxWinMultiplier') return waveMultiplierLabel(Number(value));
   if (type === 'rtp') return waveRtpLabel(Number(value));
   if (type === 'volatility') return `${volatilityLabels[value]}波動`;
   if (type === 'winMechanism') return similarMechanismName(String(value));
@@ -404,9 +405,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
                 <small>相同：{match === 'mechanism' && similarPlay.mechanism ? [similarMechanismName(similarPlay.mechanism), ...reasons.map(similarReasonLabel)].filter(Boolean).join('、') : match === 'series' ? '同系列' : '同廠商'}</small>
                 {difference.type === 'provider'
                   ? <small>不同廠商：它屬 {difference.right}</small>
-                  : difference.type === 'maxWinMultiplier'
-                    ? <small>不同：最高倍數 這款 {waveMultiplierLabel(Number(difference.left))}／它 {waveMultiplierLabel(Number(difference.right))}</small>
-                    : <small>不同：{differenceLabels[difference.type as keyof typeof differenceLabels]} {differenceValue(difference.type, difference.left)}／{differenceValue(difference.type, difference.right)}</small>}
+                  : <small>{formatSimilarDifference(differenceLabels[difference.type as keyof typeof differenceLabels], differenceValue(difference.type, difference.left), differenceValue(difference.type, difference.right))}</small>}
               </span>
             </span>
           </a><FavoriteButton slug={item.slug} /></li>)}

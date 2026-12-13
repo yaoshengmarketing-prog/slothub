@@ -21,6 +21,11 @@ export function similarWinCountLabel(mechanism) {
   return '賠付數量';
 }
 
+/** @param {string} label @param {string | undefined} current @param {string | undefined} candidate */
+export function formatSimilarDifference(label, current, candidate) {
+  return `不同：${label} 這款 ${current}／它 ${candidate}`;
+}
+
 const displayName = (game) => game.name?.trim() || game.slug;
 const usableFeatures = (game) => [...new Set((game.features ?? []).filter((feature) => feature?.trim() && !excludedFeatureSet.has(feature)))];
 const sharedFeatures = (current, candidate) => {
