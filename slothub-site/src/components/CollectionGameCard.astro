@@ -1,0 +1,28 @@
+---
+import FavoriteButton from './FavoriteButton.astro';
+import type { CollectionGame } from '../lib/wave4-catalog';
+import { gameUrl } from '../lib/urls';
+import { formatCollectionSpecs } from '../lib/wave4-specs';
+import { card } from '../lib/wave4-copy.json';
+import { fillCopy } from '../lib/wave4-collections.mjs';
+
+interface Props { game: CollectionGame; providerName: string; eager?: boolean }
+const { game, providerName, eager = false } = Astro.props;
+const href = gameUrl(game.s);
+const metrics = formatCollectionSpecs(game);
+---
+<article class="w4-game" data-w4-game={game.s}>
+  <a class="w4-game-cover" href={href} data-w4-cover-link>
+    <img src={game.i} width={game.w} height={game.h} alt={fillCopy(card.coverAlt, { name: game.n })} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  </a>
+  <div class="w4-game-body">
+    <div class="w4-game-title"><a href={href} data-w4-name data-w4-record>{game.n}</a><p data-w4-provider-name data-w4-record>{providerName}</p></div>
+    <dl class="w4-specs">
+      {Object.entries(metrics).map(([key, value]) => <div><dt>{card[key as keyof typeof metrics]}</dt><dd data-w4-metric={key} data-w4-record>{value}</dd></div>)}
+    </dl>
+    <div class="w4-game-actions">
+      <FavoriteButton slug={game.s} addLabel={card.favoriteAdd} removeLabel={card.favoriteRemove} compact />
+      <a href={href} data-w4-detail>{card.viewGame} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</article>
