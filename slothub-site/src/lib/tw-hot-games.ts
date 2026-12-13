@@ -1,5 +1,3 @@
-import type { GameCatalogItem } from './game-catalog';
-
 type QueueRow = Record<string, string>;
 type Rank = { score: number; clicks: number };
 
@@ -28,7 +26,7 @@ function parseCsv(source: string): QueueRow[] {
   return values.map((cells) => Object.fromEntries(headers.map((header, index) => [header, cells[index] ?? ''])));
 }
 
-export function rankTaiwanHotGames(games: GameCatalogItem[], queueCsv: string) {
+export function rankTaiwanHotGames<T extends { slug: string }>(games: T[], queueCsv: string) {
   const queue = parseCsv(queueCsv.replace(/^\uFEFF/, ''));
   const ranks = new Map<string, Rank>();
   for (const row of queue) {

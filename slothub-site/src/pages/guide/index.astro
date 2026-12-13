@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { guideUrl } from '../../lib/urls';
 import { itemList } from '../../lib/structured-data';
 import { buildGuideReadingSections, GUIDE_READING_EXTENSIONS, GUIDE_READING_PATHS } from '../../lib/guide-reading-path.mjs';
+import ScreenAnatomy from '../../components/ScreenAnatomy';
 const guides = (await getCollection('guides')).filter((entry) => entry.data.status === 'published');
 const readingPaths = buildGuideReadingSections(guides, GUIDE_READING_PATHS);
 const extensions = buildGuideReadingSections(guides, GUIDE_READING_EXTENSIONS);
@@ -16,6 +17,17 @@ const schema = {
 ---
 <BaseLayout title="教學與知識｜Slot Hub" description="依新手入門、遊戲機制、數據概念、Slot 術語及捕魚機教學閱讀內容。" canonicalPath="/guide/" schema={schema}>
   <section class="page-hero shell"><p class="eyebrow">GUIDE LIBRARY</p><h1>教學與知識</h1><p>依問題選擇閱讀路線；順序只是建議，你可以自由往返任何文章與工具。</p></section>
+  <section class="wave-diagram-section shell" id="screen-anatomy" aria-labelledby="screen-anatomy-title">
+    <header class="wave-diagram-heading">
+      <p class="eyebrow">互動遊戲畫面標註圖解</p>
+      <h2 id="screen-anatomy-title">看懂老虎機畫面：點一下，認識每個區域</h2>
+      <p>點選圖上的數字圓點，就能在圖旁看到這個區域的用途。這張圖由本站原創，示範遊戲畫面常見的配置。</p>
+    </header>
+    <ScreenAnatomy client:visible />
+    <p class="wave-diagram-footer">本站原創示意圖，非任何遊戲的實際畫面；不同遊戲的按鈕位置與名稱會不同。</p>
+    <a class="wave-diagram-link" href="/slots/#mechanism-lab">想動手玩玩法？到「老虎機玩法」看三個互動小實驗 →</a>
+    <noscript><style is:inline>#screen-anatomy [data-screen-pins] { display: none; }</style></noscript>
+  </section>
   <nav class="guide-topics shell" aria-label="Guide 閱讀路線">{sections.map((section) => <a href={`#route-${section.id}`}><span>{section.guides.length}</span>{section.title}</a>)}</nav>
   <div class="shell guide-sections" data-guide-reading-library>{sections.map((section) => <section id={`route-${section.id}`} data-guide-reading-section={section.id}><div class="guide-section-head"><p class="eyebrow">{section.index} / {section.eyebrow}</p><h2>{section.title}</h2><span>{section.guides.length} 篇</span><p>{section.description}</p></div><div class="guide-list">{section.guides.map((guide, index) => <a href={guideUrl(guide.id)} data-guide-reading-slug={guide.id}><span>{section.index}.{index + 1}</span><div><strong>{guide.data.title}</strong><p>{guide.data.description}</p></div><b>閱讀 →</b></a>)}</div></section>)}</div>
 </BaseLayout>

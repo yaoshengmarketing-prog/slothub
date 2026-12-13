@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
-import { normalizeSearch, rankSearch } from '../src/lib/search.js';
+import { readFileSync } from 'node:fs';
+import { parse } from 'yaml';
+import { matchedSearchAlias, normalizeSearch, rankSearch } from '../src/lib/search.js';
 
 const games = [
   { slug: 'storm-of-seth', title: '戰神賽特', secondaryTitle: 'Storm of Seth', aliases: ['Storm Seth', '戰神 賽特', '賽特'], description: 'ATG Games 遊戲', kind: '遊戲', url: '/games/storm-of-seth/', providerName: 'ATG Games', seriesName: '戰神賽特系列', installment: 1 },
@@ -42,3 +44,51 @@ for (const [query, expected] of [
 ]) {
   assert.deepEqual(rankSearch(chineseGames, query).map((game) => game.slug), expected, query);
 }
+
+const taiwanAliases = JSON.parse(readFileSync(new URL('../src/data/tw-search-aliases.json', import.meta.url), 'utf8'));
+assert.ok(Object.keys(taiwanAliases).length >= 30, 'Expected at least 30 Taiwan queries');
+const aliasedGames = new Map();
+for (const [alias, slugs] of Object.entries(taiwanAliases)) {
+  for (const slug of slugs) {
+    if (!aliasedGames.has(slug)) {
+      const raw = readFileSync(new URL(`../src/content/games/${slug}.md`, import.meta.url), 'utf8');
+      const data = parse(raw.match(/^---\r?\n([\s\S]+?)\r?\n---/)?.[1]);
+      assert.equal(data.status, 'published', `${alias}: alias points to unpublished game ${slug}`);
+      aliasedGames.set(slug, {
+        slug, title: data.displayNameZhHant ?? data.name, secondaryTitle: data.originalName ?? data.name,
+        providerName: data.provider, aliases: data.aliases ?? [], taiwanAliases: [],
+      });
+    }
+    aliasedGames.get(slug).taiwanAliases.push(alias);
+  }
+}
+for (const [query, expected] of [
+  ['賽特', 'storm-of-seth'],
+  ['賽特2', 'storm-of-seth-2-awakening'],
+  ['雷神之槌', 'thunder-hammer-rsg'],
+  ['麻將胡了', 'mahjong-ways'],
+  ['奧林匹斯', 'gates-of-olympus'],
+  ['甜蜜大富翁', 'sweet-bonanza'],
+  ['公主', 'starlight-princess-pragmatic-play'],
+]) {
+  assert.equal(rankSearch([...aliasedGames.values()], query)[0]?.slug, expected, query);
+}
+assert.deepEqual(taiwanAliases['賽特2'], ['storm-of-seth-2-awakening']);
+assert.deepEqual(taiwanAliases['戰神'], ['storm-of-seth', 'storm-of-seth-2-awakening']);
+assert.deepEqual(rankSearch([...aliasedGames.values()], '戰神', 2).map((item) => item.slug), taiwanAliases['戰神']);
+
+const naturalMatches = ['bng-lady-fortune', '3-china-pots-bng', 'bng-thunder-of-olympus'].map((slug) => {
+  const raw = readFileSync(new URL(`../src/content/games/${slug}.md`, import.meta.url), 'utf8');
+  const data = parse(raw.match(/^---\r?\n([\s\S]+?)\r?\n---/)?.[1]);
+  assert.equal(data.status, 'published', slug);
+  return { slug, title: data.displayNameZhHant ?? data.name, aliases: data.aliases };
+});
+assert.equal(taiwanAliases['天宮'], undefined);
+assert.deepEqual(rankSearch(naturalMatches, '天宮').map((item) => item.slug), ['bng-lady-fortune']);
+assert.equal(taiwanAliases['集鴻運'], undefined);
+assert.deepEqual(new Set(rankSearch(naturalMatches, '集鴻運').map((item) => item.slug)), new Set(['3-china-pots-bng', 'bng-thunder-of-olympus']));
+
+const sameName = rankSearch([...aliasedGames.values()], '有請財神', 2);
+assert.deepEqual(new Set(sameName.map((item) => item.providerName)), new Set(['rsg', 'jdb-gaming']));
+assert.equal(matchedSearchAlias(aliasedGames.get('sweet-bonanza'), '甜蜜大富翁'), '甜蜜大富翁');
+assert.equal(matchedSearchAlias(aliasedGames.get('mahjong-ways'), '麻將胡了'), undefined);

@@ -1,0 +1,39 @@
+---
+import { VOLATILITY_LABELS } from '../lib/wave3-game-data.mjs';
+import { providerOptions, type CollectionPayload } from '../lib/wave4-catalog';
+import { filters } from '../lib/wave4-copy.json';
+
+interface Props { payload: CollectionPayload }
+const { payload } = Astro.props;
+const volatility = Object.entries(VOLATILITY_LABELS).map(([value, label]) => ({
+  value, label, count: payload.g.filter(({ v }) => v === value).length,
+})).filter(({ count }) => count > 0);
+---
+<form class="w4-filters" aria-label={filters.ariaLabel} data-w4-filters hidden>
+  <fieldset>
+    <legend>{filters.volatilityLabel}</legend>
+    <div class="w4-vol-options">
+      {[{ value: '', label: filters.allOption, count: payload.g.length }, ...volatility].map(({ value, label, count }) =>
+        <label><input type="radio" name="vol" value={value} checked={!value} /><span>{label} <small data-w4-record>{count}</small></span></label>
+      )}
+    </div>
+  </fieldset>
+  <div class="w4-filter-row">
+    <label>{filters.providerLabel}
+      <select name="provider">
+        <option value="">{filters.allProviders}</option>
+        {providerOptions(payload.g, payload.p).map(([id, count]) => <option value={id} data-w4-record>{payload.p[id]}（{count}）</option>)}
+      </select>
+    </label>
+    <label>{filters.sortLabel}
+      <select name="sort" aria-describedby="w4-sort-note">
+        <option value="">{filters.sortHot}</option>
+        <option value="max">{filters.sortMaxWin}</option>
+        <option value="return">{filters.sortReturn}</option>
+      </select>
+    </label>
+    <label class="w4-complete"><input type="checkbox" name="complete" value="1" />{filters.completeOnly}</label>
+    <button type="reset">{filters.reset}</button>
+  </div>
+  <p id="w4-sort-note">{filters.sortNote}</p>
+</form>
