@@ -1,10 +1,13 @@
 import { getCollection } from 'astro:content';
 import { SITE } from '../consts';
 import { absoluteUrl, gameUrl, providerUrl, guideUrl } from '../lib/urls';
+import { VS_MATCHUPS, vsPath } from '../lib/vs-matchups.mjs';
+import { calculator, finder, vs } from '../lib/wave3-copy.json';
 
 const staticPaths = [
   '/', '/games/', '/providers/', '/guide/', '/tools/', '/slots/', '/fishing-games/',
   '/about/', '/tools/net-result-calculator/',
+  finder.path, calculator.path, vs.indexPath, ...VS_MATCHUPS.map(({ slug }) => vsPath(slug)),
 ];
 
 export async function GET() {
