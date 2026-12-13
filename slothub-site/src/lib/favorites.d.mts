@@ -1,0 +1,11 @@
+export const FAVORITES_STORAGE_KEY: 'slothub-favorites';
+export const RECENT_STORAGE_KEY: 'slothub-recent';
+export const FAVORITES_EVENT: 'slothub:favorites';
+export function getFavorites(): readonly string[];
+export function getRecent(): readonly string[];
+export function favoritesStorageFailed(): boolean;
+export function removeFavorite(slug: string): void;
+export function clearFavorites(): void;
+export function toggleFavorite(slug: string): void;
+export function recordRecent(slug: string): void;
+export function subscribeFavorites(callback: () => void): () => void;

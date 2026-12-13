@@ -1,0 +1,10 @@
+---
+import PublicImage from './PublicImage.astro';
+import type { WaveGame } from '../lib/wave3-catalog';
+
+interface Props { games: WaveGame[]; layout: 'hero' | 'feature' | 'mini'; eager?: boolean }
+const { games, layout, eager = false } = Astro.props;
+---
+<div class:list={['w4-mosaic', `w4-mosaic--${layout}`]} aria-hidden="true">
+  {games.map((game, index) => <PublicImage src={game.image!.src} alt="" loading={eager && index < 3 ? 'eager' : 'lazy'} />)}
+</div>

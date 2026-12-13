@@ -68,8 +68,8 @@ if (process.argv.includes('--built')) {
     const rtp = buildRecordedRtpPresentation(data);
     const html = await readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');
     const quick = html.match(/<section class="game-quick-read"[\s\S]*?<\/section>/)?.[0];
-    const quickRtp = quick?.match(/<dt>已收錄 RTP<\/dt>[\s\S]*?<\/div>/)?.[0];
-    const full = html.match(/<dt>已收錄 RTP 數值<\/dt>[\s\S]*?<\/dd>/)?.[0];
+    const quickRtp = quick?.match(/<dt>已收錄玩家回報率<\/dt>[\s\S]*?<\/div>/)?.[0];
+    const full = html.match(/<dt>已收錄玩家回報率數值<\/dt>[\s\S]*?<\/dd>/)?.[0];
     assert.ok(quickRtp && full, `${slug}: scoped RTP markup missing`);
     assert.ok(!quickRtp.includes('is-unknown') && !quickRtp.includes('尚未核實'), `${slug}: recorded RTP must not look unknown`);
     assert.ok(quickRtp.includes(RTP_USAGE_NOTE), `${slug}: nearby usage reminder missing`);
@@ -85,7 +85,7 @@ if (process.argv.includes('--built')) {
     if (slug === 'densho') {
       assert.equal(rtp.hasPrimary, true, 'Densho retains its existing primary');
       assert.ok(rtp.valueCount > 1);
-      assert.ok(full.includes('本站記錄的主要值') && full.includes(RTP_PRIMARY_NOTE), 'Densho primary identity and purpose missing');
+      assert.ok(full.includes('本站記錄的主要值') && full.includes(RTP_PRIMARY_NOTE.replace(' RTP ', '玩家回報率')), 'Densho primary identity and purpose missing');
     }
     assert.ok(!quickRtp.includes(RTP_MISSING));
   }
