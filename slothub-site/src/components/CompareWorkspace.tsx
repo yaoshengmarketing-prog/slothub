@@ -19,7 +19,9 @@ const CORE_FEATURES = [
 
 function initialSelection(valid: string[]) {
   const query = readCompareQuery(location.search, valid);
-  return query.hasGames ? query.slugs : readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid);
+  if (query.hasGames) return query.slugs;
+  try { return readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid); }
+  catch { return []; }
 }
 
 function mechanismLabel(game: Game) {
@@ -159,7 +161,8 @@ export default function CompareWorkspace({ games }: { games: Game[] }) {
   const syncStorage = (next: string[]) => {
     const clean = normalizeCompareSlugs(next, valid);
     setSelected(clean);
-    localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(clean));
+    try { localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(clean)); }
+    catch { /* The URL retains the comparison. */ }
     return clean;
   };
   const commit = (next: string[], mode: 'push' | 'replace') => {

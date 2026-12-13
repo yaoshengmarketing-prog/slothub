@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import VsStage from '../../components/VsStage.astro';
+import { coverExists, loadWaveGames } from '../../lib/wave3-catalog';
+import { resolveMatchups, vsPath } from '../../lib/vs-matchups.mjs';
+import { vs } from '../../lib/wave3-copy.json';
+
+const matchups = resolveMatchups(await loadWaveGames(), coverExists);
+---
+<BaseLayout title="熱門遊戲對決｜老虎機最高倍數與玩法並排看｜Slot Hub" description={vs.indexIntro} canonicalPath={vs.indexPath}>
+  <section class="shell w3-vs-page">
+    <a class="w3-vs-return" href="/tools/">返回工具總覽</a>
+    <h1>{vs.indexTitle}</h1>
+    <p class="w3-vs-intro">{vs.indexIntro}</p>
+    <ul class="w3-vs-grid">
+      {matchups.map(({ slug, a, b, teaser }) => <li>
+        <a href={vsPath(slug)} class="w3-vs-card">
+          <VsStage {a} {b} compact />
+          <div class="w3-vs-card-copy"><p>{teaser}</p><strong>{vs.cardCta}</strong></div>
+        </a>
+      </li>)}
+    </ul>
+  </section>
+</BaseLayout>
