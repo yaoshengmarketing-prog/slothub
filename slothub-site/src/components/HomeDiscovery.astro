@@ -1,0 +1,99 @@
+---
+import { existsSync } from 'node:fs';
+import PublicImage from './PublicImage.astro';
+import VsStage from './VsStage.astro';
+import CollectionMosaic from './CollectionMosaic.astro';
+import type { CatalogProvider } from '../lib/game-catalog';
+import { coverExists, loadWaveGames } from '../lib/wave3-catalog';
+import { collectionPreviews, loadCollectionCatalog } from '../lib/wave4-catalog';
+import { fillCopy, tally } from '../lib/wave4-collections.mjs';
+import { home, index } from '../lib/wave4-copy.json';
+import { calculator, finder, vs } from '../lib/wave3-copy.json';
+import { resolveMatchups, VS_MATCHUPS, vsPath } from '../lib/vs-matchups.mjs';
+import { providersIndexUrl, providerUrl } from '../lib/urls';
+
+interface Props { providers: CatalogProvider[] }
+const { providers } = Astro.props;
+const games = await loadWaveGames();
+const previews = collectionPreviews(await loadCollectionCatalog(games));
+const matchups = resolveMatchups(games, coverExists);
+const featuredMatchups = [
+  'storm-of-seth-vs-storm-of-seth-2-awakening',
+  'mahjong-ways-vs-mahjong-ways-2',
+  'gates-of-olympus-vs-sweet-bonanza',
+].map((key) => {
+  const matchup = matchups.find(({ slug }) => slug === key);
+  if (!matchup) throw new Error(`Missing homepage matchup: ${key}`);
+  return matchup;
+});
+
+const counts = tally(games.map(({ provider }) => provider));
+const focus = providers.filter(({ id }) => id !== 'bng-3-oaks-catalog').map(({ id, data }) => {
+  const src = data.logo?.src;
+  const logo = src && /^\/assets\/providers\/[^/?#]+$/.test(src) && existsSync(`public${src}`) ? src : undefined;
+  const words = data.name.match(/[\p{L}\p{N}]+/gu) ?? [data.name];
+  const letters = words.length > 1 ? words.slice(0, 2).map((word) => word[0]).join('') : words[0].slice(0, 2);
+  return { id, name: data.name, count: counts.get(id) ?? 0, logo, monogram: letters.toUpperCase() };
+}).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'zh-Hant-TW') || a.id.localeCompare(b.id, 'en')).slice(0, 17);
+const { showcase, collections, providers: providerCopy } = home;
+const tools = [
+  { id: 'finder', href: finder.path, ...showcase.finder },
+  { id: 'calculator', href: calculator.path, ...showcase.calculator },
+];
+---
+<div class="shell w4-home">
+  <section class="w4-home-dark" aria-labelledby="w4-home-showcase" data-w4-home="showcase">
+    <header class="w4-home-head"><div><h2 id="w4-home-showcase">{showcase.title}</h2><p>{showcase.intro}</p></div></header>
+    <div class="w4-home-tools">
+      {tools.map((tool) => <a href={tool.href} class="w4-home-tool">
+        <span class="w4-tool-icon">
+          {tool.id === 'finder'
+            ? <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="13" cy="13" r="7"/><path d="m18 18 7 7M13 10v6m-3-3h6"/></svg>
+            : <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><rect x="8" y="5" width="16" height="22" rx="3"/><path d="M12 11h8m-8 6h1m6 0h1m-8 5h1m6 0h1"/></svg>}
+        </span>
+        <div><h3>{tool.title}</h3><p>{tool.body}</p><strong>{tool.cta} <span aria-hidden="true">→</span></strong></div>
+      </a>)}
+    </div>
+    <ul class="w3-vs-grid w4-home-matchups">
+      {featuredMatchups.map(({ slug, a, b, teaser }) => <li class="w4-home-matchup" data-w4-matchup={slug}>
+        <a href={vsPath(slug)} class="w3-vs-card">
+          <VsStage {a} {b} compact />
+          <div class="w3-vs-card-copy"><p>{teaser}</p><strong>{showcase.versusCta}</strong></div>
+        </a>
+      </li>)}
+    </ul>
+    <a class="w4-home-more" href={vs.indexPath}>{fillCopy(showcase.versusAll, { n: VS_MATCHUPS.length })}</a>
+  </section>
+
+  <section class="w4-home-collections" aria-labelledby="w4-home-collections" data-w4-home="collections">
+    <header class="w4-home-head">
+      <div><h2 id="w4-home-collections">{collections.eyebrow}</h2><p>{collections.intro}</p></div>
+      <a class="w4-home-more" href={index.path}>{collections.all}</a>
+    </header>
+    <div class="w4-home-themes">
+      {previews.map(({ slug, path, copy, games, count, families }) => <a href={path} class="w4-home-theme" data-w4-home-card={slug}>
+        <CollectionMosaic games={games.slice(0, 1)} layout="mini" />
+        <div><h3>{copy.title}</h3>
+          <p data-w4-count={count} data-w4-families={families} data-w4-record>{fillCopy(families ? collections.cardSeriesCount : collections.cardCount, { count, families })}</p>
+        </div>
+      </a>)}
+    </div>
+  </section>
+
+  <section class="w4-home-providers" aria-labelledby="w4-home-providers" data-w4-home="providers">
+    <header class="w4-home-head">
+      <div><h2 id="w4-home-providers">{providerCopy.eyebrow}</h2><p>{providerCopy.intro}</p></div>
+      <a class="w4-home-more" href={providersIndexUrl()} data-w4-provider-total={providers.length} data-w4-record>{fillCopy(providerCopy.allWithCount, { n: providers.length })}</a>
+    </header>
+    <ul class="w4-provider-grid">
+      {focus.map(({ id, name, count, logo, monogram }) => <li>
+        <a href={providerUrl(id)} class="w4-provider" data-w4-provider={id}>
+          <span class="w4-provider-mark" aria-hidden="true" data-w4-record>{logo
+            ? <PublicImage src={logo} alt="" loading="lazy" />
+            : <span>{monogram}</span>}</span>
+          <span><strong data-w4-record>{name}</strong><span data-w4-count={count} data-w4-record>{fillCopy(providerCopy.count, { count })}</span></span>
+        </a>
+      </li>)}
+    </ul>
+  </section>
+</div>
