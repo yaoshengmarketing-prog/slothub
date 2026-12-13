@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { rankSearch } from '../lib/search.js';
+import { matchedSearchAlias, rankSearch } from '../lib/search.js';
 import type { SearchItem as Item } from '../lib/search.js';
 import { readSearchQuery, searchStateUrl, writeCanonicalHistory } from '../lib/core-flow-state.mjs';
 type SearchHubProps = ({ items: Item[]; catalogUrl?: never } | { items?: never; catalogUrl: string }) & {
@@ -102,7 +102,21 @@ export default function SearchHub({items, catalogUrl, compact=false, urlState=fa
         <p className="search-result-summary">找到 {results.length} 筆與「{q.trim()}」相關的結果</p>
         {resultGroups.map((group) => <section className="search-result-group" aria-labelledby={`search-group-${group.id}`} key={group.id}>
           <h2 id={`search-group-${group.id}`}>{group.title}<small>{group.items.length}</small></h2>
-          <div>{group.items.map((item) => <a href={item.url} key={`${item.kind}-${item.slug}`} onClick={flushPendingQuery}><small>{item.kind}</small><strong>{item.title}</strong>{item.secondaryTitle&&<em>{item.secondaryTitle}</em>}<span>{item.providerName ? `${item.providerName}${item.seriesName ? ` · ${item.seriesName}` : ''}${item.installment ? ` · 第 ${item.installment} 代` : ''}` : item.description}</span><b>{actionLabel(item.kind)} →</b></a>)}</div>
+          <div>{group.items.map((item) => {
+            const alias = item.kind === '遊戲' ? matchedSearchAlias(item, q) : undefined;
+            return item.kind === '遊戲'
+              ? <a className="wave-search-game" href={item.url} key={`${item.kind}-${item.slug}`} onClick={flushPendingQuery}>
+                  {item.imageSrc ? <img src={item.imageSrc} alt="" width={48} height={48} loading="lazy" /> : <span className="wave-search-cover" aria-hidden="true">{item.title.slice(0, 1)}</span>}
+                  <span className="wave-search-identity">
+                    <span className="wave-search-name"><strong>{item.title}</strong>{item.providerName && <small>{item.providerName}</small>}</span>
+                    {item.secondaryTitle && item.secondaryTitle !== item.title && <em>{item.secondaryTitle}</em>}
+                    {item.seriesName && <span>系列：{item.seriesName}{item.installment ? `（第 ${item.installment} 代）` : ''}</span>}
+                    {alias && <span>常見叫法：{alias}</span>}
+                  </span>
+                  <b>{actionLabel(item.kind)} →</b>
+                </a>
+              : <a href={item.url} key={`${item.kind}-${item.slug}`} onClick={flushPendingQuery}><small>{item.kind}</small><strong>{item.title}</strong>{item.secondaryTitle && <em>{item.secondaryTitle}</em>}<span>{item.description}</span><b>{actionLabel(item.kind)} →</b></a>;
+          })}</div>
         </section>)}
       </> : <div className="search-empty-state" role="status"><strong>找不到符合「{q.trim()}」的資料</strong><p>試試較短的名稱，或改從遊戲廠商、玩法與完整條件開始。</p><div><a href="/games/">依條件找遊戲</a><a href="/providers/">查看遊戲廠商</a><a href="/slots/">看懂玩法與資料</a></div></div>}
     </div>}

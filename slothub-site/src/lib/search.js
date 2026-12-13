@@ -36,15 +36,35 @@ function fuzzyMatch(query, candidate) {
 
 function scoreItem(item, query) {
   const names = [item.title, item.secondaryTitle].filter(Boolean).map(normalizeSearch);
-  const aliases = (item.aliases ?? []).map(normalizeSearch);
-  const supporting = [item.providerName, item.seriesName, ...(item.searchText ?? [])].filter(Boolean).map(normalizeSearch);
+  const taiwanAliases = (item.taiwanAliases ?? []).map(normalizeSearch);
+  const aliases = [...(item.aliases ?? []).map(normalizeSearch), ...taiwanAliases];
   if (names.includes(query)) return 0;
+  if (taiwanAliases.includes(query)) return 0.5;
   if (aliases.includes(query)) return 1;
   if ([...names, ...aliases].some((value) => value.startsWith(query))) return 2;
   if ([...names, ...aliases].some((value) => value.includes(query))) return 3;
+  const supporting = [item.providerName, item.seriesName, ...(item.searchText ?? [])].filter(Boolean).map(normalizeSearch);
   if (supporting.some((value) => value.includes(query))) return 4;
   if ([...names, ...aliases].some((value) => fuzzyMatch(query, value))) return 5;
   return Number.POSITIVE_INFINITY;
+}
+
+export function matchedSearchAlias(item, rawQuery) {
+  const query = normalizeSearch(rawQuery);
+  if (!query) return undefined;
+  const names = [item.title, item.secondaryTitle].filter(Boolean).map(normalizeSearch);
+  const aliases = [...(item.taiwanAliases ?? []), ...(item.aliases ?? [])];
+  const matches = [
+    (value) => value === query,
+    (value) => value.startsWith(query),
+    (value) => value.includes(query),
+    (value) => fuzzyMatch(query, value),
+  ];
+  for (const match of matches) {
+    if (names.some(match)) return undefined;
+    const alias = aliases.find((value) => match(normalizeSearch(value)));
+    if (alias) return alias;
+  }
 }
 
 export function rankSearch(items, rawQuery, limit = 8) {
