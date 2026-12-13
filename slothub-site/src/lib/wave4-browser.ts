@@ -74,8 +74,8 @@ export function setupCollection(root: HTMLElement) {
     };
   }
 
-  function restoreState() {
-    const query = new URLSearchParams(location.search);
+  function restoreState(search = location.search) {
+    const query = new URLSearchParams(search);
     (radios.find(({ value }) => value === query.get('vol')) ?? radios[0]).checked = true;
     provider.value = [...provider.options].some(({ value }) => value === query.get('provider')) ? query.get('provider')! : '';
     sort.value = [...sort.options].some(({ value }) => value === query.get('sort')) ? query.get('sort')! : '';
@@ -134,10 +134,12 @@ export function setupCollection(root: HTMLElement) {
     writeState();
     render('replace');
   });
-  form.addEventListener('reset', () => queueMicrotask(() => {
+  form.addEventListener('reset', (event) => {
+    event.preventDefault();
+    restoreState('');
     writeState();
     render('replace');
-  }));
+  });
   more?.addEventListener('click', () => render('append'));
   window.addEventListener('popstate', () => {
     restoreState();
