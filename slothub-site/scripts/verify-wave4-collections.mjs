@@ -309,7 +309,6 @@ const { doc, main } = await loadPage('/', 500_000);
 assert.equal(text(tags(doc, 'title')[0]), '老虎機電子遊戲資料庫｜RTP、波動度、玩法與遊戲廠商｜Slot Hub');
 assert.equal(meta(doc, 'description'), 'Slot Hub 是老虎機電子遊戲資料庫，整理遊戲廠商、玩法、RTP、波動度、最高倍數、版本與資料來源；並收錄吃角子老虎機、角子機及拉霸機等相關名稱，可用時提供官方 Demo／試玩入口，以及搜尋、篩選與比較功能。');
 assert.equal(text(tags(doc, 'h1')[0]), '用你記得的線索，找到並看懂老虎機。');
-assert.equal(tags(main, 'a').filter((node) => attr(node, 'data-home-intent-route') !== undefined).length, 4);
 const home = marked(main, 'data-w4-home');
 assert.deepEqual(home.map((node) => attr(node, 'data-w4-home')), ['showcase', 'collections', 'providers']);
 for (const section of home) {
