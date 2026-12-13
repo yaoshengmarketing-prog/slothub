@@ -18,15 +18,19 @@ export default function outboundNofollow() {
     hooks: {
       'astro:build:done': async ({ dir, logger }) => {
         const files = await htmlFiles(fileURLToPath(dir));
-        let changed = 0;
+        let qualifiedPages = 0;
+        let cleanedPages = 0;
         for (const path of files) {
           const html = await readFile(path, 'utf8');
-          const qualified = qualifyOutboundLinks(html);
-          if (qualified === html) continue;
-          await writeFile(path, qualified);
-          changed++;
+          // Astro uses this development identifier for HMR and hashes the absolute
+          // checkout path into it. It is unnecessary in static HTML.
+          const staticHtml = html.replace(/<astro-island uid="[A-Za-z0-9]+"(?=\s|>)/g, '<astro-island');
+          const qualified = qualifyOutboundLinks(staticHtml);
+          if (staticHtml !== html) cleanedPages++;
+          if (qualified !== staticHtml) qualifiedPages++;
+          if (qualified !== html) await writeFile(path, qualified);
         }
-        logger.info(`Qualified outbound links in ${changed} of ${files.length} HTML files.`);
+        logger.info(`Qualified outbound links in ${qualifiedPages} of ${files.length} HTML files and removed development island IDs from ${cleanedPages}.`);
       },
     },
   };

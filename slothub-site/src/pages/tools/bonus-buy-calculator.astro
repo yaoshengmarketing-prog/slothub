@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BonusBuyCalculator from '../../components/BonusBuyCalculator';
+import PublicImage from '../../components/PublicImage.astro';
+import { calculatorShortcuts } from '../../lib/bonus-buy-calculator.mjs';
+import { coverExists, loadWaveGames } from '../../lib/wave3-catalog';
+import { gameUrl } from '../../lib/urls';
+import { calculator as copy } from '../../lib/wave3-copy.json';
+
+const shortcuts = calculatorShortcuts(await loadWaveGames(), coverExists);
+---
+<BaseLayout title="買免費遊戲成本換算器｜買一次等於平轉幾把｜Slot Hub" description={copy.intro}
+  canonicalPath={copy.path} schema={{ name: copy.title }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}>
+  <section class="shell w3-calc-page">
+    <a class="w3-calc-return" href="/tools/">返回工具總覽</a>
+    <h1>{copy.title}</h1>
+    <p class="w3-calc-intro">{copy.intro}</p>
+    <BonusBuyCalculator client:visible />
+    <p class="w3-calc-note">{copy.note}</p>
+    <section class="w3-calc-shortcuts" aria-labelledby="w3-calc-shortcuts">
+      <h2 id="w3-calc-shortcuts">{copy.shortcutsTitle}</h2>
+      <p>{copy.shortcutsIntro}</p>
+      <ul>
+        {shortcuts.map((game) => <li><a href={gameUrl(game.slug)}>
+          <PublicImage src={game.image!.src} alt="" loading="lazy" />
+          <strong>{game.name}</strong>
+          <span>{copy.shortcutCta}</span>
+        </a></li>)}
+      </ul>
+    </section>
+  </section>
+</BaseLayout>
