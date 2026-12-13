@@ -4678,6 +4678,93 @@
         "https://asia.bng.games/api/games/zeus_power",
         "https://3oaks.com/api/v1/games/zeus_power"
       ]
+    },
+    {
+      "queueIds": [
+        "Q00339"
+      ],
+      "officialName": "3 Gates of Pyramid",
+      "officialPageUrl": "https://bng.games/game/3_gates_of_pyramid/",
+      "officialImageUrl": "https://bng.games/media/public/3_gates_of_pyramid/3_gates_of_pyramid_banner_pkoqk.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "3重金字塔"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 官方單款 API 證實目錄身分，3 Oaks 單款 API 回 HTTP 404；Playson 單款、目錄及新聞回 HTTP 403，無法完成原開發商核對。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/3_gates_of_pyramid",
+        "https://3oaks.com/api/v1/games/3_gates_of_pyramid",
+        "https://playson.com/game/3-gates-of-pyramid",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "imageSha256": "0802fd0fdc71b78b8ff8469abe713e028b46976335c2f8ea81b2fa1552013069",
+      "gameId": "3_gates_of_pyramid",
+      "releaseDate": "2026-02-26"
+    },
+    {
+      "queueIds": [
+        "Q00342"
+      ],
+      "officialName": "3 Hungry Pandas Hold and Win",
+      "officialPageUrl": "https://bng.games/game/3_hungry_pandas/",
+      "officialImageUrl": "https://bng.games/media/public/3_hungry_pandas/3_hungry_pandas_banner_bnpgl.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "3貪食熊貓-集鴻運"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 官方單款 API 證實目錄身分，3 Oaks 單款 API 回 HTTP 404；Playson 單款、目錄及新聞回 HTTP 403，無法完成原開發商核對。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/3_hungry_pandas",
+        "https://3oaks.com/api/v1/games/3_hungry_pandas",
+        "https://playson.com/game/3-hungry-pandas",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "imageSha256": "949430023265ae3aa3d17e303de31bbf9f5ce458550d706c72c308b24bd314bc",
+      "gameId": "3_hungry_pandas",
+      "releaseDate": "2025-08-12"
+    },
+    {
+      "queueIds": [
+        "Q00349"
+      ],
+      "officialName": "3 Super Hungry Pandas",
+      "officialPageUrl": "https://bng.games/game/3_super_hungry_pandas/",
+      "officialImageUrl": "https://bng.games/media/public/3_super_hungry_pandas/3_super_hungry_pandas_banner_tasyb.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "3超級貪食熊貓: 集鴻運"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 官方單款 API 證實目錄身分，3 Oaks 單款 API 回 HTTP 404；Playson 單款、目錄及新聞回 HTTP 403，無法完成原開發商核對。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/3_super_hungry_pandas",
+        "https://3oaks.com/api/v1/games/3_super_hungry_pandas",
+        "https://playson.com/game/3-super-hungry-pandas",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "imageSha256": "53d8689638050f4fe1d5034a013a5c530645402c08ad027f4095a3a21e44be87",
+      "gameId": "3_super_hungry_pandas",
+      "releaseDate": "2026-05-14"
     }
   ],
   "batch22Audit": {
@@ -4701,7 +4788,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "Q00322、Q00324、Q00333 連續三款缺原開發商證據，本輪轉下一家。",
+  "skipNote": "連續三款的 Playson 原廠來源回 HTTP 403，本輪轉下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
