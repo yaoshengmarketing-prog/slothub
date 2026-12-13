@@ -28,9 +28,8 @@ source: { label: ICIQ 官方 Double Barrel 單款頁, url: https://www.iciq.com/
 sources:
   - { label: ICIQ 官方遊戲目錄, url: https://www.iciq.com/games, checkedAt: 2026-10-18 }
   - { label: ICIQ 官方單款頁（身份、盤面、RTP、波動度、最大倍數與功能）, url: https://www.iciq.com/games/double-barrel, checkedAt: 2026-10-18 }
-  - { label: Stake 精確 Double Barrel 同款頁與遊戲入口, url: https://stake.com/casino/games/iciq-double-barrel, checkedAt: 2026-10-18 }
-  - { label: Stake Double Barrel 同款作品圖, url: "https://mediumrare.imgix.net/82305e0b07f8a5cfe8fcd2975d5cba64864f391381011113f3c876a3e5e02d94?w=300&h=400&fit=min&auto=format", checkedAt: 2026-10-18 }
-demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://stake.com/casino/games/iciq-double-barrel, accessType: platform-game-page, platformName: Stake, presentation: external, note: "The exact Stake page visibly identifies Double Barrel and ICIQ, with matching 96% RTP and 25,000x maximum; this is a third-party platform page." }
+  - { label: 公開 Double Barrel 同款作品圖, url: "https://mediumrare.imgix.net/82305e0b07f8a5cfe8fcd2975d5cba64864f391381011113f3c876a3e5e02d94?w=300&h=400&fit=min&auto=format", checkedAt: 2026-10-18 }
+demo: {"status":"not-verified","checkedAt":"2026-10-18","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-18
 updatedAt: 2026-10-18
 ---

@@ -20,8 +20,7 @@ source: { label: JDB Gaming 官方 Pinata BON 單款頁, url: "https://www.jdbga
 sources:
   - { label: JDB Gaming 官方 Pinata BON 單款頁（規格與功能）, url: "https://www.jdbgaming.com/en/games/slot/pinata-bon", checkedAt: 2026-10-30 }
   - { label: JDB Gaming 官方 Pinata BON 遊戲圖片, url: "https://www.jdbgaming.com/upload_image/gamesCoverOne/gamesCoverOne_7b1f0595d6b1ac06f8e3f96d0ba63363.jpg", checkedAt: 2026-10-30 }
-  - { label: BC.Game Pinata BON by JDB 同款資料, url: "https://bc.game/game/pinata-bon-by-jdb", checkedAt: 2026-10-30 }
-demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "已核對 BC.Game 同名 JDB 遊戲，但未確認匿名可用的試玩入口；Slots Launch 列名 Pinata Bum，未證實與 Pinata BON 同款。" }
+demo: {"status":"not-verified","checkedAt":"2026-10-30","iframeStatus":"not-tested","presentation":"external"}
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
 ---

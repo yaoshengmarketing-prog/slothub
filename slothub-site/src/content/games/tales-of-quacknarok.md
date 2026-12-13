@@ -24,7 +24,7 @@ source: { label: Big Ducking Wings 官方 Tales of Quacknarok 單款頁, url: ht
 sources:
   - { label: Big Ducking Wings 官方 Tales of Quacknarok 單款頁（玩法、RTP、波動度與最高倍數）, url: https://www.bigduckingwings.com/games/tales-of-quacknarok/, checkedAt: 2026-10-10 }
   - { label: Big Ducking Wings 官方作品圖, url: https://www.bigduckingwings.com/assets/games/tales-of-quacknarok.jpg, checkedAt: 2026-10-10 }
-demo: { status: not-verified, checkedAt: 2026-10-10, iframeStatus: not-tested, note: "The official exact game page identifies a Stake-only release but gives no verified same-game playable destination; no Stake URL is guessed." }
+demo: {"status":"not-verified","checkedAt":"2026-10-10","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-10
 updatedAt: 2026-10-10
 ---

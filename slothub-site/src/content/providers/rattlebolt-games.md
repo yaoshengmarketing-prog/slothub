@@ -9,8 +9,8 @@ marketTags: [international, online]
 languages: []
 gameTypes: [slots]
 summary: Rattlebolt Games 是遊戲發行廠牌，作品包括 Gold Mine Mega Wins。
-officialUrl: https://stake.com/casino/group/rattlebolt-games
+officialUrl: "https://x.com/RattleboltGames"
 status: published
-source: { label: Stake Rattlebolt Games 發行作品目錄, url: https://stake.com/casino/group/rattlebolt-games, checkedAt: 2026-10-19 }
+source: {"label":"Rattlebolt Games 官方帳號","url":"https://x.com/RattleboltGames","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-19
 ---

@@ -9,9 +9,9 @@ serviceMarkets: []
 marketTags: [international, online]
 languages: [English]
 gameTypes: [slots]
-summary: Butter 是透過 Stake Engine 發行作品的線上老虎機工作室；Stake 的工作室目錄與精確同款頁確認 Coasters Joyride 等 Slot 作品。
-officialUrl: https://stake.com/casino/group/butter
+summary: "Butter 是線上老虎機工作室；第三方平台的工作室目錄與精確同款頁確認 Coasters Joyride 等 Slot 作品。"
+officialUrl: "https://x.com/BUTTERSLOTS"
 status: published
-source: { label: Stake 官方 Butter 工作室目錄, url: https://stake.com/casino/group/butter, checkedAt: 2026-10-14 }
+source: {"label":"Butter 官方帳號","url":"https://x.com/BUTTERSLOTS","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-14
 ---

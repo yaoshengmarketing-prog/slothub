@@ -1,43 +1,38 @@
-import { readdir, readFile } from 'node:fs/promises';
+﻿import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { parse } from 'yaml';
+import { isBannedCasinoHost } from './built-ban-check.mjs';
 
-// Owner rule (2026-10-18): officialUrl must be the studio's own verified site.
-// Stake-only (Stake Engine) studios without their own site may use the Stake studio group page
-// https://stake.com/casino/group/<studio>. Other casino/operator pages and affiliate or
-// promo-code sites are never allowed as a Provider officialUrl.
-const stakeHosts = new Set(['stake.com', 'stake.us']);
-const stakeGroupPath = /^\/casino\/group\/[a-z0-9-]+\/?$/;
 const blockedHosts = [
-  // Casino / operator platforms.
-  'roobet.com', 'bc.game', 'rollbit.com', 'shuffle.com', 'duelbits.com', 'gamdom.com', 'bitstarz.com',
-  'bet365.com', 'betway.com', '888casino.com', 'unibet.com', 'leovegas.com',
-  // Affiliate / promo-code sites found while verifying Stake Engine studios (2026-10-18).
+  'slot-demo.tw', 'kertn.net', 'pragmaticplay.fun',
   'colorful-play.com', 'daedalusprovider.com', 'terminalgames-stake.com', 'incredible-gaming.com',
 ];
 
 const directory = path.resolve('src/content/providers');
 const failures = [];
 let checked = 0;
-let stakeGroup = 0;
+let missingOfficialUrl = 0;
 for (const file of (await readdir(directory)).filter((name) => name.endsWith('.md'))) {
   const text = await readFile(path.join(directory, file), 'utf8');
-  const match = text.match(/^officialUrl:\s*["']?([^"'\s]+)["']?\s*$/m);
-  if (!match) continue;
-  checked += 1;
-  let url;
-  try { url = new URL(match[1]); } catch { failures.push(`${file}: invalid officialUrl ${match[1]}`); continue; }
-  const host = url.hostname.toLowerCase().replace(/^www\./, '');
-  if (stakeHosts.has(host)) {
-    if (stakeGroupPath.test(url.pathname) && !url.search) { stakeGroup += 1; continue; }
-    failures.push(`${file}: Stake officialUrl must be a studio group page (https://stake.com/casino/group/<studio>), got ${match[1]}`);
+  const data = parse(text.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '');
+  if (data?.officialUrl === '') {
+    if (data.status === 'published') missingOfficialUrl += 1;
     continue;
   }
-  if (blockedHosts.some((blocked) => host === blocked || host.endsWith(`.${blocked}`))) {
-    failures.push(`${file}: officialUrl host ${host} is a casino/operator/affiliate site and is not allowed`);
+  const url = typeof data?.officialUrl === 'string' ? URL.parse(data.officialUrl) : null;
+  if (!url || !['http:', 'https:'].includes(url.protocol)) {
+    failures.push(file + ': invalid officialUrl');
+    continue;
+  }
+  checked += 1;
+  const host = url.hostname.toLowerCase().replace(/\.$/, '');
+  if (isBannedCasinoHost(host) || /rgslot|rggo/i.test(host) ||
+      blockedHosts.some((blocked) => host === blocked || host.endsWith('.' + blocked))) {
+    failures.push(file + ': prohibited officialUrl host ' + host);
   }
 }
 if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);
 }
-console.log(`PASS: ${checked} Provider officialUrl values checked; ${stakeGroup} use the allowed Stake studio group page; none use casino/operator/affiliate sites.`);
+console.log('PASS: ' + checked + ' Provider official URLs checked. ' + missingOfficialUrl + ' published Providers have no verified official URL.');

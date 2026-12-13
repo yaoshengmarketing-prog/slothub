@@ -9,9 +9,9 @@ serviceMarkets: []
 marketTags: [international, online]
 languages: [English]
 gameTypes: [slots]
-summary: Xposed Studios 是透過 Stake Engine 發行作品的線上老虎機工作室；Stake 的工作室目錄列出 Magic Mysteries 等多款 Slot 作品與精確遊戲頁。
-officialUrl: https://stake.com/casino/group/xposed-studios
+summary: "Xposed Studios 是線上老虎機工作室；第三方平台的工作室目錄列出 Magic Mysteries 等多款 Slot 作品。"
+officialUrl: "https://x.com/XposedStudios_"
 status: published
-source: { label: Stake 官方 Xposed Studios 工作室目錄, url: https://stake.com/casino/group/xposed-studios, checkedAt: 2026-10-14 }
+source: {"label":"Xposed Studios 官方帳號","url":"https://x.com/XposedStudios_","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-14
 ---

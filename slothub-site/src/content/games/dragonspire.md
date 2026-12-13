@@ -28,7 +28,7 @@ sources:
   - { label: Paperclip Gaming 官方遊戲目錄, url: https://paperclip-gaming.com/games, checkedAt: 2026-10-14 }
   - { label: Paperclip Gaming 官方 Dragonspire 單款頁（RTP、波動度、盤面、最高倍數、發行日與功能）, url: https://paperclip-gaming.com/games/dragonspire, checkedAt: 2026-10-14 }
   - { label: Paperclip Gaming 官方公開資料服務的 Dragonspire 圖片, url: https://jbfxmzraijeldesuubch.supabase.co/storage/v1/object/public/uploads/games/1767090226205-bp7sr.webp, checkedAt: 2026-10-14 }
-demo: { status: not-verified, checkedAt: 2026-10-14, iframeStatus: not-tested, note: "Official product page exposes only a generic Play on Stake action rather than a verified title-specific destination; no URL is published." }
+demo: {"status":"not-verified","checkedAt":"2026-10-14","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-14
 updatedAt: 2026-10-14
 ---

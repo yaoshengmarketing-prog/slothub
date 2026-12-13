@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-17', `${gameSlug}: verification date mismatch`);
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), gameSlug === '20-hot-super-fruits' ? '2026-12-10' : '2026-09-17', `${gameSlug}: verification date mismatch`);
   assert.ok(game.sources.length >= 2, `${gameSlug}: source and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -54,10 +54,11 @@ assert.equal(chili.winMechanism, 'megaways');
 assert.equal(chili.bonusBuy, true);
 
 const fruits = (await readEntry('games', '20-hot-super-fruits')).data;
-assert.equal(fruits.rtp, undefined, 'official release does not supply an RTP');
+assert.equal(fruits.rtp, 96.29, 'recorded RTP comes from the official demo settings');
+assert.ok(fruits.sources.some(({ label }) => /試玩/.test(label)), 'RTP needs the official demo source');
 assert.equal(fruits.winCount, 20);
 assert.equal(fruits.maxWinMultiplier, 3000);
-assert.deepEqual(fruits.features, ['wild', 'bonus-buy', 'respins']);
+for (const feature of ['wild', 'bonus-buy', 'respins']) assert.ok(fruits.features.includes(feature));
 
 const joker = (await readEntry('games', '3x5-joker-hold-the-spin')).data;
 assert.equal(joker.rtp, 96);

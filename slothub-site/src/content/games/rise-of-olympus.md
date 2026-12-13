@@ -20,6 +20,7 @@ paylines: Horizontal or vertical matching symbol groups
 features: [free-spins, wild, multiplier, cascading]
 bonusFeatures: [Round Multiplier, Hand of God, Wrath of God, Free Spins, Clear the Grid Prize]
 releaseDate: 2018-08-22
+gameId: "riseofolympus"
 image: { src: /assets/games/rise-of-olympus.webp, alt: Rise of Olympus 官方作品圖, sourceUrl: "https://static.wixstatic.com/media/9710a8_82c60403324e4b77b0c77ae05d2260a0~mv2.webp/v1/fill/w_500,h_350,al_c/9710a8_82c60403324e4b77b0c77ae05d2260a0~mv2.webp", retrievedAt: 2026-09-03 }
 editorialFeatured: false
 status: published

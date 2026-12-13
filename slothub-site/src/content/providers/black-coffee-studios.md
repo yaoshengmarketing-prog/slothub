@@ -9,9 +9,9 @@ serviceMarkets: []
 marketTags: [international, online]
 languages: [English]
 gameTypes: [slots]
-summary: Black Coffee Studios 是 2025 年成立、透過 Stake Engine 發行高波動 Slot 的獨立工作室；Stake 的品牌目錄與精確單款頁提供作品、玩法與規格資料。
-officialUrl: https://stake.com/casino/group/black-coffee-studios
+summary: "Black Coffee Studios 是 2025 年成立、發行高波動 Slot 的獨立工作室；第三方平台的品牌目錄與精確單款頁提供作品、玩法與規格資料。"
+officialUrl: "https://www.blackcoffeeslots.com/"
 status: published
-source: { label: Stake 官方 Black Coffee Studios 工作室目錄, url: https://stake.com/casino/group/black-coffee-studios, checkedAt: 2026-10-14 }
+source: {"label":"Black Coffee Studios 官方網站","url":"https://www.blackcoffeeslots.com/","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-14
 ---

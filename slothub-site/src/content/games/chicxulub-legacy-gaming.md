@@ -26,9 +26,8 @@ source: { label: Legacy Gaming 官方 CHICXULUB 單款頁, url: https://legacyga
 sources:
   - { label: Legacy Gaming 官方遊戲目錄, url: https://legacygaming.online/games, checkedAt: 2026-10-18 }
   - { label: Legacy Gaming 官方 CHICXULUB 單款頁（RTP、盤面、最高倍數與功能）, url: https://legacygaming.online/games/chicxulub, checkedAt: 2026-10-18 }
-  - { label: Stake CHICXULUB 精確同款頁, url: https://stake.com/casino/games/legacygaming-chicxulub, checkedAt: 2026-10-18 }
   - { label: Legacy Gaming 官方 CHICXULUB 作品圖, url: https://legacygaming.online/assets/chicxulub-art.jpg, checkedAt: 2026-10-18 }
-demo: { status: available, checkedAt: 2026-10-18, iframeStatus: not-tested, url: https://stake.com/casino/games/legacygaming-chicxulub, accessType: platform-game-page, platformName: Stake, presentation: external, note: "Stake exact page identifies Chicxulub and Legacy Gaming and matches the official 96.70% RTP and artwork; this is a third-party platform game page." }
+demo: {"status":"not-verified","checkedAt":"2026-10-18","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-18
 updatedAt: 2026-10-18
 ---

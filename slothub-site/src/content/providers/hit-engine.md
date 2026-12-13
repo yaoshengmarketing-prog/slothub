@@ -9,9 +9,9 @@ serviceMarkets: []
 marketTags: [international, online]
 languages: [English]
 gameTypes: [slots]
-summary: Hit Engine 是透過 Stake Engine 發行老虎機的工作室；Stake 工作室目錄與 Meltdown 精確同款頁確認其 Provider 身分及作品。
-officialUrl: https://stake.com/casino/group/hit-engine
+summary: "Hit Engine 是發行老虎機的工作室；第三方平台工作室目錄與 Meltdown 精確同款頁確認其 Provider 身分及作品。"
+officialUrl: "https://x.com/HitEngineGaming"
 status: published
-source: { label: Stake Hit Engine 工作室目錄, url: https://stake.com/casino/group/hit-engine, checkedAt: 2026-10-15 }
+source: {"label":"Hit Engine 官方帳號","url":"https://x.com/HitEngineGaming","checkedAt":"2026-12-11"}
 updatedAt: 2026-10-15
 ---

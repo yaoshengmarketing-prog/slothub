@@ -21,8 +21,7 @@ source: { label: Connective Games Malta 官方 Hidden Spells 作品目錄, url: 
 sources:
   - { label: Connective Games Malta 官方 Casino 目錄與 20 ways／RTP, url: https://www.connectivegames.com/casino, checkedAt: 2026-10-26 }
   - { label: Connective Games Malta 官方 Hidden Spells 發布稿與功能, url: https://www.connectivegames.com/news/news/introducing-hidden-spells-a-new-slot-from-connective-games-malta, checkedAt: 2026-10-26 }
-  - { label: 官方發布稿直接連出的精確試玩入口, url: "https://myfavoritecasinogames.com/casino-games/index.htm?name=hiddenspells&walletCCode=FREE", checkedAt: 2026-10-26 }
-demo: { status: available, checkedAt: 2026-10-26, iframeStatus: not-tested, url: "https://myfavoritecasinogames.com/casino-games/index.htm?name=hiddenspells&walletCCode=FREE", accessType: direct-demo, presentation: external, note: "官方 Hidden Spells 發布稿的 Try the demo 直接連出此精確免費遊戲網址；實際回讀 HTTP 200，頁面資料把 hiddenspells 對應 Hidden Spells。" }
+demo: {"status":"not-verified","checkedAt":"2026-10-26","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-26
 updatedAt: 2026-10-26
 ---

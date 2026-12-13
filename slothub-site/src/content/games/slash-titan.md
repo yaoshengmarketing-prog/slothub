@@ -31,7 +31,7 @@ sources:
   - { label: Titan Gaming 官方遊戲目錄, url: https://thetitangaming.com/games/, checkedAt: 2026-10-14 }
   - { label: Titan Gaming 官方 Slash 單款頁（盤面、線數、RTP、波動度、最高倍數、發行日與功能）, url: https://thetitangaming.com/game/slash/, checkedAt: 2026-10-14 }
   - { label: Titan Gaming 官方 Slash 作品圖, url: https://thetitangaming.com/wp-content/uploads/2026/01/Slash.webp, checkedAt: 2026-10-14 }
-demo: { status: not-verified, checkedAt: 2026-10-14, iframeStatus: not-tested, note: "The official page's Play on Stake control resolves to a non-title-specific operator destination, so it is not published as an exact game entry." }
+demo: {"status":"not-verified","checkedAt":"2026-10-14","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-10-14
 updatedAt: 2026-10-14
 ---

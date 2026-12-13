@@ -4,6 +4,7 @@ displayNameZhHant: 光譜
 originalName: Spectrum
 aliases: ["Spectrum"]
 provider: wazdan
+gameId: "338"
 primaryType: slots
 subtypes: [video-slots]
 summary: Wazdan 的 5 軸、10 賠線老虎機；官方頁記錄 96.53% RTP、Low-Medium 原廠波動度、500x Max Win，以及 Expanding Wild 與 Respin。

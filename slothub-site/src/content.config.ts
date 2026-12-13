@@ -24,7 +24,7 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
   name: z.string(), brandName: z.string().optional(), aliases: z.array(z.string()).default([]), roles: z.array(z.enum(['developer','publisher','aggregator','platform'])),
   parentOrganization: z.string().optional(), subBrands: z.array(z.string()).default([]), originRegions: z.array(z.string()).default([]), serviceMarkets: z.array(z.string()).default([]),
   marketTags: z.array(z.string()).default([]), languages: z.array(z.string()).default([]), gameTypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
-  officialUrl: z.string().url(), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source, updatedAt: z.coerce.date(),
+  officialUrl: z.union([z.string().url(), z.literal('')]), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source: source.optional(), updatedAt: z.coerce.date(),
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
   pilotLayout: z.boolean().optional(),
@@ -41,7 +41,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   mediaIds: z.array(z.string().min(1)).default([]),
   metricEvidenceIds: z.array(z.string().min(1)).default([]),
   sources: z.array(source).default([]), lastVerifiedAt: z.coerce.date().optional(), demo: gameDemo.optional(),
-  image: media.optional(), editorialFeatured: z.boolean().default(false), status: z.enum(['draft','published']).default('draft'), source, updatedAt: z.coerce.date(),
+  image: media.optional(), editorialFeatured: z.boolean().default(false), status: z.enum(['draft','published']).default('draft'), source: source.optional(), updatedAt: z.coerce.date(),
 }) });
 const guides = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/guides' }), schema: z.object({
   title: z.string(), description: z.string(), category: z.enum(['beginner','mechanics','data','terms','fishing']).default('beginner'), level: z.enum(['beginner','intermediate','advanced']).default('beginner'), tags: z.array(z.string()).default([]),
