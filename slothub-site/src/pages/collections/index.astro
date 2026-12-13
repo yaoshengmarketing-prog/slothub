@@ -8,13 +8,14 @@ import { index, home } from '../../lib/wave4-copy.json';
 import { fillCopy } from '../../lib/wave4-collections.mjs';
 
 const previews = collectionPreviews(await loadCollectionCatalog());
-const schemas = [
-  breadcrumbList({ name: index.breadcrumbHome, path: '/' }, { name: index.breadcrumbSection, path: index.path }),
-  itemList(previews.map(({ copy, path }) => ({ name: copy.title, path })), index.breadcrumbSection),
-].map((entry) => ({ '@context': 'https://schema.org', ...entry }));
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  ...breadcrumbList({ name: index.breadcrumbHome, path: '/' }, { name: index.breadcrumbSection, path: index.path }),
+};
+const list = itemList(previews.map(({ copy, path }) => ({ name: copy.title, path })), index.breadcrumbSection);
 ---
-<BaseLayout title={index.seoTitle} description={index.seoDescription} canonicalPath={index.path} schema={{ '@type': 'CollectionPage' }}>
-  {schemas.map((entry) => <script is:inline type="application/ld+json" set:html={JSON.stringify(entry).replaceAll('<', '\\u003c')} />)}
+<BaseLayout title={index.seoTitle} description={index.seoDescription} canonicalPath={index.path} schema={{ '@type': 'CollectionPage', mainEntity: list }}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumb).replaceAll('<', '\\u003c')} />
   <div class="shell w4-index">
     <header class="w4-hero w4-index-hero">
       <div class="w4-hero-copy">

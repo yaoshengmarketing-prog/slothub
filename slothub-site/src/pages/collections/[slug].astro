@@ -27,12 +27,12 @@ const breadcrumb = breadcrumbList({ name: index.breadcrumbHome, path: '/' }, { n
 const current = breadcrumbList({ name: index.breadcrumbSection, path: index.path }, { name: copy.title, path });
 breadcrumb.itemListElement.push({ ...current.itemListElement[1], position: 3 });
 const list = itemList(initialCards.slice(0, GAME_BATCH).map(({ n, s }) => ({ name: n, path: gameUrl(s) })), copy.title);
-const schemas = [breadcrumb, list].map((entry) => ({ '@context': 'https://schema.org', ...entry }));
+const breadcrumbSchema = { '@context': 'https://schema.org', ...breadcrumb };
 const json = (value: unknown) => JSON.stringify(value).replaceAll('<', '\\u003c');
 const more = payload.f ? payload.f.length > FAMILY_BATCH : count > GAME_REVEAL_THRESHOLD;
 ---
-<BaseLayout title={format(copy.seoTitle)} description={format(copy.seoDescription)} canonicalPath={path} schema={{ '@type': 'CollectionPage' }}>
-  {schemas.map((entry) => <script is:inline type="application/ld+json" set:html={json(entry)} />)}
+<BaseLayout title={format(copy.seoTitle)} description={format(copy.seoDescription)} canonicalPath={path} schema={{ '@type': 'CollectionPage', mainEntity: list }}>
+  <script is:inline type="application/ld+json" set:html={json(breadcrumbSchema)} />
   <div class="shell w4-collection" data-w4-collection={slug}>
     <header class="w4-hero">
       <div class="w4-hero-copy">
