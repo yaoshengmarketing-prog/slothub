@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CollectionMosaic from '../../components/CollectionMosaic.astro';
+import CollectionNavigation from '../../components/CollectionNavigation.astro';
+import { collectionPreviews, loadCollectionCatalog } from '../../lib/wave4-catalog';
+import { breadcrumbList, itemList } from '../../lib/structured-data';
+import { index, home } from '../../lib/wave4-copy.json';
+import { fillCopy } from '../../lib/wave4-collections.mjs';
+
+const previews = collectionPreviews(await loadCollectionCatalog());
+const schemas = [
+  breadcrumbList({ name: index.breadcrumbHome, path: '/' }, { name: index.breadcrumbSection, path: index.path }),
+  itemList(previews.map(({ copy, path }) => ({ name: copy.title, path })), index.breadcrumbSection),
+].map((entry) => ({ '@context': 'https://schema.org', ...entry }));
+---
+<BaseLayout title={index.seoTitle} description={index.seoDescription} canonicalPath={index.path} schema={{ '@type': 'CollectionPage' }}>
+  {schemas.map((entry) => <script is:inline type="application/ld+json" set:html={JSON.stringify(entry).replaceAll('<', '\\u003c')} />)}
+  <div class="shell w4-index">
+    <header class="w4-hero w4-index-hero">
+      <div class="w4-hero-copy">
+        <h1>{index.title}</h1>
+        <p>{index.intro}</p>
+      </div>
+      <CollectionNavigation />
+    </header>
+    <div class="w4-feature-grid">
+      {previews.map(({ slug, path, games, count, families, copy }, position) => <a class="w4-feature" href={path} data-w4-index-card={slug}>
+        <div class="w4-feature-copy">
+          <p class="w4-count-chip" data-w4-count={count} data-w4-families={families} data-w4-record>
+            {fillCopy(families ? home.collections.cardSeriesCount : home.collections.cardCount, { count, families })}
+          </p>
+          <h2>{copy.title}</h2>
+          <p>{copy.cardTeaser}</p>
+          <strong>{index.cardCta} <span aria-hidden="true">→</span></strong>
+        </div>
+        <CollectionMosaic games={games.slice(0, 3)} layout="feature" eager={position < 2} />
+      </a>)}
+    </div>
+  </div>
+</BaseLayout>
