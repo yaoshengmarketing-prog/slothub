@@ -12,6 +12,6 @@ gameTypes: [slots]
 summary: JILI Games 是提供自有線上遊戲產品的開發與發行品牌，Slot Hub 目前收錄 Super Ace 等作品資料。
 officialUrl: https://jiligames.com/
 status: published
-source: { label: JILI Games 官方遊戲目錄, url: https://jiligames.com/games/, checkedAt: 2026-08-29 }
+source: { label: JILI Games 官方遊戲目錄, url: https://jiligames.com/games, checkedAt: 2026-12-13 }
 updatedAt: 2026-08-29
 ---

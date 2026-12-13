@@ -10,8 +10,8 @@ marketTags: [international, land-based, online]
 languages: [English]
 gameTypes: [slots]
 summary: Boomerang Studios 是老虎機內容工作室，作品透過 Bragg 與其他平台進入線上市場；本站以 Bragg 官方 roadmap 的逐款署名核對作品歸屬。
-officialUrl: https://bragg.group/casino-games/roadmap/
+officialUrl: https://www.bragg.group/casino-games/
 status: published
-source: { label: Bragg 官方 roadmap 與合作 studio 名錄, url: https://bragg.group/casino-games/roadmap/, checkedAt: 2026-09-19 }
+source: { label: Bragg 官方遊戲與工作室目錄, url: https://www.bragg.group/casino-games/, checkedAt: 2026-12-13 }
 updatedAt: 2026-09-19
 ---

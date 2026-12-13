@@ -11,8 +11,8 @@ marketTags: [international, regulated-markets, online]
 languages: [English]
 gameTypes: [slots, crash]
 summary: Indigo Magic 是 Bragg Studios 的歐洲遊戲工作室；官方 studio 頁直接列出作品、RTP 版本、波動度與盤面格式。
-officialUrl: https://bragg.group/casino-games/indigo-magic/
+officialUrl: https://www.bragg.group/casino-games/
 status: published
-source: { label: Bragg 官方 Indigo Magic studio 頁, url: https://bragg.group/casino-games/indigo-magic/, checkedAt: 2026-09-18 }
+source: { label: Bragg 官方遊戲與工作室目錄, url: https://www.bragg.group/casino-games/, checkedAt: 2026-12-13 }
 updatedAt: 2026-09-18
 ---

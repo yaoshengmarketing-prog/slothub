@@ -14,9 +14,9 @@ rows: 3
 image: { src: /assets/games/the-book-beyond-2.png, alt: The Book Beyond 2 官方遊戲圖, sourceUrl: https://bragg.group/wp-content/uploads/2024/09/The-Book-Beyond-2.png, retrievedAt: 2026-09-19 }
 editorialFeatured: false
 status: published
-source: { label: Bragg 官方 GAMOMAT 作品頁, url: https://bragg.group/casino-games/gamomat/, checkedAt: 2026-09-19 }
+source: { label: GAMOMAT 官方 The Book Beyond 2 遊戲頁, url: https://gamomat.com/games/the-book-beyond-2/, checkedAt: 2026-12-13 }
 sources:
-  - { label: Bragg 官方 GAMOMAT 作品頁（RTP、波動度、盤面與官方圖）, url: https://bragg.group/casino-games/gamomat/, checkedAt: 2026-09-19 }
+  - { label: GAMOMAT 官方 The Book Beyond 2 遊戲頁, url: https://gamomat.com/games/the-book-beyond-2/, checkedAt: 2026-12-13 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://gamomat.com/games/the-book-beyond-2/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-19
 updatedAt: 2026-09-19

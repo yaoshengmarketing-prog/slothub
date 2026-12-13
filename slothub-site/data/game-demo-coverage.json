@@ -7,8 +7,8 @@
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
-    "available": 1135,
-    "not-verified": 901
+    "available": 1131,
+    "not-verified": 905
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -3676,19 +3676,24 @@
       "slug": "argos-quest",
       "name": "Argos Quest",
       "provider": "atomic-slot-lab",
-      "status": "available",
-      "url": "https://bragg.group/casino-games/atomic-slot-lab/argos-quest/",
-      "accessType": "official-game-page",
-      "presentation": "external",
-      "iframeStatus": "blocked",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
       "iframeReason": "X-Frame-Options: sameorigin",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-13",
       "evidence": "Official game page exposes a Demo action; link opens the official game page.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://bragg.group/casino-games/atomic-slot-lab/argos-quest/",
           "finalUrl": "https://bragg.group/casino-games/atomic-slot-lab/argos-quest/",
           "httpStatus": 200
+        }
+      ],
+      "httpEvidence": [
+        {
+          "requestedUrl": "https://bragg.group/casino-games/atomic-slot-lab/argos-quest/",
+          "status": 404,
+          "attempts": 3,
+          "checkedAt": "2026-12-13"
         }
       ]
     },
@@ -15089,18 +15094,23 @@
       "slug": "dreamy-cafe",
       "name": "Dreamy Cafe",
       "provider": "dstplay",
-      "status": "available",
-      "url": "https://dstplay.cc/demo/DreamyCafe?language=en",
-      "accessType": "direct-demo",
-      "presentation": "external",
+      "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-10",
+      "checkedAt": "2026-12-13",
       "evidence": "DSTPLAY official catalogue labels Dreamy Cafe and links to this dedicated demo. The destination returned HTTP 200 with HTML title DREAMY CAFE.",
       "inspectedUrls": [
         {
           "requestedUrl": "https://dstplay.cc/demo/DreamyCafe?language=en",
           "finalUrl": "https://dstplay.cc/demo/DreamyCafe?language=en",
           "httpStatus": 200
+        }
+      ],
+      "httpEvidence": [
+        {
+          "requestedUrl": "https://dstplay.cc/demo/DreamyCafe?language=en",
+          "status": 404,
+          "attempts": 3,
+          "checkedAt": "2026-12-13"
         }
       ]
     },
@@ -16073,12 +16083,9 @@
       "slug": "enchanted-moon-apex-slots",
       "name": "Enchanted Moon",
       "provider": "APEX SLOTS",
-      "status": "available",
-      "url": "https://apexslots.eu/games/enchanted-moon/",
-      "accessType": "direct-demo",
-      "presentation": "external",
+      "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-10-18",
+      "checkedAt": "2026-12-13",
       "evidence": "Official portfolio links to this exact playable promotional demo, whose opening screen names APEX SLOTS and ENCHANTED MOON.",
       "inspectedUrls": [
         {
@@ -16087,7 +16094,16 @@
           "httpStatus": 200
         }
       ],
-      "browserReviewedAt": "2026-10-18"
+      "browserReviewedAt": "2026-10-18",
+      "note": "官方免費展示版本，使用虛擬幣，並非現金遊戲。",
+      "httpEvidence": [
+        {
+          "requestedUrl": "https://apexslots.eu/games/enchanted-moon/",
+          "status": 404,
+          "attempts": 3,
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "slug": "enchanted-woods",
@@ -30825,12 +30841,9 @@
       "slug": "lucky-jaguar-500",
       "name": "Lucky Jaguar 500",
       "provider": "tada-gaming",
-      "status": "available",
-      "url": "https://tadagaming.com/pt-BR/PlusIntro/LuckyJaguar500",
-      "accessType": "official-game-page",
-      "presentation": "external",
+      "status": "not-verified",
       "iframeStatus": "not-tested",
-      "checkedAt": "2026-09-19",
+      "checkedAt": "2026-12-13",
       "inspectedUrls": [
         {
           "requestedUrl": "https://tadagaming.com/pt-BR/PlusIntro/LuckyJaguar500",
@@ -30849,7 +30862,15 @@
         }
       ],
       "sameGameEvidence": "TaDa Gaming's exact Lucky Jaguar 500 online Demo page exposes Jogue Agora and Copy Demo.",
-      "browserReviewedAt": "2026-09-19"
+      "browserReviewedAt": "2026-09-19",
+      "httpEvidence": [
+        {
+          "requestedUrl": "https://tadagaming.com/pt-BR/PlusIntro/LuckyJaguar500",
+          "status": 404,
+          "attempts": 3,
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "slug": "lucky-knight-ovryx",

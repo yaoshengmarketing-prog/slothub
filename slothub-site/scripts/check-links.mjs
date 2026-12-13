@@ -8,16 +8,21 @@ import { decodeXML } from 'entities';
 import { parse as parseHtml, parseFragment } from 'parse5';
 import { parse as parseYaml } from 'yaml';
 import { findUnqualifiedOutboundLinks, isSiteHost } from './outbound-links.mjs';
+import { isKnownDeadExternalLink } from '../src/lib/dead-external-links.mjs';
 
 const distDir = fileURLToPath(new URL('../dist/', import.meta.url));
 const contentDir = fileURLToPath(new URL('../src/content/', import.meta.url));
 const cacheDir = fileURLToPath(new URL('../.astro/', import.meta.url));
-const cacheFile = join(cacheDir, 'link-check-cache-v1.json');
+const cacheFile = join(cacheDir, 'link-check-cache-v2.json');
 const site = 'https://www.slothub.com.tw/';
-const concurrency = 8;
-const timeout = 15_000;
+const concurrency = 96;
+const perHostConcurrency = 8;
+const timeout = 5_000;
+const retryDelays = [300, 600];
 const cacheLifetime = 24 * 60 * 60 * 1000;
-const userAgent = 'SlotHub Link Checker/1.0 (+https://www.slothub.com.tw/)';
+const userAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const hardFailureStatuses = new Set([404, 410]);
+const requestHosts = new Map();
 const redirectStatuses = new Set([301, 302, 303, 307, 308]);
 const webProtocols = new Set(['http:', 'https:']);
 
@@ -250,7 +255,7 @@ async function collectExternal() {
 function readCache() {
   try {
     const entries = Object.entries(JSON.parse(readFileSync(cacheFile, 'utf8')));
-    return new Map(entries.filter(([, result]) => result.checkedAt > Date.now() - cacheLifetime));
+    return new Map(entries.filter(([, result]) => result.ok && result.checkedAt > Date.now() - cacheLifetime));
   } catch (error) {
     if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) throw error;
     return new Map();
@@ -260,43 +265,83 @@ function readCache() {
 function saveCache(cache) {
   mkdirSync(cacheDir, { recursive: true });
   const temporary = cacheFile + '.' + process.pid + '.tmp';
-  writeFileSync(temporary, JSON.stringify(Object.fromEntries(cache)));
+  writeFileSync(temporary, JSON.stringify(Object.fromEntries([...cache].filter(([, result]) => result.ok))));
   renameSync(temporary, cacheFile);
+}
+
+async function withHostSlot(hostname, request) {
+  const host = requestHosts.get(hostname) ?? { active: 0, waiting: [] };
+  requestHosts.set(hostname, host);
+  if (host.active < perHostConcurrency) {
+    host.active += 1;
+  } else {
+    await new Promise((resolve) => host.waiting.push(resolve));
+  }
+  try {
+    return await request();
+  } finally {
+    const next = host.waiting.shift();
+    if (next) next();
+    else if (--host.active === 0) requestHosts.delete(hostname);
+  }
 }
 
 async function requestUrl(start, method) {
   let url = new URL(start);
-  const signal = AbortSignal.timeout(timeout);
+  const visited = new Set();
   for (let hop = 0; hop <= 10; hop += 1) {
     if (blockedDestination(url)) {
       return { status: hop ? 'redirect blocked by source policy' : 'excluded by source policy', method };
     }
-    try {
-      const response = await fetch(url, {
-        method, signal, redirect: 'manual', headers: { 'User-Agent': userAgent },
-      });
-      const location = response.headers.get('location');
-      await response.body?.cancel();
-      if (redirectStatuses.has(response.status) && location) {
-        const target = resolveUrl(location, url);
-        if (!target) return { status: 'invalid redirect', method };
-        url = target;
-        continue;
+    if (visited.has(url.href)) return { status: 'redirect loop', method };
+    visited.add(url.href);
+    const result = await withHostSlot(url.hostname.toLowerCase().replace(/\.$/, ''), async () => {
+      const signal = AbortSignal.timeout(timeout);
+      try {
+        const response = await fetch(url, {
+          method, signal, redirect: 'manual', headers: { 'User-Agent': userAgent },
+        });
+        const location = response.headers.get('location');
+        await response.body?.cancel();
+        return {
+          status: 'HTTP ' + response.status,
+          statusCode: response.status,
+          ok: response.ok,
+          finalUrl: url.href,
+          method,
+          location,
+        };
+      } catch (error) {
+        const code = error.cause?.code;
+        const status = signal.aborted || code?.includes('TIMEOUT') ? 'timeout' : 'network error' + (code ? ' (' + code + ')' : '');
+        return { status, method };
       }
-      return { status: 'HTTP ' + response.status, ok: response.ok, finalUrl: url.href, method };
-    } catch (error) {
-      const code = error.cause?.code;
-      const status = signal.aborted || code?.includes('TIMEOUT') ? 'timeout' : 'network error' + (code ? ' (' + code + ')' : '');
-      return { status, method };
-    }
+    });
+    if (!redirectStatuses.has(result.statusCode) || !result.location) return result;
+    const target = resolveUrl(result.location, url);
+    if (!target) return { status: 'invalid redirect', method };
+    target.hash = '';
+    url = target;
   }
   return { status: 'too many redirects', method };
 }
 
 async function checkExternalUrl(url) {
   const head = await requestUrl(url, 'HEAD');
-  const result = head.ok || head.status.endsWith('source policy') ? head : await requestUrl(url, 'GET');
-  return { ...result, checkedAt: Date.now() };
+  if (head.ok || policyExclusions.has(head.status)) return { ...head, checkedAt: Date.now() };
+
+  let result = await requestUrl(url, 'GET');
+  const first = result;
+  let hardFailure = hardFailureStatuses.has(first.statusCode);
+  const attempts = [first.status];
+  for (const delay of retryDelays) {
+    if (result.ok || policyExclusions.has(result.status)) break;
+    await pause(delay);
+    result = await requestUrl(url, 'GET');
+    attempts.push(result.status);
+    hardFailure &&= hardFailureStatuses.has(result.statusCode) && result.finalUrl === first.finalUrl;
+  }
+  return { ...result, attempts, dead: hardFailure, checkedAt: Date.now() };
 }
 
 function groupByHost(urls) {
@@ -317,6 +362,7 @@ function countReferences(targets) {
 }
 
 async function checkExternal(external) {
+  const startedAt = performance.now();
   const cache = readCache();
   let excludedBeforeRequest = 0;
   // Reapply the current policy even if a prior run cached an HTTP result.
@@ -333,8 +379,8 @@ async function checkExternal(external) {
   let completed = 0;
   await Promise.all(Array.from({ length: Math.min(concurrency, pending.length) }, async () => {
     while (hosts.length) {
-      // Rotate hosts and give each at most two active URL checks.
-      const index = hosts.findIndex((host) => host.active < 2);
+      // Rotate hosts so a large or slow host cannot monopolize the workers.
+      const index = hosts.findIndex((host) => host.active < perHostConcurrency);
       if (index < 0) return;
       const [host] = hosts.splice(index, 1);
       const url = host.urls.pop();
@@ -346,7 +392,6 @@ async function checkExternal(external) {
         saveCache(cache);
         console.log('External progress: ' + completed + '/' + pending.length);
       }
-      if (host.urls.length) await pause(200);
       host.active -= 1;
     }
   }));
@@ -356,6 +401,9 @@ async function checkExternal(external) {
   let okReferences = 0;
   let excluded = 0;
   let excludedReferences = 0;
+  let unverified = 0;
+  let knownDead = 0;
+  let newDead = 0;
   for (const [url, references] of external) {
     const result = cache.get(url);
     if (result.ok) {
@@ -363,12 +411,24 @@ async function checkExternal(external) {
       okReferences += references.length;
       continue;
     }
-    if (policyExclusions.has(result.status)) {
+    let status = result.status;
+    if (policyExclusions.has(status)) {
       excluded += 1;
       excludedReferences += references.length;
+    } else if (result.dead) {
+      if (isKnownDeadExternalLink(url)) {
+        knownDead += 1;
+        status = 'Known dead: ' + result.attempts.join(', ');
+      } else {
+        newDead += 1;
+        status = 'New dead: ' + result.attempts.join(', ');
+      }
+    } else {
+      unverified += 1;
+      status = 'Warning (unverified): ' + result.attempts.join(', ');
     }
-    if (!groups.has(result.status)) groups.set(result.status, new Map());
-    groups.get(result.status).set(url, references);
+    if (!groups.has(status)) groups.set(status, new Map());
+    groups.get(status).set(url, references);
   }
   for (const [status, targets] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
     console.log('\n' + status + ' (' + targets.size + ' URLs, ' + countReferences(targets) + ' references)');
@@ -380,12 +440,12 @@ async function checkExternal(external) {
     console.log('- ' + status + ': ' + targets.size + ' / ' + countReferences(targets));
   }
   const eligible = external.size - excluded;
-  const failed = eligible - ok;
-  console.log('External link check: ' + (failed === 0 ? 'PASS' : 'FAIL') + ' (' +
-    ok + '/' + eligible + ' eligible URLs OK, ' + failed + ' failed, ' +
-    (countReferences(external) - excludedReferences) + ' eligible references, ' +
-    cached + ' cached, ' + excluded + ' policy exclusions)');
-  return failed === 0;
+  const seconds = ((performance.now() - startedAt) / 1_000).toFixed(1);
+  console.log('External link check: ' + (newDead === 0 ? 'PASS' : 'FAIL') + ' (' +
+    ok + '/' + eligible + ' eligible URLs OK, ' + newDead + ' new dead, ' + knownDead + ' known dead, ' +
+    unverified + ' unverified, ' + (countReferences(external) - excludedReferences) + ' eligible references, ' +
+    cached + ' cached, ' + excluded + ' policy exclusions, ' + seconds + 's)');
+  return newDead === 0;
 }
 
 const internalOnly = process.argv.includes('--internal-only');

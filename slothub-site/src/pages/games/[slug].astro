@@ -1,6 +1,7 @@
 ---
 import PublicImage from "../../components/PublicImage.astro";
 import { getCollection, render } from 'astro:content';
+import { isKnownDeadExternalLink } from '../../lib/dead-external-links.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
 import { SITE } from '../../consts';
@@ -211,7 +212,7 @@ const freeGame = buildFreeGameDisplay(
   featureStatements,
   isCatalogOverlap ? entry.body : undefined,
 );
-const freeGameSource = freeGame.rulesSource ?? freeGame.gameSource;
+const freeGameSource = [freeGame.rulesSource, freeGame.gameSource].find((source) => source && !isKnownDeadExternalLink(source.url));
 const pageDescription = entry.data.seoDescription ?? entry.data.summary;
 const canonicalPath = gameUrl(entry.id);
 const schema = {
@@ -263,7 +264,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
           <h2 id="thirty-read-title">30 秒看懂</h2>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
           {heroStats.length > 0 && <dl>{heroStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
-          <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
+          <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGameSource === freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
           {officialDemo && <p class="game-thirty-demo"><strong>遊戲入口：</strong><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoLinkText} ↗</a></p>}
         </section>
         {!pilotLayout && <p class="game-file-summary">{entry.data.summary}</p>}
@@ -398,8 +399,8 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       <div><p class="eyebrow">資料來源</p><h2 id="source-title">資料來源與可信度</h2>{entry.data.lastVerifiedAt && <p>最後核對日期 <strong>{formatDate(entry.data.lastVerifiedAt)}</strong></p>}{dataMethodology && <a class="data-methodology-link" href={dataMethodology.url} data-methodology-entry="game-detail">資料說明 →</a>}</div>
       <ul>
         {metricEvidence.map((evidence) => <li><MetricEvidenceSummary evidence={evidence} record /></li>)}
-        {officialSources.map((source) => <li><a href={source.url} rel="nofollow">{source.label} ↗</a><small>核對 {formatDate(source.checkedAt)}</small></li>)}
-        {entry.data.image && isProviderOfficialLink(entry.data.image.sourceUrl) && <li><a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a><small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
+        {officialSources.map((source) => <li>{isKnownDeadExternalLink(source.url) ? <span>{source.label}</span> : <a href={source.url} rel="nofollow">{source.label} ↗</a>}<small>核對 {formatDate(source.checkedAt)}</small></li>)}
+        {entry.data.image && isProviderOfficialLink(entry.data.image.sourceUrl) && <li>{isKnownDeadExternalLink(entry.data.image.sourceUrl) ? <span>圖片來源</span> : <a href={entry.data.image.sourceUrl} rel="nofollow">圖片來源 ↗</a>}<small>取得 {formatDate(entry.data.image.retrievedAt)}</small></li>}
         {!pilotLayout && officialDemo && <li><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoAccessLabel} ↗</a><small>核對 {formatDate(officialDemo.checkedAt)}</small></li>}
       </ul>
     </section>}

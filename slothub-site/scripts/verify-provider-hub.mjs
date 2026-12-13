@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeHTML } from 'entities';
 import { parse } from 'yaml';
+import { isKnownDeadExternalLink } from '../src/lib/dead-external-links.mjs';
 import { buildProviderHubIndex, buildProviderHubProjection, PROVIDER_COVERAGE_KEYS } from '../src/lib/provider-hub.mjs';
 import { buildRecordedRtpPresentation, formatRecordedRtp } from '../src/lib/game-detail-presentation.mjs';
 import { emptyExplorerState, filterAndSortGames, parseExplorerState } from '../src/lib/game-explorer-state.mjs';
@@ -94,7 +96,14 @@ for (const item of index) {
   assert.ok(detailHtml.includes(`/games/?provider=${item.providerSlug}`), `${item.providerSlug}: exact Provider CTA missing`);
   assert.ok(detailHtml.includes('Provider 資料更新：'), `${item.providerSlug}: update label missing`);
   if (item.provider.source) {
-    assert.ok(detailHtml.includes(item.provider.source.url.replaceAll('&', '&amp;')), item.providerSlug + ': Provider source missing');
+    const { url, label } = item.provider.source;
+    const href = 'href="' + url.replaceAll('&', '&amp;') + '"';
+    if (isKnownDeadExternalLink(url)) {
+      assert.ok(!detailHtml.includes(href), item.providerSlug + ': expired Provider source still linked');
+      assert.ok(decodeHTML(detailHtml).includes(label), item.providerSlug + ': historical Provider source label missing');
+    } else {
+      assert.ok(detailHtml.includes(href), item.providerSlug + ': Provider source missing');
+    }
   }
   if (item.provider.officialUrl === '') {
     assert.ok(/<span class="provider-primary-link"[^>]*>此工作室未設官網<\/span>/.test(detailHtml), item.providerSlug + ': missing official URL placeholder');

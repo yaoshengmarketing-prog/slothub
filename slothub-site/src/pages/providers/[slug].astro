@@ -1,6 +1,7 @@
 ---
 import PublicImage from "../../components/PublicImage.astro";
 import { getCollection } from 'astro:content';
+import { isKnownDeadExternalLink } from '../../lib/dead-external-links.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubProjection } from '../../lib/provider-hub.mjs';
 import { buildRecordedRtpPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
@@ -198,8 +199,8 @@ const schema = {
       <h2 id="provider-sources-title">Provider 資料來源</h2>
       <ul>
         {provider.officialUrl && <li><a href={provider.officialUrl} rel="nofollow">官方網站 ↗</a></li>}
-        {provider.source && <li><a href={provider.source.url} rel="nofollow">{provider.source.label} ↗</a></li>}
-        {provider.logo && <li><a href={provider.logo.sourceUrl} rel="nofollow">Logo 來源 ↗</a>（取得日期 {provider.logo.retrievedAt.toISOString().slice(0, 10)}）</li>}
+        {provider.source && <li>{isKnownDeadExternalLink(provider.source.url) ? <span>{provider.source.label}</span> : <a href={provider.source.url} rel="nofollow">{provider.source.label} ↗</a>}</li>}
+        {provider.logo && <li>{isKnownDeadExternalLink(provider.logo.sourceUrl) ? <span>Logo 來源</span> : <a href={provider.logo.sourceUrl} rel="nofollow">Logo 來源 ↗</a>}（取得日期 {provider.logo.retrievedAt.toISOString().slice(0, 10)}）</li>}
       </ul>
       <p><strong>Provider 資料更新：</strong>{updatedDate}</p>
       <p class="provider-source-note">此日期代表本站 Provider 資料紀錄的更新時間，不代表官方網站所有資訊均在當日發布。個別遊戲的來源與核對日期仍以各 Game detail 為準。</p>

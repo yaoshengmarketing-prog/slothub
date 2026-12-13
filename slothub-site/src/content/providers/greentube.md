@@ -13,6 +13,6 @@ gameTypes: [slots, table, video-poker, video-bingo]
 summary: Greentube 是 NOVOMATIC 的數位遊戲與娛樂部門，開發及發行老虎機、桌上遊戲、Video Poker 與 Video Bingo 等內容。
 officialUrl: https://www.greentube.com/
 status: published
-source: { label: Greentube 官方遊戲入口, url: https://www.greentube.com/products-and-services/slot-games/, checkedAt: 2026-09-17 }
+source: { label: Greentube 官方老虎機目錄, url: https://www.greentube.com/game-type/slot-games/, checkedAt: 2026-12-13 }
 updatedAt: 2026-09-17
 ---
