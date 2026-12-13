@@ -1,0 +1,50 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { volatilityLabels } from '../lib/taxonomy';
+import { waveMultiplierLabel, waveRtpLabel } from '../lib/wave-game-labels';
+
+interface Props {
+  game: CollectionEntry<'games'>['data'];
+  officialDemoUrl?: string;
+}
+const { game, officialDemoUrl } = Astro.props;
+const scale = ['low', 'medium', 'medium-high', 'high', 'very-high'];
+const volatility = game.volatilityNormalized ?? game.volatility;
+const level = volatility ? scale.indexOf(volatility) + 1 : 0;
+const maxWin = game.maxWinMultiplier === undefined ? undefined : waveMultiplierLabel(game.maxWinMultiplier);
+const canBuy = game.bonusBuy === true || game.features.includes('bonus-buy');
+const restricted = game.demo?.status === 'login-required' || game.demo?.status === 'access-restricted';
+const variants = [...new Set(game.rtpVariants)].sort((a, b) => a - b);
+const multi = variants.length > 1;
+const rtp = multi
+  ? `${waveRtpLabel(variants[0])}～${waveRtpLabel(variants.at(-1))}`
+  : waveRtpLabel(game.rtp ?? variants[0]);
+---
+<dl class="wave-specs" aria-label="遊戲規格一覽">
+  <div>
+    <dt>波動度</dt>
+    <dd class:list={{ 'wave-unknown': !level }}>
+      {level && volatility ? `${volatilityLabels[volatility]}波動` : '未公開'}
+      {level > 0 && <span class="wave-volatility" aria-hidden="true">{scale.map((_, index) => <i class:list={{ 'is-filled': index < level }}></i>)}</span>}
+    </dd>
+  </div>
+  <div>
+    <dt>最高倍數</dt>
+    <dd class:list={{ 'wave-unknown': !maxWin }}>{maxWin ? <span class="wave-multiplier">{maxWin}</span> : '未公開'}</dd>
+  </div>
+  <div>
+    <dt>買免費遊戲</dt>
+    <dd class:list={{ 'wave-unknown': !canBuy && game.bonusBuy !== false }}>{canBuy ? '可直接購買' : game.bonusBuy === false ? '不能購買' : '未公開'}</dd>
+  </div>
+  <div>
+    <dt>原廠試玩</dt>
+    <dd class:list={{ 'wave-unknown': !officialDemoUrl && !restricted }}>
+      {officialDemoUrl ? <a class="wave-demo-link" href={officialDemoUrl} target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩</a> : restricted ? '未提供原廠試玩' : '未公開'}
+      {officialDemoUrl && game.demo?.accessType === 'official-game-page' && <small>前往原廠遊戲介紹頁</small>}
+    </dd>
+  </div>
+  <div>
+    <dt>玩家回報率</dt>
+    <dd class:list={{ 'wave-unknown': !rtp }}>{rtp ?? '未公開'}{multi && <small>多個版本</small>}</dd>
+  </div>
+</dl>

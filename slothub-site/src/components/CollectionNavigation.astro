@@ -1,0 +1,16 @@
+---
+import { collections, index } from '../lib/wave4-copy.json';
+import { collectionPath, collectionSlugs, type CollectionSlug } from '../lib/wave4-paths';
+import { calculator, finder, vs } from '../lib/wave3-copy.json';
+
+interface Props { current?: CollectionSlug }
+const { current } = Astro.props;
+---
+<nav class="w4-pills" aria-label={index.breadcrumbSection}>
+  {current ? <>
+    <a href={index.path}>{index.breadcrumbSection}</a>
+    {collectionSlugs.map((slug) => <a href={collectionPath(slug)} aria-current={current === slug ? 'page' : undefined}>{collections[slug].pillLabel}</a>)}
+  </> : <a href={vs.indexPath}>熱門遊戲對決</a>}
+  <a href={finder.path}>{index.toolsPill}</a>
+  {current === 'bonus-buy' && <a href={calculator.path}>{collections['bonus-buy'].toolLink}</a>}
+</nav>

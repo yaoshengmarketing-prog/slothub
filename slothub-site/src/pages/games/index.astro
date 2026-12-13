@@ -2,6 +2,8 @@
 import PublicImage from "../../components/PublicImage.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GameExplorer from '../../components/GameExplorer';
+import LuckyPicker from '../../components/LuckyPicker';
+import { buildLuckyPickerPool } from '../../lib/lucky-picker-pool';
 import GuidedExplorerPilot from '../../components/GuidedExplorerPilot';
 import { loadPublishedGameCatalog } from '../../lib/game-catalog';
 import { createGuideRelationshipIndex, explorerGuideLinks } from '../../lib/guide-relationship-catalog';
@@ -13,6 +15,7 @@ import { winMechanismLabels } from '../../lib/taxonomy';
 import { getCollection } from 'astro:content';
 
 const { games } = await loadPublishedGameCatalog({ includeImageDimensions: true });
+const luckyPool = await buildLuckyPickerPool(games);
 const providerCount = new Set(games.map((game) => game.provider)).size;
 const relationships = createGuideRelationshipIndex(await getCollection('guides'), games);
 const relationshipLinks = explorerGuideLinks(relationships);
@@ -36,6 +39,8 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
     <p>目前收錄 {games.length} 款遊戲、{providerCount} 家廠商。</p>
     <nav class="games-v3-mode-links" aria-label="選擇找遊戲方式"><a href="#guided-explorer">從玩法開始</a><a href="#full-explorer">直接調整完整條件</a></nav>
   </section>
+
+  <div class="shell wave-picker-shell"><LuckyPicker pool={luckyPool} client:visible /></div>
 
   <section class="games-recent-verified shell" aria-labelledby="recently-verified-title">
     <header class="games-v3-section-head">

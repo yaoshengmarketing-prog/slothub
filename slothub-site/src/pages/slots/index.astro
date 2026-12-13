@@ -8,6 +8,7 @@ import { createGuideRelationshipIndex, conceptExplorerUrl, relationshipLabel } f
 import { buildGuideReadingSections, GUIDE_READING_PATHS } from '../../lib/guide-reading-path.mjs';
 import CascadingDemo from '../../components/CascadingDemo.astro';
 import PayoutMechanismDemo from '../../components/PayoutMechanismDemo.astro';
+import MechanismLab from '../../components/MechanismLab';
 
 const catalog = await loadPublishedGameCatalog();
 const games = catalog.games.filter((game) => game.primaryType === 'slots');
@@ -95,7 +96,23 @@ const dataTopics = dataTopicDefinitions.flatMap((definition) => {
       <a href="#mechanisms">看懂賠付方式</a>
       <a href="#features">看懂遊戲功能</a>
       <a href="#data-topics">看懂核心資料</a>
+      <a href="#mechanism-lab">動手玩玩法</a>
+      <a href="/guide/#screen-anatomy">看懂遊戲畫面</a>
     </nav>
+  </section>
+
+  <section class="wave-diagram-section shell" id="mechanism-lab" aria-labelledby="mechanism-lab-title">
+    <header class="wave-diagram-heading">
+      <p class="eyebrow">動態玩法教學圖解</p>
+      <h2 id="mechanism-lab-title">三個動手玩的玩法小實驗</h2>
+      <p>點一下看看得獎怎麼算、連續消除的倍數怎麼疊，以及鎖定重轉為什麼會重置次數。以下都是固定劇本的教學示意，與實際下注或結果預測無關。</p>
+    </header>
+    <MechanismLab client:visible />
+    <p class="wave-diagram-footer">通用概念示意，非任何特定遊戲的實際畫面；各款遊戲的規則與數字都不同，請以該款遊戲內的規則說明為準。</p>
+    <noscript><style is:inline>
+      #mechanism-lab [data-lab-controls] { display: none; }
+      #mechanism-lab .wave-lab-panel[hidden] { display: grid; margin-top: 28px; }
+    </style></noscript>
   </section>
 
   <section class="slots-hub-section slots-types shell" aria-labelledby="slots-types-title">

@@ -1,0 +1,7 @@
+---
+interface Props { slug: string; compact?: boolean; addLabel?: string; removeLabel?: string }
+const { slug, compact, addLabel, removeLabel } = Astro.props;
+---
+<button type="button" class:list={['wave-favorite', { 'wave-favorite-compact': compact }]} data-favorite-slug={slug} data-favorite-add={addLabel} data-favorite-remove={removeLabel} aria-label={addLabel ?? '收藏'} aria-pressed="false">
+  <span class="wave-heart" aria-hidden="true"><span class="wave-heart-unsaved">♡</span><span class="wave-heart-saved">♥</span></span><span data-favorite-label>{addLabel ?? '收藏'}</span>
+</button>

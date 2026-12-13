@@ -158,7 +158,7 @@ export function toGameSearchItem(game: GameCatalogItem): SearchItem {
   return {
     slug: game.slug,
     title: game.name,
-    secondaryTitle: game.displayNameZhHant ? game.originalName : undefined,
+    secondaryTitle: game.name !== game.originalName ? game.originalName : undefined,
     description: game.summary,
     kind: '遊戲',
     url: game.url,

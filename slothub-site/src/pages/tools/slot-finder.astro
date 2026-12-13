@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SlotFinder from '../../components/SlotFinder';
+import { coverExists, loadWaveGames, waveCover } from '../../lib/wave3-catalog';
+import { boardOptions } from '../../lib/slot-finder.mjs';
+import { hasCoreData, hasOfficialDemo, mechanismText } from '../../lib/wave3-game-data.mjs';
+import { finder, finderResults } from '../../lib/wave3-copy.json';
+
+const pool = await Promise.all((await loadWaveGames()).filter((game) => hasCoreData(game) && coverExists(game))
+  .map(async (game) => ({
+    slug: game.slug,
+    name: game.name,
+    provider: game.providerName,
+    cover: await waveCover(game),
+    rtp: game.rtp!,
+    volatility: game.volatilityNormalized!,
+    max: game.maxWinMultiplier!,
+    mechanism: mechanismText(game),
+    boards: boardOptions(game),
+    buy: game.bonusBuy === true,
+    demo: hasOfficialDemo(game),
+    hotRank: game.hotRank,
+  })));
+---
+<BaseLayout title="30 秒找下一款｜老虎機遊戲配對精靈｜Slot Hub"
+  description="回答四道題，依偏好的波動度、盤面、免費遊戲購買功能與原廠試玩入口配對已收錄的老虎機遊戲。"
+  canonicalPath={finder.path} schema={{ name: finder.title }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}>
+  <section class="shell w3-finder-page">
+    <a class="w3-finder-return" href="/tools/">返回工具總覽</a>
+    <h1>{finder.title}</h1>
+    <p class="w3-finder-intro">{finder.intro}</p>
+    <SlotFinder client:visible pool={pool} />
+    <noscript><p>{finderResults.noscript} <a class="w3-finder-return" href="/games/">{finderResults.noscriptLink}</a></p></noscript>
+    <p class="w3-finder-note">{finder.disclaimer}</p>
+  </section>
+</BaseLayout>
