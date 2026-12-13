@@ -1,0 +1,184 @@
+---
+---
+<dialog class="wave-list" id="favorites-drawer" aria-labelledby="favorites-title">
+  <header class="wave-list-header">
+    <h2 id="favorites-title">我的清單</h2>
+    <form method="dialog"><button type="submit" class="wave-close" aria-label="關閉清單" autofocus>×</button></form>
+  </header>
+  <div class="wave-list-content">
+    <p data-storage-warning hidden role="status">這個瀏覽器無法儲存清單，關閉頁面後收藏不會保留。</p>
+    <p data-list-status role="status" hidden></p>
+    <p data-list-empty hidden>還沒有收藏的遊戲，看到喜歡的按愛心就會存在這台裝置上。</p>
+    <ul class="wave-list-games" data-list-saved aria-label="我的清單"></ul>
+    <section aria-labelledby="favorites-recent-title">
+      <h3 id="favorites-recent-title">最近看過</h3>
+      <p data-recent-empty hidden>還沒有瀏覽紀錄。</p>
+      <ul class="wave-list-games" data-list-recent></ul>
+    </section>
+  </div>
+  <div class="wave-list-footer">
+    <p id="favorites-compare-hint">勾選 2 到 3 款即可並排比較</p>
+    <div>
+      <button class="button secondary" type="button" data-list-clear disabled>全部清除</button>
+      <button class="button primary" type="button" data-list-compare aria-describedby="favorites-compare-hint" disabled>送去並排比較</button>
+    </div>
+  </div>
+</dialog>
+<script>
+  import type { SearchItem } from '../lib/search.js';
+  import { COMPARE_STORAGE_KEY, compareStateUrl, normalizeCompareSlugs } from '../lib/core-flow-state.mjs';
+  import { clearFavorites, favoritesStorageFailed, getFavorites, getRecent, recordRecent, removeFavorite, subscribeFavorites, toggleFavorite } from '../lib/favorites.mjs';
+
+  const drawer = document.querySelector<HTMLDialogElement>('#favorites-drawer')!;
+  const opener = document.querySelector<HTMLButtonElement>('[data-list-open]')!;
+  const count = opener.querySelector<HTMLElement>('[data-favorites-count]')!;
+  const status = drawer.querySelector<HTMLElement>('[data-list-status]')!;
+  const savedRows = drawer.querySelector<HTMLUListElement>('[data-list-saved]')!;
+  const recentRows = drawer.querySelector<HTMLUListElement>('[data-list-recent]')!;
+  const clear = drawer.querySelector<HTMLButtonElement>('[data-list-clear]')!;
+  const compare = drawer.querySelector<HTMLButtonElement>('[data-list-compare]')!;
+  const close = drawer.querySelector<HTMLButtonElement>('.wave-close')!;
+  const checked = new Set<string>();
+  let catalog: Map<string, SearchItem> | undefined;
+  let loading = false;
+
+  function updateSelection() {
+    compare.disabled = checked.size < 2;
+    savedRows.querySelectorAll<HTMLInputElement>('input').forEach((box) => {
+      box.checked = checked.has(box.value);
+      box.disabled = !box.checked && checked.size >= 3;
+    });
+  }
+
+  function createRow(game: SearchItem, editable: boolean) {
+    const row = document.createElement('li');
+    row.dataset.slug = game.slug;
+    if (editable) {
+      const label = document.createElement('label');
+      const box = document.createElement('input');
+      box.type = 'checkbox';
+      box.value = game.slug;
+      box.setAttribute('aria-label', `勾選 ${game.title}（${game.providerName ?? ''}）`);
+      box.addEventListener('change', () => {
+        if (box.checked) checked.add(game.slug);
+        else checked.delete(game.slug);
+        updateSelection();
+      });
+      label.append(box);
+      row.append(label);
+    }
+    const link = document.createElement('a');
+    link.href = game.url;
+    if (game.imageSrc) {
+      const image = document.createElement('img');
+      image.src = game.imageSrc;
+      image.alt = '';
+      image.loading = 'lazy';
+      image.width = image.height = 48;
+      link.append(image);
+    }
+    const identity = document.createElement('span');
+    const name = document.createElement('strong');
+    name.textContent = game.title;
+    const provider = document.createElement('small');
+    provider.textContent = game.providerName ?? '';
+    identity.append(name, provider);
+    link.append(identity);
+    row.append(link);
+    if (editable) {
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = '移除';
+      remove.setAttribute('aria-label', `移除 ${game.title}（${game.providerName ?? ''}）`);
+      remove.addEventListener('click', () => removeFavorite(game.slug));
+      row.append(remove);
+    }
+    return row;
+  }
+
+  function renderRows() {
+    drawer.querySelector<HTMLElement>('[data-storage-warning]')!.hidden = !favoritesStorageFailed();
+    clear.disabled = getFavorites().length === 0;
+    if (!catalog) return;
+    const previous = document.activeElement as HTMLElement | null;
+    const previousRow = previous?.closest<HTMLElement>('li[data-slug]');
+    const saved = getFavorites().flatMap((slug) => catalog!.get(slug) ?? []);
+    const recent = getRecent().flatMap((slug) => catalog!.get(slug) ?? []);
+    for (const slug of checked) if (!saved.some((game) => game.slug === slug)) checked.delete(slug);
+    savedRows.replaceChildren(...saved.map((game) => createRow(game, true)));
+    recentRows.replaceChildren(...recent.map((game) => createRow(game, false)));
+    drawer.querySelector<HTMLElement>('[data-list-empty]')!.hidden = saved.length > 0;
+    drawer.querySelector<HTMLElement>('[data-recent-empty]')!.hidden = recent.length > 0;
+    updateSelection();
+    if (previousRow) {
+      const list = previousRow.querySelector('input') ? savedRows : recentRows;
+      const row = [...list.children].find((item) => (item as HTMLElement).dataset.slug === previousRow.dataset.slug);
+      (row?.querySelector<HTMLElement>(previous!.tagName) ?? list.querySelector<HTMLElement>('a') ?? close).focus();
+    }
+  }
+
+  function paint() {
+    const saved = new Set(getFavorites());
+    count.textContent = String(saved.size);
+    document.querySelectorAll<HTMLButtonElement>('[data-favorite-slug]').forEach((button) => {
+      const selected = saved.has(button.dataset.favoriteSlug ?? '');
+      const label = selected ? '已收藏' : '收藏';
+      button.setAttribute('aria-pressed', String(selected));
+      button.setAttribute('aria-label', label);
+      button.querySelector('[data-favorite-label]')!.textContent = label;
+    });
+    if (drawer.open) renderRows();
+  }
+
+  opener.addEventListener('click', async () => {
+    drawer.showModal();
+    renderRows();
+    if (catalog || loading) return;
+    loading = true;
+    status.hidden = false;
+    status.textContent = '正在載入遊戲資料…';
+    try {
+      const response = await fetch('/search-catalog.json');
+      if (!response.ok) throw new Error(String(response.status));
+      const items: SearchItem[] = await response.json();
+      catalog = new Map(items.filter((game) => game.kind === '遊戲').map((game) => [game.slug, game]));
+      status.hidden = true;
+      if (drawer.open) renderRows();
+    } catch {
+      status.textContent = '暫時無法載入遊戲資料，關閉清單後可重新開啟。';
+    } finally {
+      loading = false;
+    }
+  });
+  drawer.addEventListener('close', () => {
+    checked.clear();
+    opener.focus();
+  });
+  clear.addEventListener('click', () => {
+    clearFavorites();
+    close.focus();
+  });
+  compare.addEventListener('click', () => {
+    if (!catalog) return;
+    const slugs = normalizeCompareSlugs([...checked], [...catalog.keys()]);
+    if (slugs.length < 2) return;
+    try {
+      localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(slugs));
+    } catch {
+      // The comparison URL also carries the selected games.
+    }
+    window.dispatchEvent(new Event('slothub:compare'));
+    location.assign(compareStateUrl(slugs));
+  });
+  document.addEventListener('click', (event) => {
+    const button = (event.target as Element).closest<HTMLButtonElement>('[data-favorite-slug]');
+    if (button?.dataset.favoriteSlug) toggleFavorite(button.dataset.favoriteSlug);
+  });
+  subscribeFavorites(paint);
+  const slug = document.querySelector<HTMLElement>('[data-recent-game]')?.dataset.recentGame;
+  if (slug) recordRecent(slug);
+  else paint();
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted && slug) recordRecent(slug);
+  });
+</script>

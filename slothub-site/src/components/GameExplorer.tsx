@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import FavoriteToggle from './FavoriteToggle';
 import type { ReactNode } from 'react';
 import { buildRecordedRtpPresentation, formatRecordedRtp, RTP_FILTER_NOTE, RTP_USAGE_NOTE } from '../lib/game-detail-presentation.mjs';
 import type { GameCatalogItem } from '../lib/game-catalog';
@@ -24,7 +25,8 @@ const FEATURE_ENGLISH: Record<string, string> = {
 };
 
 function load(valid: string[]) {
-  return readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid);
+  try { return readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid); }
+  catch { return undefined; }
 }
 
 function formatMultiplier(value: number) { return `${value.toLocaleString('en-US')}×`; }
@@ -32,12 +34,24 @@ function formatMultiplier(value: number) { return `${value.toLocaleString('en-US
 export function useCompare(valid: string[]) {
   const [selected, setSelected] = useState<string[]>([]);
   useEffect(() => {
-    setSelected(load(valid));
-    const sync = () => setSelected(load(valid));
+    const sync = () => {
+      const stored = load(valid);
+      if (stored) setSelected(stored);
+    };
+    sync();
     addEventListener('storage', sync); addEventListener('slothub:compare', sync);
     return () => { removeEventListener('storage', sync); removeEventListener('slothub:compare', sync); };
   }, [valid.join('|')]);
-  const save = (next: string[]) => { const clean = normalizeCompareSlugs(next, valid); localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(clean)); setSelected(clean); dispatchEvent(new Event('slothub:compare')); };
+  const save = (next: string[]) => {
+    const clean = normalizeCompareSlugs(next, valid);
+    try {
+      localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(clean));
+      dispatchEvent(new Event('slothub:compare'));
+    } catch {
+      // Keep this island usable when browser storage is blocked.
+    }
+    setSelected(clean);
+  };
   return { selected, toggle: (slug: string) => save(selected.includes(slug) ? selected.filter((item) => item !== slug) : selected.length < 3 ? [...selected, slug] : selected), remove: (slug: string) => save(selected.filter((item) => item !== slug)), clear: () => save([]) };
 }
 
@@ -214,7 +228,7 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
         game.volatilityNormalized ? { label: '波動度', value: volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized } : undefined,
         game.maxWinMultiplier !== undefined ? { label: '最高倍數', value: formatMultiplier(game.maxWinMultiplier) } : undefined,
       ].filter(Boolean) as { label: string; value: ReactNode; note?: string }[];
-      return <article className="game-card" key={game.slug}><a className="game-art" href={game.url} aria-label={`查看 ${game.name}`} onClick={flushPendingQuery}>{game.image ? <img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} loading="lazy" /> : <b>{game.name.slice(0, 1)}</b>}<small>{game.providerName}</small></a><div className="game-card-body"><p>{game.providerName}</p><h3><a href={game.url} onClick={flushPendingQuery}>{game.name}</a>{game.displayNameZhHant && <small>{game.originalName}</small>}</h3>{metrics.length > 0 && <dl className="game-metrics">{metrics.map((metric) => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}{metric.note && <small>{metric.note}</small>}</dd></div>)}</dl>}{game.mechanismLabel && <div className="game-mechanism"><span>賠付機制</span><b>{game.mechanismLabel}</b></div>}<button className={compare.selected.includes(game.slug) ? 'compare-add active' : 'compare-add'} onClick={() => compare.toggle(game.slug)} disabled={!compare.selected.includes(game.slug) && compare.selected.length >= 3}>{compare.selected.includes(game.slug) ? '✓ 已加入比較' : '＋ 加入比較'}</button></div></article>;
+      return <article className="game-card" key={game.slug}><a className="game-art" href={game.url} aria-label={`查看 ${game.name}`} onClick={flushPendingQuery}>{game.image ? <img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} loading="lazy" /> : <b>{game.name.slice(0, 1)}</b>}<small>{game.providerName}</small></a><div className="game-card-body"><p>{game.providerName}</p><h3><a href={game.url} onClick={flushPendingQuery}>{game.name}</a>{game.displayNameZhHant && <small>{game.originalName}</small>}</h3>{metrics.length > 0 && <dl className="game-metrics">{metrics.map((metric) => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}{metric.note && <small>{metric.note}</small>}</dd></div>)}</dl>}{game.mechanismLabel && <div className="game-mechanism"><span>賠付機制</span><b>{game.mechanismLabel}</b></div>}<div className="wave-card-actions"><FavoriteToggle slug={game.slug} /><button className={compare.selected.includes(game.slug) ? 'compare-add active' : 'compare-add'} onClick={() => compare.toggle(game.slug)} disabled={!compare.selected.includes(game.slug) && compare.selected.length >= 3}>{compare.selected.includes(game.slug) ? '✓ 已加入比較' : '＋ 加入比較'}</button></div></div></article>;
     })}</div>
     {urlState && filtered.length > 0 && <div className="explorer-pagination">
       <p>顯示第 {pagination.start + 1}–{pagination.start + shown.length} 款，共 {filtered.length} 款</p>

@@ -158,6 +158,10 @@ for (const { slug, data } of published) {
   assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
   assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
   assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
+  const dashboard = html.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  assert.ok(dashboard, slug + ': missing spec dashboard');
+  const dashboardEntry = dashboard.match(/<a class="wave-demo-link" href="([^"]+)" target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩<\/a>/)?.[1];
+  assert.equal(dashboardEntry && decodeHTMLAttribute(dashboardEntry), directDemo || intro ? demo.url : undefined, slug + ': dashboard must link only to the verified official destination');
   if (directDemo || intro) {
     const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
     assert.ok(hero.includes(label), slug + ': missing official entry label');
@@ -230,7 +234,11 @@ for (const [slug, value] of [
   const rtpRow = html.match(/<dt>已收錄 RTP 數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
   assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
-assert.doesNotMatch(bigBassHtml, /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+const bigBassDashboard = bigBassHtml.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)[0];
+assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+for (const label of ['波動度', '最高倍數', '買免費遊戲']) {
+  assert.match(bigBassDashboard, new RegExp(`<dt>${label}</dt>\\s*<dd class="wave-unknown">\\s*未公開\\s*</dd>`));
+}
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
 const mahjongTrigger = published.find((record) => record.slug === 'mahjong-ways')?.data.freeGameTrigger?.trim();
 assert.ok(mahjongTrigger, 'Mahjong Ways must carry the recorded official free-game rule');

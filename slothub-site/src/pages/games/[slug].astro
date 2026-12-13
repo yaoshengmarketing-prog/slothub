@@ -3,11 +3,14 @@ import PublicImage from "../../components/PublicImage.astro";
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../../components/AddCompareButton';
+import FavoriteButton from '../../components/FavoriteButton.astro';
+import GameSpecDashboard from '../../components/GameSpecDashboard.astro';
 import { SITE } from '../../consts';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
 import { buildSimilarPlayPresentation } from '../../lib/similar-play.mjs';
+import { waveFeatureLabel, waveMechanismLabel, waveMultiplierLabel, waveRtpLabel } from '../../lib/wave-game-labels';
 import { buildGameDetailPresentation, formatRecordedRtp, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../../lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature } from '../../lib/game-detail-display.mjs';
 import { compareGridLabel } from '../../lib/compare-presentation.mjs';
@@ -21,19 +24,36 @@ import DenshoMultiplierStoryboard from '../../components/DenshoMultiplierStorybo
 
 export async function getStaticPaths() {
   const games = (await getCollection('games')).filter((game) => game.data.status === 'published');
-  return games.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const providers = new Map((await getCollection('providers')).map((provider) => [provider.id, provider.data.name]));
+  const candidates = games.map(({ id, data }) => ({
+    slug: id,
+    status: data.status,
+    name: data.displayNameZhHant ?? data.originalName ?? data.name,
+    provider: data.provider,
+    providerName: providers.get(data.provider),
+    image: data.image,
+    seriesId: data.seriesId,
+    winMechanism: data.winMechanism,
+    winCount: data.winCount,
+    features: data.features,
+    volatility: data.volatilityNormalized ?? data.volatility,
+    maxWinMultiplier: data.maxWinMultiplier,
+    rtp: data.rtp,
+  }));
+  return games.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry, similarPlay: buildSimilarPlayPresentation(entry.id, candidates) },
+  }));
 }
 
-const { entry } = Astro.props;
+const { entry, similarPlay } = Astro.props;
 const providers = await getCollection('providers');
-const gameEntries = await getCollection('games');
-const allGames = gameEntries.filter((game) => game.data.status === 'published');
+const allGames = (await getCollection('games')).filter((game) => game.data.status === 'published');
 const provider = providers.find((item) => item.id === entry.data.provider);
 const isCatalogOverlap = entry.data.provider === 'bng-3-oaks-catalog';
 const catalogOverlapBody = isCatalogOverlap ? await render(entry) : null;
 const pilotLayout = entry.data.pilotLayout === true;
 const pilotBody = pilotLayout ? await render(entry) : null;
-const providerNames = new Map(providers.map((item) => [item.id, item.data.name]));
 const relationshipIndex = await loadGuideRelationshipIndex();
 const dataMethodology = await loadPublishedDataMethodologyEntry();
 const knowledgePresentation = buildGameDetailKnowledgePresentation(
@@ -84,13 +104,17 @@ const formatWinCount = (value: number | undefined, mechanismValue: string | unde
 const winCountDisplay = formatWinCount(presentation.full.winCount, presentation.full.winMechanism);
 
 const explicitRelated = entry.data.relatedGames
-  .map((slug) => allGames.find((game) => game.id === slug))
-  .filter(Boolean);
+  .flatMap((slug) => allGames.find((game) => game.id === slug && game.id !== entry.id) ?? []);
 const sameSeries = entry.data.seriesId
   ? allGames.filter((game) => game.id !== entry.id && game.data.seriesId === entry.data.seriesId)
   : [];
 const seriesGames = [...explicitRelated, ...sameSeries]
-  .filter((game, index, games) => game && games.findIndex((item) => item?.id === game.id) === index);
+  .filter((game, index, games) => games.findIndex((item) => item.id === game.id) === index);
+const switcherGames = [entry, ...seriesGames].sort((a, b) =>
+  (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
+const differs = (left?: number, right?: number) => left !== undefined && right !== undefined && left !== right;
+const hasMultipleVersions = new Set(entry.data.rtpVariants).size > 1 || sameSeries.some(({ data }) =>
+  differs(data.rtp, entry.data.rtp) || differs(data.maxWinMultiplier, entry.data.maxWinMultiplier));
 const heroStats = [
   { label: 'RTP', value: presentation.quick.rtp.values.map(formatRecordedRtp).join('／') },
   { label: '波動度', value: volatility ?? originalVolatility },
@@ -169,23 +193,24 @@ const relatedGuides = [
   ...volatilityGuides.map((match) => ({ match, placement: 'related-volatility' })),
 ];
 const featureGuideOverflow = knowledgePresentation.featureGuides.overflow;
-const similarPlay = buildSimilarPlayPresentation(entry.id, gameEntries.map((item) => ({
-  slug: item.id,
-  status: item.data.status,
-  name: item.data.displayNameZhHant ?? item.data.originalName ?? item.data.name,
-  providerName: providerNames.get(item.data.provider) ?? item.data.provider,
-  image: item.data.image ? { src: item.data.image.src, alt: item.data.image.alt } : undefined,
-  winMechanism: item.data.winMechanism,
-  winCount: item.data.winCount,
-  features: item.data.features,
-})));
 const similarMechanismLabel = similarPlay.mechanism ? winMechanismLabels[similarPlay.mechanism] ?? similarPlay.mechanism : undefined;
 const similarExploreUrl = similarPlay.mechanism ? gamesIndexUrl({ mechanism: similarPlay.mechanism }) : undefined;
 const similarReasonLabel = (reason: { type: string; value: string | number }) => reason.type === 'win-count'
   ? entry.data.winMechanism === 'paylines'
-    ? `同為 ${Number(reason.value).toLocaleString()} 條賠線`
-    : `同為 ${Number(reason.value).toLocaleString()} 路`
-  : displayFeature(String(reason.value));
+    ? `${Number(reason.value).toLocaleString()} 條賠線`
+    : `${Number(reason.value).toLocaleString()} 種賠付組合`
+  : waveFeatureLabel(String(reason.value));
+const differenceLabels = {
+  maxWinMultiplier: '最高倍數', rtp: '玩家回報率', volatility: '波動度',
+  winMechanism: '賠付方式', winCount: '賠付組合數', provider: '廠商',
+};
+const differenceValue = (type: string, value: string | number) => {
+  if (type === 'maxWinMultiplier') return waveMultiplierLabel(Number(value));
+  if (type === 'rtp') return waveRtpLabel(Number(value));
+  if (type === 'volatility') return `${volatilityLabels[value]}波動`;
+  if (type === 'winMechanism') return waveMechanismLabel(String(value));
+  return value.toLocaleString('zh-TW');
+};
 
 const sources = entry.data.sources.length ? entry.data.sources : entry.data.source ? [entry.data.source] : [];
 const isProviderOfficialLink = (url: string) => {
@@ -233,10 +258,18 @@ const schema = {
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
 <BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
-  <article class="game-file-page shell">
+  <article class="game-file-page shell" data-recent-game={entry.id}>
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
 
     <header class="game-file-hero">
+      {seriesGames.length > 0 && <nav class="wave-series" aria-labelledby="series-switch-title">
+        <h2 id="series-switch-title">同系列版本</h2>
+        <ul>{switcherGames.map(({ id, data }) => <li>
+          <a href={gameUrl(id)} aria-current={id === entry.id ? 'page' : undefined}>
+            {data.displayNameZhHant ?? data.name}{data.installment && <small>{data.installment} 代</small>}
+          </a>
+        </li>)}</ul>
+      </nav>}
       <figure class="game-file-art">
         {entry.data.image ? <PublicImage src={entry.data.image.src} alt={entry.data.image.alt} /> : <div aria-hidden="true">{displayName.slice(0, 1)}</div>}
         <figcaption>{primaryTypeLabels[entry.data.primaryType] ?? entry.data.primaryType}</figcaption>
@@ -269,9 +302,12 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         {!pilotLayout && <p class="game-file-summary">{entry.data.summary}</p>}
         <div class="action-row">
           <AddCompareButton game={{ slug: entry.id }} allSlugs={allGames.map((item) => item.id)} client:load />
+          <FavoriteButton slug={entry.id} />
           <a class="button secondary" href="/compare/">查看比較頁</a>
         </div>
       </div>
+      <GameSpecDashboard game={entry.data} officialDemoUrl={officialDemo?.url} />
+      {hasMultipleVersions && <p class="wave-version-note" role="note">這款有多個版本，各版本的玩家回報率或最高倍數可能不同。進遊戲後打開規則頁（通常是「i」或選單裡的說明），確認你玩的是哪一個版本。</p>}
     </header>{pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
       <style is:inline>
         .game-pilot-body { max-width: 76ch; min-width: 0; margin-block: 2.5rem; line-height: 1.75; overflow-wrap: anywhere; }
@@ -365,16 +401,19 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         {seriesGames.map((item) => item && <a href={gameUrl(item.id)}>{item.data.image && <PublicImage src={item.data.image.src} alt="" loading="lazy" />}<span><strong>{item.data.displayNameZhHant ?? item.data.originalName ?? item.data.name}</strong>{item.data.displayNameZhHant && <small>{item.data.originalName ?? item.data.name}</small>}</span>{item.data.installment && <b>第 {item.data.installment} 代</b>}</a>)}
       </div></div>}
 
-      {similarPlay.items.length > 0 && similarMechanismLabel && <div class="game-similar-play" aria-labelledby="similar-play-title">
-        <div class="similar-play-subheading"><h3 id="similar-play-title">玩法相近</h3><p>依主要賠付機制整理，功能與規則可能不同。</p></div>
+      {similarPlay.items.length > 0 && <div class="game-similar-play" aria-labelledby="similar-play-title">
+        <div class="similar-play-subheading"><h3 id="similar-play-title">相似遊戲與下一款</h3><p>{similarMechanismLabel ? '依主要賠付機制整理，功能與規則可能不同。' : '功能與規則可能不同。'}{similarPlay.items.some((item) => item.match !== 'mechanism') && (similarMechanismLabel ? '也列出同系列或同廠商的遊戲。' : '從同系列或同廠商的遊戲繼續探索。')}</p></div>
         <ul class="similar-play-grid">
-          {similarPlay.items.map(({ game: item, reasons }) => <li><a href={gameUrl(item.slug)} data-similar-play-slug={item.slug}>
-            {item.image ? <PublicImage src={item.image.src} alt="" loading="lazy" /> : <span class="similar-play-placeholder" aria-hidden="true">{item.name.slice(0, 1)}</span>}
+          {similarPlay.items.map(({ game: item, reasons, match, difference }) => <li><a href={gameUrl(item.slug)} data-similar-play-slug={item.slug}>
+            <PublicImage src={item.image.src} alt="" loading="lazy" />
             <span class="similar-play-card-body">
               <span class="similar-play-identity"><strong>{item.name}</strong><small>{item.providerName}</small></span>
-              <span class="similar-play-reasons"><b>{similarMechanismLabel}</b>{reasons.map((reason: { type: string; value: string | number }) => <small>{similarReasonLabel(reason)}</small>)}</span>
+              <span class="wave-similar-facts">
+                <small>相同：{match === 'mechanism' && similarPlay.mechanism ? [waveMechanismLabel(similarPlay.mechanism), ...reasons.map(similarReasonLabel)].filter(Boolean).join('、') : match === 'series' ? '同系列' : '同廠商'}</small>
+                <small>不同：{differenceLabels[difference.type as keyof typeof differenceLabels]} {differenceValue(difference.type, difference.left)}／{differenceValue(difference.type, difference.right)}</small>
+              </span>
             </span>
-          </a></li>)}
+          </a><FavoriteButton slug={item.slug} /></li>)}
         </ul>
       </div>}
 
