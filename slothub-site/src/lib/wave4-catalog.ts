@@ -38,8 +38,36 @@ export function collectionDetails(slug: CollectionSlug, catalog: Awaited<ReturnT
   return { slug, count, families, copy, format, path: collectionPath(slug), games: catalog[slug] };
 }
 
-export function collectionPreviews(catalog: Awaited<ReturnType<typeof loadCollectionCatalog>>) {
-  return collectionSlugs.map((slug) => collectionDetails(slug, catalog));
+export function collectionPreviews(catalog: Awaited<ReturnType<typeof loadCollectionCatalog>>, coversPerCard: number) {
+  const used = new Set<string>();
+  // Catalog membership already requires an existing local cover.
+  const coverKey = (game: WaveGame) => game.image!.src.replace(/\.[^./]+$/, '');
+
+  return collectionSlugs.map((slug) => {
+    const details = collectionDetails(slug, catalog);
+    const previewGames: WaveGame[] = [];
+    for (const game of details.games) {
+      const key = coverKey(game);
+      if (used.has(key)) continue;
+      used.add(key);
+      previewGames.push(game);
+      if (previewGames.length === coversPerCard) break;
+    }
+
+    if (previewGames.length < coversPerCard) {
+      console.warn(`Collection ${slug}: found ${previewGames.length} unused covers for ${coversPerCard} preview slots`);
+      const selected = new Set(previewGames.map(coverKey));
+      for (const game of details.games) {
+        const key = coverKey(game);
+        if (selected.has(key)) continue;
+        selected.add(key);
+        previewGames.push(game);
+        if (previewGames.length === coversPerCard) break;
+      }
+    }
+
+    return { ...details, previewGames };
+  });
 }
 
 export async function packCollection(

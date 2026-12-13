@@ -15,7 +15,7 @@ import { providersIndexUrl, providerUrl } from '../lib/urls';
 interface Props { providers: CatalogProvider[] }
 const { providers } = Astro.props;
 const games = await loadWaveGames();
-const previews = collectionPreviews(await loadCollectionCatalog(games));
+const previews = collectionPreviews(await loadCollectionCatalog(games), 1);
 const matchups = resolveMatchups(games, coverExists);
 const featuredMatchups = [
   'storm-of-seth-vs-storm-of-seth-2-awakening',
@@ -28,6 +28,7 @@ const featuredMatchups = [
 });
 
 const counts = tally(games.map(({ provider }) => provider));
+const darkLogoBadges = new Set(['relax-gaming', 'atg-games']);
 const focus = providers.filter(({ id }) => id !== 'bng-3-oaks-catalog').map(({ id, data }) => {
   const src = data.logo?.src;
   const logo = src && /^\/assets\/providers\/[^/?#]+$/.test(src) && existsSync(`public${src}`) ? src : undefined;
@@ -71,8 +72,8 @@ const tools = [
       <a class="w4-home-more" href={index.path}>{collections.all}</a>
     </header>
     <div class="w4-home-themes">
-      {previews.map(({ slug, path, copy, games, count, families }) => <a href={path} class="w4-home-theme" data-w4-home-card={slug}>
-        <CollectionMosaic games={games.slice(0, 1)} layout="mini" />
+      {previews.map(({ slug, path, copy, previewGames, count, families }) => <a href={path} class="w4-home-theme" data-w4-home-card={slug}>
+        <CollectionMosaic games={previewGames} layout="mini" />
         <div><h3>{copy.title}</h3>
           <p data-w4-count={count} data-w4-families={families} data-w4-record>{fillCopy(families ? collections.cardSeriesCount : collections.cardCount, { count, families })}</p>
         </div>
@@ -88,7 +89,7 @@ const tools = [
     <ul class="w4-provider-grid">
       {focus.map(({ id, name, count, logo, monogram }) => <li>
         <a href={providerUrl(id)} class="w4-provider" data-w4-provider={id}>
-          <span class="w4-provider-mark" aria-hidden="true" data-w4-record>{logo
+          <span class:list={['w4-provider-mark', { 'w4-provider-mark--dark': logo && darkLogoBadges.has(id) }]} aria-hidden="true" data-w4-record>{logo
             ? <PublicImage src={logo} alt="" loading="lazy" />
             : <span>{monogram}</span>}</span>
           <span><strong data-w4-record>{name}</strong><span data-w4-count={count} data-w4-record>{fillCopy(providerCopy.count, { count })}</span></span>

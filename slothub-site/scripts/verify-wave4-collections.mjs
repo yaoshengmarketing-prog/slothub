@@ -192,6 +192,28 @@ function checkCovers(node, paths, lazy = false) {
     if (lazy) assert.equal(attr(image, 'loading'), 'lazy');
   }
 }
+function checkPreviewCovers(tiles, route, coversPerCard, lazy = false) {
+  const coverSlug = (src) => /^\/assets\/games\/([^/?#]+)\.[^./?#]+$/.exec(src)?.[1];
+  const pathsByCard = tiles.map((tile) => tags(tile, 'img').map((image) => attr(image, 'src')));
+  const coverSlugs = pathsByCard.flat().map((src) => coverSlug(src) ?? `invalid source (${src})`);
+  const summary = `${route} preview covers: ${coverSlugs.join(', ')}`;
+  for (const [index, paths] of pathsByCard.entries()) {
+    assert.equal(paths.length, coversPerCard, `${summary}; wrong cover count for ${slugs[index]}`);
+  }
+  assert.ok(pathsByCard.flat().every(coverSlug), `${summary}; expected local game covers`);
+  assert.equal(new Set(coverSlugs).size, slugs.length * coversPerCard, `${summary}; expected distinct cover slugs`);
+
+  const used = new Set();
+  for (const [index, tile] of tiles.entries()) {
+    const expected = pathsByCard[index].map(() => {
+      const game = groups[slugs[index]].find(({ image }) => !used.has(coverSlug(image.src)));
+      assert.ok(game, `${summary}; no unused cover in ${slugs[index]}`);
+      used.add(coverSlug(game.image.src));
+      return game.image.src;
+    });
+    checkCovers(tile, expected, lazy);
+  }
+}
 function checkCount(node, slug) {
   const [label] = marked(node, 'data-w4-count');
   const count = groups[slug].length;
@@ -233,9 +255,9 @@ for (const slug of [null, ...slugs]) {
   if (!slug) {
     const tiles = marked(main, 'data-w4-index-card');
     assert.deepEqual(tiles.map((node) => attr(node, 'href')), slugs.map(pathFor));
+    checkPreviewCovers(tiles, route, 3);
     for (const [i, tile] of tiles.entries()) {
       checkCount(tile, slugs[i]);
-      checkCovers(tile, groups[slugs[i]].slice(0, 3).map((game) => game.image.src));
       assert.ok(text(tile).includes(copy.index.cardCta));
     }
     checkList(schemas, 'ItemList', 'url', slugs.map((key) => copy.collections[key].title), slugs.map(pathFor));
@@ -329,9 +351,9 @@ assert.ok(text(home[0]).includes(fillCopy(copy.home.showcase.versusAll, { n: VS_
 const tiles = marked(home[1], 'data-w4-home-card');
 assert.deepEqual(tiles.map((node) => attr(node, 'href')), slugs.map(pathFor));
 assert.ok(linkTargets(home[1]).includes(copy.index.path));
+checkPreviewCovers(tiles, '/', 1, true);
 for (const [i, tile] of tiles.entries()) {
   checkCount(tile, slugs[i]);
-  checkCovers(tile, [groups[slugs[i]][0].image.src], true);
 }
 const logos = marked(home[2], 'data-w4-provider');
 assert.deepEqual(logos.map((node) => attr(node, 'data-w4-provider')), focus.map(({ slug }) => slug));
