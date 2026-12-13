@@ -15,6 +15,12 @@ export const SIMILAR_PLAY_EXCLUDED_FEATURES = Object.freeze(['wild', 'scatter', 
 const distinctiveFeatureSet = new Set(SIMILAR_PLAY_DISTINCTIVE_FEATURES);
 const excludedFeatureSet = new Set(SIMILAR_PLAY_EXCLUDED_FEATURES);
 
+export function similarWinCountLabel(mechanism) {
+  if (mechanism === 'paylines') return '賠付線';
+  if (mechanism === 'ways-to-win' || mechanism === 'megaways') return '賠付組合數';
+  return '賠付數量';
+}
+
 const displayName = (game) => game.name?.trim() || game.slug;
 const usableFeatures = (game) => [...new Set((game.features ?? []).filter((feature) => feature?.trim() && !excludedFeatureSet.has(feature)))];
 const sharedFeatures = (current, candidate) => {

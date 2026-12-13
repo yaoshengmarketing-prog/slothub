@@ -62,20 +62,22 @@ export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
   }
 
   return <section className="wave-picker" aria-labelledby="lucky-picker-title">
-    <div className={`wave-reel${result ? ' is-landed' : ''}`} aria-hidden="true">
-      <div className="wave-reel-track" ref={track}>
-        {reel.map((game, index) => <img key={`${index}-${game.slug}`} src={game.cover} alt="" width={96} height={52} loading={spinning ? 'eager' : 'lazy'} />)}
+    <div className="wave-picker-main">
+      <div className={`wave-reel${result ? ' is-landed' : ''}`} aria-hidden="true">
+        <div className="wave-reel-track" ref={track}>
+          {reel.map((game, index) => <img key={`${index}-${game.slug}`} src={game.cover} alt="" width={96} height={52} loading={spinning ? 'eager' : 'lazy'} />)}
+        </div>
+        <span className="wave-reel-stop" />
       </div>
-      <span className="wave-reel-stop" />
-    </div>
-    <div className="wave-picker-controls">
-      <h2 id="lucky-picker-title">手氣選台機</h2>
-      <div className="wave-picker-filters">
-        <label><input type="checkbox" checked={hotOnly} disabled={spinning} onChange={(event) => setHotOnly(event.target.checked)} />只抽台灣熱門館別</label>
-        <label><input type="checkbox" checked={demoOnly} disabled={spinning} onChange={(event) => setDemoOnly(event.target.checked)} />只抽有原廠試玩</label>
+      <div className="wave-picker-controls">
+        <h2 id="lucky-picker-title">手氣選台機</h2>
+        <div className="wave-picker-filters">
+          <label><input type="checkbox" checked={hotOnly} disabled={spinning} onChange={(event) => setHotOnly(event.target.checked)} />只抽台灣熱門館別</label>
+          <label><input type="checkbox" checked={demoOnly} disabled={spinning} onChange={(event) => setDemoOnly(event.target.checked)} />只抽有原廠試玩</label>
+        </div>
+        <button type="button" className="wave-pull" ref={pull} onClick={spin} aria-disabled={spinning || !eligible.length}>拉一下試手氣</button>
+        {!eligible.length && <p role="status">目前條件沒有可抽的遊戲，關掉一個條件再試試。</p>}
       </div>
-      <button type="button" className="wave-pull" ref={pull} onClick={spin} aria-disabled={spinning || !eligible.length}>拉一下試手氣</button>
-      {!eligible.length && <p role="status">目前條件沒有可抽的遊戲，關掉一個條件再試試。</p>}
     </div>
     <span className="wave-sr" role="status">{spinning ? '轉動中' : result && `抽到 ${result.name}，${result.provider}`}</span>
     {result && <article className="wave-picker-result" key={pullCount}>

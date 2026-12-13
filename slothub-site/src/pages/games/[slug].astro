@@ -9,7 +9,7 @@ import { SITE } from '../../consts';
 import { absoluteUrl, gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { featureLabels, jackpotTypeLabels, primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { buildGameDetailKnowledgePresentation, loadGuideRelationshipIndex, relationshipLabel, type GameDetailFieldPlacement } from '../../lib/guide-relationship-catalog';
-import { buildSimilarPlayPresentation } from '../../lib/similar-play.mjs';
+import { buildSimilarPlayPresentation, similarWinCountLabel } from '../../lib/similar-play.mjs';
 import { waveFeatureLabel, waveMechanismLabel, waveMultiplierLabel, waveRtpLabel } from '../../lib/wave-game-labels';
 import { buildGameDetailPresentation, formatRecordedRtp, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../../lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature } from '../../lib/game-detail-display.mjs';
@@ -112,14 +112,7 @@ const seriesGames = [...explicitRelated, ...sameSeries]
   .filter((game, index, games) => games.findIndex((item) => item.id === game.id) === index);
 const switcherGames = [entry, ...seriesGames].sort((a, b) =>
   (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
-const differs = (left?: number, right?: number) => left !== undefined && right !== undefined && left !== right;
-const hasMultipleVersions = new Set(entry.data.rtpVariants).size > 1 || sameSeries.some(({ data }) =>
-  differs(data.rtp, entry.data.rtp) || differs(data.maxWinMultiplier, entry.data.maxWinMultiplier));
-const heroStats = [
-  { label: 'RTP', value: presentation.quick.rtp.values.map(formatRecordedRtp).join('／') },
-  { label: '波動度', value: volatility ?? originalVolatility },
-  { label: '最高倍數', value: maxWin },
-].filter((stat) => stat.value?.trim());
+const hasMultipleVersions = new Set(entry.data.rtpVariants).size > 1;
 
 const quickStats = [
   {
@@ -129,7 +122,7 @@ const quickStats = [
     guidePlacement: 'core-mechanism' as const,
   },
   {
-    label: '已收錄 RTP',
+    label: '已收錄玩家回報率',
     value: presentation.quick.rtp.hasRecordedValues
       ? presentation.quick.rtp.valueCount <= 2
         ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／')
@@ -144,7 +137,7 @@ const quickStats = [
     value: volatility,
     note: originalVolatility
       ? `${isCatalogOverlap ? '官方目錄標示' : '原廠標示'}：${originalVolatility}`
-      : '不由 RTP、題材或短期試玩結果推測。',
+      : '不由玩家回報率、題材或短期試玩結果推測。',
     guidePlacement: 'core-volatility' as const,
   },
   {
@@ -197,18 +190,18 @@ const similarMechanismLabel = similarPlay.mechanism ? winMechanismLabels[similar
 const similarExploreUrl = similarPlay.mechanism ? gamesIndexUrl({ mechanism: similarPlay.mechanism }) : undefined;
 const similarReasonLabel = (reason: { type: string; value: string | number }) => reason.type === 'win-count'
   ? entry.data.winMechanism === 'paylines'
-    ? `${Number(reason.value).toLocaleString()} 條賠線`
+    ? `${Number(reason.value).toLocaleString()} 條賠付線`
     : `${Number(reason.value).toLocaleString()} 種賠付組合`
   : waveFeatureLabel(String(reason.value));
 const differenceLabels = {
-  maxWinMultiplier: '最高倍數', rtp: '玩家回報率', volatility: '波動度',
-  winMechanism: '賠付方式', winCount: '賠付組合數', provider: '廠商',
+  rtp: '玩家回報率', volatility: '波動度',
+  winMechanism: '賠付方式', winCount: similarWinCountLabel(entry.data.winMechanism),
 };
+const similarMechanismName = (value: string) => value === 'paylines' ? '賠付線' : waveMechanismLabel(value);
 const differenceValue = (type: string, value: string | number) => {
-  if (type === 'maxWinMultiplier') return waveMultiplierLabel(Number(value));
   if (type === 'rtp') return waveRtpLabel(Number(value));
   if (type === 'volatility') return `${volatilityLabels[value]}波動`;
-  if (type === 'winMechanism') return waveMechanismLabel(String(value));
+  if (type === 'winMechanism') return similarMechanismName(String(value));
   return value.toLocaleString('zh-TW');
 };
 
@@ -295,7 +288,6 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         <section class="game-thirty-read" aria-labelledby="thirty-read-title">
           <h2 id="thirty-read-title">30 秒看懂</h2>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
-          {heroStats.length > 0 && <dl>{heroStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
           <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
           {officialDemo && <p class="game-thirty-demo"><strong>遊戲入口：</strong><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoLinkText} ↗</a></p>}
         </section>
@@ -323,7 +315,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 
     {recordedQuickStats.length > 0 && <section class="game-quick-read" aria-labelledby="quick-read-title">
       <div class="game-quick-heading"><p class="eyebrow">資料一覽</p><h2 id="quick-read-title">玩法與數值</h2></div>
-      <dl>{recordedQuickStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整 RTP 清單 →</a>}{knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
+      <dl>{recordedQuickStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整玩家回報率清單 →</a>}{knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
     </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
@@ -380,15 +372,15 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       <div class="game-section-heading"><p class="eyebrow">詳細資料</p><div><h2 id="full-data-title">完整資料與版本</h2><p>數值與說明以頁面列出的來源為準。</p></div></div>
       <dl class="game-data-ledger">
         {presentation.full.rtpValues.length > 0 && <div>
-          <dt>已收錄 RTP 數值</dt>
+          <dt>已收錄玩家回報率數值</dt>
           <dd>
             {presentation.full.rtpValues.length > 1
               ? <details><summary>查看 {presentation.full.rtpValues.length} 個已收錄數值</summary><ul class="recorded-rtp-list">{presentation.full.rtpValues.map((value: number) => <li>{formatRecordedRtp(value)}{presentation.quick.rtp.hasPrimary && value === presentation.quick.rtp.primary && <small>本站記錄的主要值</small>}</li>)}</ul><small>不同數值不代表每個市場都可自由選擇。</small></details>
               : <p>{formatRecordedRtp(presentation.full.rtpValues[0])}{presentation.quick.rtp.hasPrimary && <small>本站記錄的主要值</small>}</p>}
             <small>{RTP_USAGE_NOTE}</small>
-            {presentation.quick.rtp.hasPrimary && <small>{isCatalogOverlap ? '本站記錄的主要值用於 RTP 篩選／排序，不代表官方目錄預設設定。' : RTP_PRIMARY_NOTE}</small>}
+            {presentation.quick.rtp.hasPrimary && <small>{isCatalogOverlap ? '本站記錄的主要值用於玩家回報率篩選／排序，不代表官方目錄預設設定。' : RTP_PRIMARY_NOTE.replace(' RTP ', '玩家回報率')}</small>}
           </dd>
-          {knowledgePresentation.fieldGuides['full-rtp-variants']?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解 RTP 版本：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement="full-rtp-variants">了解這項資料 →</a>)}
+          {knowledgePresentation.fieldGuides['full-rtp-variants']?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解玩家回報率版本：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement="full-rtp-variants">了解這項資料 →</a>)}
         </div>}
         {recordedFullSpecs.map((spec) => <div><dt>{spec.label}</dt><dd>{spec.value}{spec.note && <small>{spec.note}</small>}</dd>{spec.guidePlacement && knowledgePresentation.fieldGuides[spec.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${spec.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={spec.guidePlacement}>了解這項資料 →</a>)}</div>)}
       </dl>
@@ -409,8 +401,12 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
             <span class="similar-play-card-body">
               <span class="similar-play-identity"><strong>{item.name}</strong><small>{item.providerName}</small></span>
               <span class="wave-similar-facts">
-                <small>相同：{match === 'mechanism' && similarPlay.mechanism ? [waveMechanismLabel(similarPlay.mechanism), ...reasons.map(similarReasonLabel)].filter(Boolean).join('、') : match === 'series' ? '同系列' : '同廠商'}</small>
-                <small>不同：{differenceLabels[difference.type as keyof typeof differenceLabels]} {differenceValue(difference.type, difference.left)}／{differenceValue(difference.type, difference.right)}</small>
+                <small>相同：{match === 'mechanism' && similarPlay.mechanism ? [similarMechanismName(similarPlay.mechanism), ...reasons.map(similarReasonLabel)].filter(Boolean).join('、') : match === 'series' ? '同系列' : '同廠商'}</small>
+                {difference.type === 'provider'
+                  ? <small>不同廠商：它屬 {difference.right}</small>
+                  : difference.type === 'maxWinMultiplier'
+                    ? <small>不同：最高倍數 這款 {waveMultiplierLabel(Number(difference.left))}／它 {waveMultiplierLabel(Number(difference.right))}</small>
+                    : <small>不同：{differenceLabels[difference.type as keyof typeof differenceLabels]} {differenceValue(difference.type, difference.left)}／{differenceValue(difference.type, difference.right)}</small>}
               </span>
             </span>
           </a><FavoriteButton slug={item.slug} /></li>)}

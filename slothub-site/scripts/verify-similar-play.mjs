@@ -2,16 +2,21 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeHTML } from 'entities';
 import { parse } from 'yaml';
 import {
   SIMILAR_PLAY_DISTINCTIVE_FEATURES,
   SIMILAR_PLAY_EXCLUDED_FEATURES,
   buildSimilarPlayPresentation,
+  similarWinCountLabel,
 } from '../src/lib/similar-play.mjs';
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
 const providersDirectory = fileURLToPath(new URL('../src/content/providers/', import.meta.url));
 const distGamesDirectory = fileURLToPath(new URL('../dist/games/', import.meta.url));
+assert.equal(similarWinCountLabel('paylines'), '賠付線');
+assert.equal(similarWinCountLabel('ways-to-win'), '賠付組合數');
+assert.equal(similarWinCountLabel('megaways'), '賠付組合數');
 async function readRecord(directory, file) {
   const raw = await readFile(join(directory, file), 'utf8');
   const frontmatter = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
@@ -142,9 +147,26 @@ for (const game of published) {
   assert.equal(hasModule, presentations.get(game.slug).items.length > 0, `${game.slug}: module visibility mismatch`);
   if (!hasModule) continue;
   assert.ok(html.includes('相似遊戲與下一款') && html.includes('功能與規則可能不同。'), `${game.slug}: heading or explanation missing`);
-  const { mechanism } = presentations.get(game.slug);
+  const { mechanism, items } = presentations.get(game.slug);
   if (mechanism) assert.ok(html.includes(`/games/?mechanism=${mechanism}`), `${game.slug}: exact mechanism Explore URL missing`);
   assert.equal((html.match(/data-similar-play-slug=/g) ?? []).length, presentations.get(game.slug).items.length, `${game.slug}: rendered card count mismatch`);
+  const cards = new Map([...html.matchAll(/data-similar-play-slug="([^"]+)">([\s\S]*?)<\/li>/g)]
+    .map(([, slug, content]) => [slug, decodeHTML(content)]));
+  for (const { game: candidate, difference } of items) {
+    const card = cards.get(candidate.slug);
+    assert.ok(card?.includes(`</a><button type="button" class="wave-favorite" data-favorite-slug="${candidate.slug}"`), `${candidate.slug}: favorite must be separate from the game link`);
+    const { type, left, right } = difference;
+    if (type === 'provider') {
+      assert.ok(card.includes(`<small>不同廠商：它屬 ${right}</small>`), `${candidate.slug}: show only the other provider`);
+    }
+    if (type === 'maxWinMultiplier') {
+      const format = (value) => value.toLocaleString('zh-TW', { maximumFractionDigits: 20 });
+      assert.ok(card.includes(`<small>不同：最高倍數 這款 ${format(left)} 倍／它 ${format(right)} 倍</small>`), `${candidate.slug}: identify each multiplier`);
+    }
+    if (type === 'winCount' && game.winMechanism === 'paylines') {
+      assert.ok(card.includes('<small>不同：賠付線 '), `${candidate.slug}: payline count label`);
+    }
+  }
   assert.ok(!html.includes('similarity-score'), `${game.slug}: similarity score rendered`);
 }
 
