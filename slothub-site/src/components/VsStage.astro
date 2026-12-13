@@ -1,0 +1,24 @@
+---
+import PublicImage from './PublicImage.astro';
+import type { WaveGame } from '../lib/wave3-catalog';
+import { vs } from '../lib/wave3-copy.json';
+
+interface Props {
+  a: WaveGame;
+  b: WaveGame;
+  compact?: boolean;
+}
+const { a, b, compact = false } = Astro.props;
+---
+<div class:list={['w3-vs-stage', { 'w3-vs-stage-compact': compact }]} data-vs-stage>
+  <div class="w3-vs-covers">
+    {[a, b].map((game) => <figure>
+      <PublicImage src={game.image!.src} alt="" loading={compact ? 'lazy' : 'eager'} />
+      <figcaption>
+        <strong>{game.name}</strong>
+        {!compact && <span>{game.providerName}</span>}
+      </figcaption>
+    </figure>)}
+    <span class="w3-vs-badge">{vs.badge}</span>
+  </div>
+</div>
