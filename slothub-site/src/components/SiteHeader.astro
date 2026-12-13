@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import FavoritesDrawer from './FavoritesDrawer.astro';
 import { compareUrl, gamesIndexUrl, guideIndexUrl, providersIndexUrl, searchUrl, slotsUrl, toolsIndexUrl } from '../lib/urls';
 const nav = [
   ['找遊戲', gamesIndexUrl(), false],
@@ -16,9 +17,13 @@ const validCompareSlugs = (await getCollection('games')).filter((game) => game.d
   <div class="header-actions">
     <a class="header-search" href={searchUrl()}>搜尋</a>
     <a class="header-compare" href={compareUrl()} data-valid-compare-slugs={validCompareSlugs.join(',')}>比較遊戲 <span data-compare-count>0</span></a>
+    <button class="header-favorites" type="button" data-list-open aria-label="我的清單" aria-controls="favorites-drawer" aria-haspopup="dialog" aria-describedby="favorites-count">
+      <span class="wave-heart" aria-hidden="true">♥</span><span class="header-favorites-label">我的清單</span><span id="favorites-count" data-favorites-count aria-live="polite">0</span>
+    </button>
     <button class="header-menu" type="button" aria-label="開啟主要導覽" aria-expanded="false" aria-controls="site-primary-nav" data-header-menu><span aria-hidden="true">☰</span></button>
   </div>
 </header>
+<FavoritesDrawer />
 <script>
   import { COMPARE_STORAGE_KEY, compareStateUrl, readCompareQuery, readStoredCompare } from '../lib/core-flow-state.mjs';
   const menuButton = document.querySelector<HTMLButtonElement>('[data-header-menu]');
@@ -44,11 +49,19 @@ const validCompareSlugs = (await getCollection('games')).filter((game) => game.d
   const paint = () => document.querySelectorAll<HTMLAnchorElement>('.header-compare').forEach((link) => {
     const valid = (link.dataset.validCompareSlugs || '').split(',').filter(Boolean);
     const query = location.pathname === '/compare/' ? readCompareQuery(location.search, valid) : { hasGames: false, slugs: [] };
-    const selected = query.hasGames ? query.slugs : readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid);
-    localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(selected));
+    let selected = query.slugs;
+    try {
+      if (!query.hasGames) selected = readStoredCompare(localStorage.getItem(COMPARE_STORAGE_KEY), valid);
+    } catch {
+      // URL state remains available when storage is blocked.
+    }
     link.href = compareStateUrl(selected);
     const count = link.querySelector('[data-compare-count]');
     if (count) count.textContent = String(selected.length);
   });
-  paint(); addEventListener('slothub:compare', paint); addEventListener('storage', paint);
+  paint();
+  addEventListener('slothub:compare', paint);
+  addEventListener('storage', (event) => {
+    if (event.key === null || event.key === COMPARE_STORAGE_KEY) paint();
+  });
 </script>

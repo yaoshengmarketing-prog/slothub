@@ -2,26 +2,44 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeHTML } from 'entities';
 import { parse } from 'yaml';
 import {
   SIMILAR_PLAY_DISTINCTIVE_FEATURES,
   SIMILAR_PLAY_EXCLUDED_FEATURES,
   buildSimilarPlayPresentation,
+  similarWinCountLabel,
 } from '../src/lib/similar-play.mjs';
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
+const providersDirectory = fileURLToPath(new URL('../src/content/providers/', import.meta.url));
 const distGamesDirectory = fileURLToPath(new URL('../dist/games/', import.meta.url));
-const files = (await readdir(gamesDirectory)).filter((file) => file.endsWith('.md')).sort();
-const records = await Promise.all(files.map(async (file) => {
-  const raw = await readFile(join(gamesDirectory, file), 'utf8');
+assert.equal(similarWinCountLabel('paylines'), '賠付線');
+assert.equal(similarWinCountLabel('ways-to-win'), '賠付組合數');
+assert.equal(similarWinCountLabel('megaways'), '賠付組合數');
+async function readRecord(directory, file) {
+  const raw = await readFile(join(directory, file), 'utf8');
   const frontmatter = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
   if (!frontmatter) throw new Error(`${file}: missing frontmatter`);
-  const data = parse(frontmatter);
+  return parse(frontmatter);
+}
+const providerNames = new Map(await Promise.all((await readdir(providersDirectory))
+  .filter((file) => file.endsWith('.md'))
+  .map(async (file) => [basename(file, '.md'), (await readRecord(providersDirectory, file)).name])));
+const files = (await readdir(gamesDirectory)).filter((file) => file.endsWith('.md')).sort();
+const records = await Promise.all(files.map(async (file) => {
+  const data = await readRecord(gamesDirectory, file);
   return {
     slug: basename(file, '.md'),
     status: data.status,
     name: data.displayNameZhHant ?? data.originalName ?? data.name,
     provider: data.provider,
+    providerName: providerNames.get(data.provider),
+    image: data.image,
+    seriesId: data.seriesId,
+    volatility: data.volatilityNormalized ?? data.volatility,
+    rtp: data.rtp,
+    maxWinMultiplier: data.maxWinMultiplier,
     winMechanism: data.winMechanism,
     winCount: data.winCount,
     features: data.features ?? [],
@@ -39,39 +57,37 @@ assert.deepEqual(SIMILAR_PLAY_DISTINCTIVE_FEATURES, [
 assert.deepEqual(SIMILAR_PLAY_EXCLUDED_FEATURES, ['wild', 'scatter', 'other']);
 
 const presentations = new Map(published.map((game) => [game.slug, buildSimilarPlayPresentation(game.slug, records)]));
-const mechanismCounts = new Map();
-for (const game of published) {
-  if (game.winMechanism && game.winMechanism !== 'other') {
-    mechanismCounts.set(game.winMechanism, (mechanismCounts.get(game.winMechanism) ?? 0) + 1);
-  }
-}
-const expectedModuleSlugs = published
-  .filter((game) => mechanismCounts.get(game.winMechanism) > 1)
-  .map((game) => game.slug)
-  .sort();
-const moduleSlugs = [...presentations.entries()]
-  .filter(([, presentation]) => presentation.items.length > 0)
-  .map(([slug]) => slug)
-  .sort();
-assert.deepEqual(moduleSlugs, expectedModuleSlugs, 'every published game with another game sharing its primary mechanism should render similar play');
 
 for (const [slug, presentation] of presentations) {
+  const current = published.find((game) => game.slug === slug);
   assert.ok(presentation.items.length <= 4, `${slug}: rendered over four cards`);
   assert.equal(new Set(presentation.items.map((item) => item.game.slug)).size, presentation.items.length, `${slug}: duplicate slug`);
   for (const item of presentation.items) {
     assert.notEqual(item.game.slug, slug, `${slug}: included itself`);
     assert.equal(item.game.status, 'published', `${slug}: included a draft`);
-    assert.equal(item.game.winMechanism, presentation.mechanism, `${slug}: mechanism mismatch`);
-    assert.notEqual(item.game.winMechanism, 'other', `${slug}: included other mechanism`);
+    assert.ok(item.game.image?.src, `${slug}: missing cover`);
+    if (item.match === 'mechanism') {
+      assert.equal(item.game.winMechanism, presentation.mechanism, `${slug}: mechanism mismatch`);
+      assert.ok(current.winMechanism && current.winMechanism !== 'other', `${slug}: matched an unspecified mechanism`);
+    } else if (item.match === 'series') {
+      assert.ok(current.seriesId && item.game.seriesId === current.seriesId, `${slug}: invalid series fallback`);
+    } else {
+      assert.equal(item.match, 'provider');
+      assert.ok(current.provider && item.game.provider === current.provider, `${slug}: invalid provider fallback`);
+    }
+    const { type, left, right } = item.difference;
+    const field = type === 'provider' ? 'providerName' : type;
+    assert.ok(left !== undefined && right !== undefined && left !== right, `${slug}: difference needs two known values`);
+    assert.equal(left, current[field], `${slug}: current value mismatch`);
+    assert.equal(right, item.game[field], `${slug}: candidate value mismatch`);
     assert.ok(item.reasons.length <= 2, `${slug}: rendered over two reasons`);
     for (const reason of item.reasons) {
-      const current = published.find((game) => game.slug === slug);
       if (reason.type === 'feature') {
         assert.ok(!['wild', 'scatter'].includes(reason.value), `${slug}: rendered excluded ${reason.value} reason`);
         assert.ok(current.features.includes(reason.value) && item.game.features.includes(reason.value), `${slug}: unshared feature reason`);
       } else {
         assert.equal(reason.type, 'win-count');
-        assert.equal(current.winCount, item.game.winCount, `${slug}: invalid winCount reason`);
+        assert.ok(Number.isFinite(current.winCount) && current.winCount === item.game.winCount, `${slug}: invalid winCount reason`);
       }
     }
   }
@@ -85,14 +101,15 @@ assert.ok(!presentations.get('super-ace').items.some((item) => item.reasons.some
 const mutatedStructure = records.map((game) => ({ ...game, reels: `synthetic-${game.slug}`, rows: 999 }));
 const comparablePresentation = (presentation) => ({
   mechanism: presentation.mechanism,
-  items: presentation.items.map((item) => ({ slug: item.game.slug, reasons: item.reasons })),
+  items: presentation.items.map(({ game, reasons, match, difference }) => ({ slug: game.slug, reasons, match, difference })),
 });
+const reversed = [...records].reverse();
 for (const game of published) {
   const before = comparablePresentation(buildSimilarPlayPresentation(game.slug, records));
   const after = comparablePresentation(buildSimilarPlayPresentation(game.slug, mutatedStructure));
   assert.deepEqual(after, before, `${game.slug}: reels/rows affected qualification, sorting or reasons`);
   assert.deepEqual(
-    comparablePresentation(buildSimilarPlayPresentation(game.slug, [...records].reverse())),
+    comparablePresentation(buildSimilarPlayPresentation(game.slug, reversed)),
     before,
     `${game.slug}: collection order affected sorting`,
   );
@@ -109,19 +126,49 @@ assert.ok(!buildSimilarPlayPresentation('mahjong-ways', draftFixture).items.some
 const oneResultFixture = records.filter((game) => ['mahjong-ways', 'mahjong-ways-2'].includes(game.slug));
 assert.equal(buildSimilarPlayPresentation('mahjong-ways', oneResultFixture).items.length, 1, 'one-card state was not preserved');
 
-let renderedModules = 0;
+const shared = { status: 'published', name: '範例', image: { src: '/cover.webp' }, features: ['cascading'], winMechanism: 'pay-anywhere' };
+const rankingFixture = [
+  { ...shared, slug: 'current', provider: 'one', providerName: '一', seriesId: 'series', rtp: 94 },
+  { ...shared, slug: 'same-provider', provider: 'one', providerName: '一', rtp: 95 },
+  { ...shared, slug: 'different-provider', provider: 'two', providerName: '二' },
+  { ...shared, slug: 'series-fallback', winMechanism: 'paylines', provider: 'one', providerName: '一', seriesId: 'series' },
+  { ...shared, slug: 'plain-mechanism', provider: 'three', providerName: '三', features: [] },
+  { ...shared, slug: 'unknown', provider: 'one', providerName: '一' },
+];
+assert.deepEqual(
+  buildSimilarPlayPresentation('current', rankingFixture).items.map(({ game }) => game.slug),
+  ['different-provider', 'same-provider', 'series-fallback', 'plain-mechanism'],
+  'distinctive mechanism matches should prefer provider variety, then use verified fallback relationships',
+);
+
 for (const game of published) {
   const html = await readFile(join(distGamesDirectory, game.slug, 'index.html'), 'utf8');
   const hasModule = html.includes('class="game-similar-play"');
-  if (hasModule) renderedModules += 1;
   assert.equal(hasModule, presentations.get(game.slug).items.length > 0, `${game.slug}: module visibility mismatch`);
   if (!hasModule) continue;
-  assert.ok(html.includes('依主要賠付機制整理，功能與規則可能不同。'), `${game.slug}: explanation missing`);
-  assert.ok(html.includes(`/games/?mechanism=${presentations.get(game.slug).mechanism}`), `${game.slug}: exact mechanism Explore URL missing`);
+  assert.ok(html.includes('相似遊戲與下一款') && html.includes('功能與規則可能不同。'), `${game.slug}: heading or explanation missing`);
+  const { mechanism, items } = presentations.get(game.slug);
+  if (mechanism) assert.ok(html.includes(`/games/?mechanism=${mechanism}`), `${game.slug}: exact mechanism Explore URL missing`);
   assert.equal((html.match(/data-similar-play-slug=/g) ?? []).length, presentations.get(game.slug).items.length, `${game.slug}: rendered card count mismatch`);
+  const cards = new Map([...html.matchAll(/data-similar-play-slug="([^"]+)">([\s\S]*?)<\/li>/g)]
+    .map(([, slug, content]) => [slug, decodeHTML(content)]));
+  for (const { game: candidate, difference } of items) {
+    const card = cards.get(candidate.slug);
+    assert.ok(card?.includes(`</a><button type="button" class="wave-favorite" data-favorite-slug="${candidate.slug}"`), `${candidate.slug}: favorite must be separate from the game link`);
+    const { type, left, right } = difference;
+    if (type === 'provider') {
+      assert.ok(card.includes(`<small>不同廠商：它屬 ${right}</small>`), `${candidate.slug}: show only the other provider`);
+    }
+    if (type === 'maxWinMultiplier') {
+      const format = (value) => value.toLocaleString('zh-TW', { maximumFractionDigits: 20 });
+      assert.ok(card.includes(`<small>不同：最高倍數 這款 ${format(left)} 倍／它 ${format(right)} 倍</small>`), `${candidate.slug}: identify each multiplier`);
+    }
+    if (type === 'winCount' && game.winMechanism === 'paylines') {
+      assert.ok(card.includes('<small>不同：賠付線 '), `${candidate.slug}: payline count label`);
+    }
+  }
   assert.ok(!html.includes('similarity-score'), `${game.slug}: similarity score rendered`);
 }
-assert.equal(renderedModules, expectedModuleSlugs.length, 'rendered similar-play module count must match the eligible published-game relationship');
 
 const representativeHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
 assert.ok(representativeHtml.indexOf('class="game-next-explore"') < representativeHtml.indexOf('class="game-similar-play"'), 'similar-play must belong to the shared next-explore section');
