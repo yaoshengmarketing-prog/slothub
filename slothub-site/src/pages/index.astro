@@ -8,6 +8,7 @@ import { rankTaiwanHotGames } from '../lib/tw-hot-games';
 import { buildLuckyPickerPool } from '../lib/lucky-picker-pool';
 import LuckyPicker from '../components/LuckyPicker';
 import FavoriteButton from '../components/FavoriteButton.astro';
+import HomeDiscovery from '../components/HomeDiscovery.astro';
 import queueCsv from '../../data/tw-casino-queue/queue.csv?raw';
 const { games, providers: providerEntries } = await loadPublishedGameCatalog();
 const hotGames = rankTaiwanHotGames(games, queueCsv).slice(0, 24);
@@ -43,6 +44,8 @@ const schema = { '@type': 'WebSite', name: 'Slot Hub' };
     </a><FavoriteButton slug={game.slug} compact /></article>)}</div>
     <a class="home-hot-games__more" href="/games/">瀏覽完整遊戲庫 →</a>
   </section>
+
+  <HomeDiscovery providers={providerEntries} />
 
   <section class="home-v3-routes shell" aria-labelledby="home-routes-title"><div class="home-v3-route-head"><div><p class="eyebrow">CHOOSE A START</p><h2 id="home-routes-title">你現在記得什麼？</h2></div><p>四條路都會回到同一份遊戲與來源資料，你可以隨時換一種找法。</p></div><ol>{intentRoutes.map((route)=><li><span>{route.index}</span><div><h3>{route.title}</h3><p>{route.description}</p></div><a href={route.href} data-home-intent-route={route.index}>{route.action} →</a></li>)}</ol></section>
 

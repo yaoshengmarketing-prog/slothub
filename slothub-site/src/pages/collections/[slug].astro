@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CollectionFilters from '../../components/CollectionFilters.astro';
+import CollectionGameCard from '../../components/CollectionGameCard.astro';
+import CollectionMosaic from '../../components/CollectionMosaic.astro';
+import CollectionNavigation from '../../components/CollectionNavigation.astro';
+import { collectionDetails, loadCollectionCatalog, packCollection } from '../../lib/wave4-catalog';
+import { fillCopy, FAMILY_BATCH, GAME_BATCH, GAME_REVEAL_THRESHOLD } from '../../lib/wave4-collections.mjs';
+import { collectionSlugs, type CollectionSlug } from '../../lib/wave4-paths';
+import { collections, index, filters } from '../../lib/wave4-copy.json';
+import { breadcrumbList, itemList } from '../../lib/structured-data';
+import { gameUrl } from '../../lib/urls';
+
+export async function getStaticPaths() {
+  return collectionSlugs.map((slug) => ({ params: { slug } }));
+}
+
+const slug = Astro.params.slug as CollectionSlug;
+const catalog = await loadCollectionCatalog();
+const { copy, path, games, format, count, families } = collectionDetails(slug, catalog);
+const payload = await packCollection(games, slug === 'popular-series' ? catalog.families : undefined);
+const bySlug = new Map(payload.g.map((game) => [game.s, game]));
+const initialFamilies = payload.f?.slice(0, FAMILY_BATCH);
+const initialCards = initialFamilies ? initialFamilies.flatMap((family) => family.g.map((s) => bySlug.get(s)!)) :
+  payload.g.slice(0, count > GAME_REVEAL_THRESHOLD ? GAME_BATCH : count);
+const breadcrumb = breadcrumbList({ name: index.breadcrumbHome, path: '/' }, { name: index.breadcrumbSection, path: index.path });
+const current = breadcrumbList({ name: index.breadcrumbSection, path: index.path }, { name: copy.title, path });
+breadcrumb.itemListElement.push({ ...current.itemListElement[1], position: 3 });
+const list = itemList(initialCards.slice(0, GAME_BATCH).map(({ n, s }) => ({ name: n, path: gameUrl(s) })), copy.title);
+const breadcrumbSchema = { '@context': 'https://schema.org', ...breadcrumb };
+const json = (value: unknown) => JSON.stringify(value).replaceAll('<', '\\u003c');
+const more = payload.f ? payload.f.length > FAMILY_BATCH : count > GAME_REVEAL_THRESHOLD;
+---
+<BaseLayout title={format(copy.seoTitle)} description={format(copy.seoDescription)} canonicalPath={path} schema={{ '@type': 'CollectionPage', mainEntity: list }}>
+  <script is:inline type="application/ld+json" set:html={json(breadcrumbSchema)} />
+  <div class="shell w4-collection" data-w4-collection={slug}>
+    <header class="w4-hero">
+      <div class="w4-hero-copy">
+        <p class="w4-kicker">{index.eyebrow}</p>
+        <h1>{format(copy.heading)}</h1>
+        <p>{format(copy.intro)}</p>
+        <p class="w4-total"><strong data-w4-total data-w4-record>{count}</strong> {index.countUnit}
+          {families > 0 && <span><b data-w4-family-total data-w4-record>{families}</b> {index.seriesUnit}</span>}
+        </p>
+      </div>
+      <CollectionMosaic games={games.slice(0, 5)} layout="hero" eager />
+      <CollectionNavigation current={slug} />
+    </header>
+    <CollectionFilters {payload} />
+    <p tabindex="-1" class="w4-summary" aria-live="polite" data-w4-summary data-w4-record>{fillCopy(filters.summary, { shown: initialCards.length, total: count })}</p>
+    <div class:list={[initialFamilies ? 'w4-families' : 'w4-game-grid']} data-w4-results>
+      {initialFamilies ? initialFamilies.map((family) => <section class="w4-family" data-w4-family>
+        <header><h2 tabindex="-1" data-w4-family-name data-w4-record>{family.n}</h2><p data-w4-family-count data-w4-record>{fillCopy(collections['popular-series'].seriesCount, { n: family.g.length })}</p></header>
+        <div class="w4-game-grid">
+          {family.g.map((key) => <CollectionGameCard game={bySlug.get(key)!} providerName={payload.p[bySlug.get(key)!.p]} />)}
+        </div>
+      </section>) : initialCards.map((game) => <CollectionGameCard {game} providerName={payload.p[game.p]} />)}
+    </div>
+    <p class="w4-empty" data-w4-empty hidden>{filters.empty}</p>
+    <div class="w4-more" data-w4-more-wrap hidden>{more && <button type="button" data-w4-more>{payload.f ? filters.loadMoreSeries : filters.loadMore}</button>}</div>
+    <aside class="w4-criteria">
+      <p>{format(copy.criteria)}</p>
+      <p>「未公開」表示本站沒有收錄這項數值。缺值就是未知，不等於 0。</p>
+    </aside>
+    <script is:inline type="application/json" data-w4-catalog set:html={json(payload)} />
+  </div>
+</BaseLayout>
+
+<script>
+  import { setupCollection } from '../../lib/wave4-browser';
+  const collection = document.querySelector<HTMLElement>('[data-w4-collection]');
+  if (collection) setupCollection(collection);
+</script>
