@@ -126,7 +126,8 @@ for (const { slug, data } of published) {
   const hero = html.match(/<section class="game-thirty-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
   const quick = html.match(/<section class="game-quick-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
   const ledger = html.match(/<dl class="game-data-ledger">([\s\S]*?)<\/dl>/)?.[1];
-  assert.match(hero ?? '', /^\s*<h2[^>]*>30 秒看懂<\/h2>\s*<p>/, slug + ': summary must precede stats');
+  assert.match(hero ?? '', /^\s*<h2[^>]*>30 秒看懂<\/h2>\s*<p>/, slug + ': hero must open with the summary');
+  assert.doesNotMatch(hero, /<dl\b/, slug + ': hero must omit the duplicated stat strip');
   for (const section of [hero, quick, ledger]) {
     assert.doesNotMatch(section ?? '', /<dd[^>]*>\s*(?:原廠未公布|官方目錄未公布|<\/dd>)|缺值不等於不支援/, slug + ': empty cell leaked');
   }
@@ -158,6 +159,12 @@ for (const { slug, data } of published) {
   assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
   assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
   assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
+  const dashboard = html.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  assert.ok(dashboard, slug + ': missing spec dashboard');
+  assert.deepEqual([...dashboard.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label), ['波動度', '最高倍數', '買免費遊戲', '原廠試玩', '玩家回報率'], slug + ': spec dashboard labels');
+  assert.equal(html.includes('class="wave-version-note"'), new Set(data.rtpVariants ?? []).size > 1, slug + ': note must match this game’s distinct RTP variants');
+  const dashboardEntry = dashboard.match(/<a class="wave-demo-link" href="([^"]+)" target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩<\/a>/)?.[1];
+  assert.equal(dashboardEntry && decodeHTMLAttribute(dashboardEntry), directDemo || intro ? demo.url : undefined, slug + ': dashboard must link only to the verified official destination');
   if (directDemo || intro) {
     const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
     assert.ok(hero.includes(label), slug + ': missing official entry label');
@@ -191,7 +198,7 @@ for (const { slug, data } of published) {
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b), `${slug}: shared reading order changed`);
   const expectedQuick = [
     presentation.quick.mechanism.value && '主要玩法',
-    recordedRtp.length > 0 && '已收錄 RTP',
+    recordedRtp.length > 0 && '已收錄玩家回報率',
     presentation.quick.volatility.value && '統一波動度',
     (presentation.quick.maxWin.value !== undefined || presentation.quick.maxWin.original) && '最高倍數',
   ].filter(Boolean);
@@ -215,10 +222,10 @@ assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy m
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
 const bigBassHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
-for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄 RTP 數值', '接著探索', '資料來源與可信度']) {
+for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄玩家回報率數值', '接著探索', '資料來源與可信度']) {
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
-assert.match(mahjongHtml, /<dt>已收錄 RTP<\/dt><dd>96\.92%<\/dd>/);
+assert.match(mahjongHtml, /<dt>已收錄玩家回報率<\/dt><dd>96\.92%<\/dd>/);
 for (const [slug, value] of [
   ['fortune-tiger', 96.81],
   ['mahjong-ways', 96.92],
@@ -227,10 +234,14 @@ for (const [slug, value] of [
   ['mahjong-ways-2', 96.95],
 ]) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
-  const rtpRow = html.match(/<dt>已收錄 RTP 數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+  const rtpRow = html.match(/<dt>已收錄玩家回報率數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
   assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
-assert.doesNotMatch(bigBassHtml, /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+const bigBassDashboard = bigBassHtml.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)[0];
+assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+for (const label of ['波動度', '最高倍數', '買免費遊戲']) {
+  assert.match(bigBassDashboard, new RegExp(`<dt>${label}</dt>\\s*<dd class="wave-unknown">\\s*未公開\\s*</dd>`));
+}
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
 const mahjongTrigger = published.find((record) => record.slug === 'mahjong-ways')?.data.freeGameTrigger?.trim();
 assert.ok(mahjongTrigger, 'Mahjong Ways must carry the recorded official free-game rule');

@@ -5,9 +5,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchHub from '../components/SearchHub';
 import { loadPublishedGameCatalog } from '../lib/game-catalog';
 import { rankTaiwanHotGames } from '../lib/tw-hot-games';
+import { buildLuckyPickerPool } from '../lib/lucky-picker-pool';
+import LuckyPicker from '../components/LuckyPicker';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import HomeDiscovery from '../components/HomeDiscovery.astro';
 import queueCsv from '../../data/tw-casino-queue/queue.csv?raw';
 const { games, providers: providerEntries } = await loadPublishedGameCatalog();
 const hotGames = rankTaiwanHotGames(games, queueCsv).slice(0, 24);
+const luckyPool = await buildLuckyPickerPool(games);
 const searchExamples = hotGames.filter((game) => /[\u3400-\u9fff]/u.test(game.name)).slice(0, 2).map((game) => game.name);
 const guides=(await getCollection('guides')).filter(x=>x.data.status==='published');
 const intentRoutes = [
@@ -29,14 +34,18 @@ const schema = { '@type': 'WebSite', name: 'Slot Hub' };
     </div>
   </section>
 
+  <div class="shell wave-picker-shell"><LuckyPicker pool={luckyPool} client:visible /></div>
+
   <section class="home-hot-games shell" aria-labelledby="home-hot-games-title">
     <header class="home-hot-games__head"><div><p class="eyebrow">TAIWAN GAME DISCOVERY</p><h2 id="home-hot-games-title">台灣熱門老虎機</h2></div><p>從台灣遊戲大廳常見的已收錄遊戲開始，點開資料頁查看玩法與原廠來源。</p></header>
-    <div class="home-hot-games__grid">{hotGames.map((game) => <a class="home-hot-games__card" href={game.url}>
+    <div class="home-hot-games__grid">{hotGames.map((game) => <article class="wave-hot-card"><a class="home-hot-games__card" href={game.url}>
       <span class="home-hot-games__image">{game.image ? <PublicImage src={game.image.src} alt="" loading="lazy" /> : <span aria-hidden="true">{game.name.slice(0, 1)}</span>}</span>
       <span class="home-hot-games__body"><strong>{game.name}</strong><span>{game.providerName}</span></span>
-    </a>)}</div>
+    </a><FavoriteButton slug={game.slug} compact /></article>)}</div>
     <a class="home-hot-games__more" href="/games/">瀏覽完整遊戲庫 →</a>
   </section>
+
+  <HomeDiscovery providers={providerEntries} />
 
   <section class="home-v3-routes shell" aria-labelledby="home-routes-title"><div class="home-v3-route-head"><div><p class="eyebrow">CHOOSE A START</p><h2 id="home-routes-title">你現在記得什麼？</h2></div><p>四條路都會回到同一份遊戲與來源資料，你可以隨時換一種找法。</p></div><ol>{intentRoutes.map((route)=><li><span>{route.index}</span><div><h3>{route.title}</h3><p>{route.description}</p></div><a href={route.href} data-home-intent-route={route.index}>{route.action} →</a></li>)}</ol></section>
 

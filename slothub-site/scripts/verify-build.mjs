@@ -37,6 +37,7 @@ function expectedSchema(path) {
   }
   const list = indexLists.get(section);
   if (list) return { type: 'CollectionPage', [list]: 'ItemList' };
+  if (section === 'collections') return { type: 'CollectionPage', breadcrumb: slug ? '/collections/' : '/', mainEntity: 'ItemList' };
   if (path === '/about/') return { type: 'AboutPage' };
   if (path === '/search/') return { type: 'SearchResultsPage' };
   return { type: 'WebPage' };
