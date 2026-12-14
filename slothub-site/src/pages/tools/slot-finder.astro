@@ -13,6 +13,7 @@ const pool = await Promise.all((await loadWaveGames()).filter((game) => hasCoreD
     provider: game.providerName,
     cover: await waveCover(game),
     rtp: game.rtp!,
+    rtpSourceType: game.rtpSourceType,
     volatility: game.volatilityNormalized!,
     max: game.maxWinMultiplier!,
     mechanism: mechanismText(game),

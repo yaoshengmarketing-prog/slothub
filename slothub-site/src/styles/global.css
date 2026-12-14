@@ -659,6 +659,7 @@ main :where(section[id],h2[id]){scroll-margin-top:84px}
 /* Recorded RTP display is independent from the unchanged primary-value filters. */
 .recorded-rtp-values{display:flex;flex-wrap:wrap;min-width:0;gap:2px 0}
 .recorded-rtp-values>span{white-space:nowrap}
+.metric-source-note{display:block;max-width:100%;color:var(--muted);font-size:.75rem;font-weight:400;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
 .card-recorded-rtp{display:grid;gap:6px;min-width:0;max-width:100%}
 .rtp-primary-basis{display:flex;flex-wrap:wrap;gap:2px 4px;font-weight:500}
 .rtp-primary-basis b{white-space:nowrap}
