@@ -1,4 +1,5 @@
 ---
+import { INDUSTRY_SOURCE_NOTE } from '../../lib/metric-source';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import VsStage from '../../components/VsStage.astro';
 import { coverExists, loadWaveGames, type WaveGame } from '../../lib/wave3-catalog';
@@ -21,10 +22,10 @@ const title = `${a.name}與${b.name}差別：最高倍數與玩法比較｜Slot 
 const description = `並排比較《${a.name}》與《${b.name}》的最高倍數、玩家回報率、盤面、買免費遊戲與原廠試玩資料。`;
 const metrics = [
   { label: vs.maxMultiplier, values: [a.maxWinMultiplier!, b.maxWinMultiplier!], unit: ' 倍' },
-  { label: vs.rtp, values: [a.rtp!, b.rtp!], unit: '%' },
+  { label: vs.rtp, isRtp: true, values: [a.rtp!, b.rtp!], unit: '%' },
 ];
-const specs: { label: string; read: (game: WaveGame) => string }[] = [
-  { label: vs.rows.volatility, read: ({ volatilityNormalized }) => VOLATILITY_LABELS[volatilityNormalized!] },
+const specs: { label: string; isVolatility?: boolean; read: (game: WaveGame) => string }[] = [
+  { label: vs.rows.volatility, isVolatility: true, read: ({ volatilityNormalized }) => VOLATILITY_LABELS[volatilityNormalized!] },
   { label: vs.rows.mechanism, read: mechanismText },
   { label: vs.rows.buy, read: ({ bonusBuy }) => bonusBuy === true ? vs.yes : bonusBuy === false ? vs.no : vs.unknown },
   { label: vs.rows.demo, read: (game) => hasOfficialDemo(game) ? vs.yes : vs.unknown },
@@ -45,12 +46,13 @@ if (notes.length !== 2) throw new Error(`Expected two documented differences for
     <section class="w3-vs-section" aria-labelledby="w3-vs-numbers">
       <h2 id="w3-vs-numbers">{vs.barsTitle}</h2>
       <div class="w3-vs-metrics">
-        {metrics.map(({ label, values, unit }) => {
+        {metrics.map(({ label, values, unit, isRtp }) => {
           const ratios = barRatios(...values as [number, number]);
           return <section class="w3-vs-sheet">
             <h3>{label}</h3>
-            {games.map(({ name }, index) => <div class="w3-vs-bar-row">
-              <div><span>{name}</span><strong>{numberText(values[index])}{unit}</strong></div>
+            {games.map((game, index) => <div class="w3-vs-bar-row">
+              <div><span>{game.name}</span><strong>{numberText(values[index])}{unit}</strong></div>
+              {isRtp && game.rtpSourceType === 'industry' && <small class="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}
               <span class="w3-vs-track" aria-hidden="true"><i style={`--w3-ratio:${ratios[index] * 100}%`} /></span>
             </div>)}
           </section>;
@@ -64,7 +66,7 @@ if (notes.length !== 2) throw new Error(`Expected two documented differences for
       <div class="w3-vs-spec-grid">
         {games.map((game) => <section class="w3-vs-sheet">
           <h3>{game.name}</h3>
-          <dl>{specs.map(({ label, read }) => <div><dt>{label}</dt><dd>{read(game)}</dd></div>)}</dl>
+          <dl>{specs.map(({ label, read, isVolatility }) => <div><dt>{label}</dt><dd>{read(game)}{isVolatility && game.volatilitySourceType === 'industry' && <small class="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</dd></div>)}</dl>
         </section>)}
       </div>
     </section>

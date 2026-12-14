@@ -194,7 +194,7 @@ for (const record of records) {
   else if (Array.isArray(game.rtpVariants)) {
     if (new Set(game.rtpVariants).size !== game.rtpVariants.length) fail(record, 'rtpVariants contains duplicates');
     if (game.rtpVariants.some((value) => typeof value !== 'number' || value < 0 || value > 100)) fail(record, 'rtpVariants must contain percentages from 0 to 100');
-    if (present(game.rtp) && game.rtpVariants.length > 1 && !game.rtpVariants.includes(game.rtp)) {
+    if (game.rtpSourceType !== 'industry' && present(game.rtp) && game.rtpVariants.length > 1 && !game.rtpVariants.includes(game.rtp)) {
       flag('rtpVariants', record, `rtp=${game.rtp} is missing from rtpVariants=[${game.rtpVariants.join(', ')}]`);
     }
   }
