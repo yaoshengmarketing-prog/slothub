@@ -14,7 +14,7 @@ volatility: low
 volatilityOriginal: Low
 volatilityNormalized: low
 maxWinMultiplier: 6000
-maxWinLabelOriginal: "?????????? 6000"
+maxWinLabelOriginal: "CQ9 game_equity maximum_win: 6000"
 reels: "5"
 rows: 3
 winMechanism: paylines
