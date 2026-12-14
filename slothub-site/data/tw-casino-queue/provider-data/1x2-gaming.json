@@ -324,5 +324,41 @@
   ],
   "unmatchedQueueIds": {
     "Q05686": "name-uncertain: 台灣大廳名稱缺原廠 Game ID 或畫面；官方目錄目前出口 HTTP 403，無法確認英文單款。"
+  },
+  "officialCatalogAccess20261214": {
+    "requestedUrl": "https://www.1x2network.com/product-category/1x2gaming/",
+    "finalUrl": "https://www.1x2network.com/product-category/1x2gaming/",
+    "method": "GET",
+    "checkedAtUtc": "2026-12-14T11:22:21Z",
+    "tool": "curl.exe",
+    "toolExitCode": 0,
+    "httpStatus": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "redirectCount": 0,
+    "htmlTitle": "Attention Required! | Cloudflare",
+    "visiblePageText": [
+      "Sorry, you have been blocked",
+      "You are unable to access 1x2network.com"
+    ],
+    "responseHeaders": [
+      "HTTP/1.1 403 Forbidden",
+      "Content-Type: text/html; charset=UTF-8",
+      "Server: cloudflare"
+    ],
+    "responseBodySha256": "30821593b24e621097eba018e4976419c04a0b9e533f0c2fe9707912036c79ac",
+    "testedNetwork": "原執行網路，出口地區未驗證",
+    "otherExits": {
+      "us": "not-tested",
+      "jp": "not-tested",
+      "kr": "not-tested"
+    },
+    "catalogDataObtained": false,
+    "demoStatus": "not-verified",
+    "queueIds": [
+      "Q05697",
+      "Q05698",
+      "Q05699"
+    ],
+    "nextCheck": "原廠公開目錄恢復可讀後，逐筆核對原廠單款入口、名稱、Game ID 與版本。"
   }
 }
