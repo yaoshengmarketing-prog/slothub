@@ -31,7 +31,12 @@ sources:
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/K7xVHq9kd0m0xC4lxW9AjbuaX50YCCvfG989IO9P.png", checkedAt: 2026-12-10 }
 demo: { status: not-verified, url: "https://jiligames.com/PlusIntro/591?showGame=true", checkedAt: 2026-10-29, iframeStatus: not-tested, note: "2026-12-10 官方 TryGame 入口回 HTTP 503，試玩畫面待核實。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 96.96
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 官方介紹列出幸運草 Wild 與直向擴展 Wild，功能圖另展示 Jackpot Poker Game。

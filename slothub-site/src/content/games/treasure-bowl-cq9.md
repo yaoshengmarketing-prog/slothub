@@ -17,6 +17,10 @@ winMechanism: ways-to-win
 winCount: 243
 features: [free-spins, wild, multiplier]
 bonusFeatures: [Official description mentions 8 free games and a 50x local reward plus a 5x extra WILD bonus]
+reels: "5"
+rows: 3
+paylines: 243 Ways
+gameId: "74"
 image: { src: /assets/games/treasure-bowl-cq9.jpg, alt: CQ9 Treasure Bowl 官方紅色傳統紋樣背景, sourceUrl: https://images.hfyali.com/cherry/background/pcl6XiVe.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -28,7 +32,9 @@ sources:
   - { label: "CQ9 Gaming 官方 74 guest Demo（美國出口唯讀核對畫布標題、243 WAYS 與轉輪）", url: "https://h5c.cqgame.games/h5/74/?language=en&token=guest", checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 74 橫式背景圖片", url: https://images.hfyali.com/cherry/background/pcl6XiVe.jpg, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 74 標題圖", url: https://images.hfyali.com/cherry/icon/ESogCyv6.png, checkedAt: 2026-10-30 }
+  - {"label":"CQ9 Gaming 官方規則 API（遊戲 ID 與 243 路）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=74&lang=en","checkedAt":"2026-12-14"}
+  - {"label":"CQ9 Gaming 官方 243 路盤面示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-14"}
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/74/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-14
 ---
