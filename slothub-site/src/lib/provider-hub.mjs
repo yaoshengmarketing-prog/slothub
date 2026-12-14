@@ -1,4 +1,5 @@
 import { buildRecordedRtpPresentation } from './game-detail-presentation.mjs';
+import { sharedGameReleaseDate } from './shared-game-release-date.mjs';
 
 const hasRecordedValue = (value) => value !== undefined && value !== null;
 
@@ -7,7 +8,7 @@ const coverageDefinitions = [
   ['volatilityOriginal', '原廠波動度已記錄', (game) => hasRecordedValue(game.volatilityOriginal)],
   ['volatilityNormalized', 'Slot Hub 統一波動度已建立', (game) => hasRecordedValue(game.volatilityNormalized)],
   ['maxWinMultiplier', 'Max Win 已記錄', (game) => hasRecordedValue(game.maxWinMultiplier)],
-  ['releaseDate', '發布日期已記錄', (game) => hasRecordedValue(game.releaseDate)],
+  ['releaseDate', '發布日期已記錄', (game) => hasRecordedValue(sharedGameReleaseDate(game.slug, game))],
   ['bonusBuy', 'Bonus Buy 狀態已核實', (game) => typeof game.bonusBuy === 'boolean'],
   ['sources', '至少一筆 Game 資料來源', (game) => Array.isArray(game.sources) && game.sources.length > 0],
   ['lastVerifiedAt', 'Game 資料核對日期已記錄', (game) => hasRecordedValue(game.lastVerifiedAt)],

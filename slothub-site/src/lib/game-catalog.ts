@@ -3,6 +3,7 @@ import { gameUrl } from './urls';
 import { dataTopicSearchTerms, featureLabels, featureSearchTerms, winMechanismLabels, winMechanismSearchTerms } from './taxonomy';
 import type { SearchItem } from './search.js';
 import { publicImageDimensions } from './public-image-dimensions';
+import { sharedGameReleaseDate } from './shared-game-release-date.mjs';
 
 export type CatalogProvider = CollectionEntry<'providers'>;
 
@@ -116,7 +117,7 @@ export function projectPublishedGames(
         features: game.data.features,
         bonusFeatures: game.data.bonusFeatures,
         bonusBuy: game.data.bonusBuy,
-        releaseDate: game.data.releaseDate?.toISOString().slice(0, 10),
+        releaseDate: sharedGameReleaseDate(game.id, game.data)?.toISOString().slice(0, 10),
         releasePeriod: game.data.releasePeriod,
         lastVerifiedAt: game.data.lastVerifiedAt?.toISOString().slice(0, 10),
         editorialFeatured: game.data.editorialFeatured,

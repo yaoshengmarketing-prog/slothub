@@ -84,7 +84,8 @@ const publishedGuides = new Map((await getCollection('guides', ({ data }) => dat
 const exploreGuides = (data.v2Explore?.guides ?? []).flatMap((slug) => publishedGuides.get(slug) ?? []);
 const methodology = publishedGuides.get('slot-hub-data-methodology');
 
-const alternateName = [...new Set([data.originalName, ...data.aliases])]
+const aliases = [...new Set([...data.aliases, ...(data.v2Aliases ?? [])])];
+const alternateName = [...new Set([data.originalName, ...aliases])]
   .filter((name): name is string => Boolean(name && name !== displayName(entry)));
 const schema = {
   '@type': 'VideoGame',
@@ -108,7 +109,7 @@ const schema = {
         <h1>{displayName(entry)}</h1>
         <p class="gv2-subtitle">
           {data.originalName !== displayName(entry) && data.originalName && <span lang="en">{data.originalName}</span>}
-          {data.aliases.length > 0 && <span>{ui.aliases}{data.aliases.join('、')}</span>}
+          {aliases.length > 0 && <span>{ui.aliases}{aliases.join('、')}</span>}
         </p>
         {data.heroLead && <p class="gv2-lead">{data.heroLead}</p>}
         {editions.length > 1 && <nav class="gv2-series" aria-label={ui.series}>
@@ -163,7 +164,7 @@ const schema = {
 
     {editions.length > 1 && <section class="gv2-panel" aria-labelledby="compare-series-title">
       <h2 id="compare-series-title">{ui.compare}</h2>
-      <table class="gv2-editions" aria-labelledby="compare-series-title">
+      <table class="gv2-editions" role="table" aria-labelledby="compare-series-title">
         <thead role="rowgroup">
           <tr role="row">
             <th scope="col" role="columnheader">項目</th>

@@ -12,7 +12,8 @@ v2Explore:
 name: 雷神之錘
 originalName: Power of Thor
 displayNameZhHant: 雷神之錘
-aliases: [雷神之鎚, 雷神之槌]
+aliases: [雷神之鎚]
+v2Aliases: [雷神之槌]
 relatedGames: [thunder-hammer-2-thunderstorm-rsg]
 provider: rsg
 primaryType: slots
