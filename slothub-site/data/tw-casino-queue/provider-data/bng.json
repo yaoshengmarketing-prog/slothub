@@ -4775,6 +4775,99 @@
       "catalogReleaseDate": "2026-05-14",
       "verifiedDeveloper": "Kendoo",
       "officialSlug": "3-super-hungry-pandas"
+    },
+    {
+      "queueIds": [
+        "Q00351"
+      ],
+      "officialName": "Locomotoro",
+      "officialPageUrl": "https://bng.games/game/locomotoro/",
+      "officialImageUrl": "https://asia.bng.games/media/public/locomotoro/locomotoro_banner_zxeod.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "黃金公牛號"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 亞洲目錄與官方單款 API 對應同一 Game ID；3 Oaks 單款 API 回 HTTP 404，Playson 單款、目錄及新聞回 HTTP 403，原開發商尚無法確認。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/locomotoro",
+        "https://asia.bng.games/media/public/locomotoro/locomotoro_banner_zxeod.jpg",
+        "https://3oaks.com/api/v1/games/locomotoro",
+        "https://playson.com/game/locomotoro",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "locomotoro",
+      "releaseDate": "2026-09-17",
+      "imageSha256": "affa0244aa95b38650c68a56388ae1b88285738038fa5643fc667e44b7f5c355",
+      "officialLocalizedTitle": "黄金公牛号"
+    },
+    {
+      "queueIds": [
+        "Q00353"
+      ],
+      "officialName": "Lucky Digger",
+      "officialPageUrl": "https://bng.games/game/lucky_digger/",
+      "officialImageUrl": "https://asia.bng.games/media/public/lucky_digger/lucky_digger_banner_trygj.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運淘金客"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 亞洲目錄與官方單款 API 對應同一 Game ID；3 Oaks 單款 API 回 HTTP 404，Playson 單款、目錄及新聞回 HTTP 403，原開發商尚無法確認。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/lucky_digger",
+        "https://asia.bng.games/media/public/lucky_digger/lucky_digger_banner_trygj.jpg",
+        "https://3oaks.com/api/v1/games/lucky_digger",
+        "https://playson.com/game/lucky-digger",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "lucky_digger",
+      "releaseDate": "2026-07-16",
+      "imageSha256": "1b21a55b7e0a0c9e10e249e2d54e57ffdf4856ab2341e208e19dcfd6c110ba4f",
+      "officialLocalizedTitle": "幸运淘金客"
+    },
+    {
+      "queueIds": [
+        "Q00356"
+      ],
+      "officialName": "Bluffy Cat",
+      "officialPageUrl": "https://bng.games/game/bluffy_cat/",
+      "officialImageUrl": "https://asia.bng.games/media/public/bluffy_cat/bluffy_cat_banner_zaamq.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "狡猾貓大亨"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "BNG 亞洲目錄與官方單款 API 對應同一 Game ID；3 Oaks 單款 API 回 HTTP 404，Playson 單款、目錄及新聞回 HTTP 403，原開發商尚無法確認。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/bluffy_cat",
+        "https://asia.bng.games/media/public/bluffy_cat/bluffy_cat_banner_zaamq.jpg",
+        "https://3oaks.com/api/v1/games/bluffy_cat",
+        "https://playson.com/game/bluffy-cat",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "bluffy_cat",
+      "releaseDate": "2025-08-19",
+      "imageSha256": "ef00750f5337739470cf5ea4583c87762f9a691f8731cf396852599aa71ebbce",
+      "officialLocalizedTitle": "狡猾猫大亨"
     }
   ],
   "batch22Audit": {
@@ -4798,7 +4891,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "Q00322、Q00324、Q00333 連續三款缺原開發商證據，本輪轉下一家。",
+  "skipNote": "Q00351、Q00353、Q00356 連續三款的 Playson 原廠來源回 HTTP 403，本輪轉下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
