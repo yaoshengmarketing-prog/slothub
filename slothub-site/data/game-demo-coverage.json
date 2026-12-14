@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2060,
+  "gameCount": 2061,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
     "available": 1136,
-    "not-verified": 920
+    "not-verified": 921
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -55667,6 +55667,14 @@
       "checkedAt": "2026-12-14",
       "iframeStatus": "not-tested",
       "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22048/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "gugugu-cq9",
+      "name": "GuGuGu",
+      "provider": "cq9-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested"
     }
   ]
 }

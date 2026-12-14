@@ -16,6 +16,13 @@ features: ["free-spins","multiplier","wild","scatter"]
 bonusFeatures: [243 Ways mechanic, Free Game, Accumulating Multiplier in Free Game]
 reels: "5"
 rows: 3
+gameId: "52"
+rtp: 96.18
+volatility: high
+volatilityOriginal: High
+volatilityNormalized: high
+maxWinMultiplier: 5000
+maxWinLabelOriginal: "CQ9 game_equity maximum_win: 5000"
 image: { src: /assets/games/jump-high.png, alt: Jump High 官方遊戲目錄縮圖, sourceUrl: https://images.hfyali.com/cherry/icon/PCddPyrH.png, retrievedAt: 2026-08-29 }
 editorialFeatured: false
 status: published
@@ -31,7 +38,8 @@ sources:
   - {"label":"CQ9 Gaming 官方規則 API（觸發、追加場數與計分）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=52&lang=en","checkedAt":"2026-12-10"}
   - {"label":"CQ9 Gaming 官方規則盤面與中獎示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-10"}
   - {"label":"CQ9 Gaming 歷史 Jump High 攻略入口（2026-12-10 回傳 HTTP 503）","url":"https://site.cq9gaming.com/guides/52","checkedAt":"2026-12-10"}
+  - {"label":"CQ9 Gaming 官方遊戲目錄存檔（ID 52、RTP、波動度與最高倍數）","url":"https://site.cq9gaming.com/en/games","checkedAt":"2026-10-30"}
 demo: {"status":"available","checkedAt":"2026-12-10","iframeStatus":"not-tested","url":"https://demo.cqgame.games/en/Game/Detail?game_id=52","accessType":"official-game-page","presentation":"external","note":"現行官方單款資料頁與單款 API 均已核對為 Jump High（52）；原攻略入口回傳 HTTP 503。未以瀏覽器確認可操作的遊戲畫面。"}
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-14
 ---
