@@ -23,7 +23,7 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/2?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
 rtp: 96.94
-rtpVariants: [96.52]
+rtpVariants: [96.94, 96.52]
 rtpSourceType: industry
 metricOrigin:
   rtp: industry
