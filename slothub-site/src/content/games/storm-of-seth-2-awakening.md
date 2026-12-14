@@ -25,12 +25,17 @@ paylines: Ways to Win
 features: [free-spins, scatter, multiplier, cascading, bonus-buy, symbol-splitting, sticky-symbols, jackpot]
 bonusFeatures: [Locked Multipliers, Split Multipliers, Cascading Wins]
 bonusBuy: true
+gameId: storm-of-seth-2-awakening
+releaseDate: 2025-11-04
 image: { src: /assets/games/storm-of-seth-2-awakening.webp, alt: Storm of Seth 2 Awakening 官方遊戲圖示, sourceUrl: https://www.atg-games.com/_ipx/f_webp/storm-of-seth-2-awakening/en/game_icon.png, retrievedAt: 2026-08-28 }
 editorialFeatured: true
 status: published
 source: { label: ATG Games 官方繁中產品頁, url: https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }
-sources: [{ label: ATG Games 官方產品頁, url: https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }]
+sources:
+  - { label: ATG Games 官方產品頁, url: https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }
+  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/storm-of-seth-2-awakening","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-28
-updatedAt: 2026-08-28
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---

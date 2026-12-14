@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-11T03:12:29.581Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2040,
+  "gameCount": 2041,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
     "available": 1135,
-    "not-verified": 901
+    "not-verified": 902
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -17,6 +17,15 @@
     "unknownLabel": "尚未核實精確入口"
   },
   "entries": [
+    {
+      "slug": "golden-cipher-10x-atg",
+      "name": "Golden Cipher 10X",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact English and Traditional Chinese game pages opened (HTTP 200). Official website game code golden-cipher-10x has allowDemoPlay:false; no playable demo verified."
+    },
     {
       "slug": "royal-express-hold-and-win",
       "name": "Royal Express: Hold and Win",

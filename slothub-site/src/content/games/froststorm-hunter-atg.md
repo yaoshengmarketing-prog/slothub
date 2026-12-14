@@ -19,15 +19,19 @@ paylines: 50 left-to-right paylines
 features: [free-spins, scatter, wild, sticky-symbols, jackpot]
 bonusFeatures: [Sticky Wilds, Lucky Moment, JP Jackpot]
 releaseDate: 2026-10-13
+gameId: new-winter-hunter
+reels: "5"
 image: { src: /assets/games/froststorm-hunter-atg.webp, alt: ATG Games Froststorm Hunter 官方標題圖, sourceUrl: "https://www.atg-games.com/_ipx/f_webp/new-winter-hunter/en/game_icon.png", retrievedAt: 2026-10-31 }
 editorialFeatured: false
 status: published
 source: { label: ATG Games 官方 Froststorm Hunter 單款頁, url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
 sources:
+  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
   - { label: "ATG Games 官方 Froststorm Hunter 單款頁（身份、日期、50 賠線、RTP、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方繁中暴風獵手單款頁", url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方 Froststorm Hunter 標題圖", url: "https://www.atg-games.com/_ipx/f_webp/new-winter-hunter/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-10-31
-updatedAt: 2026-10-31
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
