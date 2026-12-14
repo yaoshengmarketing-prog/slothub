@@ -133,7 +133,7 @@ Owner rule dated 2026-12-14. Source details are in the internal JSON record.
 | neon-circle-rsg | rtp | 96.11% | single-source |
 | neon-circle-rsg | volatility | high | single-source |
 | night-market-3-rsg | rtp | 96.2% | single-source |
-| night-market-3-rsg | volatility | — | unpublished |
+| night-market-3-rsg | volatility | low-medium | single-source |
 | ninja-rsg | rtp | 96.31% | single-source |
 | ninja-rsg | volatility | medium | two-or-more-sources |
 | nonstop-rsg | rtp | 96.22% | single-source |
@@ -159,7 +159,7 @@ Owner rule dated 2026-12-14. Source details are in the internal JSON record.
 | rich-mahjong-2-rsg | rtp | 96.15% | two-or-more-sources |
 | rich-mahjong-2-rsg | volatility | medium | single-source |
 | rich-mahjong-rsg | rtp | 96.14% | single-source |
-| rich-mahjong-rsg | volatility | — | unpublished |
+| rich-mahjong-rsg | volatility | 2/5 | single-source |
 | royal-777-rsg | rtp | 96.2% | single-source |
 | royal-777-rsg | volatility | medium | single-source |
 | royal-7777-rsg | rtp | 96.24% | single-source |

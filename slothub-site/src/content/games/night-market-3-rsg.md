@@ -25,5 +25,7 @@ rtp: 96.2
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
-volatilitySourceType: "unpublished"
+  volatility: industry
+volatilityOriginal: "Low-Medium"
+volatilitySourceType: "industry"
 ---
