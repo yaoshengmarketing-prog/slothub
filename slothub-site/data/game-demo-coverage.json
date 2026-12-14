@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2075,
+  "gameCount": 2076,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
     "available": 1136,
-    "not-verified": 935
+    "not-verified": 936
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -55801,6 +55801,15 @@
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-14",
       "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "golden-cipher-10x-atg",
+      "name": "Golden Cipher 10X",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact English and Traditional Chinese game pages opened (HTTP 200). Official website game code golden-cipher-10x has allowDemoPlay:false; no playable demo verified."
     }
   ]
 }
