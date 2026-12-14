@@ -24,6 +24,8 @@ winCount: 243
 paylines: 243 Ways; wins form left to right with 3 or more matching symbols
 features: [free-spins, multiplier]
 bonusFeatures: [Five Free Game feature options, Golden ball trigger, Accumulating multiplier in Free Game]
+rows: 3
+gameId: "179"
 image: { src: /assets/games/jump-high-2.jpg, alt: Jump High 2 官方橫式作品背景, sourceUrl: https://images.hfyali.com/cherry/background/ci5G2GQC.jpg, retrievedAt: 2026-09-03 }
 editorialFeatured: false
 status: published
@@ -32,7 +34,9 @@ sources:
   - { label: "CQ9 Gaming 官方 Jump High 2 Guide（243 Ways、Free Game 選項、觸發與倍數規則）", url: https://site.cq9gaming.com/guides/179, checkedAt: 2026-09-03 }
   - { label: "CQ9 Gaming 官方遊戲資料（96.07 RTP、High、maximum_win 5000）", url: https://site.cq9gaming.com/en/games, checkedAt: 2026-09-03 }
   - { label: "CQ9 Gaming 官方遊戲背景（280×172 JPG；未裁切、未加字）", url: https://images.hfyali.com/cherry/background/ci5G2GQC.jpg, checkedAt: 2026-09-03 }
+  - {"label":"CQ9 Gaming 官方規則 API（遊戲 ID 與 243 路）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=179&lang=en","checkedAt":"2026-12-14"}
+  - {"label":"CQ9 Gaming 官方 243 路盤面示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-14"}
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://site.cq9gaming.com/guides/179","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+updatedAt: 2026-12-14
 ---
