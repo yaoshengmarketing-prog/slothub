@@ -22,9 +22,9 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Majestic Empire 單款頁", url: "https://www.pgsoft.com/en/games/180/", checkedAt: 2026-10-31 }
 sources:
-  - { label: "PG SOFT Game Details (zh-TW)", url: "https://api.pgsoft.com/Game/GetGameDetails/game/180/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Release", url: "https://www.pgsoft.com/en/news/214/", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Information", url: "https://www.pgsoft.com/uploads/Games/Pdf/Majestic_Empire_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中遊戲資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/180/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方遊戲發行公告（英文）", url: "https://www.pgsoft.com/en/news/214/", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方 Game Information（英文遊戲說明）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Majestic_Empire_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Majestic Empire 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/180/", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Majestic Empire 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/20e17a35-1334-4bd0-960a-bd6b8f060579.png", checkedAt: 2026-10-31 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }

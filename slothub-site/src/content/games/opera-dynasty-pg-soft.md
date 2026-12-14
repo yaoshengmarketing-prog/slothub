@@ -23,9 +23,9 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Opera Dynasty 單款頁", url: "https://www.pgsoft.com/en/games/79/", checkedAt: 2026-11-01 }
 sources:
-  - { label: "PG SOFT Game Details (zh-TW)", url: "https://api.pgsoft.com/Game/GetGameDetails/game/79/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Details (zh-CN)", url: "https://api.pgsoft.com/Game/GetGameDetails/game/79/language/2/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Information", url: "https://www.pgsoft.com/uploads/Games/Pdf/Opera_Dynasty_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中遊戲資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/79/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方簡中遊戲資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/79/language/2/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方 Game Information（英文遊戲說明）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Opera_Dynasty_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Opera Dynasty 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/79/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Opera Dynasty 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/70afa3e2-1404-4758-93c0-7a2a39451b17.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
