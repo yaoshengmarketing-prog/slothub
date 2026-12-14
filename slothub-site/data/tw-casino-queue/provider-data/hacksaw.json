@@ -49,7 +49,8 @@
     },
     {
       "queueIds": [
-        "Q01529"
+        "Q01529",
+        "Q01591"
       ],
       "officialName": "Get the CHEESE",
       "officialPageUrl": "https://www.hacksawgaming.com/games/get-the-cheese",
@@ -57,13 +58,14 @@
       "rtp": null,
       "rtpVariants": [],
       "volatility": null,
-      "maxWin": null,
+      "maxWin": 10000,
       "demoUrl": null,
       "zhNames": [
-        "拿到起司"
+        "拿到起司",
+        "拿到乳酪"
       ],
       "matchConfidence": "medium",
-      "matchNote": "Unique literal translation of the exact official catalog title under Hacksaw, confirmed by the cheese theme and matching single-game page and art. No first-party Chinese localization was found. Official exact page and JPEG HTTP 200, visually checked art matches. Exact original release day not documented in first-party material inspected. Try It is bound to the exact game ID; gameplay not verified.",
+      "matchNote": "Unique literal translation of the exact official catalog title under Hacksaw, confirmed by the cheese theme and matching single-game page and art. No first-party Chinese localization was found. Official exact page and JPEG HTTP 200, visually checked art matches. Exact original release day not documented in first-party material inspected. Try It is bound to the exact game ID; gameplay not verified. Q01591 為相同中文譯名，官方 Game ID 1580 與既有原圖位元組一致；同款原廠規則核實最高 10,000 倍。",
       "imageSha256": "0659369be29128980441df01b54980f348dd5ba9f89bd9f1a09a11eeb24a0d60",
       "gameId": "1580",
       "releaseDate": null,
@@ -4186,6 +4188,102 @@
       ],
       "checkedAt": "2026-12-12",
       "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q01590"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "戴娜麥克 助推帶™"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Slot 目錄與網站地圖沒有可對應的正式名稱和 Game ID，兩條 DynaMike 候選路徑回 HTTP 404。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://www.hacksawgaming.com/sitemap.xml",
+        "https://www.hacksawgaming.com/games/dynamike-boosted",
+        "https://www.hacksawgaming.com/games/dynamike"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01592"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "提基託邦 加速帶"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Slot 目錄與網站地圖尚無可核對的 Boosted 版本和 Game ID；同名版本候選路徑回 HTTP 404。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://www.hacksawgaming.com/sitemap.xml",
+        "https://www.hacksawgaming.com/games/tiki-tumble-boosted"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01593"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "數學魔法師麥克斯"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Slot 目錄與網站地圖尚無可核對的正式名稱和 Game ID；Math Magician Max 候選路徑回 HTTP 404。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/slots",
+        "https://www.hacksawgaming.com/sitemap.xml",
+        "https://www.hacksawgaming.com/games/math-magician-max"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01594"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "方塊"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Blocks 單款頁的 Dare2Win 版 Game ID 為 1380，頁面另提到原版 3D Slot。佇列名稱缺版本或 Game ID，無法判定。",
+      "checkedAt": "2026-12-13",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://www.hacksawgaming.com/games/blocks",
+        "https://www.hacksawgaming.com/games/slots"
+      ]
     }
   ],
   "unmatchedQueueEvidence": [
@@ -4243,5 +4341,5 @@
       "matchNote": "Hacksaw 官方目錄無精確名稱，8-Bit Quest、8Bit Quest 與 Eight Bit Quest 官方候選均 HTTP 404"
     }
   ],
-  "skipNote": "Q01587、Q01588、Q01589 連續三款的精確原廠身分或單款來源待核，本輪轉下一家。"
+  "skipNote": "Q01592、Q01593、Q01594 連續三款缺精確版本或身分證據，本輪轉下一家。"
 }
