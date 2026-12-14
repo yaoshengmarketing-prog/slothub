@@ -12,6 +12,8 @@ freeGameTrigger: "出現3個SCATTER觸發免費旋轉；2個SCATTER加1個SUPER 
 features: [scatter, free-spins, respins]
 bonusFeatures: [six or more money symbols trigger three respins, money symbols stay and each new one resets respins, filling all fifteen positions adds two thousand times, three Scatters or Super Scatters trigger Free Spins or Super Free Spins]
 gameId: "vs10booklight"
+rtp: 96.5
+maxWinMultiplier: 5000
 image: { src: /assets/games/john-hunter-and-galileos-secrets-pragmatic-play.png, alt: Pragmatic Play 官方 John Hunter and Galileo’s Secrets 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/John-Hunter-and-Galileos-Secrets_339x180-1.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -21,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 John Hunter and Galileo’s Secrets 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/John-Hunter-and-Galileos-Secrets_339x180-1.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-galileos-secrets/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-13
+updatedAt: 2026-12-14
 ---

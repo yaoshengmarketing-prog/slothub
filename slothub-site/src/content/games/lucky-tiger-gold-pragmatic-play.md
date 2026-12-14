@@ -12,6 +12,7 @@ summary: Pragmatic Play 官方 Lucky Tiger Gold 是 3×3 東方主題老虎機�
 features: [multiplier, respins]
 bonusFeatures: [3x3 layout, matching three symbols awards instant payouts, full grid in base game may multiply wins up to 100x, random respin feature, selected symbol and full screen multiplier up to 1000x, coins may award Extra Life or Multiplier Upgrader or Symbol Upgrade]
 gameId: "vs5luckytru"
+rtp: 96.5
 image: { src: /assets/games/lucky-tiger-gold-pragmatic-play.png, alt: Pragmatic Play 官方 Lucky Tiger Gold 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/02/Lucky-Tiger-Gold_339x180_B-1.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -21,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Lucky Tiger Gold 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/02/Lucky-Tiger-Gold_339x180_B-1.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/lucky-tiger-gold/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-13
+updatedAt: 2026-12-14
 ---
