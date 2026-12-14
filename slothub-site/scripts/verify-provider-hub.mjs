@@ -116,6 +116,12 @@ for (const item of index) {
   const hasStatistics = detailHtml.includes('class="provider-sample-stats"');
   assert.equal(hasStatistics, item.sampleSize >= 2, `${item.providerSlug}: N threshold mismatch`);
   const listHtml = detailHtml.match(/<section\b[^>]*class="section provider-games"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
+  const featuredHtml = detailHtml.match(/<section\b[^>]*class="section provider-featured"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
+  const gameSlugs = new Set(item.games.map((game) => game.slug));
+  const expectedFeatured = [...new Set(item.provider.featuredGames)].filter((slug) => gameSlugs.has(slug));
+  const featuredSlugs = [...featuredHtml.matchAll(/href="\/games\/([^/]+)\/"/g)].map((match) => match[1]);
+  assert.deepEqual(featuredSlugs, expectedFeatured, `${item.providerSlug}: featured game order or scope mismatch`);
+  assert.equal(Boolean(featuredHtml), expectedFeatured.length > 0, `${item.providerSlug}: featured section visibility mismatch`);
   let previousGameIndex = -1;
   for (const game of item.games) {
     const href = `href="/games/${game.slug}/"`;
@@ -126,25 +132,31 @@ for (const item of index) {
     const rowText = rowHtml.replace(/<[^>]+>/g, '').replace(/\s+/g, '');
     const rtp = buildRecordedRtpPresentation(game);
     assert.deepEqual(game.recordedRtp, rtp, `${game.slug}: Provider RTP projection diverged from the shared helper`);
-    const expectedRtp = !rtp.hasRecordedValues ? '尚未收錄 RTP 數值'
-      : rtp.valueCount <= 2 ? `已收錄 RTP｜${rtp.values.map(formatRecordedRtp).join('／')}`
+    const expectedRtp = rtp.valueCount <= 2 ? `已收錄 RTP｜${rtp.values.map(formatRecordedRtp).join('／')}`
       : `已收錄 ${rtp.valueCount} 個 RTP 數值`;
-    if (item.providerSlug === 'jili-games') {
-      const volatility = game.volatilityOriginal ? `原廠波動：${game.volatilityOriginal}` : '波動標示未取得';
+    assert.equal(rowText.includes(expectedRtp.replace(/\s+/g, '')), rtp.hasRecordedValues, `${game.slug}: Provider row recorded RTP output mismatch`);
+    if (item.providerSlug === 'jili-games' && game.volatilityOriginal?.trim()) {
+      const volatility = `原廠波動：${game.volatilityOriginal}`;
       assert.ok(rowText.includes(volatility.replace(/\s+/g, '')), `${game.slug}: JILI row official volatility missing`);
-      assert.ok(!rowText.includes('尚未收錄RTP數值'), `${game.slug}: JILI row repeats missing RTP`);
-    } else {
-      assert.ok(rowText.includes(expectedRtp.replace(/\s+/g, '')), `${game.slug}: Provider row recorded RTP output mismatch`);
     }
-    assert.ok(!rowText.includes('RTP尚未核實'), `${game.slug}: old primary-only missing label remains`);
+    assert.doesNotMatch(rowText, /尚未收錄RTP數值|波動標示未取得|RTP尚未核實/, `${game.slug}: card contains a missing-data placeholder`);
+    assert.equal(rowText.includes('最高倍數'), game.maxWinMultiplier !== undefined, `${game.slug}: max win visibility mismatch`);
+    assert.equal(rowText.includes('上市日期'), Boolean(game.releaseDate || game.releasePeriod), `${game.slug}: release date visibility mismatch`);
   }
+  const expectedRtpCount = item.games.filter((game) => game.recordedRtp.hasRecordedValues).length;
+  const noteCount = detailHtml.split('原廠官網沒有公開 RTP 的遊戲，本站不臆測填寫。').length - 1;
+  assert.equal(noteCount, Number(expectedRtpCount * 2 < item.sampleSize), `${item.providerSlug}: missing RTP note visibility mismatch`);
   if (item.showStatistics) {
     const rtpCoverage = item.coverage.find((field) => field.key === 'rtp');
-    const expectedRtpCount = item.games.filter((game) => game.recordedRtp.hasRecordedValues).length;
     assert.equal(rtpCoverage.label, '有已收錄 RTP 數值');
     assert.equal(rtpCoverage.count, expectedRtpCount, `${item.providerSlug}: RTP coverage must count games, not values`);
     const coverageHtml = detailHtml.match(/<section\b[^>]*class="provider-coverage"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
-    assert.match(coverageHtml, new RegExp(`<dt[^>]*>${rtpCoverage.label}</dt>\\s*<dd[^>]*>${expectedRtpCount}/${item.sampleSize}</dd>`), `${item.providerSlug}: built RTP coverage mismatch`);
+    const coverageRows = [...coverageHtml.matchAll(/<dt[^>]*>([^<]+)<\/dt>\s*<dd[^>]*>([^<]+)<\/dd>/g)];
+    assert.deepEqual(
+      coverageRows.map((row) => [row[1], row[2]]),
+      item.coverage.filter((field) => field.count > 0).map((field) => [field.label, `${field.count}/${item.sampleSize}`]),
+      `${item.providerSlug}: built coverage rows mismatch`,
+    );
   }
   if (item.sampleSize === 1) {
     assert.ok(!detailHtml.includes('class="provider-coverage"'), `${item.providerSlug}: N=1 coverage must be hidden`);

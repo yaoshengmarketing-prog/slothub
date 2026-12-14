@@ -25,6 +25,7 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
   parentOrganization: z.string().optional(), subBrands: z.array(z.string()).default([]), originRegions: z.array(z.string()).default([]), serviceMarkets: z.array(z.string()).default([]),
   marketTags: z.array(z.string()).default([]), languages: z.array(z.string()).default([]), gameTypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
   officialUrl: z.union([z.string().url(), z.literal('')]), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source: source.optional(), updatedAt: z.coerce.date(),
+  featuredGames: z.array(z.string().min(1)).optional(),
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
   pilotLayout: z.boolean().optional(),

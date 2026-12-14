@@ -13,5 +13,12 @@ summary: JILI Games 是提供自有線上遊戲產品的開發與發行品牌，
 officialUrl: https://jiligames.com/
 status: published
 source: { label: JILI Games 官方遊戲目錄, url: https://jiligames.com/games/, checkedAt: 2026-08-29 }
+featuredGames:
+  - golden-empire
+  - super-ace
+  - super-ace-deluxe
+  - fortune-gems-jili
+  - money-coming
+  - boxing-king-jili
 updatedAt: 2026-08-29
 ---
