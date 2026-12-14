@@ -3,6 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../AddCompareButton';
 import FavoriteButton from '../FavoriteButton.astro';
+import GameDiagramLinks from '../GameDiagramLinks.astro';
 import PublicImage from '../PublicImage.astro';
 import { SITE } from '../../consts';
 import { compareGridLabel } from '../../lib/compare-presentation.mjs';
@@ -32,7 +33,12 @@ const formatDate = (date?: Date) => date?.toISOString().slice(0, 10);
 const mechanism = (game: Game) => game.data.paylines || (game.data.winMechanism && winMechanismLabels[game.data.winMechanism]);
 const maxWin = (game: Game) => game.data.maxWinLabelOriginal || (game.data.maxWinMultiplier === undefined
   ? undefined : `${game.data.maxWinMultiplier.toLocaleString('en-US')}×`);
-const release = (game: Game) => formatDate(game.data.releaseDate) ?? game.data.releasePeriod;
+const release = (game: Game) => {
+  const date = formatDate(game.data.releaseDate);
+  if (!date) return game.data.releasePeriod;
+  const [year, month, day] = date.split('-');
+  return `${year} 年 ${Number(month)} 月 ${Number(day)} 日`;
+};
 const editions = [entry, ...allGames.filter((game) => game.id !== id && (
   data.relatedGames.includes(game.id) || (data.seriesId && game.data.seriesId === data.seriesId)
 ))].sort((a, b) => (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
@@ -55,7 +61,7 @@ const demoLabel = officialDemo?.accessType === 'direct-demo' ? ui.directDemo : u
 const specRows = [
   { label: '遊戲類型', value: primaryTypeLabels[data.primaryType] },
   { label: '原廠產品頁識別', value: data.gameId },
-  { label: '發行日期', value: editions.length === 1 ? release(entry) : undefined },
+  { label: '發行日期', value: release(entry) },
   { label: '免費遊戲特色', value: data.bonusFeatures.join('、') },
   { label: '盤面大小', value: grid },
   { label: '購買免費遊戲', value: data.bonusBuy === undefined ? undefined : data.bonusBuy ? '支援' : '不支援' },
@@ -104,6 +110,7 @@ const schema = {
           {data.originalName !== displayName(entry) && data.originalName && <span lang="en">{data.originalName}</span>}
           {data.aliases.length > 0 && <span>{ui.aliases}{data.aliases.join('、')}</span>}
         </p>
+        {data.heroLead && <p class="gv2-lead">{data.heroLead}</p>}
         {editions.length > 1 && <nav class="gv2-series" aria-label={ui.series}>
           {editions.map((game) => <a href={gameUrl(game.id)} aria-current={game.id === id ? 'page' : undefined}>{shortName(game)}</a>)}
         </nav>}
@@ -133,7 +140,11 @@ const schema = {
       </div>
     </dl>
 
-    {data.mechanicSteps && <MechanicDiagram steps={data.mechanicSteps} />}
+    {data.mechanicSteps && <section class="gv2-panel" id="mechanic" aria-labelledby="mechanic-title">
+      <h2 id="mechanic-title">{ui.diagramTitle}</h2>
+      <MechanicDiagram steps={data.mechanicSteps} />
+      <GameDiagramLinks game={data} />
+    </section>}
 
     <section class="gv2-panel" id="game-specifications" aria-labelledby="spec-title">
       <h2 id="spec-title">{ui.specs}</h2>
@@ -152,17 +163,25 @@ const schema = {
 
     {editions.length > 1 && <section class="gv2-panel" aria-labelledby="compare-series-title">
       <h2 id="compare-series-title">{ui.compare}</h2>
-      <div class="gv2-editions">
-        {editions.map((edition) => <div class="gv2-edition">
-          <h3><a href={gameUrl(edition.id)} aria-current={edition.id === id ? 'page' : undefined}>{displayName(edition)}</a></h3>
-          <dl>{comparison.map(({ label, value, summaryId }) => <div>
-            <dt>{label}</dt>
-            <dd>{edition.id === id && summaryId && value(edition)
-              ? <a href={`#${summaryId}`} aria-label={`在摘要查看${label}`}>查看摘要 ↑</a>
-              : value(edition) || ui.pending}</dd>
-          </div>)}</dl>
-        </div>)}
-      </div>
+      <table class="gv2-editions" aria-labelledby="compare-series-title">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">項目</th>
+            {editions.map((edition) => <th scope="col" role="columnheader" id={`edition-${edition.id}`}>
+              {displayName(edition)}
+            </th>)}
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          {comparison.map(({ label, value }, index) => <tr role="row">
+            <th scope="row" role="rowheader" id={`edition-field-${index}`}>{label}</th>
+            {editions.map((edition) => <td role="cell" headers={`edition-field-${index} edition-${edition.id}`}>
+              <span class="gv2-edition-name" aria-hidden="true">{displayName(edition)}</span>
+              {value(edition) || ui.pending}
+            </td>)}
+          </tr>)}
+        </tbody>
+      </table>
     </section>}
 
     {entry.body?.trim() && <section class="gv2-panel gv2-faq" aria-labelledby="faq-title">
@@ -198,10 +217,12 @@ const schema = {
   <script is:inline>
     (() => {
       const page = document.querySelector('[data-game-layout="v2"]');
+      const diagram = page.querySelector('[data-mechanic-state]');
       const buttons = [...page.querySelectorAll('[data-step-button]')];
       for (const button of buttons) {
         button.hidden = false;
         button.addEventListener('click', () => {
+          diagram.dataset.mechanicState = button.dataset.stepButton;
           for (const step of buttons) step.setAttribute('aria-pressed', String(step === button));
         });
       }

@@ -1,6 +1,7 @@
 ---
 layoutVersion: v2
 accentColor: "#2149ab"
+heroLead: 北歐雷神題材的 RSG 老虎機：隨處支付搭配連續消除與倍數符號，免費遊戲中的倍數會一路累積。
 mechanicSteps:
   - 這款採用原廠稱為「隨處支付」的規則，符號不必沿固定賠付線排列。各符號需要幾個才有贏分，請以完整賠付表為準（待查）。
   - 符合規則的贏分組合會消除，上方補入新符號；若再形成新的贏分組合，就繼續消除，直到沒有新的組合。連續消除是同一輪規則的一部分，不代表接下來更容易得獎。
@@ -25,6 +26,7 @@ winMechanism: pay-anywhere
 paylines: 隨處支付
 features: [free-spins, multiplier, cascading, scatter]
 bonusFeatures: [英靈殿免費遊戲, 免費遊戲倍數累積]
+releaseDate: 2022-03-23
 gameId: "112"
 image: { src: /assets/games/thunder-hammer-rsg.webp, alt: RSG 官方《雷神之錘》作品圖, sourceUrl: https://www.rsg-games.com/assets/images/games/112/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp, retrievedAt: 2026-10-28 }
 editorialFeatured: false
@@ -41,16 +43,26 @@ seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌�
 ---
 
 <details open>
-<summary>怎麼分辨搜尋結果是初代還是續作？</summary>
-<p>先核對遊戲商，再找有沒有「II／雷霆風暴」副標題。可以從上方的同系列比較進到對應版本。</p>
+<summary>雷神之錘、雷神之鎚、雷神之槌是同一款嗎？</summary>
+<p>在 RSG《Power of Thor》的語境中，這些是常見的不同搜尋寫法，正式繁體中文名稱是「雷神之錘」。辨識時也要看遊戲商，以及有沒有「II／雷霆風暴」副標題。</p>
+</details>
+
+<details>
+<summary>雷神之錘的 RTP 是多少？</summary>
+<p>待查。本頁取得的 RSG 原廠介紹沒有列出 RTP，不能把其他網站出現的數字直接套到這個版本。</p>
 </details>
 
 <details>
 <summary>最高倍數代表會經常出現嗎？</summary>
-<p>最高倍數只描述結果的上限。出現頻率需要另外查證，短期遊戲結果也無法從上限推算。</p>
+<p>不代表。最高倍數只是原廠標示的上限，沒有同時提供出現頻率，也不能拿來推算短期遊戲結果。</p>
+</details>
+
+<details>
+<summary>可以直接買免費遊戲嗎？</summary>
+<p>待查。原廠公開介紹沒有提供足夠資料，目前不能回答支援或不支援。</p>
 </details>
 
 <details>
 <summary>原廠試玩打不開怎麼辦？</summary>
-<p>可從下方來源開啟原廠遊戲介紹。若遇到地區或存取限制，仍可在本頁閱讀規則。</p>
+<p>改開 <a href="https://www.rsg-games.com/zh-TW/games_detail_112.html">原廠遊戲介紹</a>，確認頁名為 Power of Thor。若遇到地區或存取限制，仍可在本頁閱讀規則；不要把自製還原版當成原廠試玩。</p>
 </details>

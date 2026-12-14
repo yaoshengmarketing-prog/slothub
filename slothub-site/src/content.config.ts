@@ -31,6 +31,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   layoutVersion: z.enum(['v2']).optional(),
   accentColor: z.string().regex(/^#(?:[\da-f]{3}|[\da-f]{4}|[\da-f]{6}|[\da-f]{8})$/i).optional(),
   mechanicSteps: z.tuple([z.string().min(1), z.string().min(1), z.string().min(1)]).optional(),
+  heroLead: z.string().min(1).optional(),
   v2Explore: z.object({ games: z.array(z.string()), guides: z.array(z.string()) }).optional(),
   name: z.string(), originalName: z.string().optional(), displayNameZhHant: z.string().optional(), aliases: z.array(z.string()).default([]), playSummary: z.string().optional(), freeGameTrigger: z.string().optional(),
   seriesId: z.string().optional(), seriesNameZhHant: z.string().optional(), installment: z.number().int().positive().optional(), relatedGames: z.array(z.string()).default([]),

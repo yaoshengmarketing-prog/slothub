@@ -72,9 +72,16 @@ for (const { slug, data } of published) {
   if (!links.length) continue;
 
   const section = sections[0];
-  const operation = html.indexOf('class="game-operation"');
-  const specifications = html.indexOf('class="game-data-section"');
+  const isV2 = data.layoutVersion === 'v2';
+  const operation = html.indexOf(isV2 ? 'id="mechanic"' : 'class="game-operation"');
+  const specifications = html.indexOf(isV2 ? 'id="game-specifications"' : 'class="game-data-section"');
   assert.ok(operation >= 0 && section.index > operation && section.index < specifications, `${slug}: links belong to the existing operation section`);
+  if (isV2) {
+    const figureEnd = html.indexOf('</figure>', operation);
+    const mechanicEnd = html.indexOf('</section>', operation);
+    assert.ok(figureEnd > operation && figureEnd < section.index && section.index < mechanicEnd,
+      `${slug}: links belong below the V2 diagram inside the mechanic section`);
+  }
   assert.ok(!/<(?:script|iframe|svg)\b/.test(section[0]), `${slug}: navigation must stay lightweight and static`);
   const rendered = [...section[1].matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)];
   assert.deepEqual(rendered.map((match) => match[1].match(/\bhref="([^"]+)"/)?.[1]), links.map((link) => `/slots/#${link.anchor}`), `${slug}: exact existing anchors, no parameters`);

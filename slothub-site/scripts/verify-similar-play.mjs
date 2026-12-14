@@ -42,6 +42,8 @@ const records = await Promise.all(files.map(async (file) => {
   return {
     slug: basename(file, '.md'),
     status: data.status,
+    layoutVersion: data.layoutVersion,
+    v2Explore: data.v2Explore,
     name: data.displayNameZhHant ?? data.originalName ?? data.name,
     provider: data.provider,
     providerName: providerNames.get(data.provider),
@@ -154,6 +156,16 @@ assert.deepEqual(
 for (const game of published) {
   const html = await readFile(join(distGamesDirectory, game.slug, 'index.html'), 'utf8');
   const hasModule = html.includes('class="game-similar-play"');
+  if (game.layoutVersion === 'v2') {
+    assert.ok(html.includes('data-game-layout="v2"'), `${game.slug}: missing V2 layout`);
+    assert.equal(hasModule, false, `${game.slug}: unexpected legacy similar-play cards`);
+    const explore = html.match(/<section[^>]+aria-labelledby="explore-title"[\s\S]*?<\/section>/)?.[0] ?? '';
+    for (const slug of game.v2Explore?.games ?? []) {
+      if (slug === game.slug || !presentations.has(slug)) continue;
+      assert.ok(explore.includes(`href="/games/${slug}/"`), `${game.slug}: missing curated game ${slug}`);
+    }
+    continue;
+  }
   assert.equal(hasModule, presentations.get(game.slug).items.length > 0, `${game.slug}: module visibility mismatch`);
   if (!hasModule) continue;
   assert.ok(html.includes('相似遊戲與下一款') && html.includes('功能與規則可能不同。'), `${game.slug}: heading or explanation missing`);
