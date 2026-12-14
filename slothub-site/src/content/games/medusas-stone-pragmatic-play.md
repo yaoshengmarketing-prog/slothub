@@ -12,6 +12,8 @@ freeGameTrigger: "出現3個或更多BONUS符號可觸發免費旋轉功能並�
 features: [wild, free-spins, multiplier]
 bonusFeatures: [Medusa Spin transforms character symbols into Wilds, bonus grants ten Free Spins with multiplier Wilds, Super Bonus awards twelve Free Spins and stronger Wild multipliers]
 gameId: "vs20medusast"
+rtp: 96.46
+maxWinMultiplier: 7000
 image: { src: /assets/games/medusas-stone-pragmatic-play.png, alt: Pragmatic Play 官方 Medusa’s Stone 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Medusas-Stone_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -21,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Medusa’s Stone 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/Medusas-Stone_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/medusas-stone/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
