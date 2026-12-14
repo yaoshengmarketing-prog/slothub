@@ -35,6 +35,10 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=34&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.3
+rtpSourceType: "industry"
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---
 
 官方規則進一步限定：3 個以上的免費遊戲符號須從最左側轉輪起連續出現，觸發 6 次免費遊戲。開始前可選擇一種動物符號；免費遊戲中保留所選動物與規則圖示所列的其他符號。

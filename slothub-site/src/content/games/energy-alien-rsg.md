@@ -32,6 +32,10 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=2001&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.58
+rtpSourceType: "industry"
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---
 
 水平或垂直相鄰的 5 個以上相同符號可形成中獎組合，中獎符號消除後由新符號補入。每累積 25 個中獎符號，會隨機加入一種量子特色；隊列最多容納 4 種，第 5 次充能加入三眼外星人特色。沒有中獎組合時，隊列中的特色才會觸發。

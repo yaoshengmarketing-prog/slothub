@@ -30,6 +30,10 @@ lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 seoTitle: "開心農場老虎機試玩｜RSG 免費遊戲與雲朵雞玩法｜Slot Hub"
 seoDescription: "RSG 開心農場怎麼玩？本頁整理隨處支付規則、4 隻雲朵雞免費遊戲觸發條件、2～100 倍雞蛋倍數與最高 39,000 倍規格，並提供原廠免費試玩入口。"
+rtp: 96.25
+rtpSourceType: "industry"
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---
 
 遊戲商：RSG（Royal Slot Gaming）

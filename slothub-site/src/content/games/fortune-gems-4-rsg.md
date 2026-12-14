@@ -30,6 +30,10 @@ sources:
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_125.html", accessType: official-game-page, presentation: external, note: "官方單款頁回 HTTP 200，名稱、Game ID 與 TryGame 入口相符；本紀錄為官方遊戲介紹頁。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.25
+rtpSourceType: "industry"
+volatilityNormalized: "low"
+volatilitySourceType: "industry"
 ---
 
 官方單款介紹說明，連線中獎時可能隨機觸發符號切割，將一個符號分成 2 至 3 個，使該中獎線的獎勵乘以 2 或 3，並另有乘倍效果。官方單款介紹未列免費旋轉的觸發條件、局數或再觸發規則。

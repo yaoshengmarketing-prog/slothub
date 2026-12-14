@@ -32,6 +32,10 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=60&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.2
+rtpSourceType: "industry"
+volatilityNormalized: "low"
+volatilitySourceType: "industry"
 ---
 
 本作為三軸一線，玩家可透過「＋」按鈕切換第 1 至第 3 級投注層級。官方規則說明，切換層級會使用最低投注額的 1 至 3 倍，得分依該層級配分表決定；每條線只支付該線最高獎勵。

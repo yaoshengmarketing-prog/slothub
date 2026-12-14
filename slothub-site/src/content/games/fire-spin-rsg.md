@@ -33,6 +33,10 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=15&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.26
+rtpSourceType: "industry"
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---
 
 百搭符號可代替所有符號。旋轉期間，一個轉輪的圖案可能延展至第 2、第 3、第 4，甚至第 5 個相鄰轉輪；這是相鄰轉輪展開特色，官方規則未列免費旋轉的觸發條件。243 路的贏分組合須由最左側開始，沿相鄰轉輪連續排列。
