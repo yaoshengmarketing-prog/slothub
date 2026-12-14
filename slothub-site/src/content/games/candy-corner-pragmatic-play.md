@@ -13,6 +13,7 @@ maxWinMultiplier: 10000
 features: [wild, multiplier]
 bonusFeatures: [chocolate corner awards instant cash, green candy corner applies a multiplier, cannon adds two to eight Wilds, rocket creates an expanded Wild]
 gameId: "vs20fourmc"
+rtp: 96.5
 image: { src: /assets/games/candy-corner-pragmatic-play.png, alt: Pragmatic Play 官方 Candy Corner 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Candy-Corner_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Candy Corner 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Candy-Corner_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/candy-corner/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: 2026-12-13
+updatedAt: 2026-12-14
 ---
