@@ -26,15 +26,19 @@ bonusFeatures:
   - "Lucky Moment 會在主遊戲中隨機觸發；原廠說明其作用是提高進入免費遊戲的機率。"
   - "JP Jackpot 為原廠列出的隨機彩金功能；觸發機率及金額未公布。"
 releaseDate: 2026-08-18
+gameId: vampire
+reels: "5"
 image: { src: /assets/games/vampire-atg.webp, alt: ATG Games 惡魔血域官方遊戲卡片, sourceUrl: "https://www.atg-games.com/_ipx/f_webp&s_480x540/vampire/zh-tw/products.png", retrievedAt: 2026-11-27 }
 editorialFeatured: false
 status: published
 source: { label: ATG Games 官方繁中《惡魔血域》單款頁, url: "https://www.atg-games.com/zh-tw/games/slot/vampire", checkedAt: 2026-11-27 }
 sources:
+  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/vampire", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/vampire", checkedAt: 2026-12-14 }
   - { label: ATG Games 官方繁中《惡魔血域》單款頁（名稱、玩法與數值）, url: "https://www.atg-games.com/zh-tw/games/slot/vampire", checkedAt: 2026-11-27 }
   - { label: ATG Games 官方英文 Vampire 單款頁, url: "https://www.atg-games.com/games/slot/vampire", checkedAt: 2026-11-27 }
   - { label: ATG Games 官方繁中卡片圖, url: "https://www.atg-games.com/_ipx/f_webp&s_480x540/vampire/zh-tw/products.png", checkedAt: 2026-11-27 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-27
-updatedAt: 2026-11-27
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
