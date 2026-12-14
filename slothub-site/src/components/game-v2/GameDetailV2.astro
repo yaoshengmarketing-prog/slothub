@@ -20,9 +20,10 @@ interface Props {
   allGames: Game[];
   provider?: CollectionEntry<'providers'>;
   pageTitle: string;
+  relatedGuideSlugs: string[];
 }
 
-const { entry, allGames, provider, pageTitle } = Astro.props;
+const { entry, allGames, provider, pageTitle, relatedGuideSlugs } = Astro.props;
 const { id, data } = entry;
 const { Content } = await render(entry);
 const displayName = (game: Game) => game.data.displayNameZhHant ?? game.data.name;
@@ -81,7 +82,9 @@ const checkedAt = formatDate(data.lastVerifiedAt ?? data.source?.checkedAt ?? so
 const exploreGames = [...new Set([...editions.map((game) => game.id), ...(data.v2Explore?.games ?? [])])]
   .flatMap((slug) => allGames.find((game) => game.id === slug && game.id !== id) ?? []);
 const publishedGuides = new Map((await getCollection('guides', ({ data }) => data.status === 'published')).map((guide) => [guide.id, guide]));
-const exploreGuides = (data.v2Explore?.guides ?? []).flatMap((slug) => publishedGuides.get(slug) ?? []);
+const relatedGuideSet = new Set(relatedGuideSlugs);
+const exploreGuides = [...new Set([...(data.v2Explore?.guides ?? []), ...relatedGuideSet])]
+  .flatMap((slug) => publishedGuides.get(slug) ?? []);
 const methodology = publishedGuides.get('slot-hub-data-methodology');
 
 const aliases = [...new Set([...data.aliases, ...(data.v2Aliases ?? [])])];
@@ -194,7 +197,11 @@ const schema = {
       <h2 id="explore-title">{ui.explore}</h2>
       <div class="gv2-explore">
         {exploreGames.length > 0 && <div><h3>遊戲</h3><ul>{exploreGames.map((game) => <li><a href={gameUrl(game.id)}>{displayName(game)}</a></li>)}</ul></div>}
-        {exploreGuides.length > 0 && <div><h3>教學</h3><ul>{exploreGuides.map((guide) => <li><a href={guideUrl(guide.id)}>{guide.data.title}</a></li>)}</ul></div>}
+        {exploreGuides.length > 0 && <div><h3>教學</h3><ul>{exploreGuides.map((guide) => <li>
+          <a href={guideUrl(guide.id)}
+            data-guide-slug={relatedGuideSet.has(guide.id) ? guide.id : undefined}
+            data-guide-placement={relatedGuideSet.has(guide.id) ? 'v2-explore' : undefined}>{guide.data.title}</a>
+        </li>)}</ul></div>}
       </div>
     </section>}
 
