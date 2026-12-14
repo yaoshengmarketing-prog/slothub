@@ -15,4 +15,6 @@ releaseDate: "2025-03-17"
 rtpVariants: [96.4, 94.0, 92.2]
 volatilityOriginal: "High"
 maxWinMultiplier: 20000
+reels: "6"
+rows: 4
 ---

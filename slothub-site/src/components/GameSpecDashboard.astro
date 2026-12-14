@@ -9,6 +9,9 @@ interface Props {
   officialDemoUrl?: string;
 }
 const { game, officialDemoUrl } = Astro.props;
+const industryOriginalVolatility = game.volatilitySourceType === 'industry' && !(game.volatilityNormalized ?? game.volatility)
+  ? formatCatalogVolatility(game.volatilityOriginal)
+  : undefined;
 const scale = ['low', 'medium', 'medium-high', 'high', 'very-high'];
 const volatility = game.volatilityNormalized ?? game.volatility;
 const level = volatility ? scale.indexOf(volatility) + 1 : 0;
@@ -23,6 +26,9 @@ const rtp = game.rtpSourceType === 'unpublished' ? undefined : multi
   : waveRtpLabel(game.rtp ?? variants[0]);
 ---
 <dl class="wave-specs" aria-label="遊戲規格一覽">
+  {industryOriginalVolatility
+    ? <div><dt>波動度</dt><dd>{industryOriginalVolatility}<small class="source-note">原廠未公布，參考業界資料</small></dd></div>
+    :
   <div>
     <dt>波動度</dt>
     <dd class:list={{ 'wave-unknown': !level && !originalVolatility }}>
@@ -30,6 +36,7 @@ const rtp = game.rtpSourceType === 'unpublished' ? undefined : multi
       {level > 0 && <span class="wave-volatility" aria-hidden="true">{scale.map((_, index) => <i class:list={{ 'is-filled': index < level }}></i>)}</span>}
     </dd>
   </div>
+  }
   <div>
     <dt>最高倍數</dt>
     <dd class:list={{ 'wave-unknown': !maxWin }}>{maxWin ? <span class="wave-multiplier">{maxWin}</span> : '未公開'}</dd>

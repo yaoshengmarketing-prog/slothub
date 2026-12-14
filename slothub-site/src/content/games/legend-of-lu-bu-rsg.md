@@ -27,6 +27,13 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=121", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+rtp: 96.19
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+volatilityNormalized: "high"
+volatilitySourceType: "industry"
 ---
 
 遊戲商：RSG（Royal Slot Gaming）
