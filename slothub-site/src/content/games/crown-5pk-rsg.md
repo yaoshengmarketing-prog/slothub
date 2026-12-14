@@ -27,6 +27,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "官方精確 TryGame 入口與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtpSourceType: "unpublished"
+volatilitySourceType: "unpublished"
 ---
 
 本作以五張牌的最終牌型計算獎勵，玩家先選擇保留牌，再更換其餘牌，並有比倍功能。官方單款介紹未列免費旋轉的觸發條件或局數。

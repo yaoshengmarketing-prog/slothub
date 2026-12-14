@@ -10,7 +10,7 @@ import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib
 
 type ProviderGame = Pick<CollectionEntry<'games'>['data'],
   'name' | 'originalName' | 'displayNameZhHant' | 'features' | 'volatilityOriginal' |
-  'maxWinMultiplier' | 'winMechanism' | 'releaseDate' | 'releasePeriod' | 'image'
+  'maxWinMultiplier' | 'rtpSourceType' | 'winMechanism' | 'releaseDate' | 'releasePeriod' | 'image'
 > & {
   slug: string;
   recordedRtp: ReturnType<typeof buildRecordedRtpPresentation>;
@@ -73,7 +73,7 @@ const cardDetails = (game: ProviderGame) => {
   const details = [];
   if (recordedRtp.hasRecordedValues) {
     details.push(recordedRtp.valueCount <= 2
-      ? `已收錄 RTP｜${recordedRtp.values.map(formatRecordedRtp).join('／')}`
+      ? `已收錄 RTP｜${recordedRtp.values.map(formatRecordedRtp).join('／')}${game.rtpSourceType === 'industry' ? '（原廠未公布，參考業界資料）' : ''}`
       : `已收錄 ${recordedRtp.valueCount} 個 RTP 數值`);
   }
   if (maxWinMultiplier !== undefined) details.push(`最高倍數 ${multiplierFormat.format(maxWinMultiplier)}×`);

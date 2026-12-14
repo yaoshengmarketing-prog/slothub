@@ -35,6 +35,13 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=7&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.91
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---
 
 官方規則進一步限定：第 1、2、3 轉輪的任意位置出現 3 個免費遊戲符號，可觸發 15 次免費遊戲。前 15 次免費遊戲的每一回合，第 2、3、4、5 轉輪會增加一個額外百搭符號。
