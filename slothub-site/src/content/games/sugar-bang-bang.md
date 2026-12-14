@@ -1,0 +1,98 @@
+---
+name: SUGAR BANG BANG
+originalName: SUGAR BANG BANG
+displayNameZhHant: 蜜糖爆擊
+aliases:
+  - SUGAR BANG BANG
+  - 蜜糖爆击
+  - 蜜糖爆擊
+provider: fa-chai-gaming
+primaryType: slots
+subtypes:
+  - video-slots
+summary: FA CHAI Gaming《蜜糖爆擊》以糖果與小熊為主題，官方列出 1024 與 2000 路得獎方式。連續消除、遞增倍數及升級 Wild 是玩法重點。
+playSummary: 符合得獎條件的符號會進行消除，後續組合可接續得分。官方把 Extra Bet 與特色 Wild 列為功能，並說明加押可啟用甜蜜百搭；頁面的 1024 與 2000 路是得獎方式數量，並非固定賠線數。
+rtp: 96.5
+volatility: medium
+volatilityOriginal: Medium
+volatilityNormalized: medium
+maxWinMultiplier: 3000
+maxWinLabelOriginal: Max Multiplier 3000X
+winMechanism: ways-to-win
+paylines: 1024 & 2000 Ways
+features:
+  - free-spins
+  - wild
+  - cascading
+  - multiplier
+  - jackpot
+bonusFeatures:
+  - Increasing Multiplier
+  - Extra Bet
+  - Free Game
+  - Featured Wild
+  - Progressive Jackpot
+  - Retrigger
+releaseDate: 2022-08-15
+gameId: "22043"
+image:
+  src: /assets/games/sugar-bang-bang.webp
+  alt: FA CHAI Gaming SUGAR BANG BANG 官方作品封面
+  sourceUrl: https://fachaigaming.com/uploads/47baa068-8ab5-4ba6-bea6-264deb5411cb-22043_cover_en.webp
+  retrievedAt: 2026-12-14
+status: published
+source:
+  label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
+  url: https://fachaigaming.com/en/games/slot/sugar-bang-bang
+  checkedAt: 2026-12-14
+sources:
+  - label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
+    url: https://fachaigaming.com/en/games/slot/sugar-bang-bang
+    checkedAt: 2026-12-14
+  - label: FA CHAI Gaming 官方中文單款頁（名稱與玩法）
+    url: https://fachaigaming.com/zh/games/slot/sugar-bang-bang
+    checkedAt: 2026-12-14
+  - label: FA CHAI Gaming 官方作品封面
+    url: https://fachaigaming.com/uploads/47baa068-8ab5-4ba6-bea6-264deb5411cb-22043_cover_en.webp
+    checkedAt: 2026-12-14
+demo:
+  status: not-verified
+  checkedAt: 2026-12-14
+  iframeStatus: not-tested
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
+---
+
+遊戲商：FA CHAI Gaming
+
+《蜜糖爆擊》（SUGAR BANG BANG）以糖果與小熊為主題，官方列出 1024 與 2000 路得獎方式。連續消除、遞增倍數及升級 Wild 是玩法重點。
+
+本頁介紹 SUGAR BANG BANG 原作，與官方目錄中的 SUGAR BANG BANG 2、PLUS 版本分開核對。
+
+## 蜜糖爆擊怎麼玩？
+
+符合得獎條件的符號會進行消除，後續組合可接續得分。官方把 Extra Bet 與特色 Wild 列為功能，並說明加押可啟用甜蜜百搭；頁面的 1024 與 2000 路是得獎方式數量，並非固定賠線數。
+
+## 免費遊戲與特色規則
+
+進入免費遊戲後，倍數會提高，Wild 也會升級，消除可接續進行。原廠另外列出遞增倍數與再次觸發功能，但目前公開文字未說明完整的 Scatter 門檻、初始次數或再次觸發條件。
+
+## 蜜糖爆擊遊戲規格
+
+| 項目 | 原廠資料 |
+| --- | --- |
+| Game ID | 22043 |
+| 得獎方式 | 1024 & 2000 Ways |
+| RTP | 96.5% |
+| 波動度 | 中（Medium） |
+| 最高倍數 | 3,000 倍 |
+| 發行日期 | 2022-08-15 |
+
+RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+
+## 原廠資料來源
+
+- [官方英文單款頁](https://fachaigaming.com/en/games/slot/sugar-bang-bang)
+- [官方中文單款頁](https://fachaigaming.com/zh/games/slot/sugar-bang-bang)
+
+資料核對日期：2026 年 12 月 14 日。
