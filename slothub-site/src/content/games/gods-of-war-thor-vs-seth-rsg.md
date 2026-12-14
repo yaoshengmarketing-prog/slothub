@@ -21,4 +21,10 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=133&lang=zh-TW", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-10-29
+rtp: 96.22
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+volatilityOriginal: "雷神模式：極高波動；賽特模式：高波動"
+volatilitySourceType: "official"
 ---

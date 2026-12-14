@@ -138,7 +138,7 @@ const quickStats = [
   },
   {
     label: '統一波動度',
-    value: volatility ?? (entry.data.volatilitySourceType === 'unpublished' ? unpublishedLabel : undefined),
+    value: volatility,
     note: originalVolatility
       ? `${isCatalogOverlap ? '官方目錄標示' : '原廠標示'}：${originalVolatility}`
       : '不由玩家回報率、題材或短期試玩結果推測。',
@@ -183,6 +183,11 @@ const fullSpecs = [
   { label: '遊戲入口', value: officialDemo ? demoAccessLabel : undefined, note: officialDemo && `核對 ${formatDate(officialDemo.checkedAt)}。` },
 ] satisfies { label: string; value?: string; note?: string; industry?: boolean; guidePlacement?: GameDetailFieldPlacement }[];
 const recordedFullSpecs = fullSpecs.filter((spec) => spec.value?.trim());
+
+if (volatilityIndustry) {
+  const sourceVolatilitySpec = recordedFullSpecs.find((spec) => spec.guidePlacement === 'full-volatility');
+  if (sourceVolatilitySpec) Object.assign(sourceVolatilitySpec, { label: '業界波動度標示', industry: true });
+}
 
 const volatilityGuides = originalVolatility ? [] : (knowledgePresentation.fieldGuides['full-volatility'] ?? []);
 const relatedGuides = [
