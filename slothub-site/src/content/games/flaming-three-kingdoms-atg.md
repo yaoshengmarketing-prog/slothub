@@ -17,15 +17,18 @@ paylines: Ways to Win（官方原文未列固定總數）
 features: [free-spins, scatter, multiplier, cascading, bonus-buy]
 bonusFeatures: [Dragon King Free Spins, Accumulative Multipliers]
 bonusBuy: true
+gameId: scarlet-three-kingdoms
 image: { src: /assets/games/flaming-three-kingdoms-atg.webp, alt: ATG Games Flaming Three Kingdoms 官方標題圖, sourceUrl: "https://www.atg-games.com/_ipx/f_webp/scarlet-three-kingdoms/en/game_icon.png", retrievedAt: 2026-10-31 }
 editorialFeatured: false
 status: published
 source: { label: ATG Games 官方 Flaming Three Kingdoms 單款頁, url: "https://www.atg-games.com/games/slot/scarlet-three-kingdoms", checkedAt: 2026-10-31 }
 sources:
+  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
   - { label: "ATG Games 官方 Flaming Three Kingdoms 單款頁（身份、玩法、RTP、波動度及最高倍數）", url: "https://www.atg-games.com/games/slot/scarlet-three-kingdoms", checkedAt: 2026-10-31 }
   - { label: ATG Games 官方繁中《赤三國》單款頁, url: "https://atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms", checkedAt: 2026-11-24 }
   - { label: ATG Games 官方 Flaming Three Kingdoms 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/scarlet-three-kingdoms/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-24
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
