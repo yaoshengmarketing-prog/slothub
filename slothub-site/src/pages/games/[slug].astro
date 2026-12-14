@@ -21,6 +21,7 @@ import GameMedia from '../../components/GameMedia.astro';
 import { projectGameMedia } from '../../lib/game-media.mjs';
 import GameDiagramLinks from '../../components/GameDiagramLinks.astro';
 import DenshoMultiplierStoryboard from '../../components/DenshoMultiplierStoryboard.astro';
+import GameDetailV2 from '../../components/game-v2/GameDetailV2.astro';
 
 export async function getStaticPaths() {
   const games = (await getCollection('games')).filter((game) => game.data.status === 'published');
@@ -251,7 +252,9 @@ const schema = {
 };
 const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName !== displayName ? `（${originalName}）` : ''}${entry.data.primaryType === 'slots' ? '老虎機' : primaryTypeLabels[entry.data.primaryType] ?? '遊戲'}${isDirectDemo ? '試玩' : ''}｜Slot Hub`;
 ---
-<BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
+{entry.data.layoutVersion === 'v2'
+  ? <GameDetailV2 entry={entry} allGames={allGames} provider={provider} pageTitle={pageTitle} />
+  : <BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
   <article class="game-file-page shell" data-recent-game={entry.id}>
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
 
@@ -438,7 +441,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       </ul>
     </section>}
   </article>
-</BaseLayout>
+</BaseLayout>}
 
 <script>
   const revealEvidence = () => {

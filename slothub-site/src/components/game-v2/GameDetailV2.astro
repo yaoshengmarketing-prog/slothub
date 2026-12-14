@@ -1,0 +1,223 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AddCompareButton from '../AddCompareButton';
+import FavoriteButton from '../FavoriteButton.astro';
+import PublicImage from '../PublicImage.astro';
+import { SITE } from '../../consts';
+import { compareGridLabel } from '../../lib/compare-presentation.mjs';
+import { buildGameDetailPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
+import { primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
+import { absoluteUrl, gameUrl, guideUrl, providerUrl } from '../../lib/urls';
+import MechanicDiagram from './MechanicDiagram.astro';
+import styles from './game-v2.css?raw';
+import { ui } from './strings';
+
+type Game = CollectionEntry<'games'>;
+interface Props {
+  entry: Game;
+  allGames: Game[];
+  provider?: CollectionEntry<'providers'>;
+  pageTitle: string;
+}
+
+const { entry, allGames, provider, pageTitle } = Astro.props;
+const { id, data } = entry;
+const { Content } = await render(entry);
+const displayName = (game: Game) => game.data.displayNameZhHant ?? game.data.name;
+const shortName = (game: Game) => displayName(game).split('：')[0];
+const canonicalPath = gameUrl(id);
+const externalRel = 'nofollow noopener noreferrer';
+const formatDate = (date?: Date) => date?.toISOString().slice(0, 10);
+const mechanism = (game: Game) => game.data.paylines || (game.data.winMechanism && winMechanismLabels[game.data.winMechanism]);
+const maxWin = (game: Game) => game.data.maxWinLabelOriginal || (game.data.maxWinMultiplier === undefined
+  ? undefined : `${game.data.maxWinMultiplier.toLocaleString('en-US')}×`);
+const release = (game: Game) => formatDate(game.data.releaseDate) ?? game.data.releasePeriod;
+const editions = [entry, ...allGames.filter((game) => game.id !== id && (
+  data.relatedGames.includes(game.id) || (data.seriesId && game.data.seriesId === data.seriesId)
+))].sort((a, b) => (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
+const comparison = [
+  { label: ui.summary[0], value: mechanism, summaryId: 'summary-mechanism' },
+  { label: ui.summary[1], value: maxWin, summaryId: 'summary-max-win' },
+  { label: ui.summary[2], value: (game: Game) => game.data.freeGameTrigger, summaryId: 'summary-free-game' },
+  { label: '發行日期', value: release },
+];
+
+const stats = buildGameDetailPresentation(data);
+const rtp = stats.quick.rtp.values.map(formatRecordedRtp).join('／');
+const grid = stats.full.reels || stats.full.rows ? compareGridLabel(stats.full.reels, stats.full.rows) : undefined;
+const volatilityKey = data.volatilityNormalized ?? data.volatility;
+const volatility = data.volatilityOriginal || (volatilityKey && volatilityLabels[volatilityKey]);
+const demo = data.demo;
+const officialDemo = demo?.status === 'available' && demo.url &&
+  (demo.accessType === 'direct-demo' || demo.accessType === 'official-game-page') ? demo : undefined;
+const demoLabel = officialDemo?.accessType === 'direct-demo' ? ui.directDemo : ui.introDemo;
+const specRows = [
+  { label: '遊戲類型', value: primaryTypeLabels[data.primaryType] },
+  { label: '原廠產品頁識別', value: data.gameId },
+  { label: '發行日期', value: editions.length === 1 ? release(entry) : undefined },
+  { label: '免費遊戲特色', value: data.bonusFeatures.join('、') },
+  { label: '盤面大小', value: grid },
+  { label: '購買免費遊戲', value: data.bonusBuy === undefined ? undefined : data.bonusBuy ? '支援' : '不支援' },
+].filter((row) => row.value);
+const pending = [
+  !rtp && '回報率（RTP）', !volatility && '波動度',
+  !grid && '盤面大小', '命中率', '完整符號賠付表',
+  data.bonusBuy === undefined && '購買免費遊戲',
+].filter(Boolean);
+
+const providerHost = provider?.data.officialUrl ? new URL(provider.data.officialUrl).hostname.replace(/^www\./, '') : undefined;
+const sources = (data.sources.length ? data.sources : data.source ? [data.source] : []).filter(({ url }) => {
+  const host = new URL(url).hostname.replace(/^www\./, '');
+  return providerHost && (host === providerHost || host.endsWith(`.${providerHost}`));
+});
+const checkedAt = formatDate(data.lastVerifiedAt ?? data.source?.checkedAt ?? sources[0]?.checkedAt);
+const exploreGames = [...new Set([...editions.map((game) => game.id), ...(data.v2Explore?.games ?? [])])]
+  .flatMap((slug) => allGames.find((game) => game.id === slug && game.id !== id) ?? []);
+const publishedGuides = new Map((await getCollection('guides', ({ data }) => data.status === 'published')).map((guide) => [guide.id, guide]));
+const exploreGuides = (data.v2Explore?.guides ?? []).flatMap((slug) => publishedGuides.get(slug) ?? []);
+const methodology = publishedGuides.get('slot-hub-data-methodology');
+
+const alternateName = [...new Set([data.originalName, ...data.aliases])]
+  .filter((name): name is string => Boolean(name && name !== displayName(entry)));
+const schema = {
+  '@type': 'VideoGame',
+  name: displayName(entry),
+  alternateName: alternateName.length ? alternateName : undefined,
+  publisher: provider ? { '@type': 'Organization', name: provider.data.name, url: provider.data.officialUrl || absoluteUrl(providerUrl(provider.id)) } : undefined,
+  gamePlatform: 'Web',
+  inLanguage: undefined,
+  image: data.image ? absoluteUrl(data.image.src) : undefined,
+  datePublished: formatDate(data.releaseDate),
+  mainEntityOfPage: { '@type': 'WebPage', url: absoluteUrl(canonicalPath), inLanguage: SITE.lang, dateModified: formatDate(data.updatedAt) },
+};
+---
+
+<BaseLayout title={data.seoTitle ?? pageTitle} description={data.seoDescription ?? data.summary} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
+  <article class="gv2 shell" data-game-layout="v2" data-recent-game={id} style={data.accentColor && `--game-accent:${data.accentColor}`}>
+    <a class="gv2-back" href="/games/">前往遊戲庫 →</a>
+    <header class="gv2-hero" data-v2-hero>
+      <div class="gv2-identity">
+        {provider && <a class="gv2-provider" href={providerUrl(provider.id)}>{provider.data.name}</a>}
+        <h1>{displayName(entry)}</h1>
+        <p class="gv2-subtitle">
+          {data.originalName !== displayName(entry) && data.originalName && <span lang="en">{data.originalName}</span>}
+          {data.aliases.length > 0 && <span>{ui.aliases}{data.aliases.join('、')}</span>}
+        </p>
+        {editions.length > 1 && <nav class="gv2-series" aria-label={ui.series}>
+          {editions.map((game) => <a href={gameUrl(game.id)} aria-current={game.id === id ? 'page' : undefined}>{shortName(game)}</a>)}
+        </nav>}
+        <section class="gv2-launch" id="try-game" aria-label={ui.shortcuts[2]}>
+          {officialDemo
+            ? <a class="gv2-launch-link" href={officialDemo.url} target="_blank" rel={externalRel}>{demoLabel}</a>
+            : <p class="gv2-no-demo">{ui.noDemo}</p>}
+          {officialDemo && <p>{ui.demoNote}</p>}
+          <div class="gv2-actions">
+            <AddCompareButton game={{ slug: id }} allSlugs={allGames.map((game) => game.id)} client:load />
+            <FavoriteButton slug={id} />
+          </div>
+        </section>
+      </div>
+      {data.image && <figure class="gv2-art"><PublicImage src={data.image.src} alt={data.image.alt} loading="eager" /></figure>}
+    </header>
+
+    <dl class="gv2-summary">
+      {comparison.slice(0, 3).map(({ label, value, summaryId }) => <div id={summaryId} tabindex="-1">
+        <dt>{label}</dt><dd>{value(entry) || ui.pending}</dd>
+      </div>)}
+      <div>
+        <dt>{ui.summary[3]}</dt>
+        <dd>{rtp || volatility
+          ? <>{rtp || <small>RTP {ui.pending}</small>}{' ／ '}{volatility || <small>波動度{ui.pending}</small>}</>
+          : <small>{ui.unpublished}</small>}</dd>
+      </div>
+    </dl>
+
+    {data.mechanicSteps && <MechanicDiagram steps={data.mechanicSteps} />}
+
+    <section class="gv2-panel" id="game-specifications" aria-labelledby="spec-title">
+      <h2 id="spec-title">{ui.specs}</h2>
+      <table class="gv2-specs" aria-labelledby="spec-title">
+        <tbody>
+          {specRows.map(({ label, value }) => <tr><th scope="row">{label}</th><td>{value}</td></tr>)}
+        </tbody>
+      </table>
+      {pending.length > 0 && <details class="gv2-disclosure">
+        <summary>{ui.pendingFold}</summary>
+        <dl class="gv2-pending">
+          {pending.map((label) => <div><dt>{label}</dt><dd>{ui.pending}</dd></div>)}
+        </dl>
+      </details>}
+    </section>
+
+    {editions.length > 1 && <section class="gv2-panel" aria-labelledby="compare-series-title">
+      <h2 id="compare-series-title">{ui.compare}</h2>
+      <div class="gv2-editions">
+        {editions.map((edition) => <div class="gv2-edition">
+          <h3><a href={gameUrl(edition.id)} aria-current={edition.id === id ? 'page' : undefined}>{displayName(edition)}</a></h3>
+          <dl>{comparison.map(({ label, value, summaryId }) => <div>
+            <dt>{label}</dt>
+            <dd>{edition.id === id && summaryId && value(edition)
+              ? <a href={`#${summaryId}`} aria-label={`在摘要查看${label}`}>查看摘要 ↑</a>
+              : value(edition) || ui.pending}</dd>
+          </div>)}</dl>
+        </div>)}
+      </div>
+    </section>}
+
+    {entry.body?.trim() && <section class="gv2-panel gv2-faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">{ui.faq}</h2>
+      <Content />
+    </section>}
+
+    {(exploreGames.length > 0 || exploreGuides.length > 0) && <section class="gv2-panel" aria-labelledby="explore-title">
+      <h2 id="explore-title">{ui.explore}</h2>
+      <div class="gv2-explore">
+        {exploreGames.length > 0 && <div><h3>遊戲</h3><ul>{exploreGames.map((game) => <li><a href={gameUrl(game.id)}>{displayName(game)}</a></li>)}</ul></div>}
+        {exploreGuides.length > 0 && <div><h3>教學</h3><ul>{exploreGuides.map((guide) => <li><a href={guideUrl(guide.id)}>{guide.data.title}</a></li>)}</ul></div>}
+      </div>
+    </section>}
+
+    <section class="gv2-sources" aria-labelledby="v2-source-title">
+      <h2 id="v2-source-title">{ui.sources}</h2>
+      {checkedAt && <p>{ui.checked} <time datetime={checkedAt}>{checkedAt}</time></p>}
+      <ul>
+        {sources.map((source) => <li><a href={source.url} target="_blank" rel={externalRel}>{source.label} ↗</a></li>)}
+        {provider?.data.officialUrl && <li><a href={provider.data.officialUrl} target="_blank" rel={externalRel}>廠商官網 ↗</a></li>}
+        {methodology && <li><a href={guideUrl(methodology.id)} data-methodology-entry="game-detail">{methodology.data.title}</a></li>}
+      </ul>
+    </section>
+
+    <nav class="gv2-shortcuts" aria-label="頁面捷徑" data-v2-shortcuts hidden>
+      {data.mechanicSteps && <a href="#mechanic">{ui.shortcuts[0]}</a>}
+      <a href="#game-specifications">{ui.shortcuts[1]}</a>
+      <a href="#try-game">{ui.shortcuts[2]}</a>
+    </nav>
+  </article>
+  <style is:inline set:html={styles}></style>
+  <script is:inline>
+    (() => {
+      const page = document.querySelector('[data-game-layout="v2"]');
+      const buttons = [...page.querySelectorAll('[data-step-button]')];
+      for (const button of buttons) {
+        button.hidden = false;
+        button.addEventListener('click', () => {
+          for (const step of buttons) step.setAttribute('aria-pressed', String(step === button));
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const hero = page.querySelector('[data-v2-hero]');
+        const shortcuts = page.querySelector('[data-v2-shortcuts]');
+        const mobile = matchMedia('(max-width: 760px)');
+        let aboveViewport = false;
+        const update = () => { shortcuts.hidden = !mobile.matches || !aboveViewport; };
+        new IntersectionObserver(([entry]) => {
+          aboveViewport = !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
+          update();
+        }).observe(hero);
+        mobile.addEventListener('change', update);
+      }
+    })();
+  </script>
+</BaseLayout>

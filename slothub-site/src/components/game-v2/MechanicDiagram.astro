@@ -1,0 +1,30 @@
+---
+import { ui } from './strings';
+
+interface Props { steps: [string, string, string] }
+const { steps } = Astro.props;
+const icons = [
+  'M8 8h8v8H8z M28 14h8v8h-8z M17 32h8v8h-8z M12 12l20 6-11 18z',
+  'M12 6v24m-5-5 5 5 5-5M24 12v24m-5-5 5 5 5-5M36 6v24m-5-5 5 5 5-5M8 42h32',
+  'M9 9h30v30H9z M17 17l14 14m0-14L17 31',
+];
+---
+
+<section class="gv2-panel" id="mechanic" aria-labelledby="mechanic-title">
+  <h2 id="mechanic-title">{ui.diagramTitle}</h2>
+  <figure class="gv2-diagram">
+    <figcaption>{ui.diagramCaption}</figcaption>
+    <ol class="gv2-steps">
+      {steps.map((body, index) => <li id={`mechanic-step-${index + 1}`} data-step-panel>
+        <div class="gv2-step-top">
+          <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d={icons[index]} />
+          </svg>
+          <button type="button" data-step-button aria-pressed={index === 0 ? 'true' : 'false'} aria-controls={`mechanic-step-${index + 1}`} hidden>{ui.stepButtons[index]}</button>
+        </div>
+        <h3>{ui.stepTitles[index]}</h3>
+        <p>{body}</p>
+      </li>)}
+    </ol>
+  </figure>
+</section>
