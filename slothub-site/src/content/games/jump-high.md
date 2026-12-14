@@ -22,7 +22,7 @@ volatility: high
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 5000
-maxWinLabelOriginal: "CQ9 game_equity maximum_win: 5000"
+maxWinLabelOriginal: "?????????? 5000"
 image: { src: /assets/games/jump-high.png, alt: Jump High 官方遊戲目錄縮圖, sourceUrl: https://images.hfyali.com/cherry/icon/PCddPyrH.png, retrievedAt: 2026-08-29 }
 editorialFeatured: false
 status: published

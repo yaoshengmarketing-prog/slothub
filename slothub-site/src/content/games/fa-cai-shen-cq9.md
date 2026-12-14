@@ -14,7 +14,7 @@ volatility: high
 volatilityOriginal: High
 volatilityNormalized: high
 maxWinMultiplier: 3000
-maxWinLabelOriginal: "CQ9 game_equity maximum_win: 3000"
+maxWinLabelOriginal: "?????????? 3000"
 winMechanism: ways-to-win
 winCount: 243
 features: [free-spins, wild, multiplier]

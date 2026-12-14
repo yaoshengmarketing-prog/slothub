@@ -13,6 +13,8 @@ rtp: 96.13
 volatility: low
 volatilityOriginal: Low
 volatilityNormalized: low
+maxWinMultiplier: 6000
+maxWinLabelOriginal: "?????????? 6000"
 reels: "5"
 rows: 3
 winMechanism: paylines
@@ -21,12 +23,12 @@ paylines: 15 fixed paylines
 features: [free-spins, wild, scatter, multiplier]
 gameId: "15"
 image: {"src":"/assets/games/gugugu-cq9.png","alt":"GuGuGu 官方遊戲圖示","sourceUrl":"https://images.hfyali.com/cherry/icon/R7qHNfZf.png","retrievedAt":"2026-12-14"}
-status: draft
+status: published
 source: {"label":"CQ9 Gaming 官方 GuGuGu 遊戲目錄","url":"https://site.cq9gaming.com/en/games","checkedAt":"2026-10-30"}
 sources:
   - {"label":"CQ9 Gaming 官方遊戲規則 API","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=15&lang=en","checkedAt":"2026-12-14"}
   - {"label":"CQ9 Gaming 官方得分線與盤面圖","url":"https://images.hfyali.com/help/admin/slot/line/15.png","checkedAt":"2026-12-14"}
-  - {"label":"CQ9 Gaming 官方遊戲目錄（ID、RTP、波動度）","url":"https://site.cq9gaming.com/en/games","checkedAt":"2026-10-30"}
+  - {"label":"CQ9 Gaming 官方遊戲目錄（ID、RTP、波動度與最高倍數）","url":"https://site.cq9gaming.com/en/games","checkedAt":"2026-10-30"}
 demo: {"status":"not-verified","checkedAt":"2026-12-14","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-12-14
 updatedAt: 2026-12-14
@@ -50,3 +52,4 @@ CQ9 Gaming 的《金雞報喜》（GuGuGu）是遊戲 ID 15。[RSG 的《金雞�
 | 得分線 | 15 條固定線 |
 | RTP | 96.13% |
 | 波動度 | 低 |
+| 最高倍數 | 6,000 倍 |
