@@ -25,6 +25,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "官方精確 TryGame 入口與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtpSourceType: "unpublished"
+volatilitySourceType: "unpublished"
 ---
 
 捕捉八爪王皇帝可觸發轉盤，轉盤獎勵為 60 至 300 倍。取得巨焰龍炮可獲得 30 發免費子彈，並附帶 1 至 6 倍的擊殺魚種獎勵；這些特色獎勵與整款最高 1800 倍分開記錄。

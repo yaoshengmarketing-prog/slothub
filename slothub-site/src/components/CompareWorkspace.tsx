@@ -129,7 +129,7 @@ const sections: CompareSection[] = [
     title: '核心數據',
     rows: [
       { key: 'rtp', label: '已收錄 RTP', help: '長期理論比例，不代表單次或短期結果。', render: (game) => <RtpValue game={game} /> },
-      { key: 'volatility-original', label: '原廠波動度', help: '保留原廠文字或尺度，不直接跨 Provider 排名。', render: (game) => <VolatilityValue game={game} /> },
+      { key: 'volatility-original', label: '原始波動度標示', help: '保留來源的文字或尺度，不直接跨 Provider 排名。', render: (game) => <VolatilityValue game={game} /> },
       { key: 'volatility-normalized', label: 'Slot Hub 統一波動度', help: '編輯統一顯示，不是產業共同精確尺度。', render: (game) => <VolatilityValue game={game} normalized /> },
       { key: 'max-win', label: '統一 Max Win', help: '最高上限不代表常見結果或出現頻率。', render: (game) => <MaxWinValue game={game} /> },
       { key: 'max-win-original', label: 'Max Win 原廠標籤／基準', help: '原始標籤與投注基準不同時，不可視為完全同質。', render: (game) => <MaxWinValue game={game} original /> },
