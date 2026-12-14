@@ -1,12 +1,19 @@
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import { parse } from 'yaml';
-import { describeMetric } from '../src/components/game-v2/metric-display.mjs';
+import { describeMetric, formatMaxWin } from '../src/components/game-v2/metric-display.mjs';
 import provenance from '../data/internal-casino-provenance.json' with { type: 'json' };
 
 assert.deepEqual(describeMetric('96.50%'), { value: '96.50%', note: undefined });
 assert.deepEqual(describeMetric('高', 'official'), { value: '高', note: undefined });
 assert.deepEqual(describeMetric('5,000×', 'industry'), { value: '5,000×', note: '原廠未公布，參考業界資料' });
+assert.equal(formatMaxWin(51000, '最大倍數 25000X'), '51,000 倍');
+assert.equal(formatMaxWin(undefined, '最大倍數 25000X'), '25,000 倍');
+assert.equal(formatMaxWin(undefined, '25,000x'), '25,000 倍');
+assert.equal(formatMaxWin(undefined, '1,250.5 倍'), '1,250.5 倍');
+assert.equal(formatMaxWin(undefined, '500X–1000X'), '500X–1000X');
+assert.equal(formatMaxWin(undefined, '2,50X'), '2,50X');
+assert.equal(formatMaxWin(undefined), undefined);
 for (const value of [undefined, '', '0.00%', '0×']) {
   assert.deepEqual(describeMetric(value, 'industry'), { value: undefined, note: '原廠未公開' });
 }
@@ -39,12 +46,15 @@ for (const { name: slug } of routes) {
   for (const name of platformNames) {
     assert.ok(!html.includes(name), `Leaked internal platform name: ${name}`);
   }
-  assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料/);
+  assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料|原廠產品頁識別|51000X|25000X/);
   const summary = html.match(/<dl class="gv2-summary">[\s\S]*?<\/dl>/)?.[0] ?? '';
+  assert.match(summary, /id="summary-max-win"[^>]*>\s*<dt>最高倍數<\/dt><dd>51,000 倍<\/dd>/);
   assert.match(summary, /RTP\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
   assert.match(summary, /波動度\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
 
   assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
+  const specs = html.match(/<table[^>]+class="gv2-specs"[\s\S]*?<\/table>/)?.[0] ?? '';
+  assert.match(specs, /<th scope="row">最高倍數<\/th><td>51,000 倍<\/td>/);
   assert.match(html, /<h2 id="spec-title">遊戲資料<\/h2>/);
   assert.equal(count(html, /最後核對/g), 1);
   assert.equal(count(html, />接著探索<\/h2>/g), 1);
@@ -72,7 +82,7 @@ for (const { name: slug } of routes) {
     assert.equal(maxWinMultiplier, [51000, 25000][index]);
     assert.ok(maxWinLabelOriginal.includes(String(maxWinMultiplier)), `${edition}: incorrect frontmatter label`);
     const cell = comparison.split(`headers="edition-field-1 edition-${edition}">`)[1]?.split('</td>')[0];
-    assert.ok(cell?.includes(maxWinLabelOriginal), `${edition}: missing frontmatter label in comparison`);
+    assert.equal(cell?.split('</span>').at(-1).trim(), ['51,000 倍', '25,000 倍'][index], `${edition}: incorrect max win in comparison`);
   }
   assert.match(comparison, /2022 年 3 月 23 日/);
   assert.match(comparison, /待查/);

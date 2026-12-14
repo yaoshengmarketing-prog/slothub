@@ -13,7 +13,7 @@ import { absoluteUrl, gameUrl, guideUrl, providerUrl } from '../../lib/urls';
 import MechanicDiagram from './MechanicDiagram.astro';
 import MetricValue from './MetricValue.astro';
 import styles from './game-v2.css?raw';
-import { describeMetric } from './metric-display.mjs';
+import { describeMetric, formatMaxWin } from './metric-display.mjs';
 import { ui } from './strings';
 
 type Game = CollectionEntry<'games'>;
@@ -34,8 +34,7 @@ const canonicalPath = gameUrl(id);
 const externalRel = 'nofollow noopener noreferrer';
 const formatDate = (date?: Date) => date?.toISOString().slice(0, 10);
 const mechanism = (game: Game) => game.data.paylines || (game.data.winMechanism && winMechanismLabels[game.data.winMechanism]);
-const maxWin = (game: Game) => game.data.maxWinLabelOriginal || (game.data.maxWinMultiplier === undefined
-  ? undefined : `${game.data.maxWinMultiplier.toLocaleString('en-US')}×`);
+const maxWin = (game: Game) => formatMaxWin(game.data.maxWinMultiplier, game.data.maxWinLabelOriginal);
 const release = (game: Game) => {
   const date = formatDate(game.data.releaseDate);
   if (!date) return game.data.releasePeriod;
@@ -68,7 +67,6 @@ const officialDemo = demo?.status === 'available' && demo.url &&
 const demoLabel = officialDemo?.accessType === 'direct-demo' ? ui.directDemo : ui.introDemo;
 const specRows = [
   { label: '遊戲類型', value: primaryTypeLabels[data.primaryType] },
-  { label: '原廠產品頁識別', value: data.gameId },
   { label: '發行日期', value: release(entry) },
   { label: '免費遊戲特色', value: data.bonusFeatures.join('、') },
   { label: '盤面大小', value: grid },

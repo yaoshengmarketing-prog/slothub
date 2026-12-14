@@ -1,3 +1,19 @@
+const maxWinNumber = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 21 });
+
+/**
+ * @param {number | undefined} multiplier
+ * @param {string} [originalLabel]
+ */
+export function formatMaxWin(multiplier, originalLabel) {
+  if (multiplier !== undefined) return `${maxWinNumber.format(multiplier)} 倍`;
+
+  const match = originalLabel?.trim().match(/^(?:(?:最大倍數|最高倍數|max(?:imum)? win)\s*[:：]?\s*)?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\s*[x倍]$/iu);
+  if (!match) return originalLabel;
+
+  const parsed = Number(match[1].replaceAll(',', ''));
+  return Number.isFinite(parsed) ? `${maxWinNumber.format(parsed)} 倍` : originalLabel;
+}
+
 /**
  * @param {string | undefined} value Formatted value for the current game and metric.
  * @param {'official' | 'industry'} [origin]
