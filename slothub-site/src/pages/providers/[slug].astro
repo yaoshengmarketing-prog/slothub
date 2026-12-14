@@ -100,6 +100,89 @@ const schema = {
   breadcrumbSection={{ name: '遊戲廠商', path: '/providers/' }}
 >
   <article class={`detail-page shell provider-detail-v2${isJili ? ' provider-jili-pilot' : ''}`}>
+    <style is:inline>
+      .jili-list-tools{margin:0 0 20px;padding:20px;border-radius:16px;background:#eef2f7}
+      .jili-list-filters{display:flex;flex-wrap:wrap;gap:8px}
+      .jili-list-filters button{padding:8px 12px;border:1px solid #aab6c9;border-radius:8px;background:white;color:#11182b;font-family:inherit;font-size:.78rem;font-weight:800;cursor:pointer}
+      .jili-list-filters button[aria-pressed="true"]{background:#11182b;color:white}
+      .jili-list-tools .jili-filter-count{margin:12px 0 0;font-size:.82rem;line-height:1.5}
+      .provider-featured-list {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .provider-featured-list a {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        border: 1px solid #d8dde6;
+        border-radius: 12px;
+        text-decoration: none;
+        overflow: hidden;
+        overflow-wrap: anywhere;
+      }
+      .provider-featured-image {
+        position: relative;
+        flex: none;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: var(--navy);
+      }
+      .provider-featured-image-backdrop {
+        position: absolute;
+        inset: 0;
+        filter: blur(10px) brightness(.75);
+        transform: scale(1.15);
+      }
+      .provider-featured-image img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+      .provider-featured-image-backdrop img { object-fit: cover; }
+      .provider-featured-details {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px;
+      }
+      .provider-featured-list small { color: var(--muted); }
+      @media (min-width: 961px) {
+        .provider-featured-list:not(.provider-featured-list-three) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      }
+      @media (max-width: 620px) {
+        .provider-featured-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      .provider-games .simple-game-list > a[hidden]{display:none}
+      .provider-games .simple-game-list > a { gap: 20px; min-width: 0; }
+      .provider-games .bilingual-list-title { min-width: 0; overflow-wrap: anywhere; }
+      .provider-games .simple-game-list a > .provider-game-details {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: baseline;
+        gap: 5px;
+        min-width: 0;
+        max-width: 50%;
+        overflow-wrap: anywhere;
+      }
+      .provider-game-tag { padding: 2px 6px; border-radius: 5px; background: var(--sky); color: var(--navy); font-size: .75rem; }
+      @media (max-width: 620px) {
+        .provider-jili-pilot{padding-top:24px}
+        .provider-jili-pilot .provider-hero{gap:14px}
+        .provider-jili-pilot .provider-sample-disclosure{margin-top:24px}
+        .provider-jili-pilot .provider-hero h1{font-size:3rem}
+      }
+    </style>
     <a class="back-link" href="/providers/">← 返回 Provider 清單</a>
 
     <header class="provider-hero">
@@ -133,7 +216,14 @@ const schema = {
           {featuredGames.map((game) => (
             <li>
               <a href={gameUrl(game.slug)}>
-                {game.image?.src && <PublicImage src={game.image.src} alt={game.image.alt?.trim() || gameName(game)} loading="lazy" />}
+                {game.image?.src && (
+                  <div class="provider-featured-image">
+                    <div class="provider-featured-image-backdrop" aria-hidden="true">
+                      <PublicImage src={game.image.src} alt="" loading="lazy" />
+                    </div>
+                    <PublicImage src={game.image.src} alt={game.image.alt?.trim() || gameName(game)} loading="lazy" />
+                  </div>
+                )}
                 <div class="provider-featured-details">
                   <strong>{gameName(game)}</strong>
                   {gameSubtitle(game) && <small>{gameSubtitle(game)}</small>}
@@ -270,67 +360,3 @@ const schema = {
     if (count) count.textContent = `顯示 ${rows.length} 款遊戲`;
   });
 </script>
-
-<style>
-  .jili-list-tools{margin:0 0 20px;padding:20px;border-radius:16px;background:#eef2f7}
-  .jili-list-filters{display:flex;flex-wrap:wrap;gap:8px}
-  .jili-list-filters button{padding:8px 12px;border:1px solid #aab6c9;border-radius:8px;background:white;color:#11182b;font-family:inherit;font-size:.78rem;font-weight:800;cursor:pointer}
-  .jili-list-filters button[aria-pressed="true"]{background:#11182b;color:white}
-  .jili-list-tools .jili-filter-count{margin:12px 0 0;font-size:.82rem;line-height:1.5}
-  .provider-featured-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .provider-featured-list a {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    border: 1px solid #d8dde6;
-    border-radius: 12px;
-    text-decoration: none;
-    overflow: hidden;
-    overflow-wrap: anywhere;
-  }
-  .provider-featured-list a > :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-  }
-  .provider-featured-details {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-    padding: 12px;
-  }
-  .provider-featured-list small { color: var(--muted); }
-  @media (min-width: 961px) {
-    .provider-featured-list:not(.provider-featured-list-three) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  }
-  .provider-games .simple-game-list > a[hidden]{display:none}
-  .provider-games .simple-game-list > a { gap: 20px; min-width: 0; }
-  .provider-games .bilingual-list-title { min-width: 0; overflow-wrap: anywhere; }
-  .provider-games .simple-game-list a > .provider-game-details {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    align-items: baseline;
-    gap: 5px;
-    min-width: 0;
-    max-width: 50%;
-    overflow-wrap: anywhere;
-  }
-  .provider-game-tag { padding: 2px 6px; border-radius: 5px; background: var(--sky); color: var(--navy); font-size: .75rem; }
-  @media (max-width: 620px) {
-    .provider-jili-pilot{padding-top:24px}
-    .provider-jili-pilot .provider-hero{gap:14px}
-    .provider-jili-pilot .provider-sample-disclosure{margin-top:24px}
-    .provider-jili-pilot .provider-hero h1{font-size:3rem}
-    .provider-featured-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-</style>
