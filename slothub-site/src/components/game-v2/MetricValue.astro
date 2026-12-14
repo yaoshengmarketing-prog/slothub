@@ -1,0 +1,11 @@
+---
+import type { describeMetric } from './metric-display.mjs';
+
+interface Props {
+  metric: ReturnType<typeof describeMetric>;
+}
+
+const { metric } = Astro.props;
+---
+
+{metric.value}{metric.note && <small class="gv2-metric-note">{metric.value && ' '}{metric.note}</small>}

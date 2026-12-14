@@ -11,7 +11,9 @@ import { buildGameDetailPresentation, formatRecordedRtp } from '../../lib/game-d
 import { primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { absoluteUrl, gameUrl, guideUrl, providerUrl } from '../../lib/urls';
 import MechanicDiagram from './MechanicDiagram.astro';
+import MetricValue from './MetricValue.astro';
 import styles from './game-v2.css?raw';
+import { describeMetric } from './metric-display.mjs';
 import { ui } from './strings';
 
 type Game = CollectionEntry<'games'>;
@@ -45,16 +47,21 @@ const editions = [entry, ...allGames.filter((game) => game.id !== id && (
 ))].sort((a, b) => (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
 const comparison = [
   { label: ui.summary[0], value: mechanism, summaryId: 'summary-mechanism' },
-  { label: ui.summary[1], value: maxWin, summaryId: 'summary-max-win' },
+  { label: ui.summary[1], value: maxWin, summaryId: 'summary-max-win', metric: 'maxWin' as const },
   { label: ui.summary[2], value: (game: Game) => game.data.freeGameTrigger, summaryId: 'summary-free-game' },
   { label: '發行日期', value: release },
 ];
 
 const stats = buildGameDetailPresentation(data);
-const rtp = stats.quick.rtp.values.map(formatRecordedRtp).join('／');
+const rtp = stats.quick.rtp.values.filter((value: number) => value > 0).map(formatRecordedRtp).join('／');
 const grid = stats.full.reels || stats.full.rows ? compareGridLabel(stats.full.reels, stats.full.rows) : undefined;
 const volatilityKey = data.volatilityNormalized ?? data.volatility;
 const volatility = data.volatilityOriginal || (volatilityKey && volatilityLabels[volatilityKey]);
+const metrics = [
+  { label: '回報率（RTP）', shortLabel: 'RTP', metric: describeMetric(rtp, data.metricOrigin?.rtp) },
+  { label: '波動度', shortLabel: '波動度', metric: describeMetric(volatility, data.metricOrigin?.volatility) },
+  { label: ui.summary[1], metric: describeMetric(maxWin(entry), data.metricOrigin?.maxWin) },
+];
 const demo = data.demo;
 const officialDemo = demo?.status === 'available' && demo.url &&
   (demo.accessType === 'direct-demo' || demo.accessType === 'official-game-page') ? demo : undefined;
@@ -68,10 +75,10 @@ const specRows = [
   { label: '購買免費遊戲', value: data.bonusBuy === undefined ? undefined : data.bonusBuy ? '支援' : '不支援' },
 ].filter((row) => row.value);
 const pending = [
-  !rtp && '回報率（RTP）', !volatility && '波動度',
   !grid && '盤面大小', '命中率', '完整符號賠付表',
   data.bonusBuy === undefined && '購買免費遊戲',
 ].filter(Boolean);
+const missingMetrics = metrics.filter(({ metric }) => !metric.value);
 
 const providerHost = provider?.data.officialUrl ? new URL(provider.data.officialUrl).hostname.replace(/^www\./, '') : undefined;
 const sources = (data.sources.length ? data.sources : data.source ? [data.source] : []).filter(({ url }) => {
@@ -133,14 +140,16 @@ const schema = {
     </header>
 
     <dl class="gv2-summary">
-      {comparison.slice(0, 3).map(({ label, value, summaryId }) => <div id={summaryId} tabindex="-1">
-        <dt>{label}</dt><dd>{value(entry) || ui.pending}</dd>
+      {comparison.slice(0, 3).map(({ label, value, summaryId, metric }) => <div id={summaryId} tabindex="-1">
+        <dt>{label}</dt><dd>{metric
+          ? <MetricValue metric={describeMetric(value(entry), data.metricOrigin?.[metric])} />
+          : value(entry) || ui.pending}</dd>
       </div>)}
       <div>
         <dt>{ui.summary[3]}</dt>
-        <dd>{rtp || volatility
-          ? <>{rtp || <small>RTP {ui.pending}</small>}{' ／ '}{volatility || <small>波動度{ui.pending}</small>}</>
-          : <small>{ui.unpublished}</small>}</dd>
+        <dd>{metrics.slice(0, 2).map(({ shortLabel, metric }, index) => <Fragment>
+          {index > 0 && ' ／ '}{!metric.value && <small>{shortLabel} </small>}<MetricValue metric={metric} />
+        </Fragment>)}</dd>
       </div>
     </dl>
 
@@ -155,11 +164,14 @@ const schema = {
       <table class="gv2-specs" aria-labelledby="spec-title">
         <tbody>
           {specRows.map(({ label, value }) => <tr><th scope="row">{label}</th><td>{value}</td></tr>)}
+          {metrics.filter(({ metric }) => metric.value).map(({ label, metric }) =>
+            <tr><th scope="row">{label}</th><td><MetricValue metric={metric} /></td></tr>)}
         </tbody>
       </table>
-      {pending.length > 0 && <details class="gv2-disclosure">
+      {(missingMetrics.length > 0 || pending.length > 0) && <details class="gv2-disclosure">
         <summary>{ui.pendingFold}</summary>
         <dl class="gv2-pending">
+          {missingMetrics.map(({ label, metric }) => <div><dt>{label}</dt><dd><MetricValue metric={metric} /></dd></div>)}
           {pending.map((label) => <div><dt>{label}</dt><dd>{ui.pending}</dd></div>)}
         </dl>
       </details>}
@@ -177,11 +189,13 @@ const schema = {
           </tr>
         </thead>
         <tbody role="rowgroup">
-          {comparison.map(({ label, value }, index) => <tr role="row">
+          {comparison.map(({ label, value, metric }, index) => <tr role="row">
             <th scope="row" role="rowheader" id={`edition-field-${index}`}>{label}</th>
             {editions.map((edition) => <td role="cell" headers={`edition-field-${index} edition-${edition.id}`}>
               <span class="gv2-edition-name" aria-hidden="true">{displayName(edition)}</span>
-              {value(edition) || ui.pending}
+              {metric
+                ? <MetricValue metric={describeMetric(value(edition), edition.data.metricOrigin?.[metric])} />
+                : value(edition) || ui.pending}
             </td>)}
           </tr>)}
         </tbody>

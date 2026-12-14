@@ -12,7 +12,6 @@ export const ui = {
     "免費遊戲觸發",
     "回報率・波動度"
   ],
-  "unpublished": "原廠未公布，待查",
   "pending": "待查",
   "specs": "遊戲資料",
   "pendingFold": "查看待查項目",

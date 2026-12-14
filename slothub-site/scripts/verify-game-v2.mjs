@@ -1,6 +1,18 @@
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import { parse } from 'yaml';
+import { describeMetric } from '../src/components/game-v2/metric-display.mjs';
+import provenance from '../data/internal-casino-provenance.json' with { type: 'json' };
+
+assert.deepEqual(describeMetric('96.50%'), { value: '96.50%', note: undefined });
+assert.deepEqual(describeMetric('高', 'official'), { value: '高', note: undefined });
+assert.deepEqual(describeMetric('5,000×', 'industry'), { value: '5,000×', note: '原廠未公布，參考業界資料' });
+for (const value of [undefined, '', '0.00%', '0×']) {
+  assert.deepEqual(describeMetric(value, 'industry'), { value: undefined, note: '原廠未公開' });
+}
+
+const platformNames = new Set(Object.values(provenance.games).map(({ demo }) => demo?.platformName).filter(Boolean));
+assert.ok(platformNames.size > 0, 'Expected platform names in internal provenance');
 
 const content = new URL('../src/content/games/', import.meta.url);
 const dist = new URL('../dist/games/', import.meta.url);
@@ -23,6 +35,14 @@ for (const { name: slug } of routes) {
   const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
   assert.equal(html.includes(marker), entries.get(slug)?.layoutVersion === 'v2', `${slug}: V2 marker must match frontmatter`);
   if (slug !== sample) continue;
+
+  for (const name of platformNames) {
+    assert.ok(!html.includes(name), `Leaked internal platform name: ${name}`);
+  }
+  assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料/);
+  const summary = html.match(/<dl class="gv2-summary">[\s\S]*?<\/dl>/)?.[0] ?? '';
+  assert.match(summary, /RTP\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
+  assert.match(summary, /波動度\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
 
   assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
   assert.match(html, /<h2 id="spec-title">遊戲資料<\/h2>/);
@@ -59,12 +79,18 @@ for (const { name: slug } of routes) {
 
   const pending = html.match(/<summary>查看待查項目<\/summary>[\s\S]*?<\/details>/)?.[0];
   assert.ok(pending);
-  assert.equal(count(pending, /<dd>待查<\/dd>/g), 6);
+  for (const label of ['回報率（RTP）', '波動度']) {
+    assert.ok(pending.includes(`<dt>${label}</dt><dd><small class="gv2-metric-note">原廠未公開</small></dd>`));
+  }
+  for (const label of ['盤面大小', '命中率', '完整符號賠付表', '購買免費遊戲']) {
+    assert.ok(pending.includes(`<dt>${label}</dt><dd>待查</dd>`));
+  }
   const faq = html.match(/<section[^>]+class="gv2-panel gv2-faq"[\s\S]*?<\/section>/)?.[0];
   assert.ok(faq, 'Missing FAQ');
   const details = [...faq.matchAll(/<details\b[^>]*>[\s\S]*?<\/details>/g)].map(([item]) => item);
   assert.equal(details.length, 5);
   assert.match(details[0], /^<details open[^>]*>\s*<summary>/);
+  assert.ok(details[1].includes('<p>RSG 原廠介紹沒有列出 RTP，本站目前也還沒有找到可採用的業界資料，所以標示為「原廠未公開」。找到可靠資料後會補上並註明來源類型。</p>'));
   assert.ok(details.slice(1).every((item) => item.startsWith('<details>')));
   assert.match(details[4], /<a href="https:\/\/www\.rsg-games\.com\/zh-TW\/games_detail_112\.html"/);
 
