@@ -34,6 +34,8 @@ demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-12-10
 rtp: 97.16
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 updatedAt: 2026-12-14
 ---
 

@@ -25,6 +25,8 @@ demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested"
 lastVerifiedAt: 2026-09-03
 rtp: 97
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilitySourceType: official
 updatedAt: 2026-12-14
 ---

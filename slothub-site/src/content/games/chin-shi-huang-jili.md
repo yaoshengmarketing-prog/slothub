@@ -25,6 +25,8 @@ lastVerifiedAt: 2026-10-30
 rtp: 96.94
 rtpVariants: [96.52]
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilityNormalized: high
 volatilitySourceType: official
 updatedAt: 2026-12-14

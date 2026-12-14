@@ -127,7 +127,7 @@ const quickStats = [
   },
   {
     label: '已收錄玩家回報率',
-    value: rtpUnpublished ? unpublishedLabel : presentation.quick.rtp.hasRecordedValues
+    value: presentation.quick.rtp.hasRecordedValues
       ? presentation.quick.rtp.valueCount <= 2
         ? presentation.quick.rtp.values.map(formatRecordedRtp).join('／')
         : `${presentation.quick.rtp.valueCount} 個已收錄數值`

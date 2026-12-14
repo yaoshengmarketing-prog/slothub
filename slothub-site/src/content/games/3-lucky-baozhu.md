@@ -30,6 +30,8 @@ demo: { status: not-verified, url: "https://jiligames.com/PlusIntro/563?showGame
 lastVerifiedAt: 2026-12-10
 rtp: 96
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilitySourceType: official
 updatedAt: 2026-12-14
 ---

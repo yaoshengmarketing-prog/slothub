@@ -26,6 +26,8 @@ demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-30
 rtp: 97.11
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilitySourceType: official
 updatedAt: 2026-12-14
 freeGameTrigger: 透過連續消除可獲得免費遊戲券進入免費遊戲；連續消除越多，免費遊戲回合越多。

@@ -1,3 +1,4 @@
+import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import FavoriteToggle from './FavoriteToggle';
 import { compareUrl, gameUrl } from '../lib/urls';
@@ -11,6 +12,7 @@ type FinderGame = {
   provider: string;
   cover: { src: string; width: number; height: number };
   rtp: number;
+  rtpSourceType?: 'official' | 'industry' | 'unpublished';
   volatility: string;
   max: number;
   mechanism: string;
@@ -55,7 +57,7 @@ function FinderResults({ pool, answers, retry }: { pool: FinderGame[]; answers: 
             {game.buy && <li>{copy.chips.buy}</li>}
             {game.demo && <li>{copy.chips.demo}</li>}
             <li>{copy.chips.multiplier.replace('{n}', numberText(game.max))}</li>
-            <li>{copy.chips.rtp.replace('{n}', numberText(game.rtp))}</li>
+            <li>{copy.chips.rtp.replace('{n}', numberText(game.rtp))}{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</li>
           </ul>
           <div className="w3-finder-actions">
             <FavoriteToggle slug={game.slug} addLabel={copy.favorite} />

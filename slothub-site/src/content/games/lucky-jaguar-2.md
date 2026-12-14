@@ -24,6 +24,8 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-29
 rtp: 96
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilityNormalized: medium
 volatilitySourceType: official
 updatedAt: 2026-12-14

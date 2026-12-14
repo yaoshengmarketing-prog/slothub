@@ -25,6 +25,8 @@ demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-30
 rtp: 96.6
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilitySourceType: official
 updatedAt: 2026-12-14
 freeGameTrigger: 每次收集糖果都有機會啟動幸運轉盤，轉盤可進入免費遊戲或 Candy Popper；累積 10 顆糖果則會獲得幸運轉盤。

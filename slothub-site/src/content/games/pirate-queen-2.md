@@ -26,6 +26,8 @@ demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-29
 rtp: 97
 rtpSourceType: industry
+metricOrigin:
+  rtp: industry
 volatilitySourceType: official
 updatedAt: 2026-12-14
 freeGameTrigger: 出現 4 個或以上散佈符號時，可進入免費遊戲。
