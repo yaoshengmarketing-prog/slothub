@@ -31,9 +31,9 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Legend of Hou Yi 單款頁", url: "https://www.pgsoft.com/en/games/22/", checkedAt: 2026-12-10 }
 sources:
-  - { label: "PG SOFT Traditional Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/22/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Simplified Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/22/language/2/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT game release announcement", url: "https://www.pgsoft.com/news/37/", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/22/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方簡中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/22/language/2/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方發行公告（日期為公告發布日）", url: "https://www.pgsoft.com/news/37/", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Legend of Hou Yi 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/22/", checkedAt: 2026-12-10 }
   - { label: "PG SOFT 官方 Legend of Hou Yi 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/70877e60-6c00-4a72-8067-fb3be5dd8942.png", checkedAt: 2026-12-10 }
   - { label: "PG SOFT 官方 Game Information（盤面、投注範圍與功能規則）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Legend_of_Hou_Yi_Gameinformation_EN.pdf", checkedAt: 2026-12-10 }

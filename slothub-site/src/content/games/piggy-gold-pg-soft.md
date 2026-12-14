@@ -23,10 +23,10 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Piggy Gold 單款頁", url: "https://www.pgsoft.com/en/games/29/", checkedAt: 2026-11-01 }
 sources:
-  - { label: "PG SOFT Traditional Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/29/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Simplified Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/29/language/2/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT game release announcement", url: "https://www.pgsoft.com/news/51/", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Information PDF", url: "https://www.pgsoft.com/uploads/Games/Pdf/Piggy_Gold_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/29/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方簡中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/29/language/2/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方發行公告（日期為公告發布日）", url: "https://www.pgsoft.com/news/51/", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方 Game Information（遊戲規格與玩法說明）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Piggy_Gold_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Piggy Gold 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/29/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Piggy Gold 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/20668a71-d8f1-442c-85bf-9e3961d5c1ae.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }

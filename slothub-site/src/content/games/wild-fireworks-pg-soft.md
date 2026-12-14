@@ -20,9 +20,9 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Wild Fireworks 單款頁", url: "https://www.pgsoft.com/en/games/68/", checkedAt: 2026-11-01 }
 sources:
-  - { label: "PG SOFT Traditional Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/68/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Simplified Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/68/language/2/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT game release announcement", url: "https://www.pgsoft.com/news/99/", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/68/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方簡中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/68/language/2/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方發行公告（日期為公告發布日）", url: "https://www.pgsoft.com/news/99/", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Wild Fireworks 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/68/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Wild Fireworks 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/c76eb55f-9632-4bb7-a06a-92be48ef8e6f.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }

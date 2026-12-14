@@ -23,8 +23,8 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Emperor's Favour 單款頁", url: "https://www.pgsoft.com/en/games/38/", checkedAt: 2026-11-01 }
 sources:
-  - { label: "PG SOFT Traditional Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/38/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Information PDF", url: "https://www.pgsoft.com/uploads/Games/Pdf/Emperors_Favour_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/38/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方 Game Information（遊戲規格與玩法說明）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Emperors_Favour_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Emperor's Favour 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/38/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Emperor's Favour 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/e4af9ee7-9c0d-460e-8790-07f556a90058.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }

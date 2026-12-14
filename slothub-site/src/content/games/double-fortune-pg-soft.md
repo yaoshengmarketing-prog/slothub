@@ -24,10 +24,10 @@ status: published
 freeGameTrigger: "主遊戲任意位置出現 3 個 Scatter 符號，觸發 8 次免費旋轉。"
 source: { label: "PG SOFT 官方 Double Fortune 單款頁", url: "https://www.pgsoft.com/en/games/39/", checkedAt: 2026-11-29 }
 sources:
-  - { label: "PG SOFT Traditional Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/39/language/4/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Simplified Chinese game record", url: "https://api.pgsoft.com/Game/GetGameDetails/game/39/language/2/live/true", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT game release announcement", url: "https://www.pgsoft.com/news/57/", checkedAt: 2026-12-14 }
-  - { label: "PG SOFT Game Information PDF", url: "https://www.pgsoft.com/uploads/Games/Pdf/Double_Fortune_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方繁中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/39/language/4/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方簡中單款資料", url: "https://api.pgsoft.com/Game/GetGameDetails/game/39/language/2/live/true", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方發行公告（日期為公告發布日）", url: "https://www.pgsoft.com/news/57/", checkedAt: 2026-12-14 }
+  - { label: "PG SOFT 官方 Game Information（遊戲規格與玩法說明）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Double_Fortune_Gameinformation_EN.pdf", checkedAt: 2026-12-14 }
   - { label: "PG SOFT 官方 Double Fortune 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/39/", checkedAt: 2026-11-29 }
   - { label: "PG SOFT 官方 Double Fortune 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/a74054b6-312a-49fe-83a7-24c25b9736b4.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
