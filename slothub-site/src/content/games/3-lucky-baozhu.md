@@ -28,7 +28,12 @@ sources:
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6E1oQfwmIlAUF7mNhc5c5cprFzsx1fDR3WfX5nKs.png", checkedAt: 2026-12-10 }
 demo: { status: not-verified, url: "https://jiligames.com/PlusIntro/563?showGame=true", checkedAt: 2026-10-29, iframeStatus: not-tested, note: "2026-12-10 官方 TryGame 入口回 HTTP 503，試玩畫面待核實。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 96
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 紫、藍、綠三種 Scatter 各自在出現時，都有機會觸發免費遊戲。官網介紹列出雙盤面、獎勵提升、額外旋轉與鎖定重轉；功能圖展示每個免費遊戲盤面有 5 軸。

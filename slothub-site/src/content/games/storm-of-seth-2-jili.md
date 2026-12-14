@@ -22,6 +22,12 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/705?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/705?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-04
+rtp: 96
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilityNormalized: medium
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 出現 4 個或以上散佈符號時，可進入免費遊戲。
 ---

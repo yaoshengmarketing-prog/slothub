@@ -26,6 +26,12 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/37?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/37?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-12-10
+rtp: 97
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilityNormalized: medium-high
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 每個轉軸都出現超過 1 個 Orb Scatter 符號時，進入免費回合。
 ---

@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T03:12:29.581Z",
+  "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2041,
+  "gameCount": 2062,
   "providerCount": 374,
   "sourcePageCount": 4359,
   "counts": {
     "access-restricted": 4,
-    "available": 1135,
-    "not-verified": 902
+    "available": 1136,
+    "not-verified": 922
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -18,13 +18,94 @@
   },
   "entries": [
     {
-      "slug": "golden-cipher-10x-atg",
-      "name": "Golden Cipher 10X",
-      "provider": "atg-games",
+      "slug": "grand-blue",
+      "name": "巨海覓寶",
+      "provider": "fa-chai-gaming",
       "status": "not-verified",
       "iframeStatus": "not-tested",
       "checkedAt": "2026-12-14",
-      "evidence": "Official exact English and Traditional Chinese game pages opened (HTTP 200). Official website game code golden-cipher-10x has allowDemoPlay:false; no playable demo verified."
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22037/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "treasure-raiders",
+      "name": "古墓秘寶",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22042/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "merge-magic",
+      "name": "合成與魔法",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22045/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "egypt-bonanza",
+      "name": "埃及秘寶",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22056/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "lucky-fortune-3x3",
+      "name": "財富連連 3X3",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22061/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "fortune-sheep",
+      "name": "神財飛羊",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22062/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "fortune-money-boom",
+      "name": "招財龍炮",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22058/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "roma-gladiatrix",
+      "name": "帝國競技場",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22066/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "boxing-riches",
+      "name": "拳拳致富",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22065/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "sugar-bang-bang-2",
+      "name": "蜜糖爆擊2",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22071/en; HTTP 404 in this run; playable rendering not confirmed."
     },
     {
       "slug": "royal-express-hold-and-win",
@@ -55490,6 +55571,119 @@
         }
       ],
       "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "queen-of-inca",
+      "name": "QUEEN OF INCA",
+      "provider": "fa-chai-gaming",
+      "status": "available",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "url": "https://web.fachaigaming.com/game/22063/en",
+      "accessType": "direct-demo",
+      "presentation": "external",
+      "note": "已開啟官方英文入口，確認載入同款遊戲畫面。",
+      "evidence": "Read-only browser opened official English and Chinese exact product pages; official Play Now maps to 22063. English demo loaded Queen of Inca canvas. No spin or wager. Chinese demo showed connection Error code 0.",
+      "browserReviewedAt": "2026-12-14",
+      "sameGameEvidence": "QUEEN OF INCA title and gameId 22063 matched official page and loaded English demo canvas."
+    },
+    {
+      "slug": "legend-of-inca",
+      "name": "LEGEND OF INCA",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22053/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "sugar-bang-bang",
+      "name": "SUGAR BANG BANG",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22043/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "fortune-goddess",
+      "name": "FORTUNE GODDESS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22057/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "golden-genie",
+      "name": "GOLDEN GENIE",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22047/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "zeus-fa-chai",
+      "name": "ZEUS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22049/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "night-market-2",
+      "name": "NIGHT MARKET 2",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22054/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "win-win-neko",
+      "name": "WIN WIN NEKO",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22050/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "fortune-egg",
+      "name": "FORTUNE EGG",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22051/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "crazy-buffalo",
+      "name": "CRAZY BUFFALO",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22048/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "gugugu-cq9",
+      "name": "GuGuGu",
+      "provider": "cq9-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested"
+    },
+    {
+      "slug": "golden-cipher-10x-atg",
+      "name": "Golden Cipher 10X",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact English and Traditional Chinese game pages opened (HTTP 200). Official website game code golden-cipher-10x has allowDemoPlay:false; no playable demo verified."
     }
   ]
 }

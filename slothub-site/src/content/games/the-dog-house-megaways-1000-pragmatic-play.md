@@ -1,6 +1,7 @@
 ---
 name: The Dog House Megaways 1000
 originalName: The Dog House Megaways 1000
+displayNameZhHant: "汪汪之家 Megaways 1000"
 aliases: [The Dog House Megaways™ 1000, The Dog House 1000]
 relatedGames: [the-dog-house-pragmatic-play]
 provider: pragmatic-play
@@ -12,15 +13,24 @@ winMechanism: megaways
 features: [wild, multiplier, scatter, free-spins, sticky-symbols]
 bonusFeatures: [Wild multipliers up to 1,000x, multiple Wild multipliers multiply together, 3-6 Scatter, up to twenty Free Spins, Sticky Wilds or Random Wilds mode, up to six random Wilds each free spin, enhanced bonus from Super Scatter]
 gameId: "vswaysdh1000"
+rtp: 96.50
+volatility: medium
+volatilityNormalized: medium
+maxWinMultiplier: 25000
+reels: "6x7"
+releaseDate: 2026-07-13
 image: { src: /assets/games/the-dog-house-megaways-1000-pragmatic-play.png, alt: Pragmatic Play 官方 The Dog House Megaways 1000 作品圖，圖面縮寫 The Dog House 1000, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/06/The-Dog-House-Megaways-1000_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 The Dog House Megaways 1000 單款頁, url: "https://www.pragmaticplay.com/en/games/the-dog-house-megaways-1000/", checkedAt: 2026-11-01 }
+source: { label: Pragmatic Play 官方 The Dog House Megaways 1000 單款頁, url: "https://www.pragmaticplay.com/en/games/the-dog-house-megaways-1000/", checkedAt: 2026-12-14 }
 sources:
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/the-dog-house-megaways-1000/", checkedAt: 2026-12-14 }
+  - { label: "Pragmatic Play 官方發行公告", url: "https://www.pragmaticplay.com/en/news/pragmatic-play-fetches-massive-multipliers-in-the-dog-house-megaways-1000/", checkedAt: 2026-12-14 }
+  - { label: "Pragmatic Play 官方遊戲內中文規則資源", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysdh1000/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-14 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/the-dog-house-megaways-1000/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 The Dog House Megaways 1000 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/06/The-Dog-House-Megaways-1000_339x180_EN.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/the-dog-house-megaways-1000/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
