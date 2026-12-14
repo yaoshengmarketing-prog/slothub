@@ -10,7 +10,7 @@ import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib
 
 type ProviderGame = Pick<CollectionEntry<'games'>['data'],
   'name' | 'originalName' | 'displayNameZhHant' | 'features' | 'volatilityOriginal' |
-  'maxWinMultiplier' | 'winMechanism' | 'releaseDate' | 'releasePeriod'
+  'maxWinMultiplier' | 'winMechanism' | 'releaseDate' | 'releasePeriod' | 'image'
 > & {
   slug: string;
   recordedRtp: ReturnType<typeof buildRecordedRtpPresentation>;
@@ -59,10 +59,13 @@ const featuredGames = [...new Set(entry.data.featuredGames)].flatMap((slug) => {
   const game = gameBySlug.get(slug);
   return game ? [game] : [];
 });
+const useThreeFeaturedColumns = featuredGames.length % 5 !== 0 && featuredGames.length % 3 === 0;
 const coverage = presentation.coverage.filter((item) => item.count > 0);
-const mostGamesLackRtp = games.filter((game) => game.recordedRtp.hasRecordedValues).length * 2 < sampleSize;
-const missingRtpNote = '原廠官網沒有公開 RTP 的遊戲，本站不臆測填寫。';
 const gameName = (game: ProviderGame) => game.displayNameZhHant ?? game.originalName ?? game.name;
+const gameSubtitle = (game: ProviderGame) => {
+  const originalName = game.originalName ?? game.name;
+  return game.displayNameZhHant && originalName.trim() !== gameName(game).trim() ? originalName : undefined;
+};
 const multiplierFormat = new Intl.NumberFormat('zh-TW', { maximumSignificantDigits: 21 });
 const cardDetails = (game: ProviderGame) => {
   const { recordedRtp, winMechanism, maxWinMultiplier, volatilityOriginal } = game;
@@ -126,13 +129,16 @@ const schema = {
         <div class="section-head">
           <h2 id="provider-featured-title">熱門主打</h2>
         </div>
-        <ul class="provider-featured-list">
+        <ul class:list={['provider-featured-list', { 'provider-featured-list-three': useThreeFeaturedColumns }]}>
           {featuredGames.map((game) => (
             <li>
               <a href={gameUrl(game.slug)}>
-                <strong>{gameName(game)}</strong>
-                {game.displayNameZhHant && <small>{game.originalName ?? game.name}</small>}
-                {cardDetails(game).map((detail) => <span class="provider-game-tag">{detail}</span>)}
+                {game.image?.src && <PublicImage src={game.image.src} alt={game.image.alt?.trim() || gameName(game)} loading="lazy" />}
+                <div class="provider-featured-details">
+                  <strong>{gameName(game)}</strong>
+                  {gameSubtitle(game) && <small>{gameSubtitle(game)}</small>}
+                  {cardDetails(game).map((detail) => <span class="provider-game-tag">{detail}</span>)}
+                </div>
               </a>
             </li>
           ))}
@@ -159,7 +165,7 @@ const schema = {
             <a href={gameUrl(game.slug)} data-jili-chinese={game.displayNameZhHant ? 'true' : 'false'} data-jili-free={game.features.includes('free-spins') ? 'true' : 'false'}>
               <span class="bilingual-list-title">
                 <strong>{gameName(game)}</strong>
-                {game.displayNameZhHant && <small>{game.originalName ?? game.name}</small>}
+                {gameSubtitle(game) && <small>{gameSubtitle(game)}</small>}
               </span>
               <span class="provider-game-details">
                 {cardDetails(game).map((detail) => <span class="provider-game-tag">{detail}</span>)}
@@ -168,7 +174,6 @@ const schema = {
             </a>
           ))}
         </div>
-        {!showStatistics && mostGamesLackRtp && <p>{missingRtpNote}</p>}
       </section>
     )}
 
@@ -218,7 +223,6 @@ const schema = {
         {coverage.length > 0 && <dl class="provider-coverage-list">
           {coverage.map((item) => <div><dt>{item.label}</dt><dd>{item.count}/{sampleSize}</dd></div>)}
         </dl>}
-        {mostGamesLackRtp && <p>{missingRtpNote}</p>}
       </section>
     )}
 
@@ -275,7 +279,7 @@ const schema = {
   .jili-list-tools .jili-filter-count{margin:12px 0 0;font-size:.82rem;line-height:1.5}
   .provider-featured-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
     margin: 0;
     padding: 0;
@@ -284,16 +288,30 @@ const schema = {
   .provider-featured-list a {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
     height: 100%;
-    padding: 12px;
     border: 1px solid #d8dde6;
     border-radius: 12px;
     text-decoration: none;
+    overflow: hidden;
     overflow-wrap: anywhere;
   }
+  .provider-featured-list a > :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .provider-featured-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 12px;
+  }
   .provider-featured-list small { color: var(--muted); }
+  @media (min-width: 961px) {
+    .provider-featured-list:not(.provider-featured-list-three) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  }
   .provider-games .simple-game-list > a[hidden]{display:none}
   .provider-games .simple-game-list > a { gap: 20px; min-width: 0; }
   .provider-games .bilingual-list-title { min-width: 0; overflow-wrap: anywhere; }

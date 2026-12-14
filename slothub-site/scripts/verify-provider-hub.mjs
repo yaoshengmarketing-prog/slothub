@@ -145,7 +145,7 @@ for (const item of index) {
   }
   const expectedRtpCount = item.games.filter((game) => game.recordedRtp.hasRecordedValues).length;
   const noteCount = detailHtml.split('原廠官網沒有公開 RTP 的遊戲，本站不臆測填寫。').length - 1;
-  assert.equal(noteCount, Number(expectedRtpCount * 2 < item.sampleSize), `${item.providerSlug}: missing RTP note visibility mismatch`);
+  assert.equal(noteCount, 0, `${item.providerSlug}: obsolete RTP note must be absent`);
   if (item.showStatistics) {
     const rtpCoverage = item.coverage.find((field) => field.key === 'rtp');
     assert.equal(rtpCoverage.label, '有已收錄 RTP 數值');
@@ -263,7 +263,7 @@ const providerCss = await readFile(fileURLToPath(new URL('../src/styles/global.c
 assert.match(providerCss, /\.provider-explorer-cta\{[^}]*text-align:center/, 'Provider CTA scoped CSS missing');
 assert.match(providerCss, /\.provider-detail-v2 a:focus-visible\{[^}]*outline:/, 'Provider focus-visible treatment missing');
 assert.ok(!providerTemplate.includes('client:'), 'Provider detail core content must not require client hydration');
-assert.ok(providerTemplate.includes('game.recordedRtp'), 'Provider list must use the same recorded RTP projection as coverage');
+assert.match(providerTemplate, /\{[^{}]*\brecordedRtp\b[^{}]*\}\s*=\s*game\b/, 'Provider list must use the same recorded RTP projection as coverage');
 assert.ok(!providerTemplate.includes('game.rtp !== undefined'), 'Provider list must not use primary-only availability');
 
 console.log(`PASS: Provider Hub v2 projected ${providers.length} Providers and ${games.length} Games with honest N states, fixed taxonomy order, exact Explorer URLs, recorded RTP lists/coverage, isolated RTP states/non-mutation and no ranking output.`);
