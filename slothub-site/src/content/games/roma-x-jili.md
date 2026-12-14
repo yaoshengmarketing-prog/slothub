@@ -24,6 +24,11 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/102?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/102?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-12-04
+rtp: 97.11
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 透過連續消除可獲得免費遊戲券進入免費遊戲；連續消除越多，免費遊戲回合越多。
 ---

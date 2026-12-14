@@ -1,0 +1,97 @@
+---
+name: 埃及秘寶
+displayNameZhHant: 埃及秘寶
+originalName: EGYPT BONANZA
+aliases:
+  - EGYPT BONANZA
+  - 埃及秘宝
+provider: fa-chai-gaming
+primaryType: slots
+subtypes:
+  - video-slots
+summary: 以法老與寶石為主題，採 5×6 盤面及消除玩法，搭配 Scatter 累積、重轉與特色遊戲中的倍數寶石。
+playSummary: 盤面以符號配對與消除推進，判定方式不同於固定賠付線。一般模式及加押模式都要留意 Scatter；官方介紹指出累積一定數量後，有機會進入特色遊戲或重轉。
+rtp: 96.5
+rtpSourceType: official
+volatilityOriginal: Medium High
+volatilitySourceType: official
+volatilityNormalized: medium-high
+maxWinMultiplier: 5000
+maxWinLabelOriginal: Max Multiplier 5000X
+reels: 5×6
+features:
+  - free-spins
+  - scatter
+  - cascading
+  - multiplier
+  - respins
+  - bonus-buy
+  - jackpot
+bonusFeatures:
+  - Free Game
+  - Retrigger
+  - Buy Feature
+  - Respin
+  - Progressive Jackpot
+  - Mulitiplier Symbol
+  - Extra Bet
+bonusBuy: true
+jackpotType: progressive
+releaseDate: 2024-02-21
+gameId: "22056"
+image:
+  src: /assets/games/egypt-bonanza.webp
+  alt: FA CHAI Gaming EGYPT BONANZA 官方作品封面
+  sourceUrl: https://fachaigaming.com/uploads/2dd55122-4afd-4030-b6ae-7edc758092ef-22056_cover_en.webp
+  retrievedAt: 2026-12-14
+editorialFeatured: false
+status: published
+source: &a1
+  label: FA CHAI Gaming 官方英文單款頁
+  url: https://fachaigaming.com/en/games/slot/egypt-bonanza
+  checkedAt: 2026-12-14
+sources:
+  - *a1
+  - label: FA CHAI Gaming 官方中文單款頁
+    url: https://fachaigaming.com/zh/games/slot/egypt-bonanza
+    checkedAt: 2026-12-14
+  - label: FA CHAI Gaming 官方作品封面
+    url: https://fachaigaming.com/uploads/2dd55122-4afd-4030-b6ae-7edc758092ef-22056_cover_en.webp
+    checkedAt: 2026-12-14
+  - label: FA CHAI Gaming 官方玩法發布稿
+    url: https://fachaigaming.com/en/news/game/egypt-bonanza
+    checkedAt: 2026-12-14
+demo:
+  status: not-verified
+  iframeStatus: not-tested
+  checkedAt: 2026-12-14
+  note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
+winMechanism: other
+---
+
+埃及秘寶是 FA CHAI Gaming 的 EGYPT BONANZA。以法老與寶石為主題，採 5×6 盤面及消除玩法，搭配 Scatter 累積、重轉與特色遊戲中的倍數寶石。
+
+## 怎麼玩
+
+盤面以符號配對與消除推進，判定方式不同於固定賠付線。一般模式及加押模式都要留意 Scatter；官方介紹指出累積一定數量後，有機會進入特色遊戲或重轉。
+
+## 免費遊戲與特色規則
+
+特色遊戲會出現帶有倍數的高階寶石。官方另列免費遊戲、再次觸發及購買特色，但公開稿沒有說明 Scatter 的確切數量、免費遊戲次數或重轉次數，這些數字不補推測值。
+
+## 遊戲規格
+
+| 項目 | 官方資料 |
+|---|---|
+| 英文名稱 | EGYPT BONANZA |
+| Game ID | 22056 |
+| RTP | 96.5% |
+| 波動度 | 中高（Medium High） |
+| 最高倍數 | 5000X |
+| 盤面 | 5×6 |
+| 線／路 | 消除 |
+| 發布日期 | 2024-02-21 |
+
+以上規格取自原廠單款頁。官方 Demo 本次尚未確認可載入，入口狀態保留未驗證。

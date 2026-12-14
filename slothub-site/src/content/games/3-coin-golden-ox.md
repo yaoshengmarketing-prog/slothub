@@ -32,7 +32,12 @@ sources:
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mPEwhuDJQMAGOKW12EfVONxSv5ByBxhyVUrSPThD.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/547?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 96
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 大吉大利金幣出現時，有機會觸發對應福運罐的免費遊戲。官方介紹列出 5×3、5×4、5×5 三種盤面，以及紅包選取、金幣收集與鎖定重轉功能；功能圖另說明填滿盤面可獲得 Grand Jackpot。
