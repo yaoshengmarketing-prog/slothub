@@ -25,6 +25,7 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
   parentOrganization: z.string().optional(), subBrands: z.array(z.string()).default([]), originRegions: z.array(z.string()).default([]), serviceMarkets: z.array(z.string()).default([]),
   marketTags: z.array(z.string()).default([]), languages: z.array(z.string()).default([]), gameTypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
   officialUrl: z.union([z.string().url(), z.literal('')]), logo: media.optional(), status: z.enum(['candidate','draft','published','inactive']).default('candidate'), source: source.optional(), updatedAt: z.coerce.date(),
+  featuredGames: z.array(z.string().min(1)).optional(),
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
   pilotLayout: z.boolean().optional(),
@@ -33,6 +34,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   provider: z.string(), primaryType: z.enum(['slots','fishing-games','other']), subtypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
   // Compatibility fields remain available while v1 fields become the canonical structured layer.
   rtp: z.number().min(0).max(100).optional(), rtpVariants: z.array(z.number().min(0).max(100)).default([]), volatility: normalizedVolatility.optional(),
+  rtpSourceType: z.enum(['official', 'industry', 'unpublished']).optional(), volatilitySourceType: z.enum(['official', 'industry', 'unpublished']).optional(),
   volatilityOriginal: z.string().optional(), volatilityNormalized: normalizedVolatility.optional(), maxWinMultiplier: z.number().positive().optional(), maxWinLabelOriginal: z.string().optional(),
   reels: z.string().optional(), rows: z.number().int().positive().optional(),
   winMechanism: winMechanism.optional(), winCount: z.number().int().positive().optional(),
