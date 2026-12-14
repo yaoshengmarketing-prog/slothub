@@ -1,0 +1,79 @@
+---
+name: MAHJONG ANY
+originalName: MAHJONG ANY
+displayNameZhHant: 麻將旺旺旺
+aliases: ["MAHJONG ANY","麻将旺旺旺","麻將旺旺旺"]
+provider: fa-chai-gaming
+freeGameTrigger: 出現 3 個 Scatter 可進入免費遊戲，獎勵倍數持續累積而不重設。
+primaryType: slots
+subtypes: [video-slots]
+summary: "FA CHAI Gaming《麻將旺旺旺》以麻將為主題，採全盤計獎，金色符號、金元寶與保留倍數共同推進連消。"
+playSummary: "得獎的金色符號會轉為 Wild，符號本身的倍數也會加進當次旋轉的獎勵倍數。金元寶可在連消期間留在盤面，把符號升級成金色或 Wild。"
+rtp: 96.5
+volatility: medium-high
+volatilityOriginal: Medium High
+volatilityNormalized: medium-high
+maxWinMultiplier: 10000
+maxWinLabelOriginal: Max Multiplier 10000X
+winMechanism: pay-anywhere
+paylines: "Cascading"
+features: ["free-spins","bonus-buy","jackpot","wild","multiplier","cascading"]
+bonusFeatures: ["Free Game","Progressive Jackpot","Multiplier Symbol","Buy Feature","Retrigger","Featured Wild"]
+bonusBuy: true
+gameId: "22115"
+image:
+  src: /assets/games/mahjong-any.webp
+  alt: FA CHAI Gaming MAHJONG ANY 官方作品封面
+  sourceUrl: https://fachaigaming.com/uploads/18357dac-f545-43e8-af4b-ecbecde06f86-22115_mahjong_any_cover_en.webp
+  retrievedAt: 2026-12-14
+status: published
+source:
+  label: FA CHAI Gaming 官方英文單款頁
+  url: https://fachaigaming.com/en/games/slot/mahjong-any
+  checkedAt: 2026-12-14
+sources:
+  - label: FA CHAI Gaming 官方英文單款頁
+    url: https://fachaigaming.com/en/games/slot/mahjong-any
+    checkedAt: 2026-12-14
+  - label: FA CHAI Gaming 官方中文單款頁
+    url: https://fachaigaming.com/zh/games/slot/mahjong-any
+    checkedAt: 2026-12-14
+demo:
+  status: not-verified
+  checkedAt: 2026-12-14
+  iframeStatus: not-tested
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
+---
+
+遊戲商：FA CHAI Gaming
+
+《麻將旺旺旺》（MAHJONG ANY）以麻將為主題，採全盤計獎，金色符號、金元寶與保留倍數共同推進連消。
+
+## 麻將旺旺旺怎麼玩？
+
+得獎的金色符號會轉為 Wild，符號本身的倍數也會加進當次旋轉的獎勵倍數。金元寶可在連消期間留在盤面，把符號升級成金色或 Wild。
+
+## 免費遊戲與特色規則
+
+出現 3 個 Scatter 可進入免費遊戲。免費遊戲的第 3、4 輪軸每次旋轉都以 2X 或以上的金色符號開始，獎勵倍數持續累積而不重設。初始回合與再次觸發條件尚未取得；官方發行欄目前仍寫 Coming soon。
+
+## 麻將旺旺旺遊戲規格
+
+| 項目 | 原廠資料 |
+| --- | --- |
+| Game ID | 22115 |
+| 得獎方式／原廠欄位 | Cascading |
+| RTP | 96.5% |
+| 波動度 | 中高（Medium High） |
+| 最高倍數 | 10,000 倍 |
+| 發行日期 | 原廠未公開 |
+
+RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+
+## 原廠資料來源
+
+- [官方英文單款頁](https://fachaigaming.com/en/games/slot/mahjong-any)
+- [官方中文單款頁](https://fachaigaming.com/zh/games/slot/mahjong-any)
+
+資料核對日期：2026 年 12 月 14 日。
