@@ -123,7 +123,7 @@ const schema = {
               {isJili ? <span class="provider-game-rtp">{gameBySlug.get(game.slug)?.data.volatilityOriginal ? `原廠波動：${gameBySlug.get(game.slug)?.data.volatilityOriginal}` : '波動標示未取得'} <span aria-hidden="true">→</span></span> : <span class="provider-game-rtp">
                 {game.recordedRtp.hasRecordedValues
                   ? game.recordedRtp.valueCount <= 2
-                    ? <>已收錄 RTP｜{game.recordedRtp.values.map((value, index) => <span class="provider-rtp-value">{index > 0 && '／'}{formatRecordedRtp(value)}</span>)}</>
+                    ? <>已收錄 RTP｜{game.recordedRtp.values.map((value, index) => <span class="provider-rtp-value">{index > 0 && '／'}{formatRecordedRtp(value)}</span>)}{gameBySlug.get(game.slug)?.data.rtpSourceType === 'industry' && <small class="source-note" style="color:#595963;font-size:.75rem;margin-inline-start:.4em">原廠未公布，參考業界資料</small>}</>
                     : <>已收錄 {game.recordedRtp.valueCount} 個 RTP 數值</>
                   : '尚未收錄 RTP 數值'} <span aria-hidden="true">→</span>
               </span>}
