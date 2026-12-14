@@ -1,3 +1,4 @@
+import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 import { useEffect, useRef, useState } from 'react';
 import type { LuckyGame } from '../lib/lucky-picker-pool';
 import { gameUrl } from '../lib/urls';
@@ -82,7 +83,7 @@ export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
     <span className="wave-sr" role="status">{spinning ? '轉動中' : result && `抽到 ${result.name}，${result.provider}`}</span>
     {result && <article className="wave-picker-result" key={pullCount}>
       <img src={result.cover} alt="" width={104} height={78} loading="lazy" />
-      <div><h3>{result.name}</h3><p>{result.provider}</p><p>{result.highlight}</p></div>
+      <div><h3>{result.name}</h3><p>{result.provider}</p><p>{result.highlight}{result.highlightSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</p></div>
       <div className="wave-picker-actions">
         <a href={gameUrl(result.slug)}>看這款介紹</a>
         <FavoriteToggle slug={result.slug} addLabel="加入收藏" />

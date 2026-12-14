@@ -11,6 +11,7 @@ export type LuckyGame = {
   provider: string;
   cover: string;
   highlight: string;
+  highlightSourceType?: GameCatalogItem['rtpSourceType'];
   isTwHotProvider: boolean;
   hasOfficialDemo: boolean;
 };
@@ -50,6 +51,9 @@ export async function buildLuckyPickerPool(games: GameCatalogItem[]) {
       provider: game.providerName,
       cover: game.image!.src,
       highlight: highlight(game),
+      highlightSourceType: game.maxWinMultiplier !== undefined ? undefined
+        : game.rtp !== undefined ? game.rtpSourceType
+        : game.volatilityNormalized ? game.volatilitySourceType : undefined,
       isTwHotProvider: hotProviders.has(game.provider),
       hasOfficialDemo: officialDemos.has(slug),
     };

@@ -1,3 +1,4 @@
+import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 import { useEffect, useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { GameCatalogItem as Game } from '../lib/game-catalog';
@@ -56,11 +57,11 @@ function RtpValue({ game }: { game: Game }) {
   const rtp = buildRecordedRtpPresentation(game);
   if (!rtp.hasRecordedValues) return <span>{RTP_MISSING}</span>;
   const fullList = <ul className="recorded-rtp-list">{rtp.values.map((value) => <li key={value}>
-    {formatRecordedRtp(value)}{rtp.hasPrimary && value === rtp.primary && <small>本站記錄的主要值</small>}
+    {formatRecordedRtp(value)}{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}{rtp.hasPrimary && value === rtp.primary && <small>本站記錄的主要值</small>}
   </li>)}</ul>;
   return <div className="compare-value-stack">
     {rtp.valueCount <= 2
-      ? <><div className="recorded-rtp-values">{rtp.values.map((value, index) => <span key={value}>{index > 0 && '／'}{formatRecordedRtp(value)}</span>)}</div>
+      ? <><div className="recorded-rtp-values">{rtp.values.map((value, index) => <span key={value}>{index > 0 && '／'}{formatRecordedRtp(value)}{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</span>)}</div>
         {rtp.hasPrimary && <details className="compare-details"><summary>查看主要值與用途</summary>{fullList}<small>{RTP_PRIMARY_NOTE}</small></details>}</>
       : <details className="compare-details"><summary>{rtp.valueCount} 個已收錄數值</summary>{fullList}{rtp.hasPrimary && <small>{RTP_PRIMARY_NOTE}</small>}</details>}
     <small className="rtp-usage-note">{RTP_USAGE_NOTE}</small>
@@ -68,8 +69,8 @@ function RtpValue({ game }: { game: Game }) {
 }
 
 function VolatilityValue({ game, normalized = false }: { game: Game; normalized?: boolean }) {
-  if (!normalized) return game.volatilityOriginal ?? COMPARE_ORIGINAL_MISSING;
-  if (game.volatilityNormalized) return volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized;
+  if (!normalized) return game.volatilityOriginal ? <>{game.volatilityOriginal}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> : COMPARE_ORIGINAL_MISSING;
+  if (game.volatilityNormalized) return <>{volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</>;
   return game.volatilityOriginal ? COMPARE_NORMALIZED_MISSING : COMPARE_MISSING;
 }
 

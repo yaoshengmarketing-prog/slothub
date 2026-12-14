@@ -32,7 +32,12 @@ sources:
   - { label: JILI 官方中文介面資料（免費遊戲觸發說明）, url: "https://jiligames.com/api/games/400?lang=zh-CN", checkedAt: 2026-12-10 }
 demo: { status: not-verified, url: "https://jiligames.com/PlusIntro/400?showGame=true", checkedAt: 2026-10-29, iframeStatus: not-tested, note: "2026-12-10 官方 TryGame 入口回 HTTP 503，試玩畫面待核實。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 97
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 Scatter 出現時，有機會進入免費遊戲；多種 Scatter 同時出現時，也有機會同時觸發多種效果。官方功能圖說明免費旋轉中的 Super Stack 符號會累積並保留，並展示 5 軸 3 列主遊戲盤面與購買功能入口。

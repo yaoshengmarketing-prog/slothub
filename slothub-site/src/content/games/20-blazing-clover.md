@@ -28,7 +28,12 @@ sources:
   - { label: JILI 官方單款資料 API（盤面、功能與規格）, url: "https://jiligames.com/api/games/581?lang=en-US", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/581?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 96
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 盤面為 5 軸 3 列，使用 20 條賠付線。官方介紹的特殊符號為幸運草 Wild，並具有直向擴展 Wild 功能。
