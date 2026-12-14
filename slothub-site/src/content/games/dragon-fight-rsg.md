@@ -31,6 +31,13 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=90&lang=zh-TW", accessType: direct-demo, presentation: external, note: "2026-12-10 回查：本次以唯讀 GET 核對 TryGame 與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未重新確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtp: 96.49
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+volatilityNormalized: "low"
+volatilitySourceType: "industry"
 ---
 
 官方規則以分為投注單位，列出最低投注 1 分、共 1 條線。贏分符號須在相鄰轉輪上由左至右排列，每條線只支付該線最高獎勵；此處的分數不代表特定幣別金額。

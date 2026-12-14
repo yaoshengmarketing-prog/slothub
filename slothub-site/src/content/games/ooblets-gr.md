@@ -19,4 +19,6 @@ source: {"label": "GR Gaming 官方單款頁", "url": "https://www.gaming-revolu
 image: {"src": "/assets/games/ooblets-gr.webp", "alt": "GR Gaming 官方《蔬果精靈》遊戲圖", "sourceUrl": "https://www.gaming-revolution.net/api/media/games/2026/11/1793604344422-7smiie.webp", "retrievedAt": "2026-12-12"}
 lastVerifiedAt: "2026-12-12"
 updatedAt: "2026-12-12"
+winMechanism: "paylines"
+winCount: 50
 ---

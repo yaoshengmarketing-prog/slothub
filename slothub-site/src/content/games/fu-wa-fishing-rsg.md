@@ -25,6 +25,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "官方精確 TryGame 入口與同款客戶端 HTML 均回 HTTP 200；內建瀏覽器無法連線，未確認實際遊戲畫面。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+rtpSourceType: "unpublished"
+volatilitySourceType: "unpublished"
 ---
 
 巨焰龍炮可發射免費子彈；官方單款介紹未列子彈數量。元寶的 1000 倍是特定目標獎勵，與單款頁標示的最高 6000 倍分開記錄。

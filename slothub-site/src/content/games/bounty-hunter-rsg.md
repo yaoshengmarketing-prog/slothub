@@ -25,4 +25,11 @@ sources:
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_131.html", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
 updatedAt: 2026-12-10
+rtp: 96.16
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+volatilityNormalized: "medium-high"
+volatilitySourceType: "industry"
 ---
