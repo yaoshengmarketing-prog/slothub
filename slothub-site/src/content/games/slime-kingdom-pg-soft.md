@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Slime Kingdom"
 originalName: "Slime Kingdom"
 displayNameZhHant: "史萊姆寶藏"

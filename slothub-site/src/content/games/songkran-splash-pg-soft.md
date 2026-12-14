@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Songkran Splash"
 originalName: "Songkran Splash"
 displayNameZhHant: "泰嗨潑水節"

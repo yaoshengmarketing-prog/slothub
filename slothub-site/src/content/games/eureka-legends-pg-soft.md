@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Eureka Legends"
 originalName: "Eureka Legends"
 displayNameZhHant: "天才實驗室"

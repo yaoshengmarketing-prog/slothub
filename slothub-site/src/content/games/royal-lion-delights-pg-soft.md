@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Royal Lion Delights"
 originalName: "Royal Lion Delights"
 displayNameZhHant: "送寶獅"

@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Oriental Prosperity"
 originalName: "Oriental Prosperity"
 displayNameZhHant: "江山美景圖"
