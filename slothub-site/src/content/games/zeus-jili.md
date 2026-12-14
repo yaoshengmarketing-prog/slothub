@@ -26,6 +26,10 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/252?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/252?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-10
+rtp: 97.23
+rtpSourceType: industry
+volatilityNormalized: medium-high
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 累積 3 個散佈符號時，進入免費遊戲；免費遊戲中持續收集散佈符號可擴大盤面並增加旋轉，額外旋轉沒有上限。
 ---

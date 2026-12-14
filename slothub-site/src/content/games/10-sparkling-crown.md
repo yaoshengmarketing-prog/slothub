@@ -32,7 +32,9 @@ sources:
   - { label: JILI 官方功能圖 3, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/t4ivZ4tRkd6tB4c18JwQuKUG2kTAs4lZDnj2LGRq.jpg", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/526?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 97.16
+rtpSourceType: industry
+updatedAt: 2026-12-14
 ---
 
 盤面為 5 軸 3 列，使用 10 條賠付線。擴展 Wild 可形成連線；Jackpot Poker Game 是隨機觸發的獎勵遊戲，官方介紹列出的最高獎勵為 10,000 倍。

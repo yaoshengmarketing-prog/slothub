@@ -24,6 +24,10 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/171?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/171?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-04
+rtp: 97
+rtpSourceType: industry
+volatilityNormalized: medium
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 出現 2 個 Scatter 會啟動免費重轉及獎勵遊戲；出現 3 個或以上 Scatter 則有機會進入免費遊戲。
 ---

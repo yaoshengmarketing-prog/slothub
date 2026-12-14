@@ -24,6 +24,10 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/9?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/9?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-04
+rtp: 97
+rtpSourceType: industry
+volatilityNormalized: medium-high
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 第 1 至第 3 軸同時出現 3 個散佈符號時，啟動免費遊戲「Realm of Dragon」。
 ---

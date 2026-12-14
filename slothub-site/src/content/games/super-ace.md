@@ -32,7 +32,10 @@ sources:
   - { label: JILI Games 官方作品圖（原始 260×380 PNG；完整主視覺等比例置入 1200×750 PNG 中性背景，未裁切 Logo 或文字）, url: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/49?showGame=false","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-29
-updatedAt: 2026-08-29
+rtp: 97
+rtpSourceType: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 seoTitle: "超級王牌（Super Ace）老虎機｜JILI 消除與免費遊戲規則｜Slot Hub"
 seoDescription: "JILI 超級王牌怎麼玩？1,024 路搭配連續消除倍數，黃金撲克參與贏分消除後可轉換成百搭符號，免費遊戲的消除倍數為一般遊戲的兩倍。整理規則、波動度與系列差異。"
 ---

@@ -23,5 +23,8 @@ sources:
   - { label: "JILI Games 官方頁面橫式作品背景（1600×640 JPEG；未裁切、未加字）", url: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/BL2NJhyef9SbO0vKiz4BGrwME2Udfy8pzNGwP3pX.jpeg, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/51?showGame=true","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+rtp: 97
+rtpSourceType: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---

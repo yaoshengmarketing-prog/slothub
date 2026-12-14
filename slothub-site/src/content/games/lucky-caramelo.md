@@ -27,7 +27,9 @@ sources:
   - { label: JILI 官方功能圖 2, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/aPuOXbwGZBEdlxodm1SbL0VIF2xK7Y7JyKAOqPPE.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/709?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 96
+rtpSourceType: industry
+updatedAt: 2026-12-14
 ---
 
 由左至右出現 3 個金幣符號時，會觸發 Lock and Respin（鎖定重轉）。獎勵遊戲中有機會啟動倍率框與雙倍收集；MULTI 進度條最高為 32 倍，TWIN 進度條則讓獎勵金幣加倍。

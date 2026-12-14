@@ -22,5 +22,10 @@ sources:
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/XJsWYaFhZtz4szT4NuPihSsPWts5Lw3aPuYdP2Un.png", checkedAt: 2026-10-30 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/17?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+rtp: 97
+rtpVariants: [96.5, 96.0]
+rtpSourceType: industry
+volatilityNormalized: medium
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---

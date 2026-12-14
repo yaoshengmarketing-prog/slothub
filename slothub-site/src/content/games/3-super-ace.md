@@ -34,7 +34,10 @@ sources:
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fZOsPpqHiKjHz7199BCJEZtJBWqZrutHoixjYNfX.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/588?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 97
+rtpSourceType: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 官方功能圖顯示 5 軸 4 列盤面；金色符號得獎後會轉成 Wild。三種 Scatter 分別對應 Golden Reel、Bonus Boost 與 Extra Spins，免費遊戲效果可單獨或組合觸發。

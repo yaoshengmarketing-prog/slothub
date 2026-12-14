@@ -30,7 +30,11 @@ sources:
   - { label: JILI 官方功能圖 5, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uRPewDZd5VG9PcPLc0cyPCrlPejoF3GrrbCJgK8u.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/472?showGame=true", accessType: official-game-page, presentation: external, note: "官方單款頁標題與 Game ID 相符；試玩轉址初次回 HTTP 200，後續 GET 回 HTTP 503。內建瀏覽器無法啟動，未重驗互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 97
+rtpSourceType: industry
+volatilityNormalized: medium-high
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 官方主遊戲圖顯示 5 軸 3 列。紫色 Scatter 可解鎖免費遊戲的雙盤面，功能圖另展示 DOUBLE & X2 與收集獎勵效果。

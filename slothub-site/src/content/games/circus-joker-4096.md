@@ -27,5 +27,9 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/518?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/518?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-12-04
+rtp: 97
+rtpSourceType: industry
+volatilityNormalized: medium
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
