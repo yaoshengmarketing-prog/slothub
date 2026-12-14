@@ -24,6 +24,13 @@ sources:
   - { label: JILI 官方中文單款資料, url: "https://jiligames.com/api/games/27?lang=zh-CN", checkedAt: 2026-12-04 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/27?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-12-04
+rtp: 97.02
+rtpVariants: [97.02, 96.54]
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilityNormalized: medium
+volatilitySourceType: official
+updatedAt: 2026-12-14
 freeGameTrigger: 777 福神出現時，進入 3 次免費遊戲，並再獲得 3 次免費遊戲。
 ---

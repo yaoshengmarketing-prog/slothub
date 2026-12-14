@@ -14,5 +14,16 @@ seoDescription: "PG SOFT（亦稱 Pocket Games Soft）是成立於 2015 年、�
 officialUrl: https://www.pgsoft.com/
 status: published
 source: { label: PG SOFT 官方 Company 頁, url: https://www.pgsoft.com/en/company/, checkedAt: 2026-08-29 }
+featuredGames:
+  - mahjong-ways
+  - mahjong-ways-2
+  - lucky-neko-pg-soft
+  - fortune-tiger
+  - fortune-ox
+  - wild-bandito-pg-soft
+  - treasures-of-aztec-pg-soft
+  - wild-bounty-showdown-pg-soft
+  - fortune-rabbit
+  - queen-of-bounty-pg-soft
 updatedAt: 2026-08-29
 ---

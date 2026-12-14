@@ -1,6 +1,7 @@
 ---
 name: Floating Dragon Megaways
 originalName: Floating Dragon Megaways™ Hold&Spin
+displayNameZhHant: "魚躍龍門 Megaways持控旋轉"
 aliases: [Floating Dragon Hold & Spin Megaways]
 relatedGames: []
 provider: pragmatic-play
@@ -23,8 +24,9 @@ image: { src: /assets/games/floating-dragon-megaways-pragmatic-play.png, alt: Pr
 editorialFeatured: false
 status: published
 freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能。3、4、5 或 6 個 SCATTER 分別獎勵 10、15、20 或 25 次免費旋轉。 每集齊4個女士符號都將重新觸發該功能，同時額外獎勵10次免費旋轉， 以及一個可用於大魚現金符號收集的乘數。 第一次重新觸發時的乘數為x2， 第二次重新觸發時的乘數為x3，第三次重新觸發時的乘數為x10，而此後的每次重新觸發都會讓乘數+x10，且沒有任何上限。 重新觸發的旋轉在上一批免費旋轉結束後進行。乘數適用於重新觸發的旋轉。"
-source: { label: Pragmatic Play 官方 Floating Dragon Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/floating-dragon-megaways/", checkedAt: 2026-12-10 }
+source: { label: Pragmatic Play 官方 Floating Dragon Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/floating-dragon-megaways/", checkedAt: 2026-12-14 }
 sources:
+  - { label: "Pragmatic Play 官方中文遊戲頁", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/floating-dragon-megaways/", checkedAt: 2026-12-14 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/floating-dragon-megaways/", checkedAt: 2026-12-10 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-12-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/Floating-Dragon-Megaways_339x180-1.png", checkedAt: 2026-12-10 }
@@ -36,6 +38,6 @@ sources:
   - { label: Pragmatic Play 官方英文玩法資源（第 5 部分）, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysfltdrg/desktop/game/game004.json?key=75bae9b2a5445af140d088278aa8719f", checkedAt: 2026-12-10 }
   - { label: Pragmatic Play 官方發行公告, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-updates-a-hit-title-in-floating-dragon-megaways-hold-spin/", checkedAt: 2026-12-10 }
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---

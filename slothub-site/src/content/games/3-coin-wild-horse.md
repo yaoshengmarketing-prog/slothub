@@ -33,7 +33,12 @@ sources:
   - { label: JILI 官方功能圖 4, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IKDdk2FtSNBHWC7UOgWASzj4ezOsCX6MtwtSjkI7.png", checkedAt: 2026-12-10 }
 demo: { status: available, checkedAt: 2026-12-10, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/485?showGame=true", accessType: official-game-page, presentation: external, note: "已核對官方單款頁標題、Game ID 與試玩導向；內建瀏覽器無法啟動，本次未重驗遊戲互動畫面。" }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+rtp: 97
+rtpSourceType: industry
+metricOrigin:
+  rtp: industry
+volatilitySourceType: official
+updatedAt: 2026-12-14
 ---
 
 大吉大利金幣出現時，有機會觸發對應的免費遊戲，官方功能圖展示 5 軸 3 列盤面與加入 Wild 的免費遊戲。

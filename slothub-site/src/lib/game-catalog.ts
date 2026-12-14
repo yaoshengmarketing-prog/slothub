@@ -23,6 +23,8 @@ export type GameCatalogItem = {
   summary: string;
   image?: { src: string; alt: string; width?: number; height?: number };
   rtp?: number;
+  rtpSourceType?: CollectionEntry<'games'>['data']['rtpSourceType'];
+  volatilitySourceType?: CollectionEntry<'games'>['data']['volatilitySourceType'];
   rtpVariants: number[];
   volatilityOriginal?: string;
   volatilityNormalized?: string;
@@ -102,6 +104,8 @@ export function projectPublishedGames(
         summary: game.data.summary,
         image: game.data.image ? { src: game.data.image.src, alt: game.data.image.alt } : undefined,
         rtp: game.data.rtp,
+        rtpSourceType: game.data.rtpSourceType,
+        volatilitySourceType: game.data.volatilitySourceType,
         rtpVariants: game.data.rtpVariants,
         volatilityOriginal: game.data.volatilityOriginal,
         volatilityNormalized: normalizedVolatility,
