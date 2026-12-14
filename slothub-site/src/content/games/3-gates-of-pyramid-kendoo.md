@@ -16,6 +16,7 @@ rows: 3
 winMechanism: "paylines"
 winCount: 25
 features: ["free-spins"]
+releaseDate: "2025-07-10"
 ---
 
 一般盤面為 5 軸 3 列。獎勵符號會累積對應功能的進度，完成一條或多條進度可觸發免費旋轉，並同時啟用相應功能。
