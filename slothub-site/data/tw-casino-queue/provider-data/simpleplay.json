@@ -12,8 +12,10 @@
   "catalogAudit": {
     "slotCatalogCount": 65,
     "queueRowsCompared": 84,
-    "exactProductMatches": 11,
-    "language": "Bilingual product titles verified by Game ID; zh-CN converted with OpenCC s2twp."
+    "exactProductMatches": 21,
+    "language": "Bilingual product titles verified by Game ID; zh-CN converted with OpenCC s2twp.",
+    "lastBilingualFollowup": "2026-12-15",
+    "releaseDateConvention": "Official Launch Date day/month/year as used by previously verified SimplePlay records."
   },
   "catalog": [
     {
@@ -334,16 +336,16 @@
     {
       "gameId": "EG-SLOT-S007",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Zombie-Hunter",
-      "officialName": null,
+      "officialName": "Zombie Hunter",
       "officialImageUrl": "https://www.simpleplay.com/Source/48d96469-8ba5-4428-a894-9c51112069ca.jpg",
-      "officialChineseName": null
+      "officialChineseName": "丧尸猎人"
     },
     {
       "gameId": "EG-SLOT-S006",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Volley-Beauties",
-      "officialName": null,
+      "officialName": "Volley Beauties",
       "officialImageUrl": "https://www.simpleplay.com/Source/a90f838c-e498-4e61-ade2-bd60d174d076.jpg",
-      "officialChineseName": null
+      "officialChineseName": "美女沙排"
     },
     {
       "gameId": "EG-SLOT-S005",
@@ -383,9 +385,9 @@
     {
       "gameId": "EG-SLOT-A016",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Tropical-Treasure",
-      "officialName": null,
+      "officialName": "Tropical Treasure",
       "officialImageUrl": "https://www.simpleplay.com/Source/b704d5a7-5f28-40a6-8c43-a5b77101fb42.jpg",
-      "officialChineseName": null
+      "officialChineseName": "热带宝藏"
     },
     {
       "gameId": "EG-SLOT-A014",
@@ -404,30 +406,30 @@
     {
       "gameId": "EG-SLOT-A017",
       "officialPageUrl": "https://www.simpleplay.com/Slot/North-South-Lions",
-      "officialName": null,
+      "officialName": "North South Lions",
       "officialImageUrl": "https://www.simpleplay.com/Source/5b996ac6-28e8-4d9b-ab44-9cf62d81cab5.jpg",
-      "officialChineseName": null
+      "officialChineseName": "南北狮王"
     },
     {
       "gameId": "EG-SLOT-A011",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Red-Dragon",
-      "officialName": null,
+      "officialName": "Red Dragon",
       "officialImageUrl": "https://www.simpleplay.com/Source/cbee6bc7-a3cc-4507-9fa3-dd4143306b31.jpg",
-      "officialChineseName": null
+      "officialChineseName": "赤龙"
     },
     {
       "gameId": "EG-SLOT-A010",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Funny-Farm",
-      "officialName": null,
+      "officialName": "Funny Farm",
       "officialImageUrl": "https://www.simpleplay.com/Source/9a57b162-dd12-461d-861f-e7a399dc27e0.jpg",
-      "officialChineseName": null
+      "officialChineseName": "欢乐农场"
     },
     {
       "gameId": "EG-SLOT-A003",
       "officialPageUrl": "https://www.simpleplay.com/Slot/The-Guard",
-      "officialName": null,
+      "officialName": "The Guard",
       "officialImageUrl": "https://www.simpleplay.com/Source/a259f6b6-55a7-426d-a83a-544fe175444a.jpg",
-      "officialChineseName": null
+      "officialChineseName": "锦衣卫"
     },
     {
       "gameId": "EG-SLOT-A009",
@@ -446,9 +448,9 @@
     {
       "gameId": "EG-SLOT-A012",
       "officialPageUrl": "https://www.simpleplay.com/Slot/Creepy-Cuddlers",
-      "officialName": null,
+      "officialName": "Creepy Cuddlers",
       "officialImageUrl": "https://www.simpleplay.com/Source/cba12696-a2c3-4774-9cad-09fcbae75283.jpg",
-      "officialChineseName": null
+      "officialChineseName": "趣怪丧尸"
     },
     {
       "gameId": "EG-SLOT-A005",
@@ -467,9 +469,9 @@
     {
       "gameId": "EG-SLOT-A001",
       "officialPageUrl": "https://www.simpleplay.com/Slot/New-Year-Rich",
-      "officialName": null,
+      "officialName": "New Year Rich",
       "officialImageUrl": "https://www.simpleplay.com/Source/2f1fd931-82dc-4c11-b7b0-68f9cd17c7c7.jpg",
-      "officialChineseName": null
+      "officialChineseName": "过大年"
     }
   ],
   "queueComparison": [
@@ -650,52 +652,62 @@
     {
       "queueId": "Q02709",
       "queueTitle": "喪屍獵人",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-S007",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02710",
       "queueTitle": "美女沙排",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-S006",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02711",
       "queueTitle": "赤龍",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A011",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02712",
       "queueTitle": "南北獅王",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A017",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02713",
       "queueTitle": "熱帶寶藏",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A016",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02714",
       "queueTitle": "錦衣衛",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A003",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02715",
       "queueTitle": "趣怪喪屍",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A012",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02716",
       "queueTitle": "過大年",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A001",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02717",
       "queueTitle": "歡樂農場",
-      "match": "unresolved"
+      "gameId": "EG-SLOT-A010",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02745",
       "queueTitle": "魚樂無窮",
-      "match": "unresolved"
+      "officialLaunchKey": "fishermengold",
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02746",
@@ -1598,6 +1610,305 @@
         "https://www.simpleplay.com/SlotGames?culture=zh-CN&ui-culture=zh-CN",
         "https://www.simpleplay.com/SlotGames"
       ]
+    },
+    {
+      "queueIds": [
+        "Q02709"
+      ],
+      "officialName": "Zombie Hunter",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Zombie-Hunter",
+      "officialImageUrl": "https://www.simpleplay.com/Source/48d96469-8ba5-4428-a894-9c51112069ca.jpg",
+      "rtp": 96.12,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "喪屍獵人",
+        "丧尸猎人"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-S007/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Zombie-Hunter?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "34f71acd783860213632572cea2bb5c0cc1b4052e36b8e7fcbdcc04bb7a8e5f8",
+      "gameId": "EG-SLOT-S007",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02710"
+      ],
+      "officialName": "Volley Beauties",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Volley-Beauties",
+      "officialImageUrl": "https://www.simpleplay.com/Source/a90f838c-e498-4e61-ade2-bd60d174d076.jpg",
+      "rtp": 96.15,
+      "volatility": "medium-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "美女沙排"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-S006/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Volley-Beauties?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "b3f05a14217e610abdc7cedd9ce3cbf84349150cad8f89d7144b09250f2168dd",
+      "gameId": "EG-SLOT-S006",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Mid to High"
+    },
+    {
+      "queueIds": [
+        "Q02711"
+      ],
+      "officialName": "Red Dragon",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Red-Dragon",
+      "officialImageUrl": "https://www.simpleplay.com/Source/cbee6bc7-a3cc-4507-9fa3-dd4143306b31.jpg",
+      "rtp": 96.0,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "赤龍",
+        "赤龙"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A011/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Red-Dragon?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "e1ed14f7c2e40fdef9777a98b5898a11e5d029c647891d7ad3e1b205079d73bc",
+      "gameId": "EG-SLOT-A011",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02712"
+      ],
+      "officialName": "North South Lions",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/North-South-Lions",
+      "officialImageUrl": "https://www.simpleplay.com/Source/5b996ac6-28e8-4d9b-ab44-9cf62d81cab5.jpg",
+      "rtp": 96.0,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "南北獅王",
+        "南北狮王"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A017/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/North-South-Lions?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "9e5cd75ad3f563b46b4443f7a3e6fb2794743281325d5a7aca726908050fdefa",
+      "gameId": "EG-SLOT-A017",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02713"
+      ],
+      "officialName": "Tropical Treasure",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Tropical-Treasure",
+      "officialImageUrl": "https://www.simpleplay.com/Source/b704d5a7-5f28-40a6-8c43-a5b77101fb42.jpg",
+      "rtp": 95.87,
+      "volatility": "medium-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "熱帶寶藏",
+        "热带宝藏"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A016/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Tropical-Treasure?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "fe4bb5dc406c969291e38141726e07bf498795db3fa63b3630df759fe63fcaba",
+      "gameId": "EG-SLOT-A016",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Mid to High"
+    },
+    {
+      "queueIds": [
+        "Q02714"
+      ],
+      "officialName": "The Guard",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/The-Guard",
+      "officialImageUrl": "https://www.simpleplay.com/Source/a259f6b6-55a7-426d-a83a-544fe175444a.jpg",
+      "rtp": 96.0,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "錦衣衛",
+        "锦衣卫"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A003/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/The-Guard?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "27d465eef74e658d01faf09c7d697f475cc52858a12207e276cdd809ef8ab070",
+      "gameId": "EG-SLOT-A003",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02715"
+      ],
+      "officialName": "Creepy Cuddlers",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Creepy-Cuddlers",
+      "officialImageUrl": "https://www.simpleplay.com/Source/cba12696-a2c3-4774-9cad-09fcbae75283.jpg",
+      "rtp": 96.04,
+      "volatility": "very-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "趣怪喪屍",
+        "趣怪丧尸"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A012/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Creepy-Cuddlers?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "427474601791b14db758395051635c044f55ed4dc456a02341152318d0980967",
+      "gameId": "EG-SLOT-A012",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Very High"
+    },
+    {
+      "queueIds": [
+        "Q02716"
+      ],
+      "officialName": "New Year Rich",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/New-Year-Rich",
+      "officialImageUrl": "https://www.simpleplay.com/Source/2f1fd931-82dc-4c11-b7b0-68f9cd17c7c7.jpg",
+      "rtp": 95.87,
+      "volatility": "medium-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "過大年",
+        "过大年"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A001/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/New-Year-Rich?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "1d871cf1e3ca3c0cfcbf97c42f98bcaf9151b25b0bf250811bfe9c2b6be7800e",
+      "gameId": "EG-SLOT-A001",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Mid to High"
+    },
+    {
+      "queueIds": [
+        "Q02717"
+      ],
+      "officialName": "Funny Farm",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Funny-Farm",
+      "officialImageUrl": "https://www.simpleplay.com/Source/9a57b162-dd12-461d-861f-e7a399dc27e0.jpg",
+      "rtp": 96.04,
+      "volatility": "very-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "歡樂農場",
+        "欢乐农场"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A010/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Funny-Farm?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "1687371b4c4f7bd5930f939360eb50ee4a6f2a7c062bceefa44bfa4ae3294a30",
+      "gameId": "EG-SLOT-A010",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Very High"
+    },
+    {
+      "queueIds": [
+        "Q02745"
+      ],
+      "officialName": "Fishermen Gold",
+      "officialPageUrl": "https://www.simpleplay.com/Fishing/Fishermen-Gold",
+      "officialImageUrl": "https://www.simpleplay.com/Source/25957e03-ee0f-4ec6-9bce-2f38f7b5c3ae.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "魚樂無窮",
+        "鱼乐无穷"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-15",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/fishermengold/en-US/desktop",
+        "httpStatus": 200,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Fishing/Fishermen-Gold?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "4b3371dcceefbc5a925f405e6af0fda30fdcff4115ea1f27fdbc822451b90ae5",
+      "officialType": "fishing-games",
+      "officialLaunchKey": "fishermengold",
+      "officialReleaseDate": null
     }
   ],
   "skipNote": "Q02706、Q02707、Q02708 連續三款原廠身分證據待核，本輪轉下一家。"
