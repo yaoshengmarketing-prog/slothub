@@ -12,6 +12,8 @@ freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並�
 features: [wild, scatter, free-spins, multiplier]
 bonusFeatures: [Wild multipliers multiply when multiple Wilds join a win, three to five Scatters award eight to twenty Free Spins, collected Special Lions transform four animal symbols into the highest paying symbol, Scatters may retrigger Free Spins]
 gameId: "vswayssavlgnd"
+rtp: 96.5
+maxWinMultiplier: 10000
 image: { src: /assets/games/savannah-legend-pragmatic-play.png, alt: Pragmatic Play 官方 Savannah Legend 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/Savannah-Legend_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -21,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Savannah Legend 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/Savannah-Legend_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/savannah-legend/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
