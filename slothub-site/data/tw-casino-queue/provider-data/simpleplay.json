@@ -12,10 +12,10 @@
   "catalogAudit": {
     "slotCatalogCount": 65,
     "queueRowsCompared": 84,
-    "exactProductMatches": 21,
+    "exactProductMatches": 27,
     "language": "Bilingual product titles verified by Game ID; zh-CN converted with OpenCC s2twp.",
-    "lastBilingualFollowup": "2026-12-15",
-    "releaseDateConvention": "Official Launch Date day/month/year as used by previously verified SimplePlay records."
+    "lastBilingualFollowup": "2026-12-17",
+    "releaseDateConvention": "Official Launch Date uses day/month/year or year/month/day when the year appears first."
   },
   "catalog": [
     {
@@ -718,19 +718,19 @@
       "queueId": "Q02747",
       "queueTitle": "雷霆礦工",
       "gameId": "EG-SLOT-A055",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02748",
       "queueTitle": "六脈傳奇",
       "gameId": "EG-SLOT-A039",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02749",
       "queueTitle": "黃金島秘寶",
       "gameId": "EG-SLOT-A051",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02750",
@@ -741,7 +741,7 @@
       "queueId": "Q02751",
       "queueTitle": "糖果女王",
       "gameId": "EG-SLOT-A048",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02752",
@@ -752,13 +752,13 @@
       "queueId": "Q02753",
       "queueTitle": "潑水派對",
       "gameId": "EG-SLOT-A054",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02754",
       "queueTitle": "明珠寶殿",
       "gameId": "EG-SLOT-A057",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02755",
@@ -1909,6 +1909,246 @@
       "officialType": "fishing-games",
       "officialLaunchKey": "fishermengold",
       "officialReleaseDate": null
+    },
+    {
+      "queueIds": [
+        "Q02747"
+      ],
+      "officialName": "Mighty Miner",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Mighty-Miner",
+      "officialImageUrl": "https://www.simpleplay.com/Source/3e120eee-a062-4ed6-bea0-8756b0a55018.jpg",
+      "rtp": 96.31,
+      "volatility": "very-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "雷霆礦工",
+        "雷霆矿工"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A055/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Mighty-Miner?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "f514f58cfc21b2880c4a7885024031d1bf26db63661147050a1607f38a6711e3",
+      "gameId": "EG-SLOT-A055",
+      "releaseDate": "2024-04-11",
+      "volatilityOriginal": "Very High"
+    },
+    {
+      "queueIds": [
+        "Q02748"
+      ],
+      "officialName": "Six Swords",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Six-Swords",
+      "officialImageUrl": "https://www.simpleplay.com/Source/aad148fd-2b74-40d7-a04c-50244975c909.jpg",
+      "rtp": 96.13,
+      "volatility": "very-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "六脈傳奇",
+        "六脉传奇"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A039/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Six-Swords?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "2e46613477b32465808373b77914f2c95272618cddb3dfbb7b438379dc83d065",
+      "gameId": "EG-SLOT-A039",
+      "releaseDate": "2019-07-01",
+      "volatilityOriginal": "Very High"
+    },
+    {
+      "queueIds": [
+        "Q02749"
+      ],
+      "officialName": "Golden Legacy",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Golden-Legacy",
+      "officialImageUrl": "https://www.simpleplay.com/Source/d7181db5-5eb7-45ed-bd65-75c7a85d952f.jpg",
+      "rtp": 94.24,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "黃金島秘寶",
+        "黄金岛秘宝"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A051/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Golden-Legacy?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "b3790e5b519b926cdf5822036eb0f138a0a2bafd7567d17a9ff83454dfaa69cd",
+      "gameId": "EG-SLOT-A051",
+      "releaseDate": "2022-07-07",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02751"
+      ],
+      "officialName": "Candy Witch",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Candy-Witch",
+      "officialImageUrl": "https://www.simpleplay.com/Source/2e41f589-2fdb-4598-9b98-6e237eb12366.jpg",
+      "rtp": 96.19,
+      "volatility": "medium",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "糖果女王"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A048/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Candy-Witch?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "6371f5ed6c8e0a4fb1314654202c4291c0af9f6fab5bb70ad7c21c00aa988874",
+      "gameId": "EG-SLOT-A048",
+      "releaseDate": "2021-10-28",
+      "volatilityOriginal": "Medium"
+    },
+    {
+      "queueIds": [
+        "Q02753"
+      ],
+      "officialName": "Songkran Party",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Songkran-Party",
+      "officialImageUrl": "https://www.simpleplay.com/Source/68692d67-25a3-4282-8a2d-38f6441a1a06.jpg",
+      "rtp": 96.0,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "潑水派對",
+        "泼水派对"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A054/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Songkran-Party?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "8a30f598c205fe4c8d400e7c0511e39d80229b984e93c2540f3c55ea270067ca",
+      "gameId": "EG-SLOT-A054",
+      "releaseDate": "2024-03-07",
+      "volatilityOriginal": "High"
+    },
+    {
+      "queueIds": [
+        "Q02754"
+      ],
+      "officialName": "Magic Pearl",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Magic-Pearl",
+      "officialImageUrl": "https://www.simpleplay.com/Source/beaea9e7-e2e8-4183-b4f5-0af24c9debba.jpg",
+      "rtp": 96.24,
+      "volatility": "very-high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "明珠寶殿",
+        "明珠宝殿"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A057/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Magic-Pearl?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "c9cc60915bd2ec49d7ddf40fa54263a484584258a871ee29a872e632231ae2f5",
+      "gameId": "EG-SLOT-A057",
+      "releaseDate": "2026-02-05",
+      "volatilityOriginal": "Extremely High"
+    },
+    {
+      "queueIds": [
+        "Q02750"
+      ],
+      "officialName": "Bomb Adventure",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Bomb-Adventure",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "炸彈冒險"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠棋牌目錄與雙語單款頁確認炸彈冒險為方格尋寶小遊戲，與佇列 slot 類型不同。",
+      "checkedAt": "2026-12-17",
+      "gameId": "EG-MINI-BOMB",
+      "officialType": "table"
+    },
+    {
+      "queueIds": [
+        "Q02752"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "世界盃狂熱"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Slot、棋牌與捕魚目錄可讀，未確認世界盃狂熱的遊戲 ID。官方世杯狂歡夜為待核候選。",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "queueIds": [
+        "Q02755"
+      ],
+      "officialName": "Shake Shake",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Shake-Shake",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "骰骰"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠棋牌目錄與雙語單款頁確認骰骰為猜骰子點數的遊戲，與佇列 slot 類型不同。",
+      "checkedAt": "2026-12-17",
+      "gameId": "EG-SKSK-LOBBY",
+      "officialType": "table"
     }
   ],
   "skipNote": "Q02706、Q02707、Q02708 連續三款原廠身分證據待核，本輪轉下一家。"
