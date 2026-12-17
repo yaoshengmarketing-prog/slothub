@@ -12,10 +12,10 @@
   "catalogAudit": {
     "slotCatalogCount": 65,
     "queueRowsCompared": 84,
-    "exactProductMatches": 27,
+    "exactProductMatches": 28,
     "language": "Bilingual product titles verified by Game ID; zh-CN converted with OpenCC s2twp.",
     "lastBilingualFollowup": "2026-12-17",
-    "releaseDateConvention": "Official Launch Date uses day/month/year or year/month/day when the year appears first."
+    "releaseDateConvention": "Official Launch Date day/month/year as used by previously verified SimplePlay records."
   },
   "catalog": [
     {
@@ -774,7 +774,7 @@
       "queueId": "Q02757",
       "queueTitle": "喵星人",
       "gameId": "EG-SLOT-A058",
-      "match": "catalog-title-candidate"
+      "match": "exact-bilingual-product"
     },
     {
       "queueId": "Q02758",
@@ -2149,7 +2149,118 @@
       "checkedAt": "2026-12-17",
       "gameId": "EG-SKSK-LOBBY",
       "officialType": "table"
+    },
+    {
+      "queueIds": [
+        "Q02757"
+      ],
+      "officialName": "Meow Meow",
+      "officialPageUrl": "https://www.simpleplay.com/Slot/Meow-Meow",
+      "officialImageUrl": "https://www.simpleplay.com/Source/bb5479df-e26a-4fbb-887f-57c75c5b92af.jpg",
+      "rtp": 96.09,
+      "volatility": "medium",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "喵星人"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠雙語單款頁、目錄圖及啟動識別一致。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "checkedDemo": {
+        "url": "https://www.simpleplay.com/LaunchGame/EG-SLOT-A058/en-US/desktop",
+        "httpStatus": 302,
+        "rendered": false
+      },
+      "officialChinesePageUrl": "https://www.simpleplay.com/Slot/Meow-Meow?culture=zh-CN&ui-culture=zh-CN",
+      "officialImageSha256": "d88aa043408adb6d625a83188ef71e2a113addbe620a1945aff7f08abc18f45a",
+      "gameId": "EG-SLOT-A058",
+      "releaseDate": "2025-09-04",
+      "volatilityOriginal": "Medium"
+    },
+    {
+      "queueIds": [
+        "Q02756"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "比基尼狂熱"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Slot、棋牌及捕魚目錄均可讀，未找到「比基尼狂熱」的精確官方作品或 Game ID。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueIds": [
+        "Q02758"
+      ],
+      "officialName": "Beauty and Gorilla King",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Beauty-and-Gorilla-King",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "美女與猩猩王 "
+      ],
+      "matchConfidence": "high",
+      "matchNote": "官方棋牌目錄和雙語單款頁把本款列為小遊戲，與佇列分類不同。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "gameId": "EG-MINI-GORA",
+      "officialType": "table"
+    },
+    {
+      "queueIds": [
+        "Q02759"
+      ],
+      "officialName": "Pula-Puti",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Pula-Puti",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "紅白對弈"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "官方棋牌目錄和雙語單款頁確認為 Pula-Puti，與佇列 Slot 分類不同。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "gameId": "EG-PUPU-LOBBY",
+      "officialType": "table"
+    },
+    {
+      "queueIds": [
+        "Q02760"
+      ],
+      "officialName": "Color SicBo",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Color-SicBo",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "繽紛骰寶"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "官方棋牌目錄和雙語單款頁確認為 Color SicBo，與佇列 Slot 分類不同。",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "gameId": "EG-COSB-LOBBY",
+      "officialType": "table"
     }
   ],
-  "skipNote": "Q02706、Q02707、Q02708 連續三款原廠身分證據待核，本輪轉下一家。"
+  "skipNote": "Q02758、Q02759、Q02760 連續三款為官方棋牌目錄作品，本輪轉下一家。"
 }
