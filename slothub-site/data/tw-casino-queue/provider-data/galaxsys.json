@@ -15,6 +15,84 @@
   "games": [
     {
       "queueIds": [
+        "Q02736"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "熱裝備"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://galaxsys.co/games/",
+        "https://galaxsys.co/games/all/all/",
+        "https://galaxsys.co/games/demo/",
+        "https://galaxsys.co/sitemap.xml"
+      ],
+      "sourceEvidenceKey": "sourceAccess20261217",
+      "matchNote": "Galaxsys 官方遊戲目錄、Demo 目錄與 sitemap 均回 HTTP 403，遊戲原名與 Game ID 待核。"
+    },
+    {
+      "queueIds": [
+        "Q02737"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "狂狼追獵"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://galaxsys.co/games/",
+        "https://galaxsys.co/games/all/all/",
+        "https://galaxsys.co/games/demo/",
+        "https://galaxsys.co/sitemap.xml"
+      ],
+      "sourceEvidenceKey": "sourceAccess20261217",
+      "matchNote": "Galaxsys 官方遊戲目錄、Demo 目錄與 sitemap 均回 HTTP 403，遊戲原名與 Game ID 待核。"
+    },
+    {
+      "queueIds": [
+        "Q02738"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "瘋狂小雞"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-17",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://galaxsys.co/games/",
+        "https://galaxsys.co/games/all/all/",
+        "https://galaxsys.co/games/demo/",
+        "https://galaxsys.co/sitemap.xml"
+      ],
+      "sourceEvidenceKey": "sourceAccess20261217",
+      "matchNote": "Galaxsys 官方遊戲目錄、Demo 目錄與 sitemap 均回 HTTP 403，遊戲原名與 Game ID 待核。"
+    },
+    {
+      "queueIds": [
         "Q02733"
       ],
       "officialName": "未確認",
@@ -524,7 +602,7 @@
       ]
     }
   ],
-  "skipNote": "Q02733、Q02734、Q02735 連續三款因官方目錄回 HTTP 403 而無法確認，本輪轉下一家。",
+  "skipNote": "Q02736、Q02737、Q02738 連續三款因官方目錄回 HTTP 403 而無法確認，本輪轉下一家。",
   "sourceAccess20261215": {
     "checkedAt": "2026-12-15T02:15:23+08:00",
     "responses": [
@@ -579,6 +657,69 @@
         "title": "Just a moment...",
         "visibleText": "Enable JavaScript and cookies to continue",
         "sha256": "4e4a30e0ae9cdea89cdef8fa7e365df849c3b0599753835563b894a7be0a3368"
+      }
+    ],
+    "origin": "current host, location not measured",
+    "untestedExits": [
+      "US",
+      "JP",
+      "KR"
+    ]
+  },
+  "sourceAccess20261217": {
+    "checkedAt": "2026-12-17T14:18:39+08:00",
+    "responses": [
+      {
+        "url": "https://galaxsys.co/games/",
+        "statusLine": "HTTP/1.1 403 Forbidden",
+        "headers": {
+          "date": "Thu, 17 Dec 2026 06:18:38 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "cf-mitigated": "challenge",
+          "server": "cloudflare"
+        },
+        "title": "Just a moment...",
+        "visibleText": "Enable JavaScript and cookies to continue",
+        "sha256": "a4b30fa8283404547f4fd8bbdbc3bc69d364578977a4e4e2ebd0adec0b3175ac"
+      },
+      {
+        "url": "https://galaxsys.co/games/all/all/",
+        "statusLine": "HTTP/1.1 403 Forbidden",
+        "headers": {
+          "date": "Thu, 17 Dec 2026 06:18:38 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "cf-mitigated": "challenge",
+          "server": "cloudflare"
+        },
+        "title": "Just a moment...",
+        "visibleText": "Enable JavaScript and cookies to continue",
+        "sha256": "7f372cb6238e388e32735c16b1c302d8a46175c3138e4cd3fce32198dbcfe25f"
+      },
+      {
+        "url": "https://galaxsys.co/games/demo/",
+        "statusLine": "HTTP/1.1 403 Forbidden",
+        "headers": {
+          "date": "Thu, 17 Dec 2026 06:18:38 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "cf-mitigated": "challenge",
+          "server": "cloudflare"
+        },
+        "title": "Just a moment...",
+        "visibleText": "Enable JavaScript and cookies to continue",
+        "sha256": "85789c1af1b388a24e1c93f4c0a8c4479efefe3eb617ced17dc470eae1e519c5"
+      },
+      {
+        "url": "https://galaxsys.co/sitemap.xml",
+        "statusLine": "HTTP/1.1 403 Forbidden",
+        "headers": {
+          "date": "Thu, 17 Dec 2026 06:18:38 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "cf-mitigated": "challenge",
+          "server": "cloudflare"
+        },
+        "title": "Just a moment...",
+        "visibleText": "Enable JavaScript and cookies to continue",
+        "sha256": "01336e6f14e9dbd023e91255fa61f41360fc7b1d34c38566fd07bea7cef8ac53"
       }
     ],
     "origin": "current host, location not measured",
