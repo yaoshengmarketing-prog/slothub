@@ -268,6 +268,75 @@
         "https://gamzix.com/games/happy-rabbit-27-ways/",
         "https://gamzix.com/games/category/all-games/"
       ]
+    },
+    {
+      "queueIds": [
+        "Q06069"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "日本硬幣：保持旋轉"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠目錄未找到同名單款，候選原廠單款路徑回 HTTP 404。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://gamzix.com/games/category/all-games/",
+        "https://gamzix.com/games/japanese-coins-hold-the-spin/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06070"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "最火熱的遊戲"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠目錄未找到同名單款，候選原廠單款路徑回 HTTP 404。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://gamzix.com/games/category/all-games/",
+        "https://gamzix.com/games/the-hottest-game/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06071"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "桑巴明星：保持旋轉"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠目錄未找到同名單款，候選原廠單款路徑回 HTTP 404。",
+      "checkedAt": "2026-12-14",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://gamzix.com/games/category/all-games/",
+        "https://gamzix.com/games/samba-stars-hold-the-spin/"
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -307,5 +376,73 @@
       "otherPageHttpStatus": 200
     }
   ],
-  "skipNote": "Q06066、Q06067、Q06068 連續三款缺精確官方單款證據，本輪轉下一家。"
+  "skipNote": "Q06069、Q06070、Q06071 連續三款無法建成 slot 頁，本輪轉下一家。",
+  "officialCandidateAccess20261214": [
+    {
+      "queueId": "Q06069",
+      "requestedUrl": "https://gamzix.com/games/japanese-coins-hold-the-spin/",
+      "finalUrl": "https://gamzix.com/games/japanese-coins-hold-the-spin/",
+      "method": "GET",
+      "checkedAtUtc": "2026-12-14T11:24:24Z",
+      "tool": "curl.exe",
+      "toolExitCode": 0,
+      "httpStatus": 404,
+      "contentType": "text/html; charset=utf-8",
+      "redirectCount": 0,
+      "htmlTitle": "Page Not Found | Gamzix",
+      "visiblePageText": "Page Not Found",
+      "responseHeaders": [
+        "HTTP/1.1 404 Not Found",
+        "Content-Type: text/html; charset=utf-8",
+        "Server: Vercel"
+      ],
+      "responseBodySha256": "f2a699b9a9f3012810bd63dbe5a369866a4c6f95642cd54a77542e9f614d849f",
+      "nextCheck": "待官網提供可辨識同款名稱與 Game ID 的單款頁",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06070",
+      "requestedUrl": "https://gamzix.com/games/the-hottest-game/",
+      "finalUrl": "https://gamzix.com/games/the-hottest-game/",
+      "method": "GET",
+      "checkedAtUtc": "2026-12-14T11:24:25Z",
+      "tool": "curl.exe",
+      "toolExitCode": 0,
+      "httpStatus": 404,
+      "contentType": "text/html; charset=utf-8",
+      "redirectCount": 0,
+      "htmlTitle": "Page Not Found | Gamzix",
+      "visiblePageText": "Page Not Found",
+      "responseHeaders": [
+        "HTTP/1.1 404 Not Found",
+        "Content-Type: text/html; charset=utf-8",
+        "Server: Vercel"
+      ],
+      "responseBodySha256": "96be359bf80548c8d43203d170341c021f293a9b2794db9d59002cb1269c71c4",
+      "nextCheck": "待官網提供可辨識同款名稱與 Game ID 的單款頁",
+      "demoStatus": "not-verified"
+    },
+    {
+      "queueId": "Q06071",
+      "requestedUrl": "https://gamzix.com/games/samba-stars-hold-the-spin/",
+      "finalUrl": "https://gamzix.com/games/samba-stars-hold-the-spin/",
+      "method": "GET",
+      "checkedAtUtc": "2026-12-14T11:24:26Z",
+      "tool": "curl.exe",
+      "toolExitCode": 0,
+      "httpStatus": 404,
+      "contentType": "text/html; charset=utf-8",
+      "redirectCount": 0,
+      "htmlTitle": "Page Not Found | Gamzix",
+      "visiblePageText": "Page Not Found",
+      "responseHeaders": [
+        "HTTP/1.1 404 Not Found",
+        "Content-Type: text/html; charset=utf-8",
+        "Server: Vercel"
+      ],
+      "responseBodySha256": "b54aefd5059ac136bb5b4e9221d1bc3978491f1d650797bed7a4109f3eae9d6a",
+      "nextCheck": "待官網提供可辨識同款名稱與 Game ID 的單款頁",
+      "demoStatus": "not-verified"
+    }
+  ]
 }
