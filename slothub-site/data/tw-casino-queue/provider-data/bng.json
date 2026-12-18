@@ -2234,6 +2234,102 @@
   "games": [
     {
       "queueIds": [
+        "Q00373"
+      ],
+      "officialName": "Thunder Strike XXL",
+      "officialPageUrl": "https://bng.games/game/thunder_strike_xxl/",
+      "officialImageUrl": "https://asia.bng.games/media/public/thunder_strike_xxl/thunder_strike_xxl_banner_qwmpz.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "閃電強襲 XXL"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "原廠中文目錄與單款資料相符；3 Oaks 同 ID 單款 API 回 HTTP 404，Playson 原廠目錄、新聞及候選單款回 HTTP 403，原開發商尚未確認。",
+      "checkedAt": "2026-12-18",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/thunder_strike_xxl",
+        "https://asia.bng.games/api/games/thunder_strike_xxl",
+        "https://asia.bng.games/media/public/thunder_strike_xxl/thunder_strike_xxl_banner_qwmpz.jpg",
+        "https://3oaks.com/api/v1/games/thunder_strike_xxl",
+        "https://playson.com/game/thunder-strike-xxl",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "thunder_strike_xxl",
+      "releaseDate": "2026-11-12",
+      "imageSha256": "d6ae505ff9fd5d5e23e381fb74f6bf9171b1ae3c633b6a703141cbd1c89e691e",
+      "officialLocalizedTitle": "闪电强袭 XXL"
+    },
+    {
+      "queueIds": [
+        "Q00391"
+      ],
+      "officialName": "Forge of Vulcan",
+      "officialPageUrl": "https://bng.games/game/forge_of_vulcan/",
+      "officialImageUrl": "https://asia.bng.games/media/public/forge_of_vulcan/forge_of_vulcan_banner_lmbcf.jpg",
+      "rtp": null,
+      "volatility": "high",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "火神伏爾甘"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "原廠中文目錄與單款資料相符；3 Oaks 同 ID 單款 API 回 HTTP 404，Playson 原廠目錄、新聞及候選單款回 HTTP 403，原開發商尚未確認。",
+      "checkedAt": "2026-12-18",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/forge_of_vulcan",
+        "https://asia.bng.games/api/games/forge_of_vulcan",
+        "https://asia.bng.games/media/public/forge_of_vulcan/forge_of_vulcan_banner_lmbcf.jpg",
+        "https://3oaks.com/api/v1/games/forge_of_vulcan",
+        "https://playson.com/game/forge-of-vulcan",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "forge_of_vulcan",
+      "releaseDate": "2026-02-05",
+      "imageSha256": "1e406427413458efd6b733b08d3f12892dedd80c3d272bb350c085466482f298",
+      "officialLocalizedTitle": "火神伏尔甘"
+    },
+    {
+      "queueIds": [
+        "Q00392"
+      ],
+      "officialName": "4 Egypt Scarabs: Hold and Win",
+      "officialPageUrl": "https://bng.games/game/4_egypt_scarabs/",
+      "officialImageUrl": "https://asia.bng.games/media/public/4_egypt_scarabs/4_egypt_scarabs_banner_ltyss.jpg",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "4聖甲蟲財寶: 集鴻運"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "原廠中文目錄與單款資料相符；3 Oaks 同 ID 單款 API 回 HTTP 404，Playson 原廠目錄、新聞及候選單款回 HTTP 403，原開發商尚未確認。",
+      "checkedAt": "2026-12-18",
+      "demoStatus": "not-verified",
+      "candidateSources": [
+        "https://bng.games/api/games/4_egypt_scarabs",
+        "https://asia.bng.games/api/games/4_egypt_scarabs",
+        "https://asia.bng.games/media/public/4_egypt_scarabs/4_egypt_scarabs_banner_ltyss.jpg",
+        "https://3oaks.com/api/v1/games/4_egypt_scarabs",
+        "https://playson.com/game/4-egypt-scarabs",
+        "https://playson.com/games",
+        "https://playson.com/news"
+      ],
+      "gameId": "4_egypt_scarabs",
+      "releaseDate": "2026-07-09",
+      "imageSha256": "90d974cd17f4abda5e42570fd479676545e283d24469f69702a730f01fbb3dd8",
+      "officialLocalizedTitle": "4圣甲虫财宝: 集鸿运"
+    },
+    {
+      "queueIds": [
         "Q00363"
       ],
       "gameId": "fruits_and_sevens_fever",
@@ -5185,7 +5281,7 @@
     ],
     "result": "BNG English and Asian Chinese APIs map all six titles but do not settle original-studio attribution. Q00132, Q00134, Q00135 and Q00136 have Playson attribution evidence; Q00133 and Q00141 have 3 Oaks attribution evidence. The 3 Oaks current game_name API returns zero Maya Sun records, but an empty current catalog is not proof against its 2023 release. The BNG banners were byte-checked, yet cannot be published as original-studio media while attribution conflicts. Q00135, Q00136 and Q00141 are three consecutive blockers; skip BNG under README C. No paid browser or IP change."
   },
-  "skipNote": "Q00363、Q00369、Q00371 連續三款的 Playson 原廠目錄、新聞與候選單款路徑回 HTTP 403，本輪轉下一家。",
+  "skipNote": "Q00373、Q00391、Q00392 連續三款因 Playson 原廠資料 HTTP 403 無法完成原開發商交叉核對，本輪轉下一家。",
   "latestNameMatchAudit": {
     "checkedAt": "2026-11-29",
     "queueIds": [
