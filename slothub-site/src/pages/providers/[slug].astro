@@ -1,6 +1,6 @@
 ---
 import PublicImage from "../../components/PublicImage.astro";
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubProjection } from '../../lib/provider-hub.mjs';
 import { buildRecordedRtpPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
@@ -8,11 +8,11 @@ import { gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { itemList } from '../../lib/structured-data';
 import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib/taxonomy';
 
-type ProviderGame = {
+type ProviderGame = Pick<CollectionEntry<'games'>['data'],
+  'name' | 'originalName' | 'displayNameZhHant' | 'features' | 'volatilityOriginal' |
+  'maxWinMultiplier' | 'rtpSourceType' | 'winMechanism' | 'releaseDate' | 'releasePeriod' | 'image'
+> & {
   slug: string;
-  name: string;
-  originalName?: string;
-  displayNameZhHant?: string;
   recordedRtp: ReturnType<typeof buildRecordedRtpPresentation>;
 };
 
@@ -54,8 +54,34 @@ const explorerUrl = gamesIndexUrl({ provider: providerSlug });
 const updatedDate = provider.updatedAt.toISOString().slice(0, 10);
 const isJili = providerSlug === 'jili-games';
 const isCatalogOverlap = providerSlug === 'bng-3-oaks-catalog';
-const gameBySlug = new Map(gameEntries.map((game) => [game.id, game]));
+const gameBySlug = new Map(games.map((game) => [game.slug, game]));
+const featuredGames = [...new Set(entry.data.featuredGames)].flatMap((slug) => {
+  const game = gameBySlug.get(slug);
+  return game ? [game] : [];
+});
+const useThreeFeaturedColumns = featuredGames.length % 5 !== 0 && featuredGames.length % 3 === 0;
+const coverage = presentation.coverage.filter((item) => item.count > 0);
 const gameName = (game: ProviderGame) => game.displayNameZhHant ?? game.originalName ?? game.name;
+const gameSubtitle = (game: ProviderGame) => {
+  const originalName = game.originalName ?? game.name;
+  return game.displayNameZhHant && originalName.trim() !== gameName(game).trim() ? originalName : undefined;
+};
+const multiplierFormat = new Intl.NumberFormat('zh-TW', { maximumSignificantDigits: 21 });
+const cardDetails = (game: ProviderGame) => {
+  const { recordedRtp, winMechanism, maxWinMultiplier, volatilityOriginal } = game;
+  const release = game.releaseDate?.toISOString().slice(0, 10) ?? game.releasePeriod;
+  const details = [];
+  if (recordedRtp.hasRecordedValues) {
+    details.push(recordedRtp.valueCount <= 2
+      ? `已收錄 RTP｜${recordedRtp.values.map(formatRecordedRtp).join('／')}${game.rtpSourceType === 'industry' ? '（原廠未公布，參考業界資料）' : ''}`
+      : `已收錄 ${recordedRtp.valueCount} 個 RTP 數值`);
+  }
+  if (maxWinMultiplier !== undefined) details.push(`最高倍數 ${multiplierFormat.format(maxWinMultiplier)}×`);
+  if (winMechanism && winMechanism !== 'other') details.push(winMechanismLabels[winMechanism]);
+  if (release) details.push(`上市日期 ${release}`);
+  if (isJili && volatilityOriginal?.trim()) details.push(`原廠波動：${volatilityOriginal}`);
+  return details;
+};
 const schema = {
   '@type': isCatalogOverlap ? 'CollectionPage' : 'WebPage',
   name: provider.name,
@@ -74,6 +100,89 @@ const schema = {
   breadcrumbSection={{ name: '遊戲廠商', path: '/providers/' }}
 >
   <article class={`detail-page shell provider-detail-v2${isJili ? ' provider-jili-pilot' : ''}`}>
+    <style is:inline>
+      .jili-list-tools{margin:0 0 20px;padding:20px;border-radius:16px;background:#eef2f7}
+      .jili-list-filters{display:flex;flex-wrap:wrap;gap:8px}
+      .jili-list-filters button{padding:8px 12px;border:1px solid #aab6c9;border-radius:8px;background:white;color:#11182b;font-family:inherit;font-size:.78rem;font-weight:800;cursor:pointer}
+      .jili-list-filters button[aria-pressed="true"]{background:#11182b;color:white}
+      .jili-list-tools .jili-filter-count{margin:12px 0 0;font-size:.82rem;line-height:1.5}
+      .provider-featured-list {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .provider-featured-list a {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        border: 1px solid #d8dde6;
+        border-radius: 12px;
+        text-decoration: none;
+        overflow: hidden;
+        overflow-wrap: anywhere;
+      }
+      .provider-featured-image {
+        position: relative;
+        flex: none;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: var(--navy);
+      }
+      .provider-featured-image-backdrop {
+        position: absolute;
+        inset: 0;
+        filter: blur(10px) brightness(.75);
+        transform: scale(1.15);
+      }
+      .provider-featured-image img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+      .provider-featured-image-backdrop img { object-fit: cover; }
+      .provider-featured-details {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px;
+      }
+      .provider-featured-list small { color: var(--muted); }
+      @media (min-width: 961px) {
+        .provider-featured-list:not(.provider-featured-list-three) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      }
+      @media (max-width: 620px) {
+        .provider-featured-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      .provider-games .simple-game-list > a[hidden]{display:none}
+      .provider-games .simple-game-list > a { gap: 20px; min-width: 0; }
+      .provider-games .bilingual-list-title { min-width: 0; overflow-wrap: anywhere; }
+      .provider-games .simple-game-list a > .provider-game-details {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: baseline;
+        gap: 5px;
+        min-width: 0;
+        max-width: 50%;
+        overflow-wrap: anywhere;
+      }
+      .provider-game-tag { padding: 2px 6px; border-radius: 5px; background: var(--sky); color: var(--navy); font-size: .75rem; }
+      @media (max-width: 620px) {
+        .provider-jili-pilot{padding-top:24px}
+        .provider-jili-pilot .provider-hero{gap:14px}
+        .provider-jili-pilot .provider-sample-disclosure{margin-top:24px}
+        .provider-jili-pilot .provider-hero h1{font-size:3rem}
+      }
+    </style>
     <a class="back-link" href="/providers/">← 返回 Provider 清單</a>
 
     <header class="provider-hero">
@@ -98,6 +207,35 @@ const schema = {
       <p class="provider-owner-note">這是 Slot Hub 用來整理遊戲資料的廠商歸類，不必然代表唯一開發商、發行商、母公司或合作關係。</p>
     </section>
 
+    {featuredGames.length > 0 && (
+      <section class="section provider-featured" aria-labelledby="provider-featured-title">
+        <div class="section-head">
+          <h2 id="provider-featured-title">熱門主打</h2>
+        </div>
+        <ul class:list={['provider-featured-list', { 'provider-featured-list-three': useThreeFeaturedColumns }]}>
+          {featuredGames.map((game) => (
+            <li>
+              <a href={gameUrl(game.slug)}>
+                {game.image?.src && (
+                  <div class="provider-featured-image">
+                    <div class="provider-featured-image-backdrop" aria-hidden="true">
+                      <PublicImage src={game.image.src} alt="" loading="lazy" />
+                    </div>
+                    <PublicImage src={game.image.src} alt={game.image.alt?.trim() || gameName(game)} loading="lazy" />
+                  </div>
+                )}
+                <div class="provider-featured-details">
+                  <strong>{gameName(game)}</strong>
+                  {gameSubtitle(game) && <small>{gameSubtitle(game)}</small>}
+                  {cardDetails(game).map((detail) => <span class="provider-game-tag">{detail}</span>)}
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
     {hasGames && (
       <section class="section provider-games" aria-labelledby="provider-games-title">
         <div class="section-head">
@@ -105,7 +243,6 @@ const schema = {
           <p>Slot Hub 收錄 {sampleSize} 款</p>
         </div>
         {isJili && <div class="jili-list-tools">
-          <p>RTP 尚未收錄的遊戲不在每列重複提示；各款原廠波動標示列在名稱旁。</p>
           <div class="jili-list-filters" role="group" aria-label="篩選 JILI 遊戲">
             <button type="button" data-jili-filter="all" aria-pressed="true">全部</button>
             <button type="button" data-jili-filter="chinese" aria-pressed="false">有中文名</button>
@@ -115,18 +252,15 @@ const schema = {
         </div>}
         <div class="simple-game-list">
           {games.map((game) => (
-            <a href={gameUrl(game.slug)} data-jili-chinese={game.displayNameZhHant ? 'true' : 'false'} data-jili-free={gameBySlug.get(game.slug)?.data.features.includes('free-spins') ? 'true' : 'false'}>
+            <a href={gameUrl(game.slug)} data-jili-chinese={game.displayNameZhHant ? 'true' : 'false'} data-jili-free={game.features.includes('free-spins') ? 'true' : 'false'}>
               <span class="bilingual-list-title">
                 <strong>{gameName(game)}</strong>
-                {game.displayNameZhHant && <small>{game.originalName ?? game.name}</small>}
+                {gameSubtitle(game) && <small>{gameSubtitle(game)}</small>}
               </span>
-              {isJili ? <span class="provider-game-rtp">{gameBySlug.get(game.slug)?.data.volatilityOriginal ? `原廠波動：${gameBySlug.get(game.slug)?.data.volatilityOriginal}` : '波動標示未取得'} <span aria-hidden="true">→</span></span> : <span class="provider-game-rtp">
-                {game.recordedRtp.hasRecordedValues
-                  ? game.recordedRtp.valueCount <= 2
-                    ? <>已收錄 RTP｜{game.recordedRtp.values.map((value, index) => <span class="provider-rtp-value">{index > 0 && '／'}{formatRecordedRtp(value)}</span>)}</>
-                    : <>已收錄 {game.recordedRtp.valueCount} 個 RTP 數值</>
-                  : '尚未收錄 RTP 數值'} <span aria-hidden="true">→</span>
-              </span>}
+              <span class="provider-game-details">
+                {cardDetails(game).map((detail) => <span class="provider-game-tag">{detail}</span>)}
+                <span aria-hidden="true">→</span>
+              </span>
             </a>
           ))}
         </div>
@@ -174,11 +308,11 @@ const schema = {
             <p class="eyebrow">DATA AVAILABILITY</p>
             <h2 id="provider-coverage-title">目前資料可查到什麼</h2>
           </div>
-          <p>分子只表示具有明確已記錄值的 published Game 數量，不是支援數、品質或完整度。</p>
+          {coverage.length > 0 && <p>分子只表示具有明確已記錄值的 published Game 數量，不是支援數、品質或完整度。</p>}
         </div>
-        <dl class="provider-coverage-list">
-          {presentation.coverage.map((item) => <div><dt>{item.label}</dt><dd>{item.count}/{sampleSize}</dd></div>)}
-        </dl>
+        {coverage.length > 0 && <dl class="provider-coverage-list">
+          {coverage.map((item) => <div><dt>{item.label}</dt><dd>{item.count}/{sampleSize}</dd></div>)}
+        </dl>}
       </section>
     )}
 
@@ -226,24 +360,3 @@ const schema = {
     if (count) count.textContent = `顯示 ${rows.length} 款遊戲`;
   });
 </script>
-
-<style>
-  .jili-list-tools{margin:0 0 20px;padding:20px;border-radius:16px;background:#eef2f7}
-  .jili-list-tools>p{margin:0 0 12px;font-size:.82rem;line-height:1.5}
-  .jili-list-filters{display:flex;flex-wrap:wrap;gap:8px}
-  .jili-list-filters button{padding:8px 12px;border:1px solid #aab6c9;border-radius:8px;background:white;color:#11182b;font-family:inherit;font-size:.78rem;font-weight:800;cursor:pointer}
-  .jili-list-filters button[aria-pressed="true"]{background:#11182b;color:white}
-  .jili-list-tools .jili-filter-count{margin:12px 0 0}
-  .provider-games .simple-game-list > a[hidden]{display:none}
-  .provider-games .simple-game-list > a { gap: 20px; min-width: 0; }
-  .provider-games .bilingual-list-title { min-width: 0; overflow-wrap: anywhere; }
-  .provider-games .provider-game-rtp { flex: 0 0 14rem; min-width: 0; max-width: 45%; text-align: right; overflow-wrap: anywhere; }
-  .provider-rtp-value { display: inline-block; max-width: 100%; }
-  @media (max-width: 620px) {
-    .provider-jili-pilot{padding-top:24px}
-    .provider-jili-pilot .provider-hero{gap:14px}
-    .provider-jili-pilot .provider-sample-disclosure{margin-top:24px}
-    .provider-jili-pilot .provider-hero h1{font-size:3rem}
-    .provider-games .provider-game-rtp { flex-basis: 8.8rem; max-width: 50%; }
-  }
-</style>

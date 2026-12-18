@@ -8,7 +8,7 @@ const coverageDefinitions = [
   ['volatilityOriginal', '原廠波動度已記錄', (game) => hasRecordedValue(game.volatilityOriginal)],
   ['volatilityNormalized', 'Slot Hub 統一波動度已建立', (game) => hasRecordedValue(game.volatilityNormalized)],
   ['maxWinMultiplier', 'Max Win 已記錄', (game) => hasRecordedValue(game.maxWinMultiplier)],
-  ['releaseDate', '發布日期已記錄', (game) => hasRecordedValue(sharedGameReleaseDate(game.slug, game))],
+  ['releaseDate', '發布日期已記錄', (game) => hasRecordedValue(game.releaseDate)],
   ['bonusBuy', 'Bonus Buy 狀態已核實', (game) => typeof game.bonusBuy === 'boolean'],
   ['sources', '至少一筆 Game 資料來源', (game) => Array.isArray(game.sources) && game.sources.length > 0],
   ['lastVerifiedAt', 'Game 資料核對日期已記錄', (game) => hasRecordedValue(game.lastVerifiedAt)],
@@ -36,8 +36,14 @@ export function buildProviderHubProjection(providerEntry, gameEntries, taxonomy)
       return game.status === 'published' && game.provider === providerSlug;
     })
     .map((entry) => {
+      const slug = entryId(entry);
       const game = entryData(entry);
-      return { slug: entryId(entry), ...game, recordedRtp: buildRecordedRtpPresentation(game) };
+      return {
+        ...game,
+        slug,
+        releaseDate: sharedGameReleaseDate(slug, game),
+        recordedRtp: buildRecordedRtpPresentation(game),
+      };
     })
     .sort((a, b) => {
       const left = a.displayNameZhHant ?? a.originalName ?? a.name;

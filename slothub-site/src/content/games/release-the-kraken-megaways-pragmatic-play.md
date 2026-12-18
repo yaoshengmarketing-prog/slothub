@@ -12,6 +12,8 @@ freeGameTrigger: "出現3、4、5或6個BONUS符號即可觸發免費旋轉功�
 features: [wild, scatter, free-spins, respins, multiplier]
 bonusFeatures: [three or more Wilds trigger roaming Wild respins, three or more Scatters grant six starting Free Spins, bonus chests may add spins roaming Wilds multipliers or minimum ways]
 gameId: "vswayskrakenmw"
+rtp: 96.4
+maxWinMultiplier: 10000
 image: { src: /assets/games/release-the-kraken-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Release the Kraken Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Release-the-Kraken-Megaways_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -21,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Release the Kraken Megaways 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Release-the-Kraken-Megaways_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/release-the-kraken-megaways/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---

@@ -83,6 +83,10 @@ const formatMultiplier = (value: number) => `${value.toLocaleString('en-US')}×`
 const formatNumber = (value: number) => value.toLocaleString('zh-Hant-TW', { maximumFractionDigits: 8 });
 const normalizedVolatility = presentation.quick.volatility.value;
 const volatility = normalizedVolatility ? volatilityLabels[normalizedVolatility] : undefined;
+const rtpIndustry = entry.data.rtpSourceType === 'industry';
+const volatilityIndustry = entry.data.volatilitySourceType === 'industry';
+const rtpUnpublished = entry.data.rtpSourceType === 'unpublished';
+const unpublishedLabel = '原廠未公開';
 const originalVolatility = presentation.quick.volatility.original;
 const maxWin = presentation.quick.maxWin.value !== undefined
   ? formatMultiplier(presentation.quick.maxWin.value)
@@ -113,7 +117,7 @@ const seriesGames = [...explicitRelated, ...sameSeries]
   .filter((game, index, games) => games.findIndex((item) => item.id === game.id) === index);
 const switcherGames = [entry, ...seriesGames].sort((a, b) =>
   (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
-const hasMultipleVersions = new Set(entry.data.rtpVariants).size > 1;
+const hasMultipleVersions = (entry.data.rtpSourceType ? presentation.full.rtpValues.length : new Set(entry.data.rtpVariants).size) > 1;
 
 const quickStats = [
   {
@@ -168,7 +172,7 @@ const betRangeAmount = minBet !== undefined && maxBet !== undefined
 const betRange = betRangeAmount && [presentation.full.betCurrency, betRangeAmount].filter(Boolean).join(' ');
 const fullSpecs = [
   { label: isCatalogOverlap ? '官方目錄波動度' : '原廠波動度', value: presentation.full.volatilityOriginal, guidePlacement: 'full-volatility' as const },
-  { label: 'Slot Hub 統一波動度', value: volatility, note: volatility ? '編輯統一顯示，不是產業共同量表。' : undefined },
+  { label: 'Slot Hub 統一波動度', value: volatility ?? (entry.data.volatilitySourceType === 'unpublished' ? unpublishedLabel : undefined), industry: volatilityIndustry, note: volatility ? '編輯統一顯示，不是產業共同量表。' : undefined },
   { label: '盤面', value: gridDisplay },
   { label: isCatalogOverlap ? '官方目錄賠付說明' : '原廠賠付說明', value: presentation.full.originalWinDescription ?? winCountDisplay },
   { label: '最高倍數標示', value: presentation.full.maxWinOriginal ?? maxWin },
@@ -178,8 +182,13 @@ const fullSpecs = [
   { label: '發行日期', value: presentation.full.releaseDate ? formatDate(presentation.full.releaseDate) : presentation.full.releasePeriod ? presentation.full.releasePeriod.replace('-', ' 年 ') + (presentation.full.releasePeriod.includes('-') ? ' 月' : ' 年') : undefined },
   { label: 'Game ID', value: presentation.full.gameId },
   { label: '遊戲入口', value: officialDemo ? demoAccessLabel : undefined, note: officialDemo && `核對 ${formatDate(officialDemo.checkedAt)}。` },
-] satisfies { label: string; value?: string; note?: string; guidePlacement?: GameDetailFieldPlacement }[];
+] satisfies { label: string; value?: string; note?: string; industry?: boolean; guidePlacement?: GameDetailFieldPlacement }[];
 const recordedFullSpecs = fullSpecs.filter((spec) => spec.value?.trim());
+
+if (volatilityIndustry) {
+  const sourceVolatilitySpec = recordedFullSpecs.find((spec) => spec.guidePlacement === 'full-volatility');
+  if (sourceVolatilitySpec) Object.assign(sourceVolatilitySpec, { label: '業界波動度標示', industry: true });
+}
 
 const volatilityGuides = originalVolatility ? [] : (knowledgePresentation.fieldGuides['full-volatility'] ?? []);
 const relatedGuides = [
@@ -320,7 +329,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 
     {recordedQuickStats.length > 0 && <section class="game-quick-read" aria-labelledby="quick-read-title">
       <div class="game-quick-heading"><p class="eyebrow">資料一覽</p><h2 id="quick-read-title">玩法與數值</h2></div>
-      <dl>{recordedQuickStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整玩家回報率清單 →</a>}{knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
+      <dl>{recordedQuickStats.map((stat) => <div><dt>{stat.label}</dt><dd>{stat.value}{((stat.guidePlacement === 'core-rtp' && rtpIndustry) || (stat.guidePlacement === 'core-volatility' && volatilityIndustry)) && <small class="source-note">原廠未公布，參考業界資料</small>}</dd><p>{stat.note}</p>{stat.fullDataHref && <a class="game-field-guide-link" href={stat.fullDataHref}>查看完整玩家回報率清單 →</a>}{knowledgePresentation.fieldGuides[stat.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${stat.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={stat.guidePlacement}>了解這項資料 →</a>)}</div>)}</dl>
     </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
@@ -373,21 +382,21 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       </div>}
     </section>
 
-    {(presentation.full.rtpValues.length > 0 || recordedFullSpecs.length > 0) && <section class="game-data-section" aria-labelledby="full-data-title">
+    {(rtpUnpublished || presentation.full.rtpValues.length > 0 || recordedFullSpecs.length > 0) && <section class="game-data-section" aria-labelledby="full-data-title">
       <div class="game-section-heading"><p class="eyebrow">詳細資料</p><div><h2 id="full-data-title">完整資料與版本</h2><p>數值與說明以頁面列出的來源為準。</p></div></div>
       <dl class="game-data-ledger">
-        {presentation.full.rtpValues.length > 0 && <div>
+        {(rtpUnpublished || presentation.full.rtpValues.length > 0) && <div>
           <dt>已收錄玩家回報率數值</dt>
           <dd>
-            {presentation.full.rtpValues.length > 1
-              ? <details><summary>查看 {presentation.full.rtpValues.length} 個已收錄數值</summary><ul class="recorded-rtp-list">{presentation.full.rtpValues.map((value: number) => <li>{formatRecordedRtp(value)}{presentation.quick.rtp.hasPrimary && value === presentation.quick.rtp.primary && <small>本站記錄的主要值</small>}</li>)}</ul><small>不同數值不代表每個市場都可自由選擇。</small></details>
-              : <p>{formatRecordedRtp(presentation.full.rtpValues[0])}{presentation.quick.rtp.hasPrimary && <small>本站記錄的主要值</small>}</p>}
+            {rtpUnpublished ? <p>{unpublishedLabel}</p> : presentation.full.rtpValues.length > 1
+              ? <details><summary>查看 {presentation.full.rtpValues.length} 個已收錄數值</summary><ul class="recorded-rtp-list">{presentation.full.rtpValues.map((value: number) => <li>{formatRecordedRtp(value)}{rtpIndustry && <small class="source-note">原廠未公布，參考業界資料</small>}{presentation.quick.rtp.hasPrimary && value === presentation.quick.rtp.primary && <small>本站記錄的主要值</small>}</li>)}</ul><small>不同數值不代表每個市場都可自由選擇。</small></details>
+              : <p>{formatRecordedRtp(presentation.full.rtpValues[0])}{rtpIndustry && <small class="source-note">原廠未公布，參考業界資料</small>}{presentation.quick.rtp.hasPrimary && <small>本站記錄的主要值</small>}</p>}
             <small>{RTP_USAGE_NOTE}</small>
             {presentation.quick.rtp.hasPrimary && <small>{isCatalogOverlap ? '本站記錄的主要值用於玩家回報率篩選／排序，不代表官方目錄預設設定。' : RTP_PRIMARY_NOTE.replace(' RTP ', '玩家回報率')}</small>}
           </dd>
           {knowledgePresentation.fieldGuides['full-rtp-variants']?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解玩家回報率版本：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement="full-rtp-variants">了解這項資料 →</a>)}
         </div>}
-        {recordedFullSpecs.map((spec) => <div><dt>{spec.label}</dt><dd>{spec.value}{spec.note && <small>{spec.note}</small>}</dd>{spec.guidePlacement && knowledgePresentation.fieldGuides[spec.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${spec.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={spec.guidePlacement}>了解這項資料 →</a>)}</div>)}
+        {recordedFullSpecs.map((spec) => <div><dt>{spec.label}</dt><dd>{spec.value}{'industry' in spec && spec.industry && <small class="source-note">原廠未公布，參考業界資料</small>}{spec.note && <small>{spec.note}</small>}</dd>{spec.guidePlacement && knowledgePresentation.fieldGuides[spec.guidePlacement]?.map((match) => <a class="game-field-guide-link" href={match.guide.url} aria-label={`了解${spec.label}：${match.guide.title}`} data-guide-slug={match.guide.slug} data-guide-placement={spec.guidePlacement}>了解這項資料 →</a>)}</div>)}
       </dl>
     </section>}
 

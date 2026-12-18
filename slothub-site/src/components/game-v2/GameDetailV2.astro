@@ -54,11 +54,12 @@ const comparison = [
 const stats = buildGameDetailPresentation(data);
 const rtp = stats.quick.rtp.values.filter((value: number) => value > 0).map(formatRecordedRtp).join('／');
 const grid = stats.full.reels || stats.full.rows ? compareGridLabel(stats.full.reels, stats.full.rows) : undefined;
-const volatilityKey = data.volatilityNormalized ?? data.volatility;
-const volatility = data.volatilityOriginal || (volatilityKey && volatilityLabels[volatilityKey]);
+const volatilityKey = stats.quick.volatility.value;
+const normalizedVolatility = volatilityKey && volatilityLabels[volatilityKey];
+const volatility = [...new Set([normalizedVolatility, stats.quick.volatility.original].filter(Boolean))].join('／');
 const metrics = [
-  { label: '回報率（RTP）', shortLabel: 'RTP', metric: describeMetric(rtp, data.metricOrigin?.rtp) },
-  { label: '波動度', shortLabel: '波動度', metric: describeMetric(volatility, data.metricOrigin?.volatility) },
+  { label: '回報率（RTP）', shortLabel: 'RTP', metric: describeMetric(rtp, data.rtpSourceType ?? data.metricOrigin?.rtp) },
+  { label: '波動度', shortLabel: '波動度', metric: describeMetric(volatility, data.volatilitySourceType ?? data.metricOrigin?.volatility) },
   { label: ui.summary[1], metric: describeMetric(maxWin(entry), data.metricOrigin?.maxWin) },
 ];
 const demo = data.demo;

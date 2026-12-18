@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T03:12:29.581Z",
+  "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2040,
+  "gameCount": 2086,
   "providerCount": 374,
-  "sourcePageCount": 4359,
+  "sourcePageCount": 4369,
   "counts": {
     "access-restricted": 4,
-    "available": 1135,
-    "not-verified": 901
+    "available": 1136,
+    "not-verified": 946
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -17,6 +17,96 @@
     "unknownLabel": "尚未核實精確入口"
   },
   "entries": [
+    {
+      "slug": "grand-blue",
+      "name": "巨海覓寶",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22037/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "treasure-raiders",
+      "name": "古墓秘寶",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22042/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "merge-magic",
+      "name": "合成與魔法",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22045/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "egypt-bonanza",
+      "name": "埃及秘寶",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22056/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "lucky-fortune-3x3",
+      "name": "財富連連 3X3",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22061/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "fortune-sheep",
+      "name": "神財飛羊",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22062/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "fortune-money-boom",
+      "name": "招財龍炮",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22058/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "roma-gladiatrix",
+      "name": "帝國競技場",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22066/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "boxing-riches",
+      "name": "拳拳致富",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22065/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
+    {
+      "slug": "sugar-bang-bang-2",
+      "name": "蜜糖爆擊2",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official single-game page links https://web.fachaigaming.com/game/22071/en; HTTP 404 in this run; playable rendering not confirmed."
+    },
     {
       "slug": "royal-express-hold-and-win",
       "name": "Royal Express: Hold and Win",
@@ -55481,6 +55571,395 @@
         }
       ],
       "evidence": "官方 Play game 對應此款遊戲的免費模式，HTML 回 HTTP 200。未核實遊戲畫面實際載入。"
+    },
+    {
+      "slug": "queen-of-inca",
+      "name": "QUEEN OF INCA",
+      "provider": "fa-chai-gaming",
+      "status": "available",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "url": "https://web.fachaigaming.com/game/22063/en",
+      "accessType": "direct-demo",
+      "presentation": "external",
+      "note": "已開啟官方英文入口，確認載入同款遊戲畫面。",
+      "evidence": "Read-only browser opened official English and Chinese exact product pages; official Play Now maps to 22063. English demo loaded Queen of Inca canvas. No spin or wager. Chinese demo showed connection Error code 0.",
+      "browserReviewedAt": "2026-12-14",
+      "sameGameEvidence": "QUEEN OF INCA title and gameId 22063 matched official page and loaded English demo canvas."
+    },
+    {
+      "slug": "legend-of-inca",
+      "name": "LEGEND OF INCA",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22053/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "sugar-bang-bang",
+      "name": "SUGAR BANG BANG",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22043/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "fortune-goddess",
+      "name": "FORTUNE GODDESS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22057/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "golden-genie",
+      "name": "GOLDEN GENIE",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22047/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "zeus-fa-chai",
+      "name": "ZEUS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22049/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "night-market-2",
+      "name": "NIGHT MARKET 2",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22054/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "win-win-neko",
+      "name": "WIN WIN NEKO",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22050/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "fortune-egg",
+      "name": "FORTUNE EGG",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22051/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "crazy-buffalo",
+      "name": "CRAZY BUFFALO",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "evidence": "Read-only Chrome opened https://web.fachaigaming.com/game/22048/en on 2026-12-14. HTTP 404 returned the shared launcher, which displayed Error code 0 without the game title or a rendered game canvas. The text web tool could not open the URL. The cloud browser did not start due to insufficient credits."
+    },
+    {
+      "slug": "gugugu-cq9",
+      "name": "GuGuGu",
+      "provider": "cq9-gaming",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested"
+    },
+    {
+      "slug": "eureka-legends-pg-soft",
+      "name": "Eureka Legends",
+      "provider": "pg-soft",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact-game demo attempted: TLS connection failed (curl 56, HTTP 000). Built-in browser access host unavailable; playable rendering unconfirmed."
+    },
+    {
+      "slug": "royal-lion-delights-pg-soft",
+      "name": "Royal Lion Delights",
+      "provider": "pg-soft",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact-game demo attempted: TLS connection failed (curl 56, HTTP 000). Built-in browser access host unavailable; playable rendering unconfirmed."
+    },
+    {
+      "slug": "slime-kingdom-pg-soft",
+      "name": "Slime Kingdom",
+      "provider": "pg-soft",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact-game demo attempted: TLS connection failed (curl 56, HTTP 000). Built-in browser access host unavailable; playable rendering unconfirmed."
+    },
+    {
+      "slug": "songkran-splash-pg-soft",
+      "name": "Songkran Splash",
+      "provider": "pg-soft",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact-game demo attempted: TLS connection failed (curl 56, HTTP 000). Built-in browser access host unavailable; playable rendering unconfirmed."
+    },
+    {
+      "slug": "oriental-prosperity-pg-soft",
+      "name": "Oriental Prosperity",
+      "provider": "pg-soft",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact-game demo attempted: TLS connection failed (curl 56, HTTP 000). Built-in browser access host unavailable; playable rendering unconfirmed."
+    },
+    {
+      "slug": "power-of-vikings",
+      "name": "POWER OF VIKINGS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "queen-of-inca-2",
+      "name": "QUEEN OF INCA 2",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "poker-win",
+      "name": "POKER WIN",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "super-elements",
+      "name": "SUPER ELEMENTS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "kong-island",
+      "name": "KONG ISLAND",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "mahjong-any",
+      "name": "MAHJONG ANY",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "road-to-el-dorado",
+      "name": "ROAD TO EL DORADO",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "wukong-moreways",
+      "name": "WUKONG MOREWAYS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "chinese-new-year-moreways",
+      "name": "CHINESE NEW YEAR MOREWAYS",
+      "provider": "fa-chai-gaming",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Exact official endpoint opened as text; rendering could not be verified. Built-in browser host unavailable; fallback browser rejected before launch for insufficient_credits. No region switch performed."
+    },
+    {
+      "slug": "golden-cipher-10x-atg",
+      "name": "Golden Cipher 10X",
+      "provider": "atg-games",
+      "status": "not-verified",
+      "iframeStatus": "not-tested",
+      "checkedAt": "2026-12-14",
+      "evidence": "Official exact English and Traditional Chinese game pages opened (HTTP 200). Official website game code golden-cipher-10x has allowDemoPlay:false; no playable demo verified."
+    },
+    {
+      "slug": "night-at-ktv-gameart",
+      "name": "Night at KTV",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/night-at-ktv/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "7s-fury-20-gameart",
+      "name": "7s Fury 20",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/7s-fury-20/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "7s-fury-40-gameart",
+      "name": "7s Fury 40",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/7s-fury-40/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "chinese-zodiac-gameart",
+      "name": "Chinese Zodiac",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/chinese-zodiac/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "battle-for-atlantis-gameart",
+      "name": "Battle For Atlantis",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/battle-for-atlantis/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "atlantis-world-gameart",
+      "name": "Atlantis World",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/atlantis-world/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "the-way-of-the-dead-gameart",
+      "name": "The Way of the Dead",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/the-way-of-the-dead-2/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "dead-mouse-adventures-gameart",
+      "name": "Dead Mouse Adventures",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/dead-mouse-adventures/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "bit-vault-gameart",
+      "name": "Bit Vault",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/bit-vault/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "frozen-joker-gameart",
+      "name": "Frozen Joker",
+      "provider": "gameart",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://gameart.net/game/frozen-joker/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 import { useEffect, useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { GameCatalogItem as Game } from '../lib/game-catalog';
@@ -56,11 +57,11 @@ function RtpValue({ game }: { game: Game }) {
   const rtp = buildRecordedRtpPresentation(game);
   if (!rtp.hasRecordedValues) return <span>{RTP_MISSING}</span>;
   const fullList = <ul className="recorded-rtp-list">{rtp.values.map((value) => <li key={value}>
-    {formatRecordedRtp(value)}{rtp.hasPrimary && value === rtp.primary && <small>本站記錄的主要值</small>}
+    {formatRecordedRtp(value)}{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}{rtp.hasPrimary && value === rtp.primary && <small>本站記錄的主要值</small>}
   </li>)}</ul>;
   return <div className="compare-value-stack">
     {rtp.valueCount <= 2
-      ? <><div className="recorded-rtp-values">{rtp.values.map((value, index) => <span key={value}>{index > 0 && '／'}{formatRecordedRtp(value)}</span>)}</div>
+      ? <><div className="recorded-rtp-values">{rtp.values.map((value, index) => <span key={value}>{index > 0 && '／'}{formatRecordedRtp(value)}{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</span>)}</div>
         {rtp.hasPrimary && <details className="compare-details"><summary>查看主要值與用途</summary>{fullList}<small>{RTP_PRIMARY_NOTE}</small></details>}</>
       : <details className="compare-details"><summary>{rtp.valueCount} 個已收錄數值</summary>{fullList}{rtp.hasPrimary && <small>{RTP_PRIMARY_NOTE}</small>}</details>}
     <small className="rtp-usage-note">{RTP_USAGE_NOTE}</small>
@@ -68,8 +69,8 @@ function RtpValue({ game }: { game: Game }) {
 }
 
 function VolatilityValue({ game, normalized = false }: { game: Game; normalized?: boolean }) {
-  if (!normalized) return game.volatilityOriginal ?? COMPARE_ORIGINAL_MISSING;
-  if (game.volatilityNormalized) return volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized;
+  if (!normalized) return game.volatilityOriginal ? <>{game.volatilityOriginal}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> : COMPARE_ORIGINAL_MISSING;
+  if (game.volatilityNormalized) return <>{volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</>;
   return game.volatilityOriginal ? COMPARE_NORMALIZED_MISSING : COMPARE_MISSING;
 }
 
@@ -128,7 +129,7 @@ const sections: CompareSection[] = [
     title: '核心數據',
     rows: [
       { key: 'rtp', label: '已收錄 RTP', help: '長期理論比例，不代表單次或短期結果。', render: (game) => <RtpValue game={game} /> },
-      { key: 'volatility-original', label: '原廠波動度', help: '保留原廠文字或尺度，不直接跨 Provider 排名。', render: (game) => <VolatilityValue game={game} /> },
+      { key: 'volatility-original', label: '原始波動度標示', help: '保留來源的文字或尺度，不直接跨 Provider 排名。', render: (game) => <VolatilityValue game={game} /> },
       { key: 'volatility-normalized', label: 'Slot Hub 統一波動度', help: '編輯統一顯示，不是產業共同精確尺度。', render: (game) => <VolatilityValue game={game} normalized /> },
       { key: 'max-win', label: '統一 Max Win', help: '最高上限不代表常見結果或出現頻率。', render: (game) => <MaxWinValue game={game} /> },
       { key: 'max-win-original', label: 'Max Win 原廠標籤／基準', help: '原始標籤與投注基準不同時，不可視為完全同質。', render: (game) => <MaxWinValue game={game} original /> },

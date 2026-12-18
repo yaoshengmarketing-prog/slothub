@@ -12,6 +12,7 @@ image: {"src": "/assets/games/3-super-hungry-pandas-kendoo.webp", "alt": "3 Supe
 lastVerifiedAt: "2026-12-13"
 updatedAt: "2026-12-13"
 features: ["multiplier"]
+releaseDate: "2026-01-15"
 ---
 
 主遊戲收集獎勵符號時，會填補相應的彩色進度條。至少填滿一條便可啟動獎勵回合。獎勵符號在重轉時會留在盤面，新符號落下會重置重轉次數。

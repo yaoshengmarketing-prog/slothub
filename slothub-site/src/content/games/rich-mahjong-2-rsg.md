@@ -26,4 +26,11 @@ sources:
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=118", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-28
 updatedAt: 2026-10-28
+rtp: 96.15
+rtpSourceType: "industry"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
 ---

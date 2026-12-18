@@ -18,15 +18,19 @@ paylines: 40 left-to-right paylines
 features: [free-spins, scatter, wild, sticky-symbols, jackpot]
 bonusFeatures: [Expanding Wilds, Stacked Wilds, Lucky Moment, JP Jackpot]
 releaseDate: 2026-09-15
+gameId: jinlian
+reels: "5"
 image: { src: /assets/games/jinlian-atg.webp, alt: ATG Games Jinlian 官方標題圖, sourceUrl: "https://www.atg-games.com/_ipx/f_webp/jinlian/en/game_icon.png", retrievedAt: 2026-10-31 }
 editorialFeatured: false
 status: published
 source: { label: ATG Games 官方繁中《金蓮三缺一》單款頁, url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-11-27 }
 sources:
+  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/jinlian", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-12-14 }
   - { label: "ATG Games 官方 Jinlian 英文單款頁（日期、40 賠線、RTP、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/jinlian", checkedAt: 2026-11-27 }
   - { label: "ATG Games 官方繁中《金蓮三缺一》單款頁（中文名稱與中獎倍率）", url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-11-27 }
   - { label: ATG Games 官方 Jinlian 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/jinlian/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-11-27
-updatedAt: 2026-11-27
+lastVerifiedAt: 2026-12-14
+updatedAt: 2026-12-14
 ---

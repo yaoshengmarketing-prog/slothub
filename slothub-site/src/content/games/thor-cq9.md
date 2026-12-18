@@ -17,6 +17,10 @@ winMechanism: ways-to-win
 winCount: 243
 features: [free-spins, wild, scatter]
 bonusFeatures: [Official description says designated WILD combinations trigger free games and SCATTER symbols award prizes during free games]
+reels: "5"
+rows: 3
+paylines: 243 Ways
+gameId: "89"
 image: { src: /assets/games/thor-cq9.jpg, alt: CQ9 Thor 官方藍色星空背景, sourceUrl: https://images.hfyali.com/cherry/background/xrmFeJ8U.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -27,7 +31,9 @@ sources:
   - { label: "CQ9 Gaming 官方 89 guest Demo（美國出口唯讀核對畫布標題、243 WAYS 與轉輪）", url: "https://h5c.cqgame.games/h5/89/?language=en&token=guest", checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 89 橫式背景圖片", url: https://images.hfyali.com/cherry/background/xrmFeJ8U.jpg, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 89 標題圖", url: https://images.hfyali.com/cherry/icon/xd4z0bYW.png, checkedAt: 2026-10-30 }
+  - {"label":"CQ9 Gaming 官方規則 API（遊戲 ID 與 243 路）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=89&lang=en","checkedAt":"2026-12-14"}
+  - {"label":"CQ9 Gaming 官方 243 路盤面示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-14"}
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/89/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-14
 ---

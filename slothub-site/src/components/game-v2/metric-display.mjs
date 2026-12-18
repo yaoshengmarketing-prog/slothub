@@ -16,7 +16,7 @@ export function formatMaxWin(multiplier, originalLabel) {
 
 /**
  * @param {string | undefined} value Formatted value for the current game and metric.
- * @param {'official' | 'industry'} [origin]
+ * @param {'official' | 'industry' | 'unpublished'} [origin]
  */
 export function describeMetric(value, origin = 'official') {
   const text = value?.trim();

@@ -1,0 +1,18 @@
+---
+name: "Fire Dragon"
+originalName: "Fire Dragon"
+displayNameZhHant: "炎神"
+provider: "bt-gaming"
+primaryType: "slots"
+subtypes: ["video-slots"]
+status: "draft"
+summary: "BT Gaming 的繁中及英文目錄均以 AB1037 標示《炎神》。"
+gameId: "AB1037"
+image: {"src": "/assets/games/fire-dragon-bt-gaming.png", "alt": "Fire Dragon 原廠作品圖", "sourceUrl": "https://img.g8game.net/icon/200x200/zh-tw/AB1037.png", "retrievedAt": "2026-12-17"}
+source: {"label": "BT Gaming 官方繁中遊戲目錄", "url": "https://btgaming.com/zh-tw/games", "checkedAt": "2026-12-17"}
+lastVerifiedAt: "2026-12-17"
+updatedAt: "2026-12-17"
+rtp: 95.0
+reels: "5"
+rows: 3
+---

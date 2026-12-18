@@ -19,6 +19,10 @@ winMechanism: ways-to-win
 winCount: 243
 features: [free-spins, multiplier]
 bonusFeatures: [Official description says stacked Golden Ball symbols on reels determine Free Game reward multiplier by count]
+reels: "5"
+rows: 3
+paylines: 243 Ways
+gameId: "7"
 image: { src: /assets/games/rave-jump-cq9.jpg, alt: CQ9 Rave Jump 官方夜店舞台背景, sourceUrl: https://images.hfyali.com/cherry/background/QJus5E8b.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -29,7 +33,9 @@ sources:
   - { label: "CQ9 Gaming 官方 7 guest Demo（美國出口唯讀核對標題、243 Ways 與轉輪）", url: "https://h5c.cqgame.games/h5/7/?language=en&token=guest", checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 7 橫式背景圖片", url: https://images.hfyali.com/cherry/background/QJus5E8b.jpg, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 7 標題圖", url: https://images.hfyali.com/cherry/icon/20x1jSLJ.png, checkedAt: 2026-10-30 }
+  - {"label":"CQ9 Gaming 官方規則 API（遊戲 ID 與 243 路）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=7&lang=en","checkedAt":"2026-12-14"}
+  - {"label":"CQ9 Gaming 官方 243 路盤面示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-14"}
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/7/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-14
 ---

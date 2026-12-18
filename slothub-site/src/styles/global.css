@@ -169,6 +169,7 @@ body { background:var(--white); }
 /* Game data card v1 */
 .game-card{display:flex;flex-direction:column}.game-card-body{display:flex;flex:1;flex-direction:column}.game-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(66px,1fr));margin:0 0 10px;border-block:1px solid #e1e5ec;background:#f8fafc}.game-metrics>div{min-width:0;padding:9px 7px}.game-metrics>div+div{border-left:1px solid #e1e5ec}.game-metrics dt{color:var(--muted);font-size:.6rem;font-weight:750;letter-spacing:.03em}.game-metrics dd{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 0;color:var(--navy);font-size:.82rem;font-weight:850;font-variant-numeric:tabular-nums}.game-metrics dd small{padding:2px 4px;border-radius:4px;background:var(--lime);color:var(--navy);font-size:.54rem;line-height:1.2;white-space:nowrap}.game-mechanism{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;color:var(--muted);font-size:.67rem}.game-mechanism b{color:var(--navy);font-size:.76rem}.game-card .compare-add{margin-top:auto}
 @media(max-width:620px){.game-card h3{min-height:auto}.game-metrics{grid-template-columns:repeat(auto-fit,minmax(82px,1fr))}.game-metrics>div{padding:10px 9px}}
+.game-metrics dd .metric-source-note{padding:0;background:transparent;color:var(--muted);font-size:.75rem;line-height:1.4;white-space:normal}
 
 /* Sticky bilingual comparison matrix */
 .compare-scroll{position:relative;max-height:min(72vh,760px);overflow:auto;overscroll-behavior-x:contain;overscroll-behavior-y:auto;border:1px solid #d8dde6;border-top-color:var(--navy);background:var(--white);scrollbar-gutter:stable}
@@ -659,6 +660,7 @@ main :where(section[id],h2[id]){scroll-margin-top:84px}
 /* Recorded RTP display is independent from the unchanged primary-value filters. */
 .recorded-rtp-values{display:flex;flex-wrap:wrap;min-width:0;gap:2px 0}
 .recorded-rtp-values>span{white-space:nowrap}
+.metric-source-note{display:block;max-width:100%;color:var(--muted);font-size:.75rem;font-weight:400;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
 .card-recorded-rtp{display:grid;gap:6px;min-width:0;max-width:100%}
 .rtp-primary-basis{display:flex;flex-wrap:wrap;gap:2px 4px;font-weight:500}
 .rtp-primary-basis b{white-space:nowrap}

@@ -39,6 +39,7 @@ const pool = games.filter((game) => hasCoreData(game) && coverExists(game)).map(
   volatility: game.volatilityNormalized,
   max: game.maxWinMultiplier,
   rtp: game.rtp,
+  rtpSourceType: game.rtpSourceType,
   boards: boardOptions(game),
   buy: game.bonusBuy === true,
   demo: hasOfficialDemo(game),

@@ -19,6 +19,10 @@ winMechanism: ways-to-win
 winCount: 243
 features: [free-spins]
 bonusFeatures: [Official description says Free Games let the player select one of five symbols to appear on reels]
+reels: "5"
+rows: 3
+paylines: 243 Ways
+gameId: "31"
 image: { src: /assets/games/god-of-war-cq9.jpg, alt: CQ9 God of War 官方古代戰場背景, sourceUrl: https://images.hfyali.com/cherry/background/7fpjEFNC.jpg, retrievedAt: 2026-10-30 }
 editorialFeatured: false
 status: published
@@ -29,7 +33,9 @@ sources:
   - { label: "CQ9 Gaming 官方 31 guest Demo（美國出口唯讀核對標題、243 WAYS 與轉輪）", url: "https://h5c.cqgame.games/h5/31/?language=en&token=guest", checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 31 橫式背景圖片", url: https://images.hfyali.com/cherry/background/7fpjEFNC.jpg, checkedAt: 2026-10-30 }
   - { label: "CQ9 Gaming 官方 31 標題圖", url: https://images.hfyali.com/cherry/icon/XdsdCyXK.png, checkedAt: 2026-10-30 }
+  - {"label":"CQ9 Gaming 官方規則 API（遊戲 ID 與 243 路）","url":"https://help.cqgame.games/api-proxy/frontend/help/?game_id=31&lang=en","checkedAt":"2026-12-14"}
+  - {"label":"CQ9 Gaming 官方 243 路盤面示意圖","url":"https://images.hfyali.com/help/admin/slot/line/243c.png","checkedAt":"2026-12-14"}
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/31/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-14
 ---
