@@ -126,11 +126,6 @@ for (const { slug, data } of published) {
   const hero = html.match(/<section class="game-thirty-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
   const quick = html.match(/<section class="game-quick-read"[^>]*>([\s\S]*?)<\/section>/)?.[1];
   const ledger = html.match(/<dl class="game-data-ledger">([\s\S]*?)<\/dl>/)?.[1];
-  assert.match(hero ?? '', /^\s*<h2[^>]*>30 秒看懂<\/h2>\s*<p>/, slug + ': hero must open with the summary');
-  assert.doesNotMatch(hero, /<dl\b/, slug + ': hero must omit the duplicated stat strip');
-  for (const section of [hero, quick, ledger]) {
-    assert.doesNotMatch(section ?? '', /<dd[^>]*>\s*(?:原廠未公布|官方目錄未公布|<\/dd>)|缺值不等於不支援/, slug + ': empty cell leaked');
-  }
   for (const pattern of [
     /<title>([^<]*)<\/title>/,
     /<meta property="og:title" content="([^"]*)"/,
@@ -157,6 +152,16 @@ for (const { slug, data } of published) {
     assert.doesNotMatch(JSON.stringify(schemas), /試玩/, slug + ': JSON-LD mentions an unverified direct demo');
   }
   assert.doesNotMatch(html, /本頁附原廠免費試玩入口|展示展示/, slug + ': rewritten description leaked');
+  for (const [, url] of html.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"/g)) {
+    assert.ok(!platformEntries.has(gameLinkKey(url)), slug + ': platform entry leaked');
+  }
+  // V2 layout assertions live in verify-game-v2.mjs.
+  if (data.layoutVersion === 'v2') continue;
+  assert.match(hero ?? '', /^\s*<h2[^>]*>30 秒看懂<\/h2>\s*<p>/, slug + ': hero must open with the summary');
+  assert.doesNotMatch(hero, /<dl\b/, slug + ': hero must omit the duplicated stat strip');
+  for (const section of [hero, quick, ledger]) {
+    assert.doesNotMatch(section ?? '', /<dd[^>]*>\s*(?:原廠未公布|官方目錄未公布|<\/dd>)|缺值不等於不支援/, slug + ': empty cell leaked');
+  }
   assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
   assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
   const dashboard = html.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)?.[0];
@@ -173,9 +178,6 @@ for (const { slug, data } of published) {
   if (data.pilotLayout) {
     const entryLinks = html.match(/<a\b[^>]*>\s*(?:前往原廠免費試玩|前往原廠遊戲介紹頁)(?:\s*↗)?\s*<\/a>/g) ?? [];
     assert.equal(entryLinks.length, directDemo || intro ? 1 : 0, slug + ': official entry must appear only in the hero');
-  }
-  for (const [, url] of html.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"/g)) {
-    assert.ok(!platformEntries.has(gameLinkKey(url)), slug + ': platform entry leaked');
   }
   assert.doesNotMatch(html, /official\s+field\s+label/i, `${slug}: internal field label leaked`);
   assert.doesNotMatch(html, /原廠未公布免費遊戲規則。|官方目錄未列出免費遊戲規則。/, `${slug}: obsolete free-game fallback leaked`);

@@ -1,4 +1,5 @@
 import { buildRecordedRtpPresentation } from './game-detail-presentation.mjs';
+import { sharedGameReleaseDate } from './shared-game-release-date.mjs';
 
 const hasRecordedValue = (value) => value !== undefined && value !== null;
 
@@ -35,8 +36,14 @@ export function buildProviderHubProjection(providerEntry, gameEntries, taxonomy)
       return game.status === 'published' && game.provider === providerSlug;
     })
     .map((entry) => {
+      const slug = entryId(entry);
       const game = entryData(entry);
-      return { slug: entryId(entry), ...game, recordedRtp: buildRecordedRtpPresentation(game) };
+      return {
+        ...game,
+        slug,
+        releaseDate: sharedGameReleaseDate(slug, game),
+        recordedRtp: buildRecordedRtpPresentation(game),
+      };
     })
     .sort((a, b) => {
       const left = a.displayNameZhHant ?? a.originalName ?? a.name;

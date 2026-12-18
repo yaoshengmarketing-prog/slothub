@@ -29,6 +29,12 @@ const providers = defineCollection({ loader: glob({ pattern: '**/*.md', base: '.
 }) });
 const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/games' }), schema: z.object({
   pilotLayout: z.boolean().optional(),
+  layoutVersion: z.enum(['v2']).optional(),
+  accentColor: z.string().regex(/^#(?:[\da-f]{3}|[\da-f]{4}|[\da-f]{6}|[\da-f]{8})$/i).optional(),
+  mechanicSteps: z.tuple([z.string().min(1), z.string().min(1), z.string().min(1)]).optional(),
+  heroLead: z.string().min(1).optional(),
+  v2Aliases: z.array(z.string().min(1)).optional(),
+  v2Explore: z.object({ games: z.array(z.string()), guides: z.array(z.string()) }).optional(),
   name: z.string(), originalName: z.string().optional(), displayNameZhHant: z.string().optional(), aliases: z.array(z.string()).default([]), playSummary: z.string().optional(), freeGameTrigger: z.string().optional(),
   seriesId: z.string().optional(), seriesNameZhHant: z.string().optional(), installment: z.number().int().positive().optional(), relatedGames: z.array(z.string()).default([]),
   provider: z.string(), primaryType: z.enum(['slots','fishing-games','other']), subtypes: z.array(z.string()).default([]), summary: z.string(), seoTitle: z.string().min(1).optional(), seoDescription: z.string().min(1).optional(),
@@ -36,6 +42,11 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
   rtp: z.number().min(0).max(100).optional(), rtpVariants: z.array(z.number().min(0).max(100)).default([]), volatility: normalizedVolatility.optional(),
   rtpSourceType: z.enum(['official', 'industry', 'unpublished']).optional(), volatilitySourceType: z.enum(['official', 'industry', 'unpublished']).optional(),
   volatilityOriginal: z.string().optional(), volatilityNormalized: normalizedVolatility.optional(), maxWinMultiplier: z.number().positive().optional(), maxWinLabelOriginal: z.string().optional(),
+  metricOrigin: z.object({
+    rtp: z.enum(['official', 'industry']).optional(),
+    volatility: z.enum(['official', 'industry']).optional(),
+    maxWin: z.enum(['official', 'industry']).optional(),
+  }).optional(),
   reels: z.string().optional(), rows: z.number().int().positive().optional(),
   winMechanism: winMechanism.optional(), winCount: z.number().int().positive().optional(),
   paylines: z.string().optional(), features: z.array(feature).default([]), bonusFeatures: z.array(z.string()).default([]), bonusBuy: z.boolean().optional(),

@@ -1,0 +1,71 @@
+---
+import { ui } from './strings';
+
+interface Props { steps: [string, string, string] }
+const { steps } = Astro.props;
+const palette = ['#c9a8bb', '#92bcb9', '#d9bd88', '#aab9d6'];
+const board = [
+  [0, 1, 2, 3, 0, 2],
+  [3, 2, 0, 1, 3, 1],
+  [1, 0, 3, 2, 1, 0],
+  [2, 3, 1, 0, 2, 3],
+  [0, 1, 2, 3, 0, 1],
+];
+const cluster = [14, 15, 20, 21];
+const cascadeColumns = [2, 3];
+const incomingTiles = [1, 0];
+const tileX = (column: number) => 29 + column * 47;
+const tileY = (row: number) => 68 + row * 35;
+---
+
+<div class="gv2-mechanic">
+  <figure class="gv2-diagram">
+    <svg viewBox="0 0 334 292" role="img" aria-label={ui.diagramTitle} data-mechanic-state="1">
+      <rect class="gv2-board" x="17" y="55" width="300" height="189" rx="14" />
+      {board.map((row, y) => row.map((color, x) => {
+        const matched = cluster.includes(y * 6 + x);
+        return <rect class:list={{ 'gv2-match': matched, 'gv2-shift': y < 2 && cascadeColumns.includes(x) }}
+          x={tileX(x)} y={tileY(y)} width="41" height="29" rx="6" fill={palette[color]} />;
+      }))}
+      <g class="gv2-scene" data-mechanic-scene="1">
+        <path class="gv2-diagram-line" d="M167 228v13m0 0 17 7v8" />
+        <rect class="gv2-diagram-outline" x="119" y="134" width="96" height="72" rx="10" />
+        <path class="gv2-diagram-line" d="M167 206v22" />
+        <text x="184" y="279">相同符號組合</text>
+      </g>
+      <g class="gv2-scene" data-mechanic-scene="2">
+        {cascadeColumns.map((column) => {
+          const x = tileX(column);
+          return <g>
+            <rect class="gv2-ghost" x={x} y="9" width="41" height="27" rx="6" />
+            <path class="gv2-diagram-line" d={`M${x + 20} 39v13m-4-4 4 4 4-4`} />
+            {incomingTiles.map((color, row) => <rect class="gv2-falling" x={x} y={tileY(row)} width="41" height="29" rx="6"
+              fill={palette[(color + column) % palette.length]} />)}
+          </g>;
+        })}
+        <text x="167" y="279">消除後補位</text>
+      </g>
+      <g class="gv2-scene" data-mechanic-scene="3">
+        <rect x="17" y="55" width="300" height="189" rx="14" fill="#fff" opacity=".72" />
+        <circle class="gv2-orb" cx="136" cy="147" r="26" />
+        <circle class="gv2-orb" cx="198" cy="147" r="26" />
+        <text class="gv2-orb-text" x="136" y="152">倍數</text>
+        <text class="gv2-orb-text" x="198" y="152">倍數</text>
+        <path class="gv2-diagram-line" d="M136 178v10h62v-10m-31 10v8" />
+        <circle class="gv2-diagram-outline" cx="167" cy="211" r="12" />
+        <path class="gv2-diagram-line" d="m162 211 4 4 6-7" />
+        <text x="167" y="279">連續消除結束後結算</text>
+      </g>
+    </svg>
+    <figcaption>{ui.diagramCaption}</figcaption>
+  </figure>
+  <ol class="gv2-steps">
+    {steps.map((body, index) => <li id={`mechanic-step-${index + 1}`} data-step-panel>
+      <div class="gv2-step-top">
+        <h3>{ui.stepTitles[index]}</h3>
+        <button type="button" data-step-button={index + 1} aria-pressed={index === 0} hidden>{ui.stepButtons[index]}</button>
+      </div>
+      <p>{body}</p>
+    </li>)}
+  </ol>
+</div>
