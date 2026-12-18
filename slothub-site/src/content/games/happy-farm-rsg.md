@@ -1,5 +1,16 @@
 ---
-pilotLayout: true
+layoutVersion: v2
+accentColor: "#397537"
+heroLead: "數盤面上的同款符號，跟著雲朵雞進入免費遊戲，再看雞蛋倍數如何加乘。"
+mechanicLabels: ["隨處配對", "雲朵雞觸發", "雞蛋加乘"]
+mechanicSteps:
+  - "按盤面上相同符號的數量查賠付表。圖中的一般符號依 8～9、10～11、12 個以上分級。"
+  - "盤面任意出現 4、5 或 6 個雲朵雞免費遊戲符號時，觸發 10 場免費遊戲。"
+  - "免費遊戲中，銅、銀、金色雞蛋都是倍數符號。原廠介紹的雞蛋倍數為 2～100 倍，可加乘贏分。"
+screenshots:
+  - {"src": "/assets/games/screens/happy-farm-rsg-main.webp", "alt": "開心農場：蔬果與寶石盤面", "caption": "蔬果與寶石盤面", "width": 1200, "height": 670}
+  - {"src": "/assets/games/screens/happy-farm-rsg-rules-1.webp", "alt": "開心農場：雲朵雞與一般符號賠付表", "caption": "雲朵雞與一般符號賠付表", "width": 1200, "height": 670}
+  - {"src": "/assets/games/screens/happy-farm-rsg-rules-2.webp", "alt": "開心農場：雞蛋倍數符號與雲朵雞免費遊戲規則", "caption": "雞蛋倍數符號與雲朵雞免費遊戲規則", "width": 1200, "height": 670}
 name: 開心農場
 displayNameZhHant: 開心農場
 aliases: []
@@ -7,15 +18,15 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: 採隨處支付玩法，4 隻雲朵雞可啟動免費遊戲。免費遊戲中的雞蛋符號可帶來 2 至 100 倍倍數；原廠標示最高 39,000 倍。
-playSummary: 開心農場採用隨處支付，不需要沿著固定賠付線排列符號。盤面同時出現 4 隻雲朵雞免費遊戲符號，就會進入免費遊戲模式；期間出現雞蛋倍數符號時，有機會增加贏分。
-freeGameTrigger: 4 隻雲朵雞同時出現，啟動免費遊戲。
+summary: "以農場、蔬果與雞蛋為主題，採隨處支付，免費遊戲有雞蛋倍數符號。"
+playSummary: "開心農場按盤面上的同款符號數量判定贏分。達到雲朵雞的觸發條件後，可在免費遊戲中看到雞蛋倍數符號。"
+freeGameTrigger: "盤面任意出現 4、5 或 6 個雲朵雞免費遊戲符號，觸發 10 場免費遊戲。"
 winMechanism: pay-anywhere
 paylines: 隨處支付
 maxWinMultiplier: 39000
 maxWinLabelOriginal: "最大倍數 39000X"
 features: [free-spins, multiplier]
-bonusFeatures: [四隻雲朵雞出現時啟動免費遊戲, 免費遊戲中的雞蛋倍數符號可帶來 2 至 100 倍倍數]
+bonusFeatures: ["雲朵雞免費遊戲", "雞蛋倍數符號"]
 releaseDate: 2022-03-23
 gameId: "111"
 image: { src: /assets/games/happy-farm-rsg.webp, alt: RSG 官方《開心農場》作品圖, sourceUrl: https://www.rsg-games.com/assets/images/games/111/slot-HappyFarm-rsg-detail-banner-desktop-bg.webp, retrievedAt: 2026-10-29 }
@@ -27,9 +38,9 @@ sources:
   - { label: RSG 官方《開心農場》作品圖, url: https://www.rsg-games.com/assets/images/games/111/slot-HappyFarm-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=111", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: "2026-12-19"
 seoTitle: "開心農場老虎機試玩｜RSG 免費遊戲與雲朵雞玩法｜Slot Hub"
-seoDescription: "RSG 開心農場怎麼玩？本頁整理隨處支付規則、4 隻雲朵雞免費遊戲觸發條件、2～100 倍雞蛋倍數與最高 39,000 倍規格，並提供原廠免費試玩入口。"
+seoDescription: "RSG 開心農場試玩介紹，整理隨處支付、雲朵雞免費遊戲和雞蛋倍數，附原廠盤面與規則截圖。"
 rtp: 96.25
 rtpSourceType: "industry"
 metricOrigin:
@@ -37,61 +48,20 @@ metricOrigin:
   volatility: industry
 volatilityNormalized: "medium"
 volatilitySourceType: "industry"
+v2Explore: {"games": ["legend-of-lu-bu-rsg", "thunder-hammer-rsg"], "guides": ["slot-multiplier-explained"]}
 ---
 
-遊戲商：RSG（Royal Slot Gaming）
+<details>
+<summary>開心農場的隨處支付是什麼？</summary>
+<p>依盤面上的同款符號總數對照賠付表，符合數量條件即可形成贏分組合。</p>
+</details>
 
-開心農場是以農場、蔬果與雞蛋為主題的老虎機，採用隨處支付玩法，免費遊戲中的雞蛋倍數符號是本款的主要特色。
+<details>
+<summary>雲朵雞和雞蛋的功能相同嗎？</summary>
+<p>雲朵雞是免費遊戲的觸發符號，雞蛋則用於加乘。盤面上看到的兩種符號各有自己的功能。</p>
+</details>
 
-## 開心農場怎麼玩？認識隨處支付
-
-開心農場的中獎方式為隨處支付。這類玩法著重盤面上的符號組合，而不是要求符號沿著指定路線排列。
-
-## 免費遊戲怎麼進？雲朵雞與雞蛋倍數
-
-| 特色符號 | 功能 |
-| --- | --- |
-| 雲朵雞 | 盤面同時出現 4 隻，可觸發免費遊戲 |
-| 雞蛋倍數符號 | 免費遊戲中出現，倍數為 2～100 倍，有機會增加贏分 |
-
-進入免費遊戲後，重點是盤面上帶數字的雞蛋倍數符號。雞蛋出現時，有機會讓贏得的分數獲得倍數加乘。
-
-## 開心農場遊戲規格
-
-| 項目 | 遊戲資料 |
-| --- | --- |
-| 遊戲商 | RSG |
-| 遊戲類型 | 老虎機 |
-| 中獎方式 | 隨處支付 |
-| 發行日期 | 2022 年 3 月 23 日 |
-| 最高倍數 | 原廠標示最高 39,000 倍 |
-
-## 接著看
-
-- [戰神呂布](https://www.slothub.com.tw/games/legend-of-lu-bu-rsg/)：同樣採用隨處支付，另有連續消除及免費遊戲倍數累積機制。
-- [雷神之錘](https://www.slothub.com.tw/games/thunder-hammer-rsg/)：同為 RSG 的隨處支付遊戲，具有倍數符號與免費遊戲模式。
-- [老虎機倍數是什麼？](https://www.slothub.com.tw/guide/slot-multiplier-explained/)：認識倍數符號與遊戲贏分的關係。
-- [RSG 遊戲資料](https://www.slothub.com.tw/providers/rsg/)：查看同一遊戲商的其他作品。
-
-## 原廠資料來源
-
-- [RSG 開心農場官方遊戲介紹](https://www.rsg-games.com/zh-TW/games_detail_111.html)
-- 資料整理日期：2026 年 12 月 4 日。
-
-## 開心農場常見問題
-
-### 開心農場哪裡可以免費試玩？
-
-RSG 提供開心農場的原廠免費試玩入口，點擊本頁上方的「前往原廠免費試玩」即可開啟 RSG 網頁遊戲客戶端。
-
-### 開心農場幾隻雲朵雞進免費遊戲？
-
-盤面同時出現 4 隻雲朵雞免費遊戲符號，即可觸發免費遊戲模式。
-
-### 開心農場的雞蛋倍數有幾倍？
-
-免費遊戲中的雞蛋倍數符號為 2～100 倍，出現時有機會增加贏得的分數。
-
-### 開心農場的隨處支付是什麼意思？
-
-隨處支付是指遊戲不依固定賠付線判定中獎，而是依盤面上的符號組合及遊戲規則計算贏分。
+<details>
+<summary>哪裡可以免費試玩？</summary>
+<p>本頁上方的「前往原廠免費試玩」會開啟 RSG 的網頁遊戲客戶端。</p>
+</details>

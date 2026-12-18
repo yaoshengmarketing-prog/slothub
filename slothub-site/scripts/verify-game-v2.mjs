@@ -24,6 +24,17 @@ assert.ok(platformNames.size > 0, 'Expected platform names in internal provenanc
 const content = new URL('../src/content/games/', import.meta.url);
 const dist = new URL('../dist/games/', import.meta.url);
 const sample = 'thunder-hammer-rsg';
+const rsgBatch = [
+  'happy-farm-rsg',
+  'thunder-hammer-2-thunderstorm-rsg',
+  'legend-of-lu-bu-rsg',
+  'gods-of-war-thor-vs-seth-rsg',
+  'rich-mahjong-2-rsg',
+  'rich-mahjong-rsg',
+  'royal-golden-elephant-rsg',
+  'caishen-coming-rsg',
+  'wild-panda-rsg',
+];
 const marker = 'data-game-layout="v2"';
 const getGame = async (file) => {
   const raw = await readFile(new URL(file, content), 'utf8');
@@ -35,16 +46,52 @@ const entries = new Map(await Promise.all(files.map(getGame)));
 const routes = (await readdir(dist, { withFileTypes: true })).filter((file) => file.isDirectory());
 const count = (html, pattern) => [...html.matchAll(pattern)].length;
 const flagged = [...entries].filter(([, data]) => data.layoutVersion === 'v2').map(([slug]) => slug);
-assert.deepEqual(flagged, [sample]);
-assert.ok(routes.some(({ name }) => name === sample), 'Thor: missing built route');
+assert.deepEqual(flagged.sort(), [sample, ...rsgBatch].sort());
+for (const slug of flagged) assert.ok(routes.some(({ name }) => name === slug), `${slug}: missing built route`);
 
 for (const { name: slug } of routes) {
   const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
   assert.equal(html.includes(marker), entries.get(slug)?.layoutVersion === 'v2', `${slug}: V2 marker must match frontmatter`);
-  if (slug !== sample) continue;
+  if (!flagged.includes(slug)) continue;
 
   for (const name of platformNames) {
     assert.ok(!html.includes(name), `Leaked internal platform name: ${name}`);
+  }
+  if (slug !== sample) {
+    const data = entries.get(slug);
+    assert.doesNotMatch(html, /原廠產品頁識別|\b\d{3,}[xX]\b/u, slug);
+    const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
+    assert.ok(footer, `${slug}: missing footer`);
+    assert.doesNotMatch(footer, /(?<!\d)(?:1925|165)(?!\d)/u, slug);
+    const hero = html.match(/<header[^>]+data-v2-hero[\s\S]*?<\/header>/)?.[0];
+    assert.ok(hero?.includes(data.heroLead));
+    assert.ok(hero.includes(data.demo.url.replaceAll('&', '&amp;')));
+    assert.equal(new URL(data.demo.url).searchParams.get('gameid'), data.gameId);
+    const mechanic = html.match(/<section[^>]+id="mechanic"[\s\S]*?<\/section>/)?.[0];
+    assert.ok(mechanic);
+    assert.equal(count(mechanic, /<button\b[^>]*\bdata-step-button=/g), 3);
+    assert.equal(count(mechanic, /<li\b[^>]*\bdata-step-panel\b/g), 3);
+    for (const step of data.mechanicSteps) assert.ok(mechanic.includes(step), `${slug}: missing mechanic step`);
+    const gallery = html.match(/<section[^>]+aria-labelledby="game-screens-title"[\s\S]*?<\/section>/)?.[0];
+    assert.ok(gallery);
+    assert.equal(count(gallery, /<img\b/g), 3);
+    for (const [index, screenshot] of data.screenshots.entries()) {
+      const suffix = ['main', 'rules-1', 'rules-2'][index];
+      assert.equal(screenshot.src, `/assets/games/screens/${slug}-${suffix}.webp`);
+      const image = gallery.match(new RegExp(`<img src="${screenshot.src}"[^>]+>`))?.[0];
+      assert.ok(image?.includes(`alt="${screenshot.alt}" width="${screenshot.width}" height="${screenshot.height}" loading="lazy"`));
+      const bytes = await readFile(new URL(`../dist${screenshot.src}`, import.meta.url));
+      assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
+    }
+    assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
+    assert.match(html, /class="gv2-panel gv2-faq"[\s\S]*?<details>/);
+    assert.equal(html.includes('class="gv2-editions"'), data.relatedGames.length > 0);
+    assert.equal(count(html, /原廠未公布，參考業界資料/g),
+      [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
+    const visibleMax = formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal);
+    assert.equal(html.split(visibleMax).length - 1, 1, `${slug}: maximum win must appear once`);
+    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 1, `${slug}: RTP must appear once`);
+    continue;
   }
   assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料|原廠產品頁識別|51000X|25000X/);
   const summary = html.match(/<dl class="gv2-summary">[\s\S]*?<\/dl>/)?.[0] ?? '';
@@ -114,4 +161,4 @@ for (const { name: slug } of routes) {
   assert.deepEqual(videoGame.alternateName, ['Power of Thor', '雷神之鎚', '雷神之槌']);
 }
 
-console.log(`PASS: V2 flags checked across ${routes.length} game routes, and Thunder Hammer markup, demo, and schema verified.`);
+console.log(`PASS: ${routes.length} game routes checked, including the Thunder Hammer sample and nine RSG V2 pages.`);
