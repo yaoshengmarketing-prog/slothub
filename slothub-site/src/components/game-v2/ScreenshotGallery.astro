@@ -1,0 +1,41 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  screenshots: NonNullable<CollectionEntry<'games'>['data']['screenshots']>;
+}
+const { screenshots } = Astro.props;
+---
+
+<section class="gv2-panel" aria-labelledby="game-screens-title">
+  <h2 id="game-screens-title">原廠試玩截圖</h2>
+  <ul class="gv2-screens">
+    {screenshots.map(({ src, alt, caption, width, height }) => <li>
+      <figure>
+        <a href={src} aria-label={`查看原尺寸：${alt}`}>
+          <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+        </a>
+        <figcaption>{caption}</figcaption>
+      </figure>
+    </li>)}
+  </ul>
+</section>
+
+<style is:inline>
+  .gv2-screens {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  .gv2-screens > :first-child { grid-column: 1 / -1; }
+  .gv2-screens figure { margin: 0; text-align: center; }
+  .gv2-screens a { display: block; width: fit-content; max-width: 100%; margin-inline: auto; border-radius: .55rem; }
+  .gv2-screens img { display: block; max-width: 100%; height: auto; border-radius: inherit; }
+  .gv2-screens img[width="604"] { max-width: min(100%, 21rem); margin-inline: auto; }
+  .gv2-screens figcaption { margin-top: .45rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 760px) { .gv2-screens { grid-template-columns: minmax(0, 1fr); } }
+</style>

@@ -77,9 +77,11 @@ for (const { slug, data } of published) {
   const specifications = html.indexOf(isV2 ? 'id="game-specifications"' : 'class="game-data-section"');
   assert.ok(operation >= 0 && section.index > operation && section.index < specifications, `${slug}: links belong to the existing operation section`);
   if (isV2) {
-    const figureEnd = html.indexOf('</figure>', operation);
+    const diagramEnd = data.mechanicLabels
+      ? html.lastIndexOf('</ol>', section.index)
+      : html.indexOf('</figure>', operation);
     const mechanicEnd = html.indexOf('</section>', operation);
-    assert.ok(figureEnd > operation && figureEnd < section.index && section.index < mechanicEnd,
+    assert.ok(diagramEnd > operation && diagramEnd < section.index && section.index < mechanicEnd,
       `${slug}: links belong below the V2 diagram inside the mechanic section`);
   }
   assert.ok(!/<(?:script|iframe|svg)\b/.test(section[0]), `${slug}: navigation must stay lightweight and static`);
