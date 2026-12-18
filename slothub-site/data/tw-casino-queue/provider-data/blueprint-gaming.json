@@ -10,6 +10,111 @@
   "games": [
     {
       "queueIds": [
+        "Q05763"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "寶石激鬥"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-19",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 官方目錄初始頁可讀，候選單款回 HTTP 404，未找到可唯一對應台灣名稱的原廠 ID。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/gem-clash"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "89ee6f66193987d967352617f334819abd576ad64cdbb35a6138f1a417227191"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/gem-clash",
+          "statusLine": "HTTP/1.1 404 Not Found",
+          "sha256": "fc0f8d43b27fb7b5625a65ed7e3ce99219ea312e9a69cca30a28c90f2728af4b"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q05764"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "小丑女"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-19",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 官方目錄初始頁可讀，候選單款回 HTTP 404，未找到可唯一對應台灣名稱的原廠 ID。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/joker-girl"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "89ee6f66193987d967352617f334819abd576ad64cdbb35a6138f1a417227191"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/joker-girl",
+          "statusLine": "HTTP/1.1 404 Not Found",
+          "sha256": "c2b54af411ab3314243cea657f0a351a3799788765bf9e6a3cd18da8ec093a5f"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q05765"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "巨龍隕落"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-19",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 官方目錄初始頁可讀，候選單款回 HTTP 404，未找到可唯一對應台灣名稱的原廠 ID。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/dragonfall"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "89ee6f66193987d967352617f334819abd576ad64cdbb35a6138f1a417227191"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/dragonfall",
+          "statusLine": "HTTP/1.1 404 Not Found",
+          "sha256": "19246c26d3f56645c12f7244c7af7b32a4b026f74e37d1c52bfe0656920ad788"
+        }
+      ]
+    },
+    {
+      "queueIds": [
         "Q05668"
       ],
       "officialName": "Plenty O’ Fish",
@@ -635,5 +740,5 @@
       ]
     }
   ],
-  "skipNote": "Q05760、Q05761、Q05762 連續三款無法建成 slot 頁，本輪轉下一家。"
+  "skipNote": "Q05763、Q05764、Q05765 連續三筆未能確認原廠名稱或識別碼，本輪轉下一家。"
 }
