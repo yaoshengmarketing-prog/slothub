@@ -498,6 +498,96 @@
   "games": [
     {
       "queueIds": [
+        "Q03777"
+      ],
+      "officialName": "Turbo Plinko",
+      "officialPageUrl": "https://turbogames.io/games/turboplinko/",
+      "officialImageUrl": null,
+      "rtp": 97,
+      "volatility": "Low→Med/High",
+      "maxWin": 1000,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "渦輪Plinko"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠單款頁明列 Instant，與佇列 Slot 分類不同。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/turboplinko/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/turboplinko/",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "f9e264e53631c38e2e605887e31a233dfed7dc0a191b9451dd435908bd8e5a72"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03778"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "滾動吧"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠目錄未能對到這個中文名或單款 ID，候選 Roll On 路徑回 HTTP 404。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/roll-on/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/roll-on/",
+          "statusLine": "HTTP/1.1 404 Not Found",
+          "sha256": "a40e4a652c2f745ae583a20d4dbc0332de8e196df73ad57a62ac14b33189b302"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03779"
+      ],
+      "officialName": "Vortex",
+      "officialPageUrl": "https://turbogames.io/games/vortex-classic/",
+      "officialImageUrl": null,
+      "rtp": 96,
+      "volatility": "Medium",
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "漩渦"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠單款頁與目錄分別列 Crash 和 Instant，與佇列 Slot 分類不同。目錄與單款最高倍數有差異。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/vortex-classic/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/vortex-classic/",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "b3e8a94ca53d14be95d22d67dde266cf649d821b7dd06b17f7f413f063bed90b"
+        }
+      ]
+    },
+    {
+      "queueIds": [
         "Q03774"
       ],
       "officialName": "Crystal Poker",
@@ -1098,5 +1188,5 @@
       "pageSha256": "3ff0a09831a64e4ff15964f19c4e820f1233d6b8efaf096499209845d02d6fc8"
     }
   ],
-  "skipNote": "Q03774、Q03775、Q03776：原廠分類為 Cards 或 Instant，連續三筆與 Slot 類型不同，本輪轉下一家。"
+  "skipNote": "Q03777、Q03778、Q03779 連續三款因原廠類型或身分無法建頁，本輪轉下一家。"
 }
