@@ -23,5 +23,6 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/06/Bomb-Bonanza_339x180.png", checkedAt: 2026-11-08 }
 demo: { status: available, checkedAt: 2026-11-08, iframeStatus: not-tested, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25bomb", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+updatedAt: 2026-12-19
+maxWinMultiplier: 2015
 ---

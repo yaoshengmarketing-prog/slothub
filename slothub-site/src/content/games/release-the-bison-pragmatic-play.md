@@ -22,5 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Release the Bison 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Release-the-Bison_339x180.png", checkedAt: 2026-11-04 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-19
+maxWinMultiplier: 3000
 ---
