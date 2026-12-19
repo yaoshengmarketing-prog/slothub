@@ -498,6 +498,96 @@
   "games": [
     {
       "queueIds": [
+        "Q03780"
+      ],
+      "officialName": "Vortex 2",
+      "officialPageUrl": "https://turbogames.io/games/vortex2/",
+      "officialImageUrl": null,
+      "rtp": 96,
+      "volatility": "Medium",
+      "maxWin": 999,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "漩渦2"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠單款頁和目錄列為 Crash，與佇列 Slot 分類不同。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/vortex2/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/vortex2/",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "a567b6a6bf094e20bece67823a086d41f9f035a03572e0522125c0cd6d8fa4d7"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03781"
+      ],
+      "officialName": "Vortex Powerplay",
+      "officialPageUrl": "https://turbogames.io/games/vortexpowerplay/",
+      "officialImageUrl": null,
+      "rtp": 95,
+      "volatility": "Medium",
+      "maxWin": 700,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "漩渦PowerPlay"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "原廠單款頁和目錄列為 Crash，與佇列 Slot 分類不同。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/vortexpowerplay/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/vortexpowerplay/",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "919b8a76f299de81aa2dc5d72af850d9695f3228e23f68823aaf14a0b8d1f3ea"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q03782"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "漩渦狩獵"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠 Vortex Safari 單款頁回 HTTP 200 並列 Crash，缺原廠中文名或 Game ID 證明為佇列同款。",
+      "checkedAt": "2026-12-19",
+      "candidateSources": [
+        "https://turbogames.io/games/",
+        "https://turbogames.io/games/vortexsafari/"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://turbogames.io/games/vortexsafari/",
+          "statusLine": "HTTP/1.1 200 OK",
+          "sha256": "b2dd4652e253d52722c44bb003f519eafa76f8361f74e96cf9622f2dad1b0a4e"
+        }
+      ]
+    },
+    {
+      "queueIds": [
         "Q03777"
       ],
       "officialName": "Turbo Plinko",
@@ -1188,5 +1278,5 @@
       "pageSha256": "3ff0a09831a64e4ff15964f19c4e820f1233d6b8efaf096499209845d02d6fc8"
     }
   ],
-  "skipNote": "Q03777、Q03778、Q03779 連續三款因原廠類型或身分無法建頁，本輪轉下一家。"
+  "skipNote": "Q03780、Q03781、Q03782 連續三款因原廠類型或身分無法建頁，本輪轉下一家。"
 }
