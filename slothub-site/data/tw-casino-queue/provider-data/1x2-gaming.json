@@ -577,7 +577,43 @@
           "url": "https://www.1x2network.com/games/book-of-merlin/",
           "status": 403
         }
-      ]
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.1x2network.com/games/battle-maidens-cleopatra/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:32:20+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Attention Required! | Cloudflare",
+              "Sorry, you have been blocked",
+              "You are unable to access 1x2network.com",
+              "Why have I been blocked?"
+            ],
+            "responseSha256": "d732c6ab70ecf29e53d6650b70dad1aff87c0aea2ba90745136535df273311f7",
+            "responseCapture": "run-20261220-1x2-battle-maidens-cleopatra.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
     },
     {
       "queueIds": [
@@ -610,7 +646,43 @@
           "url": "https://www.1x2network.com/games/book-of-merlin/",
           "status": 403
         }
-      ]
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.1x2network.com/games/whisker-jones/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:32:20+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Attention Required! | Cloudflare",
+              "Sorry, you have been blocked",
+              "You are unable to access 1x2network.com",
+              "Why have I been blocked?"
+            ],
+            "responseSha256": "260a111c4fe0049605d4bc0d945c2ef84c7c1838122f086d3ee4a7c93738a943",
+            "responseCapture": "run-20261220-1x2-whisker-jones.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
     },
     {
       "queueIds": [
@@ -643,7 +715,43 @@
           "url": "https://www.1x2network.com/games/book-of-merlin/",
           "status": 403
         }
-      ]
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.1x2network.com/games/book-of-merlin/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:32:20+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Attention Required! | Cloudflare",
+              "Sorry, you have been blocked",
+              "You are unable to access 1x2network.com",
+              "Why have I been blocked?"
+            ],
+            "responseSha256": "74418f26e6ccf3a0df9c54a546a99c14427a89d28d379af1a2b50aaa9bf73fbe",
+            "responseCapture": "run-20261220-1x2-book-of-merlin.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
     }
   ],
   "unmatchedQueueIds": {
