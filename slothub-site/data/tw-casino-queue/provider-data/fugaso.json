@@ -1,6 +1,6 @@
 {
   "provider": "QT:Fugaso",
-  "harvestedAt": "2026-12-09",
+  "harvestedAt": "2026-12-20",
   "catalogSources": [
     "https://fugaso.com/games/"
   ],
@@ -205,6 +205,117 @@
       "demoStatus": "not-verified",
       "checkedAt": "2026-12-14",
       "matchNote": "原廠單款名、遊戲代碼、上市日、規格與作品圖互相一致。原廠單款 Demo 入口回 HTTP 200，遊戲畫面待核。"
+    },
+    {
+      "queueIds": [
+        "Q05676"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "全能熱勝"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方目錄未核實 Almighty Hot Wins。候選單款 HTTP 200 但頁內資料報 500，缺作品名稱或識別碼可核對既有頁。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/almighty-hot-wins",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-epic",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-hunter",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06037"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "木乃伊史詩威"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方目錄未核實木乃伊史詩威。候選單款 HTTP 200 但頁內資料報 500，缺精確版本。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/almighty-hot-wins",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-epic",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-hunter",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06038"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "木乃伊獵人"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方目錄未核實木乃伊獵人。候選單款 HTTP 200 但頁內資料報 500，缺精確版本。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/almighty-hot-wins",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-epic",
+          "status": 200
+        },
+        {
+          "url": "https://fugaso.com/game/mummy-hunter",
+          "status": 200
+        }
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -263,5 +374,5 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "Q06033–Q06035 連續三筆卡點，下一款 Q06036 待核對。Q05676 等候既有 PR 的佇列衝突解除。"
+  "skipNote": "本輪 Q05676、Q06037、Q06038 連續三筆缺原廠單款身分或版本對照，轉下一家。"
 }
