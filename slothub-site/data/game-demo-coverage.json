@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2086,
+  "gameCount": 2089,
   "providerCount": 374,
-  "sourcePageCount": 4369,
+  "sourcePageCount": 4372,
   "counts": {
     "access-restricted": 4,
     "available": 1136,
-    "not-verified": 946
+    "not-verified": 949
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -55960,6 +55960,51 @@
       "inspectedUrls": [
         {
           "requestedUrl": "https://gameart.net/game/frozen-joker/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "coin-rush-elephant-strike-fugaso",
+      "name": "COIN RUSH: ELEPHANT STRIKE RUNNING WINS™",
+      "provider": "fugaso",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://fugaso.com/game/coin-rush-elephant-strike",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "coin-rush-rhino-fugaso",
+      "name": "Coin Rush: Rhino RUNNING WINS™",
+      "provider": "fugaso",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://fugaso.com/game/coin-rush",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The official product page identifies the game. Playable demo rendering has not been verified."
+    },
+    {
+      "slug": "fortune-coin-link-fugaso",
+      "name": "Fortune Coin Link",
+      "provider": "fugaso",
+      "status": "not-verified",
+      "checkedAt": "2026-12-14",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://fugaso.com/game/fortune-coin-link",
           "httpStatus": 200
         }
       ],
