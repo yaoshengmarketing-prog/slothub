@@ -1,0 +1,21 @@
+---
+name: "Infinity Mining"
+originalName: "Infinity Mining"
+displayNameZhHant: "無盡礦坑"
+provider: "bt-gaming"
+primaryType: "slots"
+subtypes: ["video-slots"]
+status: "draft"
+summary: "BT Gaming 官方繁中及英文目錄以 AB1507 標示《無盡礦坑》。目錄列出的盤面為 3x∞，RTP 為 96%。"
+gameId: "AB1507"
+rtp: 96.0
+rtpSourceType: "official"
+source: {"label": "BT Gaming 官方雙語遊戲目錄", "url": "https://btgaming.com/zh-tw/games", "checkedAt": "2026-12-19"}
+image: {"src": "/assets/games/infinity-mining-bt-gaming.png", "alt": "無盡礦坑 原廠作品圖", "sourceUrl": "https://img.g8game.net/icon/200x200/zh-tw/AB1507.png", "retrievedAt": "2026-12-19"}
+demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
+lastVerifiedAt: "2026-12-19"
+updatedAt: "2026-12-19"
+reels: "3"
+volatilityOriginal: "中"
+volatilitySourceType: "official"
+---
