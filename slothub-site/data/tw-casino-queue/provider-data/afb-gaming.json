@@ -1,12 +1,13 @@
 {
   "provider": "AFB",
-  "harvestedAt": "2026-12-10",
+  "harvestedAt": "2026-12-20",
   "catalogSources": [
     "https://www.afbgaming.net/games/"
   ],
   "catalogStatus": {
     "httpStatus": 200,
-    "detail": "官方目錄的公開 GET 提供單款入口。需表單的額外清單未使用。"
+    "detail": "比對公開目錄卡片及 AFB 全部佇列名稱。目錄完全同名對應供逐款核實。",
+    "publicCardCount": 83
   },
   "games": [
     {
@@ -891,6 +892,182 @@
         "statusLine": "HTTP/1.1 404 Not Found",
         "sha256": "c6527aea982d04c4dc3d5bd0cb41d004025d608f048c1937089c9d6f97c9125f"
       }
+    },
+    {
+      "queueIds": [
+        "Q04397"
+      ],
+      "officialName": "Fortune Phoenix",
+      "officialPageUrl": "https://www.afbgaming.net/games/fortune-phoenix",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/308x218/fortunePhoenix.png",
+      "officialGameId": "fortunePhoenix",
+      "rtp": 96.4,
+      "volatility": "Low",
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "high",
+      "matchNote": "官方目錄、單款標題、Game ID 與作品圖吻合。繁中名稱待核。原廠規格欄 2000 倍與玩法說明 5000 倍不一致，最高倍數留空。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "imageSha256": "cdee0542271b5bfd4ae6a3936d07c6afb333f9fc2d28255735bcba6a02d11792"
+    },
+    {
+      "queueIds": [
+        "Q04398"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "low",
+      "matchNote": "原廠公開目錄未見 Fortune Ship，候選單款回 HTTP 404。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.afbgaming.net/games/fortune-ship",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q04399"
+      ],
+      "officialName": "Fortune Thai Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/fortune-thai",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/308x218/fortuneThai.png",
+      "officialGameId": "fortuneThai",
+      "rtp": 97.4,
+      "volatility": "Medium",
+      "maxWin": 3000,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "high",
+      "matchNote": "官方目錄、單款標題、Game ID 與作品圖吻合。繁中名稱待核。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "imageSha256": "ede5819be986653b125f3f88aa14c9722217cf5656640a4b45375abfb6f5cb4b"
+    },
+    {
+      "queueIds": [
+        "Q04400"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "low",
+      "matchNote": "原廠公開目錄未見精確名稱 Fortunes，候選單款回 HTTP 404。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.afbgaming.net/games/fortunes",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q04401"
+      ],
+      "officialName": "Franken Experiment",
+      "officialPageUrl": "https://www.afbgaming.net/games/franken-experiment",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/308x218/frankenExperiment.png",
+      "officialGameId": "frankenExperiment",
+      "rtp": 96.3,
+      "volatility": "Medium",
+      "maxWin": 15000,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "high",
+      "matchNote": "官方目錄、單款標題、Game ID 與作品圖吻合。繁中名稱待核。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "imageSha256": "6108a8033861904de3b52f7197d610b4a80f624ca6e47f842f6ffe2ed71e55da"
+    },
+    {
+      "queueIds": [
+        "Q04402"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "low",
+      "matchNote": "原廠公開目錄未見 Frozen Miracle，候選單款回 HTTP 404。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.afbgaming.net/games/frozen-miracle",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q04403"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "low",
+      "matchNote": "候選單款回 HTTP 404。原廠 Fruit Ripe 單款回 HTTP 200，標題未含 Classic，版本待核。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.afbgaming.net/games/fruit-ripe-classic",
+          "status": 404
+        },
+        {
+          "url": "https://www.afbgaming.net/games/fruit-ripe",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q04404"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [],
+      "matchConfidence": "low",
+      "matchNote": "原廠公開目錄未見 Gems Rush，候選單款回 HTTP 404。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.afbgaming.net/games/gems-rush",
+          "status": 404
+        }
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -921,5 +1098,447 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "Q04394、Q04395、Q04396 連續三筆未找到可對應原廠單款頁，本輪轉下一家。"
+  "skipNote": "本輪 Q04402–Q04404 連續三筆未能核實官方單款或版本，轉下一家。",
+  "catalogExactTitleMatches": [
+    {
+      "queueIds": [
+        "Q04485"
+      ],
+      "officialName": "Texas Wind Ultra",
+      "officialPageUrl": "https://www.afbgaming.net/games/texas-wind-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/texasWindUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04384"
+      ],
+      "officialName": "Dragon Dice Ways Ultra",
+      "officialPageUrl": "https://www.afbgaming.net/games/dragon-dice-ways-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/dragonDiceWaysUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04430"
+      ],
+      "officialName": "Kirin Spirit Mahjong",
+      "officialPageUrl": "https://www.afbgaming.net/games/kirin-spirit-mahjong",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/kirinSpiritMahjong.png"
+    },
+    {
+      "queueIds": [
+        "Q04367"
+      ],
+      "officialName": "Cat Captain America",
+      "officialPageUrl": "https://www.afbgaming.net/games/cat-captain-america",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/catCaptainAmerica.png"
+    },
+    {
+      "queueIds": [
+        "Q04377"
+      ],
+      "officialName": "Cursed Academy",
+      "officialPageUrl": "https://www.afbgaming.net/games/cursed-academy",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/cursedAcademy.png"
+    },
+    {
+      "queueIds": [
+        "Q04440"
+      ],
+      "officialName": "Lucky Ireland",
+      "officialPageUrl": "https://www.afbgaming.net/games/lucky-ireland",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/luckyIreland.png"
+    },
+    {
+      "queueIds": [
+        "Q04466"
+      ],
+      "officialName": "Pokemon Ball Master Ultra",
+      "officialPageUrl": "https://www.afbgaming.net/games/pokemon-ball-master-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/pokemonBallMasterUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04463"
+      ],
+      "officialName": "Pirate King Riches Ultra",
+      "officialPageUrl": "https://www.afbgaming.net/games/pirate-king-riches-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/pirateKingRichesUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04376"
+      ],
+      "officialName": "Crazy Gold 10000",
+      "officialPageUrl": "https://www.afbgaming.net/games/crazy-gold-10000",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/crazyGold10000.png"
+    },
+    {
+      "queueIds": [
+        "Q04365"
+      ],
+      "officialName": "Bunnies To The Moon Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/bunnies-to-the-moon",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/bunniesToTheMoon.png"
+    },
+    {
+      "queueIds": [
+        "Q04397"
+      ],
+      "officialName": "Fortune Phoenix",
+      "officialPageUrl": "https://www.afbgaming.net/games/fortune-phoenix",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/fortunePhoenix.png"
+    },
+    {
+      "queueIds": [
+        "Q04368"
+      ],
+      "officialName": "Cat Trio",
+      "officialPageUrl": "https://www.afbgaming.net/games/cat-trio",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/catTrio.png"
+    },
+    {
+      "queueIds": [
+        "Q04359"
+      ],
+      "officialName": "Avatar Cat Trio Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/avatar-cat-trio",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/avatarCatTrio.png"
+    },
+    {
+      "queueIds": [
+        "Q04422"
+      ],
+      "officialName": "Iron Cat Hero",
+      "officialPageUrl": "https://www.afbgaming.net/games/iron-cat-hero",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/ironCatHero.png"
+    },
+    {
+      "queueIds": [
+        "Q04456"
+      ],
+      "officialName": "Nezha Rebirth ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/nezha-rebirth-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/nezhaRebirthUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04455"
+      ],
+      "officialName": "Nezha Rebirth",
+      "officialPageUrl": "https://www.afbgaming.net/games/nezha-rebirth",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/nezhaRebirth.png"
+    },
+    {
+      "queueIds": [
+        "Q04468"
+      ],
+      "officialName": "Richest Witch ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/richest-witch-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/richestWitchUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04432"
+      ],
+      "officialName": "Labubu Party",
+      "officialPageUrl": "https://www.afbgaming.net/games/labubu-party",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/labubuParty.png"
+    },
+    {
+      "queueIds": [
+        "Q04416"
+      ],
+      "officialName": "Happy Animal Park ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/happy-animal-park-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/happyAnimalParkUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04429"
+      ],
+      "officialName": "Kirin Mahjong ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/kirin-mahjong-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/kirinMahjongUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04491"
+      ],
+      "officialName": "Wallow In Money ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/wallow-in-money-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/wallowInMoneyUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04439"
+      ],
+      "officialName": "Lucky Frog ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/lucky-frog-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/luckyFrogUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04446"
+      ],
+      "officialName": "Maneki Neko ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/maneki-neko-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/manekiNekoUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04415"
+      ],
+      "officialName": "Happy Animal Park",
+      "officialPageUrl": "https://www.afbgaming.net/games/happy-animal-park",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/happyAnimalPark.png"
+    },
+    {
+      "queueIds": [
+        "Q04501"
+      ],
+      "officialName": "Popsicle Paradise",
+      "officialPageUrl": "https://www.afbgaming.net/games/popsicle-paradise",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/popsicleParadise.png"
+    },
+    {
+      "queueIds": [
+        "Q04427"
+      ],
+      "officialName": "King Arthur's Excalibur",
+      "officialPageUrl": "https://www.afbgaming.net/games/king-arthur",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/kingArthur.png"
+    },
+    {
+      "queueIds": [
+        "Q04441"
+      ],
+      "officialName": "Lucky Panda Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/lucky-panda",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/luckyPanda.png"
+    },
+    {
+      "queueIds": [
+        "Q04401"
+      ],
+      "officialName": "Franken Experiment",
+      "officialPageUrl": "https://www.afbgaming.net/games/franken-experiment",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/frankenExperiment.png"
+    },
+    {
+      "queueIds": [
+        "Q04470"
+      ],
+      "officialName": "Roulette",
+      "officialPageUrl": "https://www.afbgaming.net/games/roulette",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/roulette.png"
+    },
+    {
+      "queueIds": [
+        "Q04399"
+      ],
+      "officialName": "Fortune Thai Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/fortune-thai",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/fortuneThai.png"
+    },
+    {
+      "queueIds": [
+        "Q04407"
+      ],
+      "officialName": "Gold Volcano 2 Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/gold-volcano-2",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/goldVolcano2.png"
+    },
+    {
+      "queueIds": [
+        "Q04497"
+      ],
+      "officialName": "Dynamite Jackpot",
+      "officialPageUrl": "https://www.afbgaming.net/games/dynamite-jackpot",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/dynamiteJackpot.png"
+    },
+    {
+      "queueIds": [
+        "Q04499"
+      ],
+      "officialName": "Keno",
+      "officialPageUrl": "https://www.afbgaming.net/games/keno",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/keno.png"
+    },
+    {
+      "queueIds": [
+        "Q04459"
+      ],
+      "officialName": "Olympian Zeus ULTRA",
+      "officialPageUrl": "https://www.afbgaming.net/games/olympian-zeus-ultra",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/olympianZeusUltra.png"
+    },
+    {
+      "queueIds": [
+        "Q04458"
+      ],
+      "officialName": "Olympian Zeus",
+      "officialPageUrl": "https://www.afbgaming.net/games/olympian-zeus",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/olympianZeus.png"
+    },
+    {
+      "queueIds": [
+        "Q04462"
+      ],
+      "officialName": "Pirate King Riches",
+      "officialPageUrl": "https://www.afbgaming.net/games/pirate-king-riches",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/pirateKingRiches.png"
+    },
+    {
+      "queueIds": [
+        "Q04484"
+      ],
+      "officialName": "Texas Wind",
+      "officialPageUrl": "https://www.afbgaming.net/games/texas-wind",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/texasWind.png"
+    },
+    {
+      "queueIds": [
+        "Q04355"
+      ],
+      "officialName": "5 Dragon Kings",
+      "officialPageUrl": "https://www.afbgaming.net/games/five-dragon-kings",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/fiveDragonKings.png"
+    },
+    {
+      "queueIds": [
+        "Q04387"
+      ],
+      "officialName": "Dragon's Fortune",
+      "officialPageUrl": "https://www.afbgaming.net/games/dragon-fortune",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/dragonFortune.png"
+    },
+    {
+      "queueIds": [
+        "Q04372"
+      ],
+      "officialName": "Crash",
+      "officialPageUrl": "https://www.afbgaming.net/games/crash",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/crash.png"
+    },
+    {
+      "queueIds": [
+        "Q04445"
+      ],
+      "officialName": "Maneki Neko",
+      "officialPageUrl": "https://www.afbgaming.net/games/maneki-neko",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/manekiNeko.png"
+    },
+    {
+      "queueIds": [
+        "Q04461"
+      ],
+      "officialName": "Pegasus Blessing",
+      "officialPageUrl": "https://www.afbgaming.net/games/pegasus-blessing",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/pegasusBlessing.png"
+    },
+    {
+      "queueIds": [
+        "Q04448"
+      ],
+      "officialName": "Mewtwo's Revenge Evolution",
+      "officialPageUrl": "https://www.afbgaming.net/games/mewtwos-revenge-evolution",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/mewtwosRevengeEvolution.png"
+    },
+    {
+      "queueIds": [
+        "Q04434"
+      ],
+      "officialName": "Las Vegas Night",
+      "officialPageUrl": "https://www.afbgaming.net/games/las-vegas-night",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/lasVegasNight.png"
+    },
+    {
+      "queueIds": [
+        "Q04371"
+      ],
+      "officialName": "Christmas Carnivals",
+      "officialPageUrl": "https://www.afbgaming.net/games/christmas-carnivals",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/christmasCarnivals.png"
+    },
+    {
+      "queueIds": [
+        "Q04465"
+      ],
+      "officialName": "Pokemon Ball Master",
+      "officialPageUrl": "https://www.afbgaming.net/games/pokemon-ball-master",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/pokemonBallMaster.png"
+    },
+    {
+      "queueIds": [
+        "Q04374"
+      ],
+      "officialName": "Crazy Fishing",
+      "officialPageUrl": "https://www.afbgaming.net/games/crazy-fishing",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/crazyFishing.png"
+    },
+    {
+      "queueIds": [
+        "Q04490"
+      ],
+      "officialName": "Wallow In Money",
+      "officialPageUrl": "https://www.afbgaming.net/games/wallow-in-money",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/wallowInMoney.png"
+    },
+    {
+      "queueIds": [
+        "Q04467"
+      ],
+      "officialName": "Richest Witch",
+      "officialPageUrl": "https://www.afbgaming.net/games/richest-witch",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/richestWitch.png"
+    },
+    {
+      "queueIds": [
+        "Q04381"
+      ],
+      "officialName": "Delicious Dessert",
+      "officialPageUrl": "https://www.afbgaming.net/games/candy-crush",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/candyCrush.png"
+    },
+    {
+      "queueIds": [
+        "Q04375"
+      ],
+      "officialName": "Crazy Gold",
+      "officialPageUrl": "https://www.afbgaming.net/games/gold-blitz",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/goldBlitz.png"
+    },
+    {
+      "queueIds": [
+        "Q04378"
+      ],
+      "officialName": "DJ Cat",
+      "officialPageUrl": "https://www.afbgaming.net/games/dj-cat",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/djCat.png"
+    },
+    {
+      "queueIds": [
+        "Q04426"
+      ],
+      "officialName": "Ka-Ching",
+      "officialPageUrl": "https://www.afbgaming.net/games/ka-ching",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/kaChing.png"
+    },
+    {
+      "queueIds": [
+        "Q04500"
+      ],
+      "officialName": "MoneyTree2",
+      "officialPageUrl": "https://www.afbgaming.net/games/money-tree-2",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/moneyTree2.png"
+    },
+    {
+      "queueIds": [
+        "Q04449"
+      ],
+      "officialName": "Millionaire",
+      "officialPageUrl": "https://www.afbgaming.net/games/millionaire",
+      "officialImageUrl": "https://tapi.vvjoyv.com/icons/250x250/millionaire.png"
+    }
+  ]
 }
