@@ -28,5 +28,6 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Greedy-Wolf_339x180.png", checkedAt: 2026-11-07 }
 demo: { status: not-verified, checkedAt: 2026-11-07, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-07
-updatedAt: 2026-11-07
+updatedAt: 2026-12-19
+maxWinMultiplier: 3000
 ---
