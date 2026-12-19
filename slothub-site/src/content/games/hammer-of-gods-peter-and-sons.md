@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠列出六軸及 729 種得獎組合。特定標記位置出現的符號會分裂，收集到的特別百搭可在重轉時回到盤面。"
+summary: "原廠列出六軸。特定標記位置出現的符號會分裂，收集到的特別百搭可在重轉時回到盤面。"
 releaseDate: "2023-10-12"
 rtp: 95.91
 rtpSourceType: "official"
