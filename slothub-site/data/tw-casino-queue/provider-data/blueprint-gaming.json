@@ -1,6 +1,6 @@
 {
   "provider": "QT:Blueprint Gaming",
-  "harvestedAt": "2026-12-09",
+  "harvestedAt": "2026-12-20",
   "recheckedAt": "2026-12-10",
   "catalogSources": [
     "https://blueprintgaming.com/games"
@@ -674,6 +674,118 @@
         "statusLine": "HTTP/1.1 404 Not Found",
         "sha256": "719570fe7742f49e859003f65f23ddf7e5b4ee095888d5a7c4ea3453469623fb"
       }
+    },
+    {
+      "queueIds": [
+        "Q05766"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "巫毒神廟"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Blueprint 候選單款 HTTP 404。開發室 Lucksome 官方影片核實 Voodoo Temple，但未取得可核對的原廠單款作品圖。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "status": 200
+        },
+        {
+          "url": "https://blueprintgaming.com/games/voodoo-temple",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/hope-diamond",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/emperor-dragon",
+          "status": 404
+        }
+      ],
+      "originalStudioEvidence": "https://www.youtube.com/watch?v=5Z01w1L-YEQ"
+    },
+    {
+      "queueIds": [
+        "Q05767"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "希望之鑽"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Blueprint 官方目錄未能核實 Hope Diamond，候選單款 HTTP 404，缺少可追溯的官方作品資料。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "status": 200
+        },
+        {
+          "url": "https://blueprintgaming.com/games/voodoo-temple",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/hope-diamond",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/emperor-dragon",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q05768"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "帝王之龍"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Blueprint 官方目錄未能核實 Emperor Dragon，候選單款 HTTP 404，缺少可追溯的官方作品資料。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "status": 200
+        },
+        {
+          "url": "https://blueprintgaming.com/games/voodoo-temple",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/hope-diamond",
+          "status": 404
+        },
+        {
+          "url": "https://blueprintgaming.com/games/emperor-dragon",
+          "status": 404
+        }
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -740,5 +852,5 @@
       ]
     }
   ],
-  "skipNote": "Q05763、Q05764、Q05765 連續三筆未能確認原廠名稱或識別碼，本輪轉下一家。"
+  "skipNote": "本輪 Q05766、Q05767、Q05768 連續三筆缺原廠單款身分或版本對照，轉下一家。"
 }
