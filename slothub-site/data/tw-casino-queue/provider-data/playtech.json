@@ -1,13 +1,13 @@
 {
   "provider": "PT(Playtech)",
-  "harvestedAt": "2026-12-08",
+  "harvestedAt": "2026-12-20",
   "catalogSources": [
     "https://www.playtech.com/",
     "https://www.playtech.com/products/casino/",
     "https://www.playtech.com/products-sitemap.xml",
     "https://www.playtech.com/post-sitemap.xml"
   ],
-  "skipNote": "Q01778、Q01779、Q01780 連續三款的精確原廠身分或單款來源待核，本輪轉下一家。",
+  "skipNote": "本輪 Q01781、Q01782、Q01783 連續三筆缺原廠單款身分或版本對照，轉下一家。",
   "games": [
     {
       "queueIds": [
@@ -484,6 +484,105 @@
         "catalog": 200,
         "singleGame": 404
       }
+    },
+    {
+      "queueIds": [
+        "Q01781"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "加油 小丑加油"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Casino 產品頁與兩份站點地圖均回 HTTP 200，未查到加油 小丑加油的官方單款、正式名稱或識別碼。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01782"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "動力區: 九頭蛇的傳說"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Casino 產品頁與兩份站點地圖均回 HTTP 200，未找到可核對 Power Zones: Legend of Hydra 版本的原廠單款或規則。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01783"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "動物本能"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "官方 Casino 產品頁與兩份站點地圖均回 HTTP 200，未查到動物本能的官方單款、正式名稱或識別碼。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        }
+      ]
     }
   ]
 }
