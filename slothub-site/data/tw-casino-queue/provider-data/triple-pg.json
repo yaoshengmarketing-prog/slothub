@@ -1,6 +1,6 @@
 {
   "provider": "QT:Triple PG",
-  "harvestedAt": "2026-12-09",
+  "harvestedAt": "2026-12-20",
   "catalogSources": [
     "https://www.triple-pg.com/games/"
   ],
@@ -52,6 +52,234 @@
         "https://www.triple-pg.com/games/",
         "https://www.triple-pg.com/games/knights-glory/"
       ]
+    },
+    {
+      "queueIds": [
+        "Q06903"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運7"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠遊戲目錄直連 HTTP 403，備用官方目錄首頁 HTTP 503，雲端換 IP 工具未登入，無法核對幸運7的版本及官方圖。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.triple-pg.com/games/",
+          "status": 403
+        },
+        {
+          "url": "https://weblobby.triple-pg.com/",
+          "status": 503
+        }
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.triple-pg.com/games/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:24:01+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html",
+            "redirects": [],
+            "visiblePage": [
+              "403 Forbidden",
+              "403 Forbidden"
+            ],
+            "responseSha256": "c39f5caee2e1e8d05c73af3c8f8dd1268c2b4db8b8b782a96cf85abb0ef5784f",
+            "responseCapture": "run-20261220-triple-catalog.body"
+          },
+          {
+            "url": "https://weblobby.triple-pg.com/",
+            "status": 503,
+            "capturedAt": "2026-12-19T18:25:02+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Games are temporarily unavailable for maintenance. Please try again later."
+            ],
+            "responseSha256": "1111f7c46e91587efd5a171d5fa8e832578cbdcb09761d2f145852315cbbd964",
+            "responseCapture": "run-20261220-triple-lobby.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
+    },
+    {
+      "queueIds": [
+        "Q06904"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "招財蛙"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠遊戲目錄直連 HTTP 403，備用官方目錄首頁 HTTP 503，雲端換 IP 工具未登入，無法核對招財蛙的版本及官方圖。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.triple-pg.com/games/",
+          "status": 403
+        },
+        {
+          "url": "https://weblobby.triple-pg.com/",
+          "status": 503
+        }
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.triple-pg.com/games/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:24:01+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html",
+            "redirects": [],
+            "visiblePage": [
+              "403 Forbidden",
+              "403 Forbidden"
+            ],
+            "responseSha256": "c39f5caee2e1e8d05c73af3c8f8dd1268c2b4db8b8b782a96cf85abb0ef5784f",
+            "responseCapture": "run-20261220-triple-catalog.body"
+          },
+          {
+            "url": "https://weblobby.triple-pg.com/",
+            "status": 503,
+            "capturedAt": "2026-12-19T18:25:02+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Games are temporarily unavailable for maintenance. Please try again later."
+            ],
+            "responseSha256": "1111f7c46e91587efd5a171d5fa8e832578cbdcb09761d2f145852315cbbd964",
+            "responseCapture": "run-20261220-triple-lobby.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
+    },
+    {
+      "queueIds": [
+        "Q06905"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "西部對決"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "原廠遊戲目錄直連 HTTP 403，備用官方目錄首頁 HTTP 503，雲端換 IP 工具未登入，無法核對西部對決的版本及官方圖。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.triple-pg.com/games/",
+          "status": 403
+        },
+        {
+          "url": "https://weblobby.triple-pg.com/",
+          "status": 503
+        }
+      ],
+      "accessEvidence": {
+        "directRequests": [
+          {
+            "url": "https://www.triple-pg.com/games/",
+            "status": 403,
+            "capturedAt": "2026-12-19T18:24:01+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html",
+            "redirects": [],
+            "visiblePage": [
+              "403 Forbidden",
+              "403 Forbidden"
+            ],
+            "responseSha256": "c39f5caee2e1e8d05c73af3c8f8dd1268c2b4db8b8b782a96cf85abb0ef5784f",
+            "responseCapture": "run-20261220-triple-catalog.body"
+          },
+          {
+            "url": "https://weblobby.triple-pg.com/",
+            "status": 503,
+            "capturedAt": "2026-12-19T18:25:02+00:00",
+            "method": "curl.exe public GET",
+            "contentType": "text/html; charset=UTF-8",
+            "redirects": [],
+            "visiblePage": [
+              "Games are temporarily unavailable for maintenance. Please try again later."
+            ],
+            "responseSha256": "1111f7c46e91587efd5a171d5fa8e832578cbdcb09761d2f145852315cbbd964",
+            "responseCapture": "run-20261220-triple-lobby.body"
+          }
+        ],
+        "cloudStart": "Browser Use Cloud 回報未登入，未建立付費換 IP 工作階段。",
+        "regionalChecks": {
+          "US": {
+            "status": "untested",
+            "reason": "雲端工具在啟動前回報未登入。"
+          },
+          "JP": {
+            "status": "untested",
+            "reason": "尚未由站主手動切換日本桌面 IP。"
+          },
+          "KR": {
+            "status": "untested",
+            "reason": "尚未切換韓國出口。"
+          }
+        },
+        "recovery": "完成雲端瀏覽器登入後以美國出口重開 directRequests 中相同原廠網址並保存畫面。若仍受限，等待站主確認日本桌面 IP 已切換再重試；韓國出口在可用時依文件續查。"
+      }
     }
   ],
   "unmatchedQueueIds": [
@@ -94,5 +322,5 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "連續三筆出現查核卡點，依 README 換下一家。下一筆 Q06548。"
+  "skipNote": "本輪 Q06903、Q06904、Q06905 連續三筆原廠來源受限，轉下一家。"
 }
