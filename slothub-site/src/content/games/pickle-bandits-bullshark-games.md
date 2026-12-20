@@ -7,6 +7,8 @@ primaryType: "slots"
 subtypes: ["video-slots"]
 status: "draft"
 summary: "原廠玩法說明列出消除、神秘符號及倍數百搭。倍數百搭參與得獎後，其倍數會計入下一次消除。原廠規格表列出兩個 RTP 版本。"
+rtpVariants: [96.27, 94.33]
+rtpSourceType: "official"
 reels: "5"
 rows: 4
 volatilityOriginal: "3/5"
