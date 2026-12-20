@@ -166,10 +166,11 @@ for (const { slug, data } of published) {
   assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
   const dashboard = html.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)?.[0];
   assert.ok(dashboard, slug + ': missing spec dashboard');
-  assert.deepEqual([...dashboard.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label), ['波動度', '最高倍數', '買免費遊戲', '原廠試玩', '玩家回報率'], slug + ': spec dashboard labels');
+  assert.deepEqual([...dashboard.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label), ['波動度', '最高倍數', '買免費遊戲', intro ? '原廠遊戲介紹' : '原廠試玩', '玩家回報率'], slug + ': spec dashboard labels');
   assert.equal(html.includes('class="wave-version-note"'), new Set(data.rtpVariants ?? []).size > 1, slug + ': note must match this game’s distinct RTP variants');
-  const dashboardEntry = dashboard.match(/<a class="wave-demo-link" href="([^"]+)" target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩<\/a>/)?.[1];
-  assert.equal(dashboardEntry && decodeHTMLAttribute(dashboardEntry), directDemo || intro ? demo.url : undefined, slug + ': dashboard must link only to the verified official destination');
+  const dashboardEntry = dashboard.match(/<a class="wave-demo-link" href="([^"]+)" target="_blank" rel="nofollow noopener noreferrer">([^<]+)<\/a>/);
+  assert.equal(dashboardEntry && decodeHTMLAttribute(dashboardEntry[1]), directDemo || intro ? demo.url : undefined, slug + ': dashboard must link only to the verified official destination');
+  assert.equal(dashboardEntry?.[2], intro ? '前往原廠遊戲介紹頁' : directDemo ? '開啟原廠試玩' : undefined, slug + ': dashboard link label must match the verified destination');
   if (directDemo || intro) {
     const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
     assert.ok(hero.includes(label), slug + ': missing official entry label');
