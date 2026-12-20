@@ -786,6 +786,111 @@
           "status": 404
         }
       ]
+    },
+    {
+      "queueIds": [
+        "Q05769"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運8財富貓"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 公開目錄初始頁 HTTP 200，候選 Lucky 8 Fortune Cat 回 HTTP 404。缺原廠英文名或遊戲 ID，無法比對「幸運8財富貓」。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/lucky-8-fortune-cat"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "httpStatus": 200,
+          "sha256": "a30044478845e97234dec30ba4852624df3d968d24d3256405e7494d42f7ee84"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/lucky-8-fortune-cat",
+          "httpStatus": 404,
+          "sha256": "b5c3ce81c0225f72ac29f847df2f5606cdeb528019d9060473ca8bb663c18098"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q05770"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運掘金"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 公開目錄初始頁 HTTP 200，候選 Lucky Digger 回 HTTP 404。缺原廠英文名或遊戲 ID，無法比對「幸運掘金」。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/lucky-digger"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "httpStatus": 200,
+          "sha256": "a30044478845e97234dec30ba4852624df3d968d24d3256405e7494d42f7ee84"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/lucky-digger",
+          "httpStatus": 404,
+          "sha256": "bc25e29c1df8e3b428dbe7a8ca41a3d3552ec76f31a58f4b8bb2fe89b81535d2"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q05771"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "幸運掘金 幸運遊戲"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Blueprint 公開目錄初始頁 HTTP 200，候選 Lucky Digger Lucky Play 回 HTTP 404。缺原廠英文名或遊戲 ID，無法比對「幸運掘金 幸運遊戲」。",
+      "candidateSources": [
+        "https://blueprintgaming.com/games",
+        "https://blueprintgaming.com/games/lucky-digger-lucky-play"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://blueprintgaming.com/games",
+          "httpStatus": 200,
+          "sha256": "a30044478845e97234dec30ba4852624df3d968d24d3256405e7494d42f7ee84"
+        },
+        {
+          "url": "https://blueprintgaming.com/games/lucky-digger-lucky-play",
+          "httpStatus": 404,
+          "sha256": "52f561a83d459ba02193e2ff76f9f2dcf952f2e019f0ef9f8d5257629ea59f5b"
+        }
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -852,5 +957,5 @@
       ]
     }
   ],
-  "skipNote": "本輪 Q05766、Q05767、Q05768 連續三筆缺原廠單款身分或版本對照，轉下一家。"
+  "skipNote": "Q05769、Q05770、Q05771 連續三款缺少原廠正式名稱或遊戲 ID，本輪轉下一家。"
 }
