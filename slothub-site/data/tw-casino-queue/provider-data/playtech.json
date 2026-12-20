@@ -5,9 +5,11 @@
     "https://www.playtech.com/",
     "https://www.playtech.com/products/casino/",
     "https://www.playtech.com/products-sitemap.xml",
-    "https://www.playtech.com/post-sitemap.xml"
+    "https://www.playtech.com/post-sitemap.xml",
+    "https://www.playtech.com/marketplace/",
+    "https://api.marketplace.playtech.com/login"
   ],
-  "skipNote": "本輪 Q01781、Q01782、Q01783 連續三筆缺原廠單款身分或版本對照，轉下一家。",
+  "skipNote": "Q01784–Q01786 連續三筆無可確認的原廠單款資料，Marketplace 公開入口指向登入頁，本輪換下一家。",
   "games": [
     {
       "queueIds": [
@@ -580,6 +582,129 @@
         },
         {
           "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01784"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "午夜百搭"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "公開 Casino 目錄、產品與新聞 sitemap 均回 HTTP 200，未能核對 Midnight Wild 或午夜百搭對應的原廠識別碼。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/marketplace/",
+          "status": 200
+        },
+        {
+          "url": "https://api.marketplace.playtech.com/login",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01785"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "卡美洛之門"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "公開 Casino 目錄、產品與新聞 sitemap 均回 HTTP 200，未能核對 Camelot Gate 或卡美洛之門的單款資料。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/marketplace/",
+          "status": 200
+        },
+        {
+          "url": "https://api.marketplace.playtech.com/login",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01786"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "即時爆破 雷擊"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "公開 Casino 目錄、產品與新聞 sitemap 均回 HTTP 200。官方公告的 Lord of Lightning 屬其他系列，未能核對此款完整原廠名稱。",
+      "checkedAt": "2026-12-20",
+      "demoStatus": "not-verified",
+      "httpEvidence": [
+        {
+          "url": "https://www.playtech.com/products/casino/",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/products-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/post-sitemap.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.playtech.com/marketplace/",
+          "status": 200
+        },
+        {
+          "url": "https://api.marketplace.playtech.com/login",
           "status": 200
         }
       ]
