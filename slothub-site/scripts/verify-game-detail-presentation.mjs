@@ -3,9 +3,61 @@ import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decodeHTML, decodeHTMLAttribute } from 'entities';
+import { parse as parseHtml } from 'parse5';
 import { parse } from 'yaml';
 import { buildGameDetailPresentation, formatRecordedRtp, GAME_DETAIL_QUICK_KEYS } from '../src/lib/game-detail-presentation.mjs';
 import { buildFreeGameDisplay, formatCatalogFeature, formatCatalogGrid, formatCatalogMaxWin, formatCatalogVolatility, formatCatalogWinDescription } from '../src/lib/game-detail-display.mjs';
+
+const attr = (node, name) => node.attrs?.find((attribute) => attribute.name === name)?.value;
+const hasClass = (node, name) => attr(node, 'class')?.split(/\s+/).includes(name);
+const descendants = (node, match) => (node?.childNodes ?? []).flatMap((child) => [
+  ...(match(child) ? [child] : []), ...descendants(child, match),
+]);
+const elementsWithClass = (node, name) => descendants(node, (child) => hasClass(child, name));
+const anchors = (node) => descendants(node, (child) => child.tagName === 'a');
+const linkLabel = (link) => descendants(link, (child) => child.nodeName === '#text')
+  .map((child) => child.value).join('').trim().replace(/\s*↗$/, '');
+const officialEntryLabels = new Set(['前往原廠免費試玩', '前往原廠遊戲介紹頁', '開啟原廠試玩']);
+
+function verifyOfficialEntries(doc, { slug, intro, directDemo, url, pilotLayout }) {
+  const hasEntry = intro || directDemo;
+  const label = intro ? '前往原廠遊戲介紹頁' : '前往原廠免費試玩';
+  const [hero, ...extraHeroes] = elementsWithClass(doc, 'game-thirty-read');
+  const [dashboard, ...extraDashboards] = elementsWithClass(doc, 'wave-specs');
+  assert.ok(hero && !extraHeroes.length, slug + ': expected one hero summary');
+  assert.ok(dashboard && !extraDashboards.length, slug + ': expected one spec dashboard');
+  const entries = elementsWithClass(hero, 'game-thirty-demo');
+  const modules = elementsWithClass(doc, 'game-demo-access');
+  const dashboardLinks = elementsWithClass(doc, 'wave-demo-link');
+  assert.equal(entries.length, Number(hasEntry), slug + ': unexpected hero entry count');
+  assert.equal(modules.length, Number(hasEntry && !pilotLayout), slug + ': unexpected demo module count');
+  assert.equal(dashboardLinks.length, Number(hasEntry), slug + ': unexpected dashboard entry count');
+
+  const allowedLinks = new Set();
+  function verifyLink(links, expectedLabel, placement) {
+    assert.equal(links.length, 1, slug + ': expected one official link in ' + placement);
+    const [link] = links;
+    assert.equal(link.tagName, 'a', slug + ': expected an anchor in ' + placement);
+    assert.equal(attr(link, 'href'), url, slug + ': wrong official URL in ' + placement);
+    assert.equal(attr(link, 'target'), '_blank', slug + ': official link must open in a new tab in ' + placement);
+    assert.equal(attr(link, 'rel'), 'nofollow noopener noreferrer', slug + ': wrong official link attributes in ' + placement);
+    assert.equal(linkLabel(link), expectedLabel, slug + ': wrong official label in ' + placement);
+    allowedLinks.add(link);
+  }
+
+  if (hasEntry) {
+    verifyLink(anchors(entries[0]), label, 'hero');
+    assert.ok(anchors(dashboard).includes(dashboardLinks[0]), slug + ': dashboard link is outside the specs');
+    verifyLink(dashboardLinks, intro ? label : '開啟原廠試玩', 'spec dashboard');
+    if (!pilotLayout) verifyLink(anchors(modules[0]), label, 'standard demo module');
+  }
+  for (const link of anchors(doc)) {
+    if (officialEntryLabels.has(linkLabel(link))) {
+      assert.ok(allowedLinks.has(link), slug + ': redundant official CTA outside its designated section');
+    }
+  }
+}
+
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
 const distGamesDirectory = fileURLToPath(new URL('../dist/games/', import.meta.url));
@@ -162,24 +214,11 @@ for (const { slug, data } of published) {
   for (const section of [hero, quick, ledger]) {
     assert.doesNotMatch(section ?? '', /<dd[^>]*>\s*(?:原廠未公布|官方目錄未公布|<\/dd>)|缺值不等於不支援/, slug + ': empty cell leaked');
   }
-  assert.equal(hero.includes('class="game-thirty-demo"'), directDemo || intro, slug + ': unexpected hero entry');
-  assert.equal(html.includes('class="game-demo-access"'), !data.pilotLayout && (directDemo || intro), slug + ': unexpected demo module');
+  verifyOfficialEntries(parseHtml(html), { slug, intro, directDemo, url: demo?.url, pilotLayout: data.pilotLayout });
   const dashboard = html.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)?.[0];
   assert.ok(dashboard, slug + ': missing spec dashboard');
   assert.deepEqual([...dashboard.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label), ['波動度', '最高倍數', '買免費遊戲', intro ? '原廠遊戲介紹' : '原廠試玩', '玩家回報率'], slug + ': spec dashboard labels');
   assert.equal(html.includes('class="wave-version-note"'), new Set(data.rtpVariants ?? []).size > 1, slug + ': note must match this game’s distinct RTP variants');
-  const dashboardEntry = dashboard.match(/<a class="wave-demo-link" href="([^"]+)" target="_blank" rel="nofollow noopener noreferrer">([^<]+)<\/a>/);
-  assert.equal(dashboardEntry ? decodeHTMLAttribute(dashboardEntry[1]) : undefined, directDemo || intro ? demo.url : undefined, slug + ': dashboard must link only to the verified official destination');
-  assert.equal(dashboardEntry?.[2], intro ? '前往原廠遊戲介紹頁' : directDemo ? '開啟原廠試玩' : undefined, slug + ': dashboard link label must match the verified destination');
-  if (directDemo || intro) {
-    const label = directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁';
-    assert.ok(hero.includes(label), slug + ': missing official entry label');
-    assert.ok(hero.includes('href="' + demo.url.replaceAll('&', '&amp;') + '"'), slug + ': wrong official entry URL');
-  }
-  if (data.pilotLayout) {
-    const entryLinks = html.match(/<a\b[^>]*>\s*(?:前往原廠免費試玩|前往原廠遊戲介紹頁)(?:\s*↗)?\s*<\/a>/g) ?? [];
-    assert.equal(entryLinks.length, directDemo || intro ? 1 : 0, slug + ': official entry must appear only in the hero');
-  }
   assert.doesNotMatch(html, /official\s+field\s+label/i, `${slug}: internal field label leaked`);
   assert.doesNotMatch(html, /原廠未公布免費遊戲規則。|官方目錄未列出免費遊戲規則。/, `${slug}: obsolete free-game fallback leaked`);
   const freeGameRow = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
