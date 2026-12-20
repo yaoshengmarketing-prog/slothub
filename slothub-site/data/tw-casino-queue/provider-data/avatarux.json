@@ -2739,5 +2739,35 @@
       }
     ]
   },
-  "skipNote": "Q03216、Q03217、Q03218 連續三款 source-geo-blocked，本輪切換遊戲商。"
+  "skipNote": "Q03216、Q03217、Q03218 連續三款 source-geo-blocked，本輪切換遊戲商。",
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "免費桌面 Chrome",
+    "observations": [
+      {
+        "url": "https://avatarux.com/games/",
+        "httpStatus": 200,
+        "detail": "桌面瀏覽器可讀，共 118 個官方遊戲連結。curl 直連遇 Cloudflare HTTP 403。"
+      },
+      {
+        "httpStatus": 200,
+        "detail": "桌面瀏覽器可讀 piggy-pop-grand-affair-2、blondes-beers、diamond-dez、electro-cubes、electric-rush、donkey-the-goats、pop-ogold 的單款頁，含 RTP、上市日期、Videoslot 分類和遊戲介紹。"
+      },
+      {
+        "httpStatus": 200,
+        "detail": "抽查 avatarux.com 的官方上傳圖片，直連 GET 回 image/png。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q03213",
+      "Q03214",
+      "Q03215",
+      "Q03216",
+      "Q03217",
+      "Q03218",
+      "Q03219"
+    ],
+    "nextCheck": "逐筆核對原廠單款入口、名稱、Game ID、版本及圖片，另外確認 Demo 狀態。"
+  }
 }

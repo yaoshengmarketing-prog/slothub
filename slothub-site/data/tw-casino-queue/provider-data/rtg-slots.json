@@ -591,5 +591,57 @@
       "Q06407"
     ],
     "nextCheck": "原廠公開目錄恢復可讀後，逐筆核對原廠單款入口、名稱、Game ID 與版本。"
+  },
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "原廠目錄資料介面",
+    "observations": [
+      {
+        "url": "https://catalog.rtgslots.com/api/games?limit=500",
+        "httpStatus": 200,
+        "detail": "application/json 共 71 款，含 name、machId、rtp、volatility、releaseDate、bellyArtImgUrl、lobbyIconUrl 及遊戲介紹。"
+      },
+      {
+        "url": "https://rtgslots.com/sitemap.xml",
+        "httpStatus": 200,
+        "detail": "列出 120 個遊戲頁。部分舊單款頁回 HTTP 200 但內文為空。"
+      },
+      {
+        "url": "https://rtgslots.com/games/",
+        "httpStatus": 403,
+        "detail": "網站的遊戲目錄仍受限。"
+      },
+      {
+        "url": "https://www.realtimegaming.com/portfolio/enchanted-garden-ii/",
+        "httpStatus": 200,
+        "detail": "舊版工作室官網的單款頁範例。"
+      },
+      {
+        "url": "https://marketing.rtgslots.com/",
+        "detail": "回報該官方主機的抽查圖片回 HTTP 200。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q06393",
+      "Q06396",
+      "Q06397",
+      "Q06398",
+      "Q06399",
+      "Q06400",
+      "Q06401",
+      "Q06402",
+      "Q06403",
+      "Q06404",
+      "Q06405",
+      "Q06406",
+      "Q06407",
+      "Q06408",
+      "Q06409",
+      "Q06410",
+      "Q06412",
+      "Q06413"
+    ],
+    "nextCheck": "逐筆核對原廠單款入口、名稱、Game ID、版本及圖片，另外確認 Demo 狀態。"
   }
 }

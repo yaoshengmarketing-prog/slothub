@@ -792,5 +792,115 @@
       "Q05699"
     ],
     "nextCheck": "原廠公開目錄恢復可讀後，逐筆核對原廠單款入口、名稱、Game ID 與版本。"
+  },
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "公開 Google 翻譯代理",
+    "observations": [
+      {
+        "url": "https://www.1x2network.com/product-category/1x2gaming/",
+        "httpStatus": 403,
+        "detail": "台灣直連顯示 Cloudflare 封鎖頁，官方圖直連也回 HTTP 403。"
+      },
+      {
+        "url": "https://www-1x2network-com.translate.goog/product-category/1x2gaming/?_x_tr_sl=en&_x_tr_tl=zh-TW&_x_tr_hl=zh-TW",
+        "httpStatus": 200,
+        "detail": "公開代理讀取第 1–7 頁，共 75 個官方遊戲連結。抽查單款頁包含 Game Details、RTP Variants、Volatility、Max Multiplier、Studio，官方圖經代理回 HTTP 200 image/png。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q05685",
+      "Q05687",
+      "Q05688",
+      "Q05689",
+      "Q05690",
+      "Q05691",
+      "Q05692",
+      "Q05693",
+      "Q05694",
+      "Q05695",
+      "Q05696",
+      "Q05697",
+      "Q05698",
+      "Q05699",
+      "Q05700",
+      "Q05701",
+      "Q05702",
+      "Q05703",
+      "Q05704",
+      "Q05705",
+      "Q05706",
+      "Q05707",
+      "Q05708"
+    ],
+    "candidateNote": "以下為名稱比對線索，單款身分與版本待收錄時核對。",
+    "candidates": {
+      "Q05685": {
+        "officialName": "Megablox Pyramids",
+        "matchConfidence": "medium"
+      },
+      "Q05687": {
+        "officialName": "Fields of Clover",
+        "matchConfidence": "medium"
+      },
+      "Q05688": {
+        "officialName": "Bull Dozer",
+        "matchConfidence": "medium"
+      },
+      "Q05692": {
+        "officialName": "Vampire Hunters",
+        "matchConfidence": "medium"
+      },
+      "Q05693": {
+        "officialName": "Phoenix Inferno",
+        "matchConfidence": "medium"
+      },
+      "Q05694": {
+        "officialName": "Smoking Hot Fruits Stacks",
+        "matchConfidence": "medium"
+      },
+      "Q05696": {
+        "officialName": "Faerie Nights",
+        "matchConfidence": "medium"
+      },
+      "Q05697": {
+        "officialName": "Space Christmas",
+        "matchConfidence": "medium"
+      },
+      "Q05699": {
+        "officialName": "Under the Waves",
+        "matchConfidence": "medium"
+      },
+      "Q05700": {
+        "officialName": "Lucky Streaks",
+        "matchConfidence": "medium"
+      },
+      "Q05702": {
+        "officialName": "Theseus Rises",
+        "matchConfidence": "medium"
+      },
+      "Q05703": {
+        "officialName": "Blood Rage",
+        "matchConfidence": "medium"
+      },
+      "Q05704": {
+        "officialName": "Stellar Ways",
+        "matchConfidence": "medium"
+      },
+      "Q05706": {
+        "officialName": "Battle Maidens: Cleopatra",
+        "matchConfidence": "medium"
+      },
+      "Q05707": {
+        "officialName": "Whisker Jones",
+        "matchConfidence": "medium"
+      },
+      "Q05708": {
+        "officialName": "Book Of Merlin",
+        "matchConfidence": "medium"
+      }
+    },
+    "nextCheck": "逐筆核對原廠單款入口、名稱、Game ID、版本及圖片，另外確認 Demo 狀態。"
   }
 }

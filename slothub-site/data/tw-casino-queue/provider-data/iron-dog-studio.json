@@ -813,5 +813,123 @@
       "Q06111"
     ],
     "nextCheck": "原廠公開目錄恢復可讀後，逐筆核對原廠單款入口、名稱、Game ID 與版本。"
+  },
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "公開 Google 翻譯代理",
+    "observations": [
+      {
+        "url": "https://www.1x2network.com/product-category/iron-dog-studio/",
+        "httpStatus": 403,
+        "detail": "台灣直連顯示 Cloudflare 封鎖頁，官方圖直連也回 HTTP 403。"
+      },
+      {
+        "url": "https://www-1x2network-com.translate.goog/product-category/iron-dog-studio/?_x_tr_sl=en&_x_tr_tl=zh-TW&_x_tr_hl=zh-TW",
+        "httpStatus": 200,
+        "detail": "公開代理讀取第 1–15 頁，共 177 個官方遊戲連結。抽查單款頁包含 Game Details、RTP Variants、Volatility、Max Multiplier、Studio，官方圖經代理回 HTTP 200 image/png。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q05671",
+      "Q06100",
+      "Q06101",
+      "Q06102",
+      "Q06103",
+      "Q06104",
+      "Q06105",
+      "Q06106",
+      "Q06107",
+      "Q06108",
+      "Q06109",
+      "Q06110",
+      "Q06111",
+      "Q06112",
+      "Q06113",
+      "Q06114",
+      "Q06115",
+      "Q06116",
+      "Q06117",
+      "Q06118",
+      "Q06119",
+      "Q06120"
+    ],
+    "candidateNote": "以下為名稱比對線索，單款身分與版本待收錄時核對。",
+    "candidates": {
+      "Q05671": {
+        "officialName": "Arriba Heat Salsa Wilds",
+        "matchConfidence": "medium"
+      },
+      "Q06101": {
+        "officialName": "Dr Jekyll Mr Hyde",
+        "matchConfidence": "medium"
+      },
+      "Q06102": {
+        "officialName": "Bacon Banker",
+        "matchConfidence": "medium"
+      },
+      "Q06103": {
+        "officialName": "Astro Newts Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06104": {
+        "officialName": "Solar Nova",
+        "matchConfidence": "medium"
+      },
+      "Q06105": {
+        "officialName": "Gifts of Ostara",
+        "matchConfidence": "medium"
+      },
+      "Q06106": {
+        "officialName": "Gods of Olympus III Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06109": {
+        "officialName": "Book of Baal",
+        "matchConfidence": "medium"
+      },
+      "Q06110": {
+        "officialName": "Rainbow Wilds",
+        "matchConfidence": "medium"
+      },
+      "Q06111": {
+        "officialName": "Rainbow Wilds Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06112": {
+        "officialName": "Vegas Hotspots",
+        "matchConfidence": "medium"
+      },
+      "Q06114": {
+        "officialName": "Rock the Reels Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06115": {
+        "officialName": "Moirai Blaze",
+        "matchConfidence": "medium"
+      },
+      "Q06116": {
+        "officialName": "Rum and Raiders",
+        "matchConfidence": "medium"
+      },
+      "Q06117": {
+        "officialName": "Fruity Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06118": {
+        "officialName": "The Choice Is Yours Megaways",
+        "matchConfidence": "medium"
+      },
+      "Q06119": {
+        "officialName": "Mr Porky Banker Cash Stash",
+        "matchConfidence": "medium"
+      },
+      "Q06120": {
+        "officialName": "Pirate Kingdom Megaways",
+        "matchConfidence": "low",
+        "matchNote": "Megaways 版本待確認。"
+      }
+    },
+    "nextCheck": "逐筆核對原廠單款入口、名稱、Game ID、版本及圖片，另外確認 Demo 狀態。"
   }
 }

@@ -322,5 +322,67 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "本輪 Q06903、Q06904、Q06905 連續三筆原廠來源受限，轉下一家。"
+  "skipNote": "本輪 Q06903、Q06904、Q06905 連續三筆原廠來源受限，轉下一家。",
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "原廠目錄直連",
+    "observations": [
+      {
+        "url": "https://www.triple-pg.com/games/",
+        "httpStatus": 200,
+        "detail": "直接 GET 取得目錄，回報可見 100 張遊戲卡片，含官方名稱與 500×500 圖片。2026-12-19 18:24 UTC 的舊紀錄為 HTTP 403。"
+      },
+      {
+        "httpStatus": 200,
+        "detail": "抽查官方卡圖回傳 image/jpeg 或 image/png。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q06545",
+      "Q06546",
+      "Q06547",
+      "Q06548",
+      "Q06549",
+      "Q06903",
+      "Q06904",
+      "Q06905"
+    ],
+    "candidateNote": "以下為名稱比對線索，單款身分與版本待收錄時核對。",
+    "candidates": {
+      "Q06545": {
+        "officialName": "TPG 777",
+        "matchConfidence": "medium"
+      },
+      "Q06546": {
+        "officialName": "Raging Buffalo",
+        "matchConfidence": "medium"
+      },
+      "Q06547": {
+        "officialName": "Golden Stone Age",
+        "matchConfidence": "medium"
+      },
+      "Q06548": {
+        "officialName": "Rise of Thunder",
+        "matchConfidence": "medium"
+      },
+      "Q06549": {
+        "officialName": "Knight Gambit",
+        "matchConfidence": "medium"
+      },
+      "Q06903": {
+        "officialName": "Lucky 7",
+        "matchConfidence": "medium"
+      },
+      "Q06904": {
+        "officialName": "Lucky Toad",
+        "matchConfidence": "medium"
+      },
+      "Q06905": {
+        "officialName": "Wild West Glory",
+        "matchConfidence": "medium"
+      }
+    },
+    "nextCheck": "逐筆核對官方名稱、卡圖、Game ID 與版本，包含 TPG 777 的同名辨識及 Rise of Thunder 的各版本。"
+  }
 }

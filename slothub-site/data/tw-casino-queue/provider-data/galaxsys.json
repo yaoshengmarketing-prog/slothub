@@ -938,5 +938,50 @@
       "JP",
       "KR"
     ]
+  },
+  "freeAccess20261220": {
+    "checkedAt": "2026-12-20",
+    "evidenceSource": "採用本次任務提供的台灣連線實測紀錄（box Hinet Taipei、MSI Hinet Taipei）。",
+    "route": "免費桌面 Chrome",
+    "observations": [
+      {
+        "url": "https://galaxsys.co/games/",
+        "httpStatus": 200,
+        "detail": "桌面瀏覽器可讀 79 個官方遊戲連結及分類標籤，包含 Cascading Slot、Multiline、Bingo-Lottery Games、Scratch Games。curl 直連遇 Cloudflare HTTP 403。"
+      },
+      {
+        "detail": "部分單款頁間歇出現 Cloudflare 驗證頁。"
+      }
+    ],
+    "releasedQueueIds": [
+      "Q02674",
+      "Q02675",
+      "Q02676",
+      "Q02718",
+      "Q02719",
+      "Q02720",
+      "Q02721",
+      "Q02722",
+      "Q02723",
+      "Q02724",
+      "Q02725",
+      "Q02726",
+      "Q02727",
+      "Q02728",
+      "Q02729",
+      "Q02730",
+      "Q02731",
+      "Q02732",
+      "Q02733",
+      "Q02734",
+      "Q02735",
+      "Q02736",
+      "Q02737",
+      "Q02738",
+      "Q02739",
+      "Q02740",
+      "Q02741"
+    ],
+    "nextCheck": "逐筆確認原廠單款頁、遊戲類型、名稱、Game ID 與版本，按各款的實際結果處理間歇性驗證頁。"
   }
 }
