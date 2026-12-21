@@ -316,6 +316,111 @@
           "status": 200
         }
       ]
+    },
+    {
+      "queueIds": [
+        "Q06039"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "現金破壞者"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Fugaso 目錄 HTTP 200 未核實「現金破壞者」。候選 Cash Buster 回 HTTP 200，但頁面只有推薦遊戲，無單款標題或遊戲資料。",
+      "candidateSources": [
+        "https://fugaso.com/games/",
+        "https://fugaso.com/game/cash-buster"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "httpStatus": 200,
+          "sha256": "dcea26d630c72211f2054c3a2c716c4f49d017db9cb0583558ee7125ab3ba31c"
+        },
+        {
+          "url": "https://fugaso.com/game/cash-buster",
+          "httpStatus": 200,
+          "sha256": "8f3af0a1ca497974913b38a63d0b8ff28af05a120689ad098a7fbe272d2ecb26"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06040"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "甜蜜翻糖"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Fugaso 目錄 HTTP 200 未核實「甜蜜翻糖」。候選 Sweet Fondant 回 HTTP 200，但頁面只有推薦遊戲，無單款標題或遊戲資料。",
+      "candidateSources": [
+        "https://fugaso.com/games/",
+        "https://fugaso.com/game/sweet-fondant"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "httpStatus": 200,
+          "sha256": "dcea26d630c72211f2054c3a2c716c4f49d017db9cb0583558ee7125ab3ba31c"
+        },
+        {
+          "url": "https://fugaso.com/game/sweet-fondant",
+          "httpStatus": 200,
+          "sha256": "a2732d4c6d4412cf98f2b4e4ea8b088ce5e040c099d057d117689f7782020540"
+        }
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06044"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "維加斯明星：奔跑獲勝"
+      ],
+      "matchConfidence": "low",
+      "checkedAt": "2026-12-21",
+      "demoStatus": "not-verified",
+      "matchNote": "Fugaso 目錄 HTTP 200 未核實「維加斯明星：奔跑獲勝」。候選 Vegas Stars: Running Wins 回 HTTP 200，但頁面只有推薦遊戲，無單款標題或遊戲資料。",
+      "candidateSources": [
+        "https://fugaso.com/games/",
+        "https://fugaso.com/game/vegas-stars-running-wins"
+      ],
+      "httpEvidence": [
+        {
+          "url": "https://fugaso.com/games/",
+          "httpStatus": 200,
+          "sha256": "dcea26d630c72211f2054c3a2c716c4f49d017db9cb0583558ee7125ab3ba31c"
+        },
+        {
+          "url": "https://fugaso.com/game/vegas-stars-running-wins",
+          "httpStatus": 200,
+          "sha256": "289c53099feb1f716b95b62db8d1f49818b9e675a4e1b186c3c5da674c036233"
+        }
+      ]
     }
   ],
   "unmatchedQueueIds": [
@@ -374,5 +479,5 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "本輪 Q05676、Q06037、Q06038 連續三筆缺原廠單款身分或版本對照，轉下一家。"
+  "skipNote": "Q06039、Q06040、Q06044 連續三款缺少原廠正式名稱或遊戲 ID，本輪轉下一家。"
 }
