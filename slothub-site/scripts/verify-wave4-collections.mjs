@@ -5,8 +5,9 @@ import { parse as htmlParse } from 'parse5';
 import { parse as yamlParse } from 'yaml';
 import { checkBuiltHtml } from './built-ban-check.mjs';
 import { rankTaiwanHotGames } from '../src/lib/tw-hot-games.ts';
-import { hasCoreData, hasLocalCover, hasOfficialDemo, numberText, recordedMechanism, VOLATILITY_LABELS } from '../src/lib/wave3-game-data.mjs';
+import { hasCoreData, hasLocalCover, numberText, recordedMechanism, VOLATILITY_LABELS } from '../src/lib/wave3-game-data.mjs';
 import { collectionMemberships, familyName, fillCopy } from '../src/lib/wave4-collections.mjs';
+import { formatCatalogVolatility } from '../src/lib/game-detail-display.mjs';
 import { resolveMatchups, VS_MATCHUPS, vsPath } from '../src/lib/vs-matchups.mjs';
 
 const fromSite = (path) => new URL('../' + path, import.meta.url);
@@ -63,7 +64,8 @@ for (const seed of ['storm-of-seth', 'mahjong-ways', 'gates-of-olympus', 'sweet-
 }
 const mechanism = (game) => ['pay-anywhere', 'cluster-pays', 'scatter'].includes(recordedMechanism(game));
 const groups = {
-  'official-demo': covered.filter(hasOfficialDemo),
+  'official-demo': covered.filter(({ demo }) => demo?.accessType === 'direct-demo' &&
+    demo.status === 'available' && Boolean(demo.url?.trim())),
   'bonus-buy': covered.filter((game) => game.bonusBuy === true),
   'pay-anywhere': covered.filter(mechanism),
   'popular-series': families.flat().sort(order),
@@ -72,6 +74,16 @@ const slugs = Object.keys(copy.collections);
 const pathFor = (slug) => copy.index.path + slug + '/';
 assert.deepEqual(slugs, Object.keys(groups));
 const implementation = collectionMemberships(games.map((game) => bySlug.get(game.slug) ?? game), cover);
+const demoFixture = (slug, demo) => ({ slug, name: slug, provider: 'test', hotRank: 0, status: 'published', demo });
+const direct = { status: 'available', accessType: 'direct-demo', url: 'https://example.org/demo' };
+assert.deepEqual(collectionMemberships([
+  demoFixture('verified', direct),
+  demoFixture('intro', { ...direct, accessType: 'official-game-page' }),
+  demoFixture('restricted', { ...direct, status: 'access-restricted' }),
+  demoFixture('unverified', { ...direct, status: 'not-verified' }),
+  demoFixture('missing-url', { ...direct, url: undefined }),
+  demoFixture('blank-url', { ...direct, url: '  ' }),
+], () => true)['official-demo'].map(({ slug }) => slug), ['verified']);
 for (const slug of slugs) {
   assert.ok(groups[slug].length, slug);
   assert.deepEqual(implementation[slug].map((game) => game.slug), groups[slug].map((game) => game.slug), slug);
@@ -141,6 +153,18 @@ const text = (node, omitRecords = false) => node.nodeName === '#text' ? node.val
 const linkTargets = (node) => tags(node, 'a').map((link) => attr(link, 'href'));
 const meta = (node, name) => attr(byAttr(node, 'name', name)[0], 'content');
 const gamePath = (slug) => '/games/' + slug + '/';
+for (const slug of ['gold-digger', 'storm-of-seth', '20-hot-super-fruits']) {
+  const game = bySlug.get(slug);
+  const directDemo = slug === '20-hot-super-fruits';
+  const doc = htmlParse(await read('dist' + gamePath(slug) + 'index.html'));
+  const card = byAttr(doc, 'class', 'wave-demo-link')[0];
+  const secondary = tags(doc, 'a').find((link) => link !== card && attr(link, 'href') === game.demo.url &&
+    text(link).includes(directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁'));
+  assert.equal(attr(card, 'href'), game.demo.url, slug);
+  assert.ok(secondary, slug + ' secondary official link');
+  assert.equal(text(card).trim(), directDemo ? '開啟原廠試玩' : '前往原廠遊戲介紹頁', slug);
+  assert.equal(groups['official-demo'].some((member) => member.slug === slug), directDemo, slug);
+}
 const pages = {};
 const uniqueTitles = new Set();
 const uniqueDescriptions = new Set();
@@ -281,13 +305,19 @@ for (const slug of [null, ...slugs]) {
   assert.deepEqual(payload.g.map(({ w, h, ...game }) => {
     assert.ok(w > 0 && h > 0, game.s);
     return game;
-  }), groups[slug].map((game) => ({
-    s: game.slug, n: game.name, p: game.provider, i: game.image.src,
-    ...(game.rtp > 0 ? { r: game.rtp } : {}),
-    ...(game.volatilityNormalized ? { v: game.volatilityNormalized } : {}),
-    ...(game.maxWinMultiplier > 0 ? { m: game.maxWinMultiplier } : {}),
-    o: game.hotRank, c: hasCoreData(game),
-  })));
+  }), groups[slug].map((game) => {
+    const v = game.volatilityNormalized ?? game.volatility;
+    const vl = v ? undefined : formatCatalogVolatility(game.volatilityOriginal);
+    return {
+      s: game.slug, n: game.name, p: game.provider, i: game.image.src,
+      ...(game.rtp > 0 ? { r: game.rtp } : {}),
+      ...(v ? { v } : {}),
+      ...(vl ? { vl } : {}),
+      ...(game.volatilitySourceType === 'industry' && (v || vl) ? { vi: true } : {}),
+      ...(game.maxWinMultiplier > 0 ? { m: game.maxWinMultiplier } : {}),
+      o: game.hotRank, c: hasCoreData(game),
+    };
+  }));
   const names = Object.fromEntries(groups[slug].map(({ provider }) => [provider, providerNames.get(provider)]));
   assert.deepEqual(payload.p, names);
   assert.deepEqual(payload.f, familyCount ? families.map((members) =>
@@ -303,7 +333,10 @@ for (const slug of [null, ...slugs]) {
     const spec = (field) => text(byAttr(card, 'data-w4-metric', field)[0]);
     assert.equal(spec('maxWin'), game.maxWinMultiplier > 0 ? numberText(game.maxWinMultiplier) + ' ' + copy.card.multiplierUnit : copy.filters.unknown);
     assert.equal(spec('returnRate'), game.rtp > 0 ? numberText(game.rtp) + '%' : copy.filters.unknown);
-    assert.equal(spec('volatility'), VOLATILITY_LABELS[game.volatilityNormalized] ?? copy.filters.unknown);
+    const volatility = VOLATILITY_LABELS[game.volatilityNormalized ?? game.volatility] ?? formatCatalogVolatility(game.volatilityOriginal);
+    assert.equal(spec('volatility'), volatility ?? copy.filters.unknown);
+    assert.equal(attr(marked(card, 'data-w4-volatility-source')[0], 'hidden') === undefined,
+      Boolean(volatility && game.volatilitySourceType === 'industry'));
   }
   checkList(schemas, 'ItemList', 'url', visible.slice(0, 24).map((game) => game.name), visible.slice(0, 24).map((game) => gamePath(game.slug)));
 

@@ -14,6 +14,7 @@ bonusFeatures: [fifteen tumbles can unlock the full top row, four Scatters grant
 gameId: "vs20procountx"
 rtp: 96
 rtpSourceType: official
+maxWinMultiplier: 10000
 image: { src: /assets/games/wisdom-of-athena-1000-pragmatic-play.png, alt: Pragmatic Play 官方 Wisdom of Athena 1000 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Wisdom-Of-Athena-1000_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published

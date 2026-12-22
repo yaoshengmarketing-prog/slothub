@@ -6,6 +6,6 @@ export function formatCollectionSpecs(game: CollectionGame) {
   return {
     maxWin: game.m === undefined ? filters.unknown : `${numberText(game.m)} ${card.multiplierUnit}`,
     returnRate: game.r === undefined ? filters.unknown : `${numberText(game.r)}%`,
-    volatility: game.v ? VOLATILITY_LABELS[game.v] : filters.unknown,
+    volatility: (game.v && VOLATILITY_LABELS[game.v]) ?? game.vl ?? filters.unknown,
   };
 }

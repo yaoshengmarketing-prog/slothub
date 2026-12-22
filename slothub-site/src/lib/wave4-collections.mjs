@@ -1,4 +1,4 @@
-import { hasCoreData, hasOfficialDemo, recordedMechanism } from './wave3-game-data.mjs';
+import { hasCoreData, recordedMechanism } from './wave3-game-data.mjs';
 
 export const GAME_BATCH = 24;
 export const GAME_REVEAL_THRESHOLD = 36;
@@ -60,6 +60,11 @@ export function seriesComponents(published, hasCover) {
   return families.sort((a, b) => b.length - a.length || a[0].hotRank - b[0].hotRank || compareHot(a[0], b[0]));
 }
 
+/** @param {{ demo?: { status: string, url?: string, accessType?: string } }} game */
+function hasVerifiedDirectDemo({ demo }) {
+  return Boolean(demo?.status === 'available' && demo.accessType === 'direct-demo' && demo.url?.trim());
+}
+
 /** @template {{ slug: string, status: string, provider: string, seriesId?: string, relatedGames?: string[], demo?: { status: string, url?: string, accessType?: string }, bonusBuy?: boolean, winMechanism?: string, paylines?: string }} Game
  * @param {Game[]} games
  * @param {(game: Game) => boolean} hasCover
@@ -69,7 +74,7 @@ export function collectionMemberships(games, hasCover) {
   const covered = published.filter(hasCover).sort(compareHot);
   const families = seriesComponents(published, hasCover);
   return {
-    'official-demo': covered.filter(hasOfficialDemo),
+    'official-demo': covered.filter(hasVerifiedDirectDemo),
     'bonus-buy': covered.filter((game) => game.bonusBuy === true),
     'pay-anywhere': covered.filter((game) => ['pay-anywhere', 'cluster-pays', 'scatter'].includes(recordedMechanism(game))),
     'popular-series': families.flat().sort(compareHot),

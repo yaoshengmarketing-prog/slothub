@@ -9,13 +9,11 @@ interface Props {
   officialDemoUrl?: string;
 }
 const { game, officialDemoUrl } = Astro.props;
-const industryOriginalVolatility = game.volatilitySourceType === 'industry' && !(game.volatilityNormalized ?? game.volatility)
-  ? formatCatalogVolatility(game.volatilityOriginal)
-  : undefined;
+const linksToIntroduction = officialDemoUrl && game.demo?.accessType === 'official-game-page';
 const scale = ['low', 'medium', 'medium-high', 'high', 'very-high'];
 const volatility = game.volatilityNormalized ?? game.volatility;
 const level = volatility ? scale.indexOf(volatility) + 1 : 0;
-const originalVolatility = game.volatilitySourceType === 'official' ? formatCatalogVolatility(game.volatilityOriginal) : undefined;
+const originalVolatility = formatCatalogVolatility(game.volatilityOriginal);
 const maxWin = game.maxWinMultiplier === undefined ? undefined : waveMultiplierLabel(game.maxWinMultiplier);
 const canBuy = game.bonusBuy === true || game.features.includes('bonus-buy');
 const restricted = game.demo?.status === 'login-required' || game.demo?.status === 'access-restricted';
@@ -26,17 +24,13 @@ const rtp = game.rtpSourceType === 'unpublished' ? undefined : multi
   : waveRtpLabel(game.rtp ?? variants[0]);
 ---
 <dl class="wave-specs" aria-label="遊戲規格一覽">
-  {industryOriginalVolatility
-    ? <div><dt>波動度</dt><dd>{industryOriginalVolatility}<small class="source-note">原廠未公布，參考業界資料</small></dd></div>
-    :
   <div>
     <dt>波動度</dt>
     <dd class:list={{ 'wave-unknown': !level && !originalVolatility }}>
-      {level && volatility ? `${volatilityLabels[volatility]}波動` : originalVolatility ?? (game.volatilitySourceType === 'unpublished' ? '原廠未公開' : '未公開')}{level > 0 && game.volatilitySourceType === 'industry' && <small class="source-note">原廠未公布，參考業界資料</small>}
+      {level && volatility ? `${volatilityLabels[volatility]}波動` : originalVolatility ?? (game.volatilitySourceType === 'unpublished' ? '原廠未公開' : '未公開')}{(level > 0 || originalVolatility) && game.volatilitySourceType === 'industry' && <small class="source-note">原廠未公布，參考業界資料</small>}
       {level > 0 && <span class="wave-volatility" aria-hidden="true">{scale.map((_, index) => <i class:list={{ 'is-filled': index < level }}></i>)}</span>}
     </dd>
   </div>
-  }
   <div>
     <dt>最高倍數</dt>
     <dd class:list={{ 'wave-unknown': !maxWin }}>{maxWin ? <span class="wave-multiplier">{maxWin}</span> : '未公開'}</dd>
@@ -46,10 +40,9 @@ const rtp = game.rtpSourceType === 'unpublished' ? undefined : multi
     <dd class:list={{ 'wave-unknown': !canBuy && game.bonusBuy !== false }}>{canBuy ? '可直接購買' : game.bonusBuy === false ? '不能購買' : '未公開'}</dd>
   </div>
   <div>
-    <dt>原廠試玩</dt>
+    <dt>{linksToIntroduction ? '原廠遊戲介紹' : '原廠試玩'}</dt>
     <dd class:list={{ 'wave-unknown': !officialDemoUrl && !restricted }}>
-      {officialDemoUrl ? <a class="wave-demo-link" href={officialDemoUrl} target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩</a> : restricted ? '未提供原廠試玩' : '未公開'}
-      {officialDemoUrl && game.demo?.accessType === 'official-game-page' && <small>前往原廠遊戲介紹頁</small>}
+      {officialDemoUrl ? <a class="wave-demo-link" href={officialDemoUrl} target="_blank" rel="nofollow noopener noreferrer">{linksToIntroduction ? '前往原廠遊戲介紹頁' : '開啟原廠試玩'}</a> : restricted ? '未提供原廠試玩' : '未公開'}
     </dd>
   </div>
   <div>

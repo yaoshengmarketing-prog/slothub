@@ -3,6 +3,7 @@ import { collectionMemberships, familyName, fillCopy, tally } from './wave4-coll
 import { collectionPath, collectionSlugs, type CollectionSlug } from './wave4-paths';
 import { collections } from './wave4-copy.json';
 import { hasCoreData, VOLATILITY_LABELS } from './wave3-game-data.mjs';
+import { formatCatalogVolatility } from './game-detail-display.mjs';
 
 export type Volatility = keyof typeof VOLATILITY_LABELS;
 
@@ -15,6 +16,8 @@ export type CollectionGame = {
   h: number;
   r?: number;
   v?: Volatility;
+  vl?: string;
+  vi?: true;
   m?: number;
   o: number;
   c: boolean;
@@ -76,9 +79,12 @@ export async function packCollection(
   const providers = Object.fromEntries(games.map(({ provider, providerName }) => [provider, providerName]));
   const cards = await Promise.all(games.map(async (game) => {
     const { src, width, height } = await waveCover(game);
+    const volatility = game.volatilityNormalized ?? game.volatility;
+    const sourceLabel = volatility ? undefined : formatCatalogVolatility(game.volatilityOriginal);
     return {
       s: game.slug, n: game.name, p: game.provider, i: src, w: width, h: height,
-      r: recordedNumber(game.rtp), v: game.volatilityNormalized, m: recordedNumber(game.maxWinMultiplier),
+      r: recordedNumber(game.rtp), v: volatility, vl: sourceLabel, m: recordedNumber(game.maxWinMultiplier),
+      ...(game.volatilitySourceType === 'industry' && (volatility || sourceLabel) ? { vi: true as const } : {}),
       o: game.hotRank, c: hasCoreData(game),
     };
   }));

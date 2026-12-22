@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { formatCatalogVolatility } from '../src/lib/game-detail-display.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -135,9 +136,9 @@ for (const item of index) {
     const expectedRtp = rtp.valueCount <= 2 ? `已收錄 RTP｜${rtp.values.map(formatRecordedRtp).join('／')}`
       : `已收錄 ${rtp.valueCount} 個 RTP 數值`;
     assert.equal(rowText.includes(expectedRtp.replace(/\s+/g, '')), rtp.hasRecordedValues, `${game.slug}: Provider row recorded RTP output mismatch`);
-    if (item.providerSlug === 'jili-games' && game.volatilityOriginal?.trim()) {
-      const volatility = `原廠波動：${game.volatilityOriginal}`;
-      assert.ok(rowText.includes(volatility.replace(/\s+/g, '')), `${game.slug}: JILI row official volatility missing`);
+    const volatility = formatCatalogVolatility(game.volatilityOriginal);
+    if (item.providerSlug === 'jili-games' && volatility) {
+      assert.ok(rowText.includes(`原廠波動：${volatility}`.replace(/\s+/g, '')), `${game.slug}: JILI row official volatility missing`);
     }
     assert.doesNotMatch(rowText, /尚未收錄RTP數值|波動標示未取得|RTP尚未核實/, `${game.slug}: card contains a missing-data placeholder`);
     assert.equal(rowText.includes('最高倍數'), game.maxWinMultiplier !== undefined, `${game.slug}: max win visibility mismatch`);
