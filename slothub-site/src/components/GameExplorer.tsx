@@ -218,9 +218,8 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
     {state.primaryType && primaryTypes.length === 1 && <div className="active-context">目前類型：<b>{primaryTypeLabels[state.primaryType] ?? state.primaryType}</b></div>}
     {!urlState && <a className="explorer-share-link" href={gamesIndexUrl(handoffState)}>{hasFilters ? '在完整遊戲庫開啟這組條件 →' : '前往完整遊戲庫 →'}</a>}
     <div className="game-grid">{shown.map((game) => {
-      const industryVolatility = game.volatilitySourceType === 'industry' && !game.volatilityNormalized
-        ? formatCatalogVolatility(game.volatilityOriginal)
-        : undefined;
+      const volatility = (game.volatilityNormalized && volatilityLabels[game.volatilityNormalized])
+        || formatCatalogVolatility(game.volatilityOriginal);
       const rtp = buildRecordedRtpPresentation(game);
       const metrics = [
         rtp.hasRecordedValues ? { label: '已收錄 RTP', value: <div className="card-recorded-rtp">
@@ -230,9 +229,8 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
           {rtpRuleActive && rtp.hasPrimary && <span className="rtp-primary-basis">主要值：<b>{formatRecordedRtp(rtp.primary)}</b>{game.rtpSourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</span>}
           <span className="rtp-usage-note">{RTP_USAGE_NOTE}</span>
         </div> } : undefined,
-        game.volatilityNormalized ? { label: '波動度', value: <>{volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> } : undefined,
+        volatility ? { label: '波動度', value: <>{volatility}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> } : undefined,
         game.maxWinMultiplier !== undefined ? { label: '最高倍數', value: formatMultiplier(game.maxWinMultiplier) } : undefined,
-        industryVolatility ? { label: '波動度', value: <>{industryVolatility}<small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small></> } : undefined,
       ].filter(Boolean) as { label: string; value: ReactNode; note?: string }[];
       return <article className="game-card" key={game.slug}><a className="game-art" href={game.url} aria-label={`查看 ${game.name}`} onClick={flushPendingQuery}>{game.image ? <img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} loading="lazy" /> : <b>{game.name.slice(0, 1)}</b>}<small>{game.providerName}</small></a><div className="game-card-body"><p>{game.providerName}</p><h3><a href={game.url} onClick={flushPendingQuery}>{game.name}</a>{game.displayNameZhHant && <small>{game.originalName}</small>}</h3>{metrics.length > 0 && <dl className="game-metrics">{metrics.map((metric) => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}{metric.note && <small>{metric.note}</small>}</dd></div>)}</dl>}{game.mechanismLabel && <div className="game-mechanism"><span>賠付機制</span><b>{game.mechanismLabel}</b></div>}<div className="wave-card-actions"><FavoriteToggle slug={game.slug} /><button className={compare.selected.includes(game.slug) ? 'compare-add active' : 'compare-add'} onClick={() => compare.toggle(game.slug)} disabled={!compare.selected.includes(game.slug) && compare.selected.length >= 3}>{compare.selected.includes(game.slug) ? '✓ 已加入比較' : '＋ 加入比較'}</button></div></div></article>;
     })}</div>

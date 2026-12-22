@@ -5,6 +5,7 @@ import { gameUrl } from '../lib/urls';
 import { formatCollectionSpecs } from '../lib/wave4-specs';
 import { card } from '../lib/wave4-copy.json';
 import { fillCopy } from '../lib/wave4-collections.mjs';
+import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 
 interface Props { game: CollectionGame; providerName: string; eager?: boolean }
 const { game, providerName, eager = false } = Astro.props;
@@ -18,7 +19,13 @@ const metrics = formatCollectionSpecs(game);
   <div class="w4-game-body">
     <div class="w4-game-title"><a href={href} data-w4-name data-w4-record>{game.n}</a><p data-w4-provider-name data-w4-record>{providerName}</p></div>
     <dl class="w4-specs">
-      {Object.entries(metrics).map(([key, value]) => <div><dt>{card[key as keyof typeof metrics]}</dt><dd data-w4-metric={key} data-w4-record>{value}</dd></div>)}
+      {Object.entries(metrics).map(([key, value]) => <div>
+        <dt>{card[key as keyof typeof metrics]}</dt>
+        <dd>
+          <span data-w4-metric={key} data-w4-record>{value}</span>
+          {key === 'volatility' && <small data-w4-volatility-source data-w4-record class:list={{ 'metric-source-note': game.vi }} hidden={!game.vi}>{INDUSTRY_SOURCE_NOTE}</small>}
+        </dd>
+      </div>)}
     </dl>
     <div class="w4-game-actions">
       <FavoriteButton slug={game.s} addLabel={card.favoriteAdd} removeLabel={card.favoriteRemove} compact />

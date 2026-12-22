@@ -46,6 +46,9 @@ export function setupCollection(root: HTMLElement) {
     for (const [key, value] of Object.entries(formatCollectionSpecs(game))) {
       result.querySelector(`[data-w4-metric="${key}"]`)!.textContent = value;
     }
+    const volatilitySource = result.querySelector<HTMLElement>('[data-w4-volatility-source]')!;
+    volatilitySource.hidden = !game.vi;
+    volatilitySource.classList.toggle('metric-source-note', Boolean(game.vi));
     const heart = result.querySelector<HTMLButtonElement>('[data-favorite-slug]')!;
     const selected = saved.has(game.s);
     const label = selected ? card.favoriteRemove : card.favoriteAdd;

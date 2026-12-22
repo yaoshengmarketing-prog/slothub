@@ -67,7 +67,10 @@ const rtp = stats.quick.rtp.values.filter((value: number) => value > 0).map(form
 const grid = stats.full.reels || stats.full.rows ? compareGridLabel(stats.full.reels, stats.full.rows) : undefined;
 const volatilityKey = stats.quick.volatility.value;
 const normalizedVolatility = volatilityKey && volatilityLabels[volatilityKey];
-const volatility = [...new Set([normalizedVolatility, stats.quick.volatility.original].filter(Boolean))].join('／');
+const sourceVolatility = stats.quick.volatility.original;
+const volatility = sourceVolatility === `${normalizedVolatility}波動`
+  ? sourceVolatility
+  : [...new Set([normalizedVolatility, sourceVolatility].filter(Boolean))].join('／');
 const metrics = [
   { label: '回報率（RTP）', shortLabel: 'RTP', metric: describeMetric(rtp, data.rtpSourceType ?? data.metricOrigin?.rtp) },
   { label: '波動度', shortLabel: '波動度', metric: describeMetric(volatility, data.volatilitySourceType ?? data.metricOrigin?.volatility) },

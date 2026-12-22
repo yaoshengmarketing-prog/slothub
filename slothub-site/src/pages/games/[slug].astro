@@ -88,6 +88,9 @@ const volatilityIndustry = entry.data.volatilitySourceType === 'industry';
 const rtpUnpublished = entry.data.rtpSourceType === 'unpublished';
 const unpublishedLabel = '原廠未公開';
 const originalVolatility = presentation.quick.volatility.original;
+const volatilitySourceLabel = volatilityIndustry ? '業界波動度標示'
+  : isCatalogOverlap ? '官方目錄波動度'
+  : entry.data.volatilitySourceType === 'official' ? '原廠波動度' : '來源波動度標示';
 const maxWin = presentation.quick.maxWin.value !== undefined
   ? formatMultiplier(presentation.quick.maxWin.value)
   : presentation.quick.maxWin.original;
@@ -141,7 +144,7 @@ const quickStats = [
     label: '統一波動度',
     value: volatility,
     note: originalVolatility
-      ? `${isCatalogOverlap ? '官方目錄標示' : '原廠標示'}：${originalVolatility}`
+      ? `${volatilitySourceLabel}：${originalVolatility}`
       : '不由玩家回報率、題材或短期試玩結果推測。',
     guidePlacement: 'core-volatility' as const,
   },
@@ -171,7 +174,7 @@ const betRangeAmount = minBet !== undefined && maxBet !== undefined
   : undefined;
 const betRange = betRangeAmount && [presentation.full.betCurrency, betRangeAmount].filter(Boolean).join(' ');
 const fullSpecs = [
-  { label: isCatalogOverlap ? '官方目錄波動度' : '原廠波動度', value: presentation.full.volatilityOriginal, guidePlacement: 'full-volatility' as const },
+  { label: volatilitySourceLabel, value: presentation.full.volatilityOriginal, industry: volatilityIndustry, guidePlacement: 'full-volatility' as const },
   { label: 'Slot Hub 統一波動度', value: volatility ?? (entry.data.volatilitySourceType === 'unpublished' ? unpublishedLabel : undefined), industry: volatilityIndustry, note: volatility ? '編輯統一顯示，不是產業共同量表。' : undefined },
   { label: '盤面', value: gridDisplay },
   { label: isCatalogOverlap ? '官方目錄賠付說明' : '原廠賠付說明', value: presentation.full.originalWinDescription ?? winCountDisplay },
@@ -184,11 +187,6 @@ const fullSpecs = [
   { label: '遊戲入口', value: officialDemo ? demoAccessLabel : undefined, note: officialDemo && `核對 ${formatDate(officialDemo.checkedAt)}。` },
 ] satisfies { label: string; value?: string; note?: string; industry?: boolean; guidePlacement?: GameDetailFieldPlacement }[];
 const recordedFullSpecs = fullSpecs.filter((spec) => spec.value?.trim());
-
-if (volatilityIndustry) {
-  const sourceVolatilitySpec = recordedFullSpecs.find((spec) => spec.guidePlacement === 'full-volatility');
-  if (sourceVolatilitySpec) Object.assign(sourceVolatilitySpec, { label: '業界波動度標示', industry: true });
-}
 
 const volatilityGuides = originalVolatility ? [] : (knowledgePresentation.fieldGuides['full-volatility'] ?? []);
 const relatedGuides = [

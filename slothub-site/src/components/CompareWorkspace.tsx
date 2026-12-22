@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import type { GameCatalogItem as Game } from '../lib/game-catalog';
 import { buildRecordedRtpPresentation, formatRecordedRtp, RTP_MISSING, RTP_PRIMARY_NOTE, RTP_USAGE_NOTE } from '../lib/game-detail-presentation.mjs';
 import { featureLabels, volatilityLabels, winMechanismLabels } from '../lib/taxonomy';
+import { formatCatalogVolatility } from '../lib/game-detail-display.mjs';
 import {
   COMPARE_MISSING, COMPARE_NORMALIZED_MISSING, COMPARE_ORIGINAL_MISSING,
   bonusBuyLabel, compareGridLabel, compareWinCountLabel, formatCompareDate,
@@ -69,9 +70,10 @@ function RtpValue({ game }: { game: Game }) {
 }
 
 function VolatilityValue({ game, normalized = false }: { game: Game; normalized?: boolean }) {
-  if (!normalized) return game.volatilityOriginal ? <>{game.volatilityOriginal}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> : COMPARE_ORIGINAL_MISSING;
-  if (game.volatilityNormalized) return <>{volatilityLabels[game.volatilityNormalized] ?? game.volatilityNormalized}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</>;
-  return game.volatilityOriginal ? COMPARE_NORMALIZED_MISSING : COMPARE_MISSING;
+  const original = formatCatalogVolatility(game.volatilityOriginal);
+  const value = normalized ? (game.volatilityNormalized && volatilityLabels[game.volatilityNormalized]) : original;
+  if (value) return <>{value}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</>;
+  return normalized ? (original ? COMPARE_NORMALIZED_MISSING : COMPARE_MISSING) : COMPARE_ORIGINAL_MISSING;
 }
 
 function MaxWinValue({ game, original = false }: { game: Game; original?: boolean }) {

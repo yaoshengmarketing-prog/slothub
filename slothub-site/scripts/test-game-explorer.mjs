@@ -37,6 +37,8 @@ assertExactFilter({ provider: 'pragmatic-play' }, (game) => game.provider === 'p
 assertExactFilter({ mechanism: 'pay-anywhere' }, (game) => game.winMechanism === 'pay-anywhere', 'Mechanism filtering must return every and only matching Game');
 assertExactFilter({ provider: 'relax-gaming' }, (game) => game.provider === 'relax-gaming', 'Provider filtering must remain data-derived');
 assertExactFilter({ mechanism: 'megaways' }, (game) => game.winMechanism === 'megaways', 'Megaways filtering must remain data-derived');
+assert.ok(filterAndSortGames(games, state({ volatility: 'very-high' }))
+  .some(({ slug }) => slug === 'doggie-star-simpleplay'), 'Doggie Star must appear in the 極高 filter');
 const cascadingGames = filterAndSortGames(games, state({ features: ['cascading'] }));
 assert.deepEqual(cascadingGames.map((game) => game.slug).sort(), expectedSlugs((game) => game.features.includes('cascading')), 'Cascading Explorer must return every and only structurally tagged Game');
 assert.ok(!cascadingGames.some((game) => game.slug === 'super-ace'), 'Super Ace must not appear in the Cascading Explorer result');
