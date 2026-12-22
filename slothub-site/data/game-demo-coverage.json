@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2125,
+  "gameCount": 2127,
   "providerCount": 374,
   "sourcePageCount": 4390,
   "counts": {
     "access-restricted": 7,
     "available": 1136,
-    "not-verified": 982
+    "not-verified": 984
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -56531,6 +56531,36 @@
         }
       ],
       "evidence": "Official product page and artwork identified the game. Exact playable demo rendering has not been verified."
+    },
+    {
+      "slug": "indianas-quest-evoplay",
+      "name": "Indiana’s Quest",
+      "provider": "evoplay",
+      "status": "not-verified",
+      "checkedAt": "2026-12-19",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://evoplay.games/game/indianas-quest/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The first-party product page identifies this game and artwork. Playable demo rendering was not verified."
+    },
+    {
+      "slug": "jelly-boom-evoplay",
+      "name": "Jelly Boom",
+      "provider": "evoplay",
+      "status": "not-verified",
+      "checkedAt": "2026-12-19",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://evoplay.games/game/jelly-boom/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "The first-party product page identifies this game and artwork. Playable demo rendering was not verified."
     }
   ]
 }
