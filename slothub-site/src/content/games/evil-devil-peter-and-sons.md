@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠列出 6×7 盤面及組合計獎。功能包含免費旋轉、倍數和重轉。"
+summary: "原廠玩法說明列出 6 個轉軸，每軸可有 2 至 7 個符號。功能包含免費旋轉、倍數和重轉。"
 releaseDate: "2024-09-15"
 rtp: 96.09
 rtpSourceType: "official"
