@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { basename, join } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decodeHTML, decodeHTMLAttribute } from 'entities';
 import { parse as parseHtml } from 'parse5';
@@ -61,12 +61,13 @@ function verifyOfficialEntries(doc, { slug, intro, directDemo, url, pilotLayout 
 
 const gamesDirectory = fileURLToPath(new URL('../src/content/games/', import.meta.url));
 const distGamesDirectory = fileURLToPath(new URL('../dist/games/', import.meta.url));
-const files = (await readdir(gamesDirectory)).filter((file) => file.endsWith('.md')).sort();
+const files = (await readdir(gamesDirectory, { recursive: true })).filter((file) => /\.mdx?$/.test(file)).sort();
 const records = await Promise.all(files.map(async (file) => {
   const raw = await readFile(join(gamesDirectory, file), 'utf8');
   const frontmatter = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
   assert.ok(frontmatter, `${file}: missing frontmatter`);
-  return { slug: basename(file, '.md'), data: parse(frontmatter) };
+  const data = parse(frontmatter);
+  return { slug: data.slug ?? file.replaceAll('\\', '/').replace(/(?:\/index)?\.mdx?$/, ''), data };
 }));
 const published = records.filter((record) => record.data.status === 'published');
 const gameLinkKey = (url) => {
@@ -146,7 +147,24 @@ assert.equal(formatCatalogGrid('six tumbling reels; official release also descri
 for (const [input, label] of [
   ['highly volatile', '高波動'], ['High Volatility', '高波動'], ['HIGH', '高波動'],
   ['LOW-MED', '低至中波動'], ['low-medium', '低至中波動'], ['Session Volatility: Medium', '中波動'],
+  ['Extremely High', '極高波動'], ['Extremely high', '極高波動'], ['top end volatility', '極高波動'],
+  ['Mid to High', '中高波動'], ['MED LOW', '低至中波動'], ['Mid Low', '低至中波動'],
+  ['MED MED', '中波動'], ['LOW HIGH', '低至高波動'], ['INSANE（34.53）', '極高波動（34.53）'],
+  ['Extreme (10)', '極高波動（10）'], ['3.56（1–5）', '3.56（1 至 5）'],
+  ['14.10', '14.10'], ['★★☆☆☆', '★★☆☆☆'],
+  ['Olympus / Hades (more volatile)', '奧林帕斯模式／黑帝斯模式（波動較高）'],
+  ['Low→Med/High', '低波動至中／高波動'], ['Low→Ultra', '低波動至極高波動'],
+  ['-', undefined], ['unrecognized wording', undefined],
 ]) assert.equal(formatCatalogVolatility(input), label);
+for (const { slug, data } of records) {
+  if (data.volatilityOriginal === undefined || data.volatilityOriginal === '-') continue;
+  assert.ok(formatCatalogVolatility(data.volatilityOriginal), `${slug}: unmapped volatilityOriginal "${data.volatilityOriginal}"`);
+}
+const doggie = published.find(({ slug }) => slug === 'doggie-star-simpleplay');
+assert.equal(doggie?.data.volatilitySourceType, 'official');
+assert.equal(buildGameDetailPresentation(doggie.data).quick.volatility.value, 'very-high');
+const doggieHtml = await readFile(join(distGamesDirectory, doggie.slug, 'index.html'), 'utf8');
+assert.match(doggieHtml, /<dt>波動度<\/dt>\s*<dd[^>]*>\s*極高波動/);
 for (const [input, label] of [
   ['TUMBLE FEATURE', '連鎖消除'], ['progressive global multiplier', '累進全域倍數'],
   ['Free Game', '免費遊戲'], ['Free Spin', '免費旋轉'], ['Free Spins Feature', '免費旋轉'],

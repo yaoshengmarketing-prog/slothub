@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { buildProviderHubProjection } from '../../lib/provider-hub.mjs';
 import { buildRecordedRtpPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
+import { formatCatalogVolatility } from '../../lib/game-detail-display.mjs';
 import { gameUrl, gamesIndexUrl, providerUrl } from '../../lib/urls';
 import { itemList } from '../../lib/structured-data';
 import { featureLabels, providerRoleLabels, winMechanismLabels } from '../../lib/taxonomy';
@@ -79,7 +80,8 @@ const cardDetails = (game: ProviderGame) => {
   if (maxWinMultiplier !== undefined) details.push(`最高倍數 ${multiplierFormat.format(maxWinMultiplier)}×`);
   if (winMechanism && winMechanism !== 'other') details.push(winMechanismLabels[winMechanism]);
   if (release) details.push(`上市日期 ${release}`);
-  if (isJili && volatilityOriginal?.trim()) details.push(`原廠波動：${volatilityOriginal}`);
+  const sourceVolatility = isJili ? formatCatalogVolatility(volatilityOriginal) : undefined;
+  if (sourceVolatility) details.push(`原廠波動：${sourceVolatility}`);
   return details;
 };
 const schema = {

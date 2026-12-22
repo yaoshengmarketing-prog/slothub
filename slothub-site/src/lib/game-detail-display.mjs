@@ -71,11 +71,23 @@ export function cleanCatalogValue(value) {
 const volatilityLevels = {
   low: '低', med: '中', mid: '中', medium: '中', high: '高', 'very high': '極高',
   'super high': '極高', 'high high': '極高', extreme: '極高', extremely: '極高',
+  'extremely high': '極高', 'top end': '極高', insane: '極高',
   'very low': '極低', 'super low': '極低',
   'low med': '低至中', 'low medium': '低至中', 'medium low': '低至中', 'low to medium': '低至中',
-  'mid high': '中高', 'med high': '中高', 'medium high': '中高', 'medium to high': '中高',
+  'med low': '低至中', 'mid low': '低至中', 'med med': '中', 'low high': '低至高',
+  'mid high': '中高', 'med high': '中高', 'medium high': '中高', 'medium to high': '中高', 'mid to high': '中高',
   'high medium': '中高', 'high med': '中高', 'high super high': '高至極高',
 };
+
+const volatilitySourceNotes = new Map([
+  ['official marketing copy: volatile / high volatility thrill ride; no structured volatility stat', '原廠宣傳文案形容為高波動，未列正式分級'],
+  ['official game copy: high / extreme volatility; no common structured scale', '原廠文案形容為高波動／極高波動，未列統一量表'],
+  ['official launch release: highly volatile', '原廠發行公告形容為高波動'],
+  ['official source conflict: current product page medium volatility; launch release high volatility', '原廠產品頁標示中波動，發行公告形容為高波動'],
+  ['olympus / hades (more volatile)', '奧林帕斯模式／黑帝斯模式（波動較高）'],
+  ['low→med/high', '低波動至中／高波動'],
+  ['low→ultra', '低波動至極高波動'],
+]);
 
 export function formatCatalogVolatility(value) {
   const text = cleanCatalogValue(value);
@@ -89,6 +101,16 @@ export function formatCatalogVolatility(value) {
   if (Object.hasOwn(volatilityLevels, level)) return `${volatilityLevels[level]}波動`;
   if (key === 'highly volatile') return '高波動';
   if (key === 'switchable') return '可切換波動度';
+
+  if (/^\d+(?:\.\d+)?$/.test(text)) return text;
+  if (/^[★☆]+$/.test(text)) return text;
+  const scoreRange = text.match(/^(\d+(?:\.\d+)?)\s*[(（](\d+)\s*[-–]\s*(\d+)[)）]$/);
+  if (scoreRange) return `${scoreRange[1]}（${scoreRange[2]} 至 ${scoreRange[3]}）`;
+  const levelWithScore = text.match(/^([a-z ]+?)\s*[(（](\d+(?:\.\d+)?)[)）]$/i);
+  if (levelWithScore) {
+    const label = formatCatalogVolatility(levelWithScore[1]);
+    if (label) return `${label}（${levelWithScore[2]}）`;
+  }
 
   const rating = text.match(/^(\d+(?:\.\d+)?)\s*(?:\/|of|out of)\s*(\d+)\s*(?:\(([^)]+)\))?$/i);
   if (rating) {
@@ -114,7 +136,13 @@ export function formatCatalogVolatility(value) {
   if (key === '3.1; historical official description: low volatility') return '3.1；原廠早期說明為低波動';
   if (key === 'volatilityrating: high / volatility: 10') return '高波動／原廠另列波動度 10';
   if (key === 'high (olympus) / very high (hades)') return '高波動（奧林帕斯）／極高波動（黑帝斯）';
-  return undefined;
+  const conflictingSources = text.match(/^secondary sources conflict:\s*(.+)$/i);
+  if (conflictingSources) {
+    const labels = conflictingSources[1].split(';').map((source) =>
+      formatCatalogVolatility(source.replace(/\s*\([^()]+\)\s*$/, '')));
+    if (labels.length > 1 && labels.every(Boolean)) return `業界資料標示不一：${labels.join('／')}`;
+  }
+  return volatilitySourceNotes.get(key);
 }
 
 const countNumber = (value) => value.replace(/[, ]/g, '').replace(/\B(?=(\d{3})+(?!\d))/g, ',');

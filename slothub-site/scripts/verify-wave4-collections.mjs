@@ -7,6 +7,7 @@ import { checkBuiltHtml } from './built-ban-check.mjs';
 import { rankTaiwanHotGames } from '../src/lib/tw-hot-games.ts';
 import { hasCoreData, hasLocalCover, numberText, recordedMechanism, VOLATILITY_LABELS } from '../src/lib/wave3-game-data.mjs';
 import { collectionMemberships, familyName, fillCopy } from '../src/lib/wave4-collections.mjs';
+import { formatCatalogVolatility } from '../src/lib/game-detail-display.mjs';
 import { resolveMatchups, VS_MATCHUPS, vsPath } from '../src/lib/vs-matchups.mjs';
 
 const fromSite = (path) => new URL('../' + path, import.meta.url);
@@ -304,13 +305,19 @@ for (const slug of [null, ...slugs]) {
   assert.deepEqual(payload.g.map(({ w, h, ...game }) => {
     assert.ok(w > 0 && h > 0, game.s);
     return game;
-  }), groups[slug].map((game) => ({
-    s: game.slug, n: game.name, p: game.provider, i: game.image.src,
-    ...(game.rtp > 0 ? { r: game.rtp } : {}),
-    ...(game.volatilityNormalized ? { v: game.volatilityNormalized } : {}),
-    ...(game.maxWinMultiplier > 0 ? { m: game.maxWinMultiplier } : {}),
-    o: game.hotRank, c: hasCoreData(game),
-  })));
+  }), groups[slug].map((game) => {
+    const v = game.volatilityNormalized ?? game.volatility;
+    const vl = v ? undefined : formatCatalogVolatility(game.volatilityOriginal);
+    return {
+      s: game.slug, n: game.name, p: game.provider, i: game.image.src,
+      ...(game.rtp > 0 ? { r: game.rtp } : {}),
+      ...(v ? { v } : {}),
+      ...(vl ? { vl } : {}),
+      ...(game.volatilitySourceType === 'industry' && (v || vl) ? { vi: true } : {}),
+      ...(game.maxWinMultiplier > 0 ? { m: game.maxWinMultiplier } : {}),
+      o: game.hotRank, c: hasCoreData(game),
+    };
+  }));
   const names = Object.fromEntries(groups[slug].map(({ provider }) => [provider, providerNames.get(provider)]));
   assert.deepEqual(payload.p, names);
   assert.deepEqual(payload.f, familyCount ? families.map((members) =>
@@ -326,7 +333,10 @@ for (const slug of [null, ...slugs]) {
     const spec = (field) => text(byAttr(card, 'data-w4-metric', field)[0]);
     assert.equal(spec('maxWin'), game.maxWinMultiplier > 0 ? numberText(game.maxWinMultiplier) + ' ' + copy.card.multiplierUnit : copy.filters.unknown);
     assert.equal(spec('returnRate'), game.rtp > 0 ? numberText(game.rtp) + '%' : copy.filters.unknown);
-    assert.equal(spec('volatility'), VOLATILITY_LABELS[game.volatilityNormalized] ?? copy.filters.unknown);
+    const volatility = VOLATILITY_LABELS[game.volatilityNormalized ?? game.volatility] ?? formatCatalogVolatility(game.volatilityOriginal);
+    assert.equal(spec('volatility'), volatility ?? copy.filters.unknown);
+    assert.equal(attr(marked(card, 'data-w4-volatility-source')[0], 'hidden') === undefined,
+      Boolean(volatility && game.volatilitySourceType === 'industry'));
   }
   checkList(schemas, 'ItemList', 'url', visible.slice(0, 24).map((game) => game.name), visible.slice(0, 24).map((game) => gamePath(game.slug)));
 
