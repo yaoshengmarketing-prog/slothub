@@ -2,13 +2,13 @@
   "version": 2,
   "generatedAt": "2026-12-14T06:30:36.039Z",
   "checkedAt": "2026-12-11",
-  "gameCount": 2133,
+  "gameCount": 2135,
   "providerCount": 374,
   "sourcePageCount": 4390,
   "counts": {
     "access-restricted": 7,
     "available": 1136,
-    "not-verified": 990
+    "not-verified": 992
   },
   "rules": {
     "owner": "Each Game record owns its public demo state; this report is operational QA only.",
@@ -56651,6 +56651,36 @@
         }
       ],
       "evidence": "The original provider’s game page and exact game ID were verified. The playable demo was not verified."
+    },
+    {
+      "slug": "ninjaz-vs-narcos-kalamba-games",
+      "name": "Ninjaz vs Narcos",
+      "provider": "kalamba-games",
+      "status": "not-verified",
+      "checkedAt": "2026-12-19",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://kalambagames.com/ninjaz-vs-narcos/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official product page, exact game ID, and artwork were confirmed. Playable demo rendering was not verified."
+    },
+    {
+      "slug": "ramses-blitz-hold-and-win-kalamba-games",
+      "name": "Ramses Blitz Hold and Win",
+      "provider": "kalamba-games",
+      "status": "not-verified",
+      "checkedAt": "2026-12-19",
+      "iframeStatus": "not-tested",
+      "inspectedUrls": [
+        {
+          "requestedUrl": "https://kalambagames.com/ramses-blitz-hold-and-win/",
+          "httpStatus": 200
+        }
+      ],
+      "evidence": "Official product page, exact game ID, and artwork were confirmed. Playable demo rendering was not verified."
     }
   ]
 }
