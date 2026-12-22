@@ -12,10 +12,11 @@ rtpSourceType: "official"
 volatilityOriginal: "Very high"
 volatilitySourceType: "official"
 gameId: "tk-s1-g33"
-source: {"label": "Thunderkick 官方單款與功能頁", "url": "https://www.thunderkick.com/games/beat-the-beast-quetzalcoatls-trial/", "checkedAt": "2026-12-19"}
+source: {"label": "Thunderkick 官方單款與功能頁", "url": "https://www.thunderkick.com/games/beat-the-beast-quetzalcoatls-trial/", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/beat-the-beast-quetzalcoatls-trial-thunderkick.jpg", "alt": "Beat the Beast: Quetzalcoatl's Trial 原廠作品圖", "sourceUrl": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_qezalcoatl.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-22"
+updatedAt: "2026-12-22"
+maxWinMultiplier: 5555
 reels: "5"
 ---

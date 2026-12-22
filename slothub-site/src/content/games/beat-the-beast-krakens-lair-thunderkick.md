@@ -12,10 +12,11 @@ rtpSourceType: "official"
 volatilityOriginal: "Very high"
 volatilitySourceType: "official"
 gameId: "tk-s1-g30"
-source: {"label": "Thunderkick 官方單款與功能頁", "url": "https://www.thunderkick.com/games/beat-the-beast-krakens-lair/", "checkedAt": "2026-12-19"}
+source: {"label": "Thunderkick 官方單款與功能頁", "url": "https://www.thunderkick.com/games/beat-the-beast-krakens-lair/", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/beat-the-beast-krakens-lair-thunderkick.jpg", "alt": "Beat the Beast: Kraken’s Lair 原廠作品圖", "sourceUrl": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_kraken.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-22"
+updatedAt: "2026-12-22"
+maxWinMultiplier: 7777
 reels: "5"
 ---
