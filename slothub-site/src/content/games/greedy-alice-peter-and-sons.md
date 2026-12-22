@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠列出 6×5 盤面與 Scatter 計獎，並提供獎勵模式。"
+summary: "原廠列出 6×5 盤面，採全盤計獎（Scatter Pays），並提供獎勵模式。"
 releaseDate: "2025-04-03"
 rtp: 96.18
 rtpSourceType: "official"

@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠列出 6×5 盤面及 8 Scatter 計獎，為貪婪愛麗絲的續作。"
+summary: "本作是貪婪愛麗絲的續作。6×5 盤面上任意位置出現至少 8 個相同符號，即可形成得獎組合。"
 releaseDate: "2026-07-23"
 rtp: 96.42
 rtpSourceType: "official"
