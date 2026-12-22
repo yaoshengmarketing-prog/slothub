@@ -12,12 +12,13 @@ rtp: 96.49
 rtpSourceType: "official"
 volatilityOriginal: "High"
 volatilitySourceType: "official"
-source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/haunted-hospital", "checkedAt": "2026-12-19"}
+source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/haunted-hospital", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/haunted-hospital-wazdan.webp", "alt": "Haunted Hospital 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/HauntedHospital_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-22"
+updatedAt: "2026-12-22"
 releaseDate: "2017-05-02"
+maxWinMultiplier: 820
 ---
 
 ## 原廠玩法

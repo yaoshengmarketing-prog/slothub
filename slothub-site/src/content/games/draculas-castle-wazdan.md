@@ -12,12 +12,13 @@ rtp: 96.56
 rtpSourceType: "official"
 volatilityOriginal: "High"
 volatilitySourceType: "official"
-source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/draculas-castle", "checkedAt": "2026-12-19"}
+source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/draculas-castle", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/draculas-castle-wazdan.webp", "alt": "Dracula's Castle 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/DraculasCastle_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-22"
+updatedAt: "2026-12-22"
 releaseDate: "2017-12-27"
+maxWinMultiplier: 1000
 ---
 
 ## 原廠玩法
