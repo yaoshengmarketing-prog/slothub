@@ -9,6 +9,7 @@ interface Props {
   officialDemoUrl?: string;
 }
 const { game, officialDemoUrl } = Astro.props;
+const linksToIntroduction = officialDemoUrl && game.demo?.accessType === 'official-game-page';
 const industryOriginalVolatility = game.volatilitySourceType === 'industry' && !(game.volatilityNormalized ?? game.volatility)
   ? formatCatalogVolatility(game.volatilityOriginal)
   : undefined;
@@ -46,10 +47,9 @@ const rtp = game.rtpSourceType === 'unpublished' ? undefined : multi
     <dd class:list={{ 'wave-unknown': !canBuy && game.bonusBuy !== false }}>{canBuy ? '可直接購買' : game.bonusBuy === false ? '不能購買' : '未公開'}</dd>
   </div>
   <div>
-    <dt>原廠試玩</dt>
+    <dt>{linksToIntroduction ? '原廠遊戲介紹' : '原廠試玩'}</dt>
     <dd class:list={{ 'wave-unknown': !officialDemoUrl && !restricted }}>
-      {officialDemoUrl ? <a class="wave-demo-link" href={officialDemoUrl} target="_blank" rel="nofollow noopener noreferrer">開啟原廠試玩</a> : restricted ? '未提供原廠試玩' : '未公開'}
-      {officialDemoUrl && game.demo?.accessType === 'official-game-page' && <small>前往原廠遊戲介紹頁</small>}
+      {officialDemoUrl ? <a class="wave-demo-link" href={officialDemoUrl} target="_blank" rel="nofollow noopener noreferrer">{linksToIntroduction ? '前往原廠遊戲介紹頁' : '開啟原廠試玩'}</a> : restricted ? '未提供原廠試玩' : '未公開'}
     </dd>
   </div>
   <div>

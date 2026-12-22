@@ -5,7 +5,7 @@ import { parse as htmlParse } from 'parse5';
 import { parse as yamlParse } from 'yaml';
 import { checkBuiltHtml } from './built-ban-check.mjs';
 import { rankTaiwanHotGames } from '../src/lib/tw-hot-games.ts';
-import { hasCoreData, hasLocalCover, hasOfficialDemo, numberText, recordedMechanism, VOLATILITY_LABELS } from '../src/lib/wave3-game-data.mjs';
+import { hasCoreData, hasLocalCover, numberText, recordedMechanism, VOLATILITY_LABELS } from '../src/lib/wave3-game-data.mjs';
 import { collectionMemberships, familyName, fillCopy } from '../src/lib/wave4-collections.mjs';
 import { resolveMatchups, VS_MATCHUPS, vsPath } from '../src/lib/vs-matchups.mjs';
 
@@ -63,7 +63,8 @@ for (const seed of ['storm-of-seth', 'mahjong-ways', 'gates-of-olympus', 'sweet-
 }
 const mechanism = (game) => ['pay-anywhere', 'cluster-pays', 'scatter'].includes(recordedMechanism(game));
 const groups = {
-  'official-demo': covered.filter(hasOfficialDemo),
+  'official-demo': covered.filter(({ demo }) => demo?.accessType === 'direct-demo' &&
+    demo.status === 'available' && Boolean(demo.url?.trim())),
   'bonus-buy': covered.filter((game) => game.bonusBuy === true),
   'pay-anywhere': covered.filter(mechanism),
   'popular-series': families.flat().sort(order),
@@ -72,6 +73,16 @@ const slugs = Object.keys(copy.collections);
 const pathFor = (slug) => copy.index.path + slug + '/';
 assert.deepEqual(slugs, Object.keys(groups));
 const implementation = collectionMemberships(games.map((game) => bySlug.get(game.slug) ?? game), cover);
+const demoFixture = (slug, demo) => ({ slug, name: slug, provider: 'test', hotRank: 0, status: 'published', demo });
+const direct = { status: 'available', accessType: 'direct-demo', url: 'https://example.org/demo' };
+assert.deepEqual(collectionMemberships([
+  demoFixture('verified', direct),
+  demoFixture('intro', { ...direct, accessType: 'official-game-page' }),
+  demoFixture('restricted', { ...direct, status: 'access-restricted' }),
+  demoFixture('unverified', { ...direct, status: 'not-verified' }),
+  demoFixture('missing-url', { ...direct, url: undefined }),
+  demoFixture('blank-url', { ...direct, url: '  ' }),
+], () => true)['official-demo'].map(({ slug }) => slug), ['verified']);
 for (const slug of slugs) {
   assert.ok(groups[slug].length, slug);
   assert.deepEqual(implementation[slug].map((game) => game.slug), groups[slug].map((game) => game.slug), slug);
@@ -141,6 +152,18 @@ const text = (node, omitRecords = false) => node.nodeName === '#text' ? node.val
 const linkTargets = (node) => tags(node, 'a').map((link) => attr(link, 'href'));
 const meta = (node, name) => attr(byAttr(node, 'name', name)[0], 'content');
 const gamePath = (slug) => '/games/' + slug + '/';
+for (const slug of ['gold-digger', 'storm-of-seth', '20-hot-super-fruits']) {
+  const game = bySlug.get(slug);
+  const directDemo = slug === '20-hot-super-fruits';
+  const doc = htmlParse(await read('dist' + gamePath(slug) + 'index.html'));
+  const card = byAttr(doc, 'class', 'wave-demo-link')[0];
+  const secondary = tags(doc, 'a').find((link) => link !== card && attr(link, 'href') === game.demo.url &&
+    text(link).includes(directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁'));
+  assert.equal(attr(card, 'href'), game.demo.url, slug);
+  assert.ok(secondary, slug + ' secondary official link');
+  assert.equal(text(card).trim(), directDemo ? '開啟原廠試玩' : '前往原廠遊戲介紹頁', slug);
+  assert.equal(groups['official-demo'].some((member) => member.slug === slug), directDemo, slug);
+}
 const pages = {};
 const uniqueTitles = new Set();
 const uniqueDescriptions = new Set();
