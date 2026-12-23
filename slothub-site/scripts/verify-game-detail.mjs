@@ -20,10 +20,19 @@ const representativeSlugs = [
 ];
 const representativePages = Object.fromEntries(await Promise.all(representativeSlugs.map(async (slug) => [slug, await load(slug)])));
 
-requireText(seth, ['戰神賽特', 'Storm of Seth', '第 1 代', '51,000×', '最高倍數標示</dt><dd>中獎倍率 51000×</dd>'], 'Storm of Seth');
-requireText(seth2, ['戰神賽特2－覺醒之力', 'Storm of Seth 2: Awakening', '第 2 代', '81,000×', '最高倍數標示</dt><dd>81,000×</dd>', 'href="/games/storm-of-seth/"', '原廠賠付說明</dt><dd>多路贏法'], 'Storm of Seth 2');
+for (const [page, html, title, slug, otherSlug, maxWin] of [
+  ['Storm of Seth', seth, '戰神賽特', 'storm-of-seth', 'storm-of-seth-2-awakening', '51,000 倍'],
+  ['Storm of Seth 2: Awakening', seth2, '戰神賽特2－覺醒之力', 'storm-of-seth-2-awakening', 'storm-of-seth', '81,000 倍'],
+]) {
+  requireText(html, ['data-game-layout="v2"', `<h1>${title}</h1>`, `<span lang="en">${page}</span>`], page);
+  const series = html.match(/<nav class="gv2-series"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? '';
+  requireText(series, [`href="/games/${slug}/" aria-current="page"`, `href="/games/${otherSlug}/"`], `${page} series`);
+  const specs = html.match(/<table class="gv2-specs"[^>]*>[\s\S]*?<\/table>/)?.[0] ?? '';
+  requireText(specs, [`<th scope="row">最高倍數</th><td>${maxWin}</td>`], `${page} specs`);
+}
+requireText(seth2, ['<th scope="row">主要玩法</th><td>無賠付線（隨處支付／全盤消除）</td>'], 'Storm of Seth 2');
 requireText(chaos, ['已收錄玩家回報率', '個已收錄數值', '96.30%', '92.40%', '88.40%', '88.4%～96.3%', 'class="wave-version-note"'], 'Chaos Crew');
-if (seth.includes('class="wave-version-note"')) failures.push('Storm of Seth: a sequel does not establish multiple RTP variants');
+requireText(seth, ['<th scope="row">回報率（RTP）</th><td>96.89%</td>'], 'Storm of Seth: a sequel does not establish multiple RTP variants');
 requireText(sparse, ['Fortune Paw', '最高倍數', '盤面', '發行日期'], 'Fortune Paw');
 if (seth2.includes('賠線／Ways 數量')) failures.push('Storm of Seth 2: mechanism text must not render as win count');
 
@@ -84,7 +93,15 @@ requireText(representativePages.reactoonz, ['data-guide-slug="slot-payout-mechan
 requireText(representativePages['sweet-bonanza'], ['data-guide-placement="core-mechanism"', 'data-guide-slug="slot-multiplier-explained"'], 'Sweet Bonanza knowledge links');
 for (const placement of ['core-volatility', 'core-max-win']) if (representativePages['big-bass-bonanza'].includes(`data-guide-placement="${placement}"`)) failures.push(`Big Bass Bonanza: missing field rendered ${placement} Guide CTA`);
 if (representativePages['super-ace'].includes('data-guide-slug="slot-cascading-tumble-avalanche-explained"')) failures.push('Super Ace: invalid Cascading Guide relation rendered');
-for (const slug of ['bonanza', 'gates-of-olympus-1000', 'storm-of-seth-2-awakening', 'sun-wu-kong']) requireText(representativePages[slug], ['<details class="game-guide-overflow">', '查看更多相關教學（1）'], `${slug} overflow`);
+for (const slug of ['bonanza', 'gates-of-olympus-1000']) requireText(representativePages[slug], ['<details class="game-guide-overflow">', '查看更多相關教學（1）'], `${slug} overflow`);
+for (const slug of ['storm-of-seth-2-awakening', 'sun-wu-kong']) {
+  const html = representativePages[slug];
+  requireText(html, ['data-game-layout="v2"'], slug);
+  const explore = html.match(/<section[^>]*aria-labelledby="explore-title"[^>]*>[\s\S]*?<\/section>/)?.[0] ?? '';
+  for (const guide of ['slot-bonus-buy-explained', 'slot-multiplier-explained', 'slot-cascading-tumble-avalanche-explained', 'slot-symbols-and-features']) {
+    requireText(explore, [`href="/guide/${guide}/" data-guide-slug="${guide}" data-guide-placement="v2-explore"`], `${slug} Explore`);
+  }
+}
 if (representativePages['legacy-of-dead'].includes('data-guide-placement="core-max-win"')) failures.push('Legacy of Dead: missing Max Win rendered a Guide CTA');
 
 if (failures.length) {

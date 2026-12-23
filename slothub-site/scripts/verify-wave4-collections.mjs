@@ -157,12 +157,19 @@ for (const slug of ['gold-digger', 'storm-of-seth', '20-hot-super-fruits']) {
   const game = bySlug.get(slug);
   const directDemo = slug === '20-hot-super-fruits';
   const doc = htmlParse(await read('dist' + gamePath(slug) + 'index.html'));
-  const card = byAttr(doc, 'class', 'wave-demo-link')[0];
-  const secondary = tags(doc, 'a').find((link) => link !== card && attr(link, 'href') === game.demo.url &&
-    text(link).includes(directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁'));
-  assert.equal(attr(card, 'href'), game.demo.url, slug);
-  assert.ok(secondary, slug + ' secondary official link');
-  assert.equal(text(card).trim(), directDemo ? '開啟原廠試玩' : '前往原廠遊戲介紹頁', slug);
+  if (byAttr(doc, 'data-game-layout', 'v2').length > 0) {
+    const launch = byAttr(doc, 'class', 'gv2-launch-link')[0];
+    assert.equal(attr(launch, 'href'), game.demo.url, slug);
+    assert.ok(text(launch).includes(directDemo ? '開啟原廠試玩' : '前往原廠遊戲介紹頁'), slug + ' v2 launch link');
+    assert.ok(tags(doc, 'a').some((link) => link !== launch && attr(link, 'href') === game.demo.url), slug + ' v2 source link');
+  } else {
+    const card = byAttr(doc, 'class', 'wave-demo-link')[0];
+    const secondary = tags(doc, 'a').find((link) => link !== card && attr(link, 'href') === game.demo.url &&
+      text(link).includes(directDemo ? '前往原廠免費試玩' : '前往原廠遊戲介紹頁'));
+    assert.equal(attr(card, 'href'), game.demo.url, slug);
+    assert.ok(secondary, slug + ' secondary official link');
+    assert.equal(text(card).trim(), directDemo ? '開啟原廠試玩' : '前往原廠遊戲介紹頁', slug);
+  }
   assert.equal(groups['official-demo'].some((member) => member.slug === slug), directDemo, slug);
 }
 const pages = {};

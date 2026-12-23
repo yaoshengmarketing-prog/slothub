@@ -1,11 +1,19 @@
 ---
+layoutVersion: "v2"
+accentColor: "#9a6530"
+heroLead: "在五軸三列的盤面中沿賠線計分，收集南天門符號開啟免費遊戲，搭配消除與倍數特色。"
+mechanicLabels: ["固定賠線","消除倍數","南天門免費"]
+mechanicSteps: ["5×3 盤面採 20 條賠線，依本款符號組合與賠線規則計分。","官方列有消除掉落與倍數功能；詳細符號賠付與結算以本款規則為準。","收集 3 個「南天門」符號觸發免費遊戲，另支援購買免費或特色遊戲。"]
+seoTitle: "孫行者老虎機｜ATG 南天門免費與賠線玩法｜Slot Hub"
+seoDescription: "ATG Games《孫行者》玩法介紹，整理南天門免費與賠線玩法、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
+v2Explore: {"games":["wuxia-atg","storm-of-seth"],"guides":["slot-payout-mechanisms-explained","slot-symbols-and-features"]}
 name: Sun Wu Kong
 displayNameZhHant: 孫行者
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "收集 3 個「南天門」符號，觸發免費遊戲。"
-summary: ATG Games 官方產品頁收錄的老虎機作品。
+summary: ATG Games《孫行者》採 5×3 盤面、20 條賠線，收集南天門符號觸發免費遊戲，另有消除、倍數與購買功能。
 rtp: 96.7
 volatility: high
 volatilityOriginal: Advanced
@@ -31,5 +39,30 @@ sources:
   - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", checkedAt: 2026-12-14 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/son-go-ku","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>孫行者的盤面與賠線是多少？</summary>
+<p>本款採 5×3 盤面與 20 條賠線。即使同樣有消除功能，得分規則仍應依本款賠線判定，不直接套用全盤任意位置支付。</p>
+</details>
+
+<details>
+<summary>南天門符號怎麼觸發免費遊戲？</summary>
+<p>收集 3 個南天門符號即可觸發。本站保留已核實的觸發條件，沒有在資料中確認的起始次數與追加上限不自行補寫。</p>
+</details>
+
+<details>
+<summary>有購買功能嗎？</summary>
+<p>原廠列有購買免費或特色遊戲功能；實際選項與規則請以前往本款官方遊戲頁後顯示的內容為準。</p>
+</details>
+
+<details>
+<summary>RTP 與最高倍數能用來預測下一局嗎？</summary>
+<p>不能。RTP 是長期理論值，最高倍數是規則所列上限，均不表示單次結果或個人可獲得的報酬。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方資料與遊戲入口？</summary>
+<p>下方<a href="https://atg-games.com/zh-tw/games/slot/son-go-ku">ATG 官方單款頁</a>可核對本款資料。上方保留已核實的官方遊戲頁入口；它是站外介紹頁，實際試玩可用性仍依原廠與地區狀態為準。</p>
+</details>
