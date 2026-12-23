@@ -71,7 +71,14 @@ for (const [slug, html] of Object.entries(representativePages)) {
   const guideSlugs = [...html.matchAll(/data-guide-slug="([^"]+)"/g)].map((match) => match[1]);
   if (new Set(guideSlugs).size !== guideSlugs.length) failures.push(`${slug}: duplicate Guide rendered on one page`);
 }
-requireText(representativePages['mahjong-ways'], ['data-guide-placement="core-mechanism"', 'data-guide-placement="core-rtp"', 'data-guide-placement="core-volatility"', 'data-guide-placement="core-max-win"'], 'Mahjong Ways knowledge fields');
+// V2 consolidates the same contextual Guides into its Explore section.
+if (representativePages['mahjong-ways'].includes('data-game-layout="v2"')) {
+  for (const guide of ['slot-ways-to-win-explained', 'rtp-explained', 'volatility-explained', 'slot-max-win-explained']) {
+    requireText(representativePages['mahjong-ways'], [`data-guide-slug="${guide}" data-guide-placement="v2-explore"`], 'Mahjong Ways knowledge fields');
+  }
+} else {
+  requireText(representativePages['mahjong-ways'], ['data-guide-placement="core-mechanism"', 'data-guide-placement="core-rtp"', 'data-guide-placement="core-volatility"', 'data-guide-placement="core-max-win"'], 'Mahjong Ways knowledge fields');
+}
 if ((representativePages['mahjong-ways'].match(/data-guide-slug="rtp-explained"/g) ?? []).length !== 1) failures.push('Mahjong Ways: RTP Guide must appear once despite RTP variants');
 requireText(representativePages.reactoonz, ['data-guide-slug="slot-payout-mechanisms-explained"', 'data-guide-slug="slot-cascading-tumble-avalanche-explained"'], 'Reactoonz knowledge links');
 requireText(representativePages['sweet-bonanza'], ['data-guide-placement="core-mechanism"', 'data-guide-slug="slot-multiplier-explained"'], 'Sweet Bonanza knowledge links');

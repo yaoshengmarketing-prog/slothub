@@ -1,4 +1,12 @@
 ---
+layoutVersion: "v2"
+accentColor: "#996320"
+heroLead: "除了十條賠線，還能數獎金符號，隨機幸運旋轉則把盤面全交給 Prize。"
+mechanicLabels: ["十線組合","獎金集符","幸運旋轉"]
+mechanicSteps: ["3 軸採 3、4、3 格盤面，共 10 條賠線；百搭可替代 Prize 符號以外的一般符號。","盤面出現至少 5 個 Prize 獎金符號時，依獎金符號規則計算獎勵，與一般賠線組合分開辨識。","Fortune Rabbit 功能隨機觸發，給予 8 次 Fortune Spins；這段幸運旋轉只出現 Prize 符號。"]
+seoTitle: "金錢兔老虎機｜PG SOFT 獎金符號與幸運旋轉｜Slot Hub"
+seoDescription: "PG SOFT 金錢兔玩法介紹，整理獎金符號與幸運旋轉、官方規格與常見問題，附原廠資料來源及官方遊戲頁入口。"
+v2Explore: {"games":["fortune-tiger","fortune-ox"],"guides":["slot-payout-mechanisms-explained","slot-multiplier-explained"]}
 name: Fortune Rabbit
 originalName: Fortune Rabbit
 displayNameZhHant: 金錢兔
@@ -33,5 +41,30 @@ sources:
   - { label: PG SOFT 官方 Fortune Rabbit 介紹, url: https://www.pgsoft.com/news/153/, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/129/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: 2026-09-03
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>Prize 符號要怎麼看？</summary>
+<p>盤面至少出現 5 個 Prize 符號才依該功能計算獎勵；它與一般賠線分開，百搭也不能代替 Prize。</p>
+</details>
+
+<details>
+<summary>幸運旋轉怎麼觸發？</summary>
+<p>Fortune Rabbit 隨機觸發後提供 8 次 Fortune Spins，期間只出現 Prize 符號；出現 Prize 不等於每次都會啟動該功能。</p>
+</details>
+
+<details>
+<summary>官方投注範圍能套用到所有版本嗎？</summary>
+<p>既有官方資料列出歐元投注範圍為 €0.20 至 €200.00；那是該規則版本的資料，實際幣別與可選投注仍以遊戲內資訊為準。</p>
+</details>
+
+<details>
+<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方規則與遊戲入口？</summary>
+<p>上方按鈕前往 PG SOFT 該款官方遊戲頁；它是站外介紹頁，實際 Demo 是否可開啟仍依原廠頁面與地區狀態為準。<a href="https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_ZH.pdf">官方中文規則</a>可核對詳細玩法。</p>
+</details>

@@ -282,10 +282,16 @@ assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy m
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
 const bigBassHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
-for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄玩家回報率數值', '接著探索', '資料來源與可信度']) {
+const mahjongV2 = mahjong.data.layoutVersion === 'v2';
+const mahjongSections = mahjongV2
+  ? ['data-game-layout="v2"', '玩法流程', '遊戲資料', '回報率（RTP）', '接著探索', '來源與資料狀態']
+  : ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄玩家回報率數值', '接著探索', '資料來源與可信度'];
+for (const text of mahjongSections) {
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
-assert.match(mahjongHtml, /<dt>已收錄玩家回報率<\/dt><dd>96\.92%<\/dd>/);
+assert.match(mahjongHtml, mahjongV2
+  ? /<th scope="row">回報率（RTP）<\/th><td>96\.92%<\/td>/
+  : /<dt>已收錄玩家回報率<\/dt><dd>96\.92%<\/dd>/);
 for (const [slug, value] of [
   ['fortune-tiger', 96.81],
   ['mahjong-ways', 96.92],
@@ -294,7 +300,10 @@ for (const [slug, value] of [
   ['mahjong-ways-2', 96.95],
 ]) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
-  const rtpRow = html.match(/<dt>已收錄玩家回報率數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+  const isV2 = published.find((record) => record.slug === slug).data.layoutVersion === 'v2';
+  const rtpRow = html.match(isV2
+    ? /<th scope="row">回報率（RTP）<\/th>\s*<td>([\s\S]*?)<\/td>/
+    : /<dt>已收錄玩家回報率數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
   assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
 const bigBassDashboard = bigBassHtml.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)[0];

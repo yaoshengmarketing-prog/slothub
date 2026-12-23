@@ -1,4 +1,12 @@
 ---
+layoutVersion: "v2"
+accentColor: "#a95b16"
+heroLead: "小巧三軸盤面搭配鎖定符號重轉，焦點在老虎功能能否逐格填滿畫面。"
+mechanicLabels: ["五線判獎","鎖符重轉","滿盤加乘"]
+mechanicSteps: ["3 軸 3 行、5 條賠線，以固定線上的符號組合判定贏獎，節奏簡潔，並有百搭協助組合。","任意旋轉可隨機觸發 Fortune Tiger；盤面只出現選定符號、百搭或空白，新增符號會留在原位並帶來重轉。","重轉直到沒有新增符號才結束並派獎；符合全盤得獎條件時，贏獎乘以 10 倍。"]
+seoTitle: "虎虎生財老虎機｜PG SOFT 鎖符重轉與滿盤加乘｜Slot Hub"
+seoDescription: "PG SOFT 虎虎生財玩法介紹，整理鎖符重轉與滿盤加乘、官方規格與常見問題，附原廠資料來源及官方遊戲頁入口。"
+v2Explore: {"games":["fortune-ox","fortune-rabbit"],"guides":["slot-payout-mechanisms-explained","slot-multiplier-explained"]}
 name: Fortune Tiger
 originalName: Fortune Tiger
 displayNameZhHant: 虎虎生財
@@ -34,5 +42,30 @@ sources:
   - { label: PG SOFT 官方 Fortune Tiger 介紹, url: https://www.pgsoft.com/news/88/, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/110/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-29
-updatedAt: 2026-08-29
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>虎虎生財是消除掉落遊戲嗎？</summary>
+<p>它採 3 軸 3 行、5 條固定賠線，核心特色是 Fortune Tiger 的鎖符重轉，不是贏獎後消除掉落。</p>
+</details>
+
+<details>
+<summary>老虎功能要湊幾個 Scatter？</summary>
+<p>Fortune Tiger 在任意旋轉中隨機觸發，並非靠 Scatter 進入固定次數的免費遊戲；新增選定符號或百搭會延續重轉。</p>
+</details>
+
+<details>
+<summary>看到滿盤就一定有十倍嗎？</summary>
+<p>必須符合原廠全盤得獎條件才會把贏獎乘以 10 倍；一般賠線贏獎不會一律加乘，也無法預測下一次功能何時出現。</p>
+</details>
+
+<details>
+<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方規則與遊戲入口？</summary>
+<p>上方按鈕前往 PG SOFT 該款官方遊戲頁；它是站外介紹頁，實際 Demo 是否可開啟仍依原廠頁面與地區狀態為準。<a href="https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_ZH.pdf">官方中文規則</a>可核對詳細玩法。</p>
+</details>
