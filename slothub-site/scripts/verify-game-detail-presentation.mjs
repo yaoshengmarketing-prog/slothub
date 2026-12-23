@@ -332,9 +332,16 @@ assert.match(fireSpinRow, /href="https:\/\/gameresource3\.rsg-games\.com\/WebUI3
 assert.match(fireSpinRow, />官方規則 ↗<\/a>/);
 assert.doesNotMatch(fireSpinRow, />原廠遊戲頁 ↗<\/a>/);
 const stormHtml = await readFile(join(distGamesDirectory, 'storm-of-seth', 'index.html'), 'utf8');
-const stormTrigger = published.find((record) => record.slug === 'storm-of-seth')?.data.freeGameTrigger?.trim();
+const storm = published.find((record) => record.slug === 'storm-of-seth');
+const stormTrigger = storm?.data.freeGameTrigger?.trim();
 assert.ok(stormTrigger, 'Storm of Seth must carry the recorded official free-game rule');
-assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${stormTrigger}</p>`), 'Storm of Seth: recorded free-game rule not rendered');
+if (storm.data.layoutVersion === 'v2') {
+  assert.match(stormHtml, /data-game-layout="v2"/);
+  const flow = stormHtml.match(/<ol class="gv2-steps">[\s\S]*?<\/ol>/)?.[0] ?? '';
+  assert.match(flow, /<p>集滿 4 隻聖甲蟲觸發免費遊戲；期間每次出現靈魂之火，倍數都可持續累積。<\/p>/, 'Storm of Seth: recorded free-game rule missing from the V2 mechanic flow');
+} else {
+  assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${stormTrigger}</p>`), 'Storm of Seth: recorded free-game rule not rendered');
+}
 assert.ok(!stormHtml.includes(summaryPending), 'Storm of Seth: summary pending line still rendered');
 const gatesHtml = await readFile(join(distGamesDirectory, 'gates-of-olympus', 'index.html'), 'utf8');
 assert.match(gatesHtml, />高波動<\/dd>/);
