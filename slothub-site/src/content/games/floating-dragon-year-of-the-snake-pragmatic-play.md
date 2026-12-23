@@ -11,6 +11,8 @@ summary: Pragmatic Play 官方 Floating Dragon – Year of the Snake 由三至�
 features: [wild, scatter, free-spins, multiplier, cash-collection]
 bonusFeatures: [three to five Scatters award ten to twenty Free Spins and two may add a third, zero to five modifiers apply before Free Spins, Wilds collect visible money symbols, every fourth Wild adds ten spins and raises multiplier]
 gameId: "vs10fdsnake"
+rtp: 96.71
+rtpSourceType: official
 image: { src: /assets/games/floating-dragon-year-of-the-snake-pragmatic-play.png, alt: Pragmatic Play 官方 Floating Dragon Year of the Snake 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/12/Floating-Dragon-Year-of-the-Snake_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,5 +24,5 @@ sources:
   - { label: Pragmatic Play 官方 Floating Dragon Year of the Snake 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/12/Floating-Dragon-Year-of-the-Snake_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/floating-dragon-year-of-the-snake/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-23
 ---

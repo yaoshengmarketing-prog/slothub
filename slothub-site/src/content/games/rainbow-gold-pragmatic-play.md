@@ -12,6 +12,8 @@ freeGameTrigger: "只要出現小妖精符號並從頂部追蹤器收集了SUPER
 features: []
 bonusFeatures: [3x5 reels, 5000x maximum win]
 gameId: "vs20rainbowg"
+rtp: 96.63
+rtpSourceType: official
 rtpVariants: [96.63]
 image: { src: /assets/games/rainbow-gold-pragmatic-play.png, alt: Pragmatic Play 官方 Rainbow Gold 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Rainbow_Gold_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false
@@ -23,5 +25,5 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Rainbow_Gold_339x180.png", checkedAt: 2026-11-08 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-08
-updatedAt: 2026-11-08
+updatedAt: 2026-12-23
 ---
