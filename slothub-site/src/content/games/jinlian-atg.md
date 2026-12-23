@@ -1,4 +1,12 @@
 ---
+layoutVersion: "v2"
+accentColor: "#94712e"
+heroLead: "麻將題材的四十線玩法，結合擴展百搭、堆疊百搭鎖定與隨機幸運時刻。"
+mechanicLabels: ["賠線計分","散佈免費","百搭鎖定"]
+mechanicSteps: ["採五軸、40 條由左至右計算的賠線，依符號組合判定得分。","3 個以上散佈符號可觸發免費遊戲，3 個給 10 次；期間再出現 3 個可加 10 次，最多 20 次。","免費遊戲中百搭可擴展，4 個堆疊百搭可鎖定至功能結束；另有隨機幸運時刻與 JP 彩金。"]
+seoTitle: "金蓮三缺一老虎機｜ATG 百搭鎖定與幸運時刻｜Slot Hub"
+seoDescription: "ATG Games《金蓮三缺一》玩法介紹，整理百搭鎖定與幸運時刻、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
+v2Explore: {"games":["froststorm-hunter-atg","vampire-atg"],"guides":["slot-payout-mechanisms-explained","slot-symbols-and-features"]}
 name: Jinlian
 originalName: Jinlian
 displayNameZhHant: 金蓮三缺一
@@ -32,5 +40,30 @@ sources:
   - { label: ATG Games 官方 Jinlian 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/jinlian/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>金蓮三缺一是麻將群組消除嗎？</summary>
+<p>本款雖使用麻將題材，仍採五軸 40 條由左至右賠線；題材並不決定支付機制，不能直接套用其他麻將遊戲的群組或多路玩法。</p>
+</details>
+
+<details>
+<summary>擴展百搭與堆疊百搭如何區分？</summary>
+<p>原廠介紹免費遊戲中的百搭擴展，另指出 4 個堆疊百搭可鎖定至功能結束；兩者是不同的百搭特色。</p>
+</details>
+
+<details>
+<summary>免費遊戲怎麼追加？</summary>
+<p>3 個散佈符號給 10 次免費遊戲，期間再出現 3 個可加 10 次，最多 20 次；其他未在已核實資料中列出的符號數對應獎勵不自行推定。</p>
+</details>
+
+<details>
+<summary>為什麼相關遊戲連到暴風獵手與惡魔血域？</summary>
+<p>三款官方資料都列有幸運時刻與 JP 彩金，可比較各自的免費遊戲特色；這是依共同功能整理的相關閱讀，不是官方系列命名。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方資料與遊戲入口？</summary>
+<p>下方<a href="https://www.atg-games.com/zh-tw/games/slot/jinlian">ATG 官方單款頁</a>可核對本款資料。本站尚未核實本款精確試玩入口，因此不顯示試玩按鈕；這不代表原廠沒有提供試玩。</p>
+</details>
