@@ -12,6 +12,8 @@ freeGameTrigger: "出現3個或更多SCATTER符號可觸發功能並獲得3次�
 features: [free-spins, wild]
 bonusFeatures: [3-4-4-4-3 starting grid with up to 576 ways, Wilds on reels two to four, Scatters can expand each reel up to ten symbols and 100000 ways, three or more Scatters trigger Free Spins, bonus Scatters extend the round by three spins and expanded reels persist, mystery modifiers can turn matching mystery symbols into one symbol]
 gameId: "vswaysalterego"
+rtp: 96.07
+rtpSourceType: official
 image: { src: /assets/games/the-alter-ego-pragmatic-play.png, alt: Pragmatic Play 官方 The Alter Ego 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/01/The-Alter-Ego_339x180-2.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
@@ -22,5 +24,5 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/01/The-Alter-Ego_339x180-2.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-05
-updatedAt: 2026-11-05
+updatedAt: 2026-12-22
 ---

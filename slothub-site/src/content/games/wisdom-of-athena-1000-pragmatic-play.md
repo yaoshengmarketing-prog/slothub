@@ -12,6 +12,9 @@ freeGameTrigger: "屏幕任意位置出現4個或更多SCATTER符號均可獲得
 features: [cascading, scatter, free-spins, multiplier]
 bonusFeatures: [fifteen tumbles can unlock the full top row, four Scatters grant ten Free Spins, three bonus Scatters retrigger five spins, accumulated multipliers apply to wins]
 gameId: "vs20procountx"
+rtp: 96
+rtpSourceType: official
+maxWinMultiplier: 10000
 image: { src: /assets/games/wisdom-of-athena-1000-pragmatic-play.png, alt: Pragmatic Play 官方 Wisdom of Athena 1000 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Wisdom-Of-Athena-1000_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,5 +25,5 @@ sources:
   - { label: Pragmatic Play 官方 Wisdom of Athena 1000 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Wisdom-Of-Athena-1000_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/wisdom-of-athena-1000/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-22
 ---
