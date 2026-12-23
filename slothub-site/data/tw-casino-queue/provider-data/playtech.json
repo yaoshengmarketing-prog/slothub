@@ -9,7 +9,7 @@
     "https://www.playtech.com/marketplace/",
     "https://api.marketplace.playtech.com/login"
   ],
-  "skipNote": "Q01788、Q01790、Q01791 連續三筆缺精確單款或官方作品圖，本輪換下一家。",
+  "skipNote": "Q01792、Q01793、Q01794 三筆仍缺可核對的原廠單款，依連續三筆 blocked 規則暫緩此遊戲商。",
   "games": [
     {
       "queueIds": [
@@ -837,6 +837,84 @@
         "https://www.playtech.com/products-sitemap.xml",
         "https://www.playtech.com/marketplace/",
         "https://www.playtech.com/pt/meet-jade-pecorella-head-of-casino-at-playtech/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01792"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "國王之書"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、網站地圖與 Marketplace 公開頁 HTTP 200，未找到原版單款。原廠年報展示的是續集。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/post-sitemap.xml",
+        "https://www.playtech.com/marketplace/",
+        "https://ar20.playtech.com/application/files/8616/2014/0647/Playtech_plc_Annual_Report_and_Financial_Statements_2020.pdf"
+      ],
+      "candidateOfficialName": "Book of Kings"
+    },
+    {
+      "queueIds": [
+        "Q01793"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "埃及綠寶石"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、網站地圖與 Marketplace 公開頁 HTTP 200，未找到可區分原版和其他版本的單款。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/post-sitemap.xml",
+        "https://www.playtech.com/marketplace/"
+      ],
+      "candidateOfficialName": "Egyptian Emeralds"
+    },
+    {
+      "queueIds": [
+        "Q01794"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "大勝之道好運"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、網站地圖與 Marketplace 公開頁 HTTP 200，無法確認對應的正式款名或 Game ID。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/post-sitemap.xml",
+        "https://www.playtech.com/marketplace/"
       ]
     }
   ]
