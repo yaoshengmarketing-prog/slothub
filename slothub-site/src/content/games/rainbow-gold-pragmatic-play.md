@@ -14,6 +14,7 @@ bonusFeatures: [3x5 reels, 5000x maximum win]
 gameId: "vs20rainbowg"
 rtp: 96.63
 rtpSourceType: official
+maxWinMultiplier: 5000
 rtpVariants: [96.63]
 image: { src: /assets/games/rainbow-gold-pragmatic-play.png, alt: Pragmatic Play 官方 Rainbow Gold 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/03/Rainbow_Gold_339x180.png", retrievedAt: 2026-11-08 }
 editorialFeatured: false

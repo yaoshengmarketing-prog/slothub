@@ -14,6 +14,7 @@ bonusFeatures: [three by three grid with nine paylines, wild three times multipl
 gameId: "vs9ridelightng"
 rtp: 96.5
 rtpSourceType: official
+maxWinMultiplier: 10000
 image: { src: /assets/games/ride-the-lightning-pragmatic-play.png, alt: Pragmatic Play 官方 Ride The Lightning 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Ride-The-Lightning_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
