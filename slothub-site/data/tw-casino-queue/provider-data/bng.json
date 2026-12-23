@@ -2056,27 +2056,16 @@
     }
   ],
   "queueRowsPendingMatch": [
-    "Q00032",
     "Q00038",
     "Q00040",
-    "Q00041",
     "Q00042",
-    "Q00043",
-    "Q00045",
     "Q00047",
     "Q00054",
-    "Q00056",
     "Q00058",
     "Q00059",
     "Q00060",
     "Q00063",
     "Q00065",
-    "Q00067",
-    "Q00070",
-    "Q00073",
-    "Q00076",
-    "Q00082",
-    "Q00083",
     "Q00084",
     "Q00085",
     "Q00087",
@@ -2107,7 +2096,6 @@
     "Q00134",
     "Q00135",
     "Q00136",
-    "Q00141",
     "Q00142",
     "Q00143",
     "Q00144",
@@ -2120,8 +2108,6 @@
     "Q00224",
     "Q00226",
     "Q00227",
-    "Q00241",
-    "Q00266",
     "Q00273",
     "Q00274",
     "Q00275",
@@ -2164,7 +2150,6 @@
     "Q00325",
     "Q00330",
     "Q00332",
-    "Q00333",
     "Q00334",
     "Q00335",
     "Q00336",
@@ -3318,17 +3303,39 @@
       ],
       "officialName": "Crystal Scarabs",
       "officialPageUrl": "https://3oaks.com/game/crystal_scarabs",
-      "officialImageUrl": null,
+      "officialImageUrl": "https://bng.games/media/public/crystal_scarabs/crystal_scarabs_banner_uotbd.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
       "zhNames": [
+        "水晶聖甲蟲－集鴻運",
         "水晶聖甲蟲-集鴻運",
         "水晶聖甲蟲"
       ],
       "matchConfidence": "high",
-      "matchNote": "BNG catalog lists crystal_scarabs, while 3 Oaks first-party exact product page identifies the title as its game. BNG original-studio attribution conflicts."
+      "matchNote": "3 Oaks 官方單款頁以公開索引核對遊戲名、玩法及月份，直接請求 HTTP 200 只回應用程式外殼，單款 API 回 HTTP 404。BNG 雙語單款 API 回 HTTP 200。 BNG 目錄日期為 2023-10-26，3 Oaks 目錄標示 2023-11。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "crystal_scarabs",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2023-10-26",
+      "threeOaksCatalogMonth": "2023-11",
+      "demoStatus": "not-verified",
+      "imageSha256": "481cf0dbf656bc5f2dc02d14cfd00cbb04ea8972d6c63b391a63386cc7860890",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/crystal_scarabs",
+        "https://bng.games/game/crystal_scarabs/",
+        "https://bng.games/api/games/crystal_scarabs",
+        "https://asia.bng.games/api/games/crystal_scarabs",
+        "https://bng.games/media/public/crystal_scarabs/crystal_scarabs_banner_uotbd.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -3388,9 +3395,9 @@
       "queueIds": [
         "Q00008"
       ],
-      "officialName": "Scarab Boost (candidate only)",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Scarab Riches",
+      "officialPageUrl": "https://bng.games/game/scarab_riches/",
+      "officialImageUrl": "https://bng.games/media/public/scarab_riches/scarab_riches_banner_jixbp.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
@@ -3398,8 +3405,27 @@
       "zhNames": [
         "錢滾滾聖甲蟲"
       ],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API 均為 HTTP 200，但錢滾滾聖甲蟲無官方中文對照或 Game ID；Scarab Boost、Scarab Riches 等候選無法排除"
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語單款 API 回 HTTP 200，英文介紹明示 Booongo 或 BNG。3 Oaks 單款 API 回 HTTP 404，Playson 公開官方索引未見同名作品。",
+      "gameId": "scarab_riches",
+      "siteProvider": "bng",
+      "originalStudio": "BNG",
+      "releaseDate": "2025-05-13",
+      "bngCatalogDate": "2025-05-13",
+      "demoStatus": "not-verified",
+      "imageSha256": "088531ce756bc96cef34c933dd1b58af13e6d8af1146366dae40ca036c9e221c",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://bng.games/api/games/scarab_riches",
+        "https://bng.games/game/scarab_riches/",
+        "https://asia.bng.games/api/games/scarab_riches",
+        "https://bng.games/media/public/scarab_riches/scarab_riches_banner_jixbp.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -3459,18 +3485,39 @@
       "queueIds": [
         "Q00015"
       ],
-      "officialName": "Thunder Coins: Hold and Win (candidate only)",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Coin Strike: Hold and Win",
+      "officialPageUrl": "https://www.playson.com/en/game/coin-strike-hold-and-win",
+      "officialImageUrl": "https://bng.games/media/public/coin_strike/coin_strike_banner_qtumz.png",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
       "zhNames": [
+        "雷霆寶藏：集鴻運",
         "雷霆寶藏: 集鴻運"
       ],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API 均為 HTTP 200，但雷霆寶藏無官方中文對照或 Game ID；Thunder Coins、Thunder Coins XXL 等候選無法排除"
+      "matchConfidence": "high",
+      "matchNote": "Playson 官方單款內容以公開網頁索引核對，直接請求 HTTP 403。BNG 雙語單款 API 與官方圖片均回 HTTP 200。 Playson 媒體網址直接請求 HTTP 403，採 BNG 發行目錄官方圖。 發行日期採工作室單款資料，BNG 目錄日期為 2025-04-29。",
+      "gameId": "coin_strike",
+      "siteProvider": "playson",
+      "originalStudio": "Playson",
+      "releaseDate": "2023-04-27",
+      "bngCatalogDate": "2025-04-29",
+      "demoStatus": "not-verified",
+      "imageSha256": "6520bf57a31319a639b4219bb39f6334ee2fd5c89986d9a05ece045ebd897cc3",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "text/plain",
+      "identitySources": [
+        "https://www.playson.com/en/game/coin-strike-hold-and-win",
+        "https://bng.games/game/coin_strike/",
+        "https://bng.games/api/games/coin_strike",
+        "https://asia.bng.games/api/games/coin_strike",
+        "https://bng.games/media/public/coin_strike/coin_strike_banner_qtumz.png"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -3692,46 +3739,120 @@
       "queueIds": [
         "Q00018"
       ],
-      "officialName": "Book of Sun Multichance (candidate only)",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Book of Sun: Multichance",
+      "officialPageUrl": "https://3oaks.com/game/book_of_sun_multichance",
+      "officialImageUrl": "https://bng.games/media/public/book_of_sun_multichance/book_of_sun_multichance_banner_GIehvui.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；Book of Sun Multichance 雖有 Multichance 字樣但「法老寶典」缺官方中文對照或 Game ID，未能唯一確認。"
+      "zhNames": [
+        "法老寶典：多勝彩",
+        "法老寶典: 多勝彩"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "book_of_sun_multichance",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2019-05-28",
+      "bngCatalogDate": "2019-05-28",
+      "threeOaksCatalogMonth": "2019-05",
+      "demoStatus": "not-verified",
+      "imageSha256": "c3e21cccbca8e151354869a68b51c12fe2f7ab0f2fac2ffbadf7094c9940a7ec",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/book_of_sun_multichance",
+        "https://3oaks.com/api/v1/games/book_of_sun_multichance",
+        "https://bng.games/game/book_of_sun_multichance/",
+        "https://bng.games/api/games/book_of_sun_multichance",
+        "https://asia.bng.games/api/games/book_of_sun_multichance",
+        "https://bng.games/media/public/book_of_sun_multichance/book_of_sun_multichance_banner_GIehvui.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00024"
       ],
-      "officialName": "Grab the Gold / Hit the Gold (candidate only)",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Grab More Gold",
+      "officialPageUrl": "https://3oaks.com/game/grab_more_gold",
+      "officialImageUrl": "https://bng.games/media/public/grab_more_gold/grab_more_gold_banner_gwcza.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；瘋狂礦坑奪寶找不到唯一英文原名或 Game ID，Grab the Gold 與 Hit the Gold 等候選無法排除。"
+      "zhNames": [
+        "瘋狂礦坑奪寶"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2023-10-12，3 Oaks 目錄標示 2023-11。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "grab_more_gold",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2023-10-12",
+      "threeOaksCatalogMonth": "2023-11",
+      "demoStatus": "not-verified",
+      "imageSha256": "5ce1fc94e2283112ad780f0eebb5dfadcc4d5e6034492750b57b73e25dafa1a0",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/grab_more_gold",
+        "https://3oaks.com/api/v1/games/grab_more_gold",
+        "https://bng.games/game/grab_more_gold/",
+        "https://bng.games/api/games/grab_more_gold",
+        "https://asia.bng.games/api/games/grab_more_gold",
+        "https://bng.games/media/public/grab_more_gold/grab_more_gold_banner_gwcza.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00029"
       ],
-      "officialName": "Coin UP: Lightning / Coin Strike (candidate only)",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Coin UP: Lightning",
+      "officialPageUrl": "https://3oaks.com/game/coin_lightning",
+      "officialImageUrl": "https://bng.games/media/public/coin_lightning/coin_lightning_banner_qgnqk.png",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；金幣狂潮: 雷霆缺官方中文對照或 Game ID，Coin UP: Lightning 與 Coin Strike 等候選無法排除。"
+      "zhNames": [
+        "金幣狂潮：雷霆",
+        "金幣狂潮: 雷霆"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2024-06-06，3 Oaks 目錄標示 2024-07。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "coin_lightning",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2024-06-06",
+      "threeOaksCatalogMonth": "2024-07",
+      "demoStatus": "not-verified",
+      "imageSha256": "85298f07593b07d7ea0ad1dfa6f85b2247bb4aa5bc9abc9b2b82faf493e0a5eb",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "text/plain",
+      "identitySources": [
+        "https://3oaks.com/game/coin_lightning",
+        "https://3oaks.com/api/v1/games/coin_lightning",
+        "https://bng.games/game/coin_lightning/",
+        "https://bng.games/api/games/coin_lightning",
+        "https://asia.bng.games/api/games/coin_lightning",
+        "https://bng.games/media/public/coin_lightning/coin_lightning_banner_qgnqk.png"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -3917,106 +4038,276 @@
       "queueIds": [
         "Q00041"
       ],
-      "officialName": "Scarab-themed candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Scarab Temple",
+      "officialPageUrl": "https://3oaks.com/game/scarab_temple",
+      "officialImageUrl": "https://bng.games/media/public/scarab_temple/scarab_temple_banner_xaweu.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；「聖甲蟲王朝」無原廠中文名或 Game ID，Scarab Temple、Crystal Scarabs 與 4 Egypt Scarabs 無法唯一排除。"
+      "zhNames": [
+        "聖甲蟲王朝－集鴻運",
+        "聖甲蟲王朝 - 集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "scarab_temple",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2020-10-15",
+      "bngCatalogDate": "2020-10-15",
+      "threeOaksCatalogMonth": "2020-10",
+      "demoStatus": "not-verified",
+      "imageSha256": "4b6a1f3cd528729a589a13c77a6cd28c8fcfef454e606a89847aaa8ebc6eda50",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/scarab_temple",
+        "https://3oaks.com/api/v1/games/scarab_temple",
+        "https://bng.games/game/scarab_temple/",
+        "https://bng.games/api/games/scarab_temple",
+        "https://asia.bng.games/api/games/scarab_temple",
+        "https://bng.games/media/public/scarab_temple/scarab_temple_banner_xaweu.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00043"
       ],
-      "officialName": "Gold-mine candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Grab the Gold!",
+      "officialPageUrl": "https://3oaks.com/game/grab_the_gold",
+      "officialImageUrl": "https://bng.games/media/public/grab_the_gold/grab_the_gold_banner_yxvbq.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；「礦坑奪寶」無原廠中文名或 Game ID，Grab the Gold 與 Hit the Gold 等礦坑題材候選無法唯一排除。"
+      "zhNames": [
+        "礦坑奪寶"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2023-05-11，3 Oaks 目錄標示 2023-06。兩邊標示的月份不同，發行日期留空。 BNG 目錄列 4 列，3 Oaks 目錄列 3 列，因此盤面列數留空。",
+      "gameId": "grab_the_gold",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2023-05-11",
+      "threeOaksCatalogMonth": "2023-06",
+      "demoStatus": "not-verified",
+      "imageSha256": "b78c6310872374efdcf1d6e5ac0a6341a27c04e98f648518dd4fa40107a792e8",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/grab_the_gold",
+        "https://3oaks.com/api/v1/games/grab_the_gold",
+        "https://bng.games/game/grab_the_gold/",
+        "https://bng.games/api/games/grab_the_gold",
+        "https://asia.bng.games/api/games/grab_the_gold",
+        "https://bng.games/media/public/grab_the_gold/grab_the_gold_banner_yxvbq.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00045"
       ],
-      "officialName": "Aztec-themed candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Aztec Sun Hold and Win",
+      "officialPageUrl": "https://3oaks.com/game/aztec_sun",
+      "officialImageUrl": "https://bng.games/media/public/aztec_sun/aztec_sun_banner_bejoc.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；「阿茲特克王朝」無原廠中文名或 Game ID，Aztec Sun 與 3 Aztec Temples 等候選無法唯一排除。"
+      "zhNames": [
+        "阿茲特克王朝－集鴻運",
+        "阿茲特克王朝 - 集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "aztec_sun",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2020-06-25",
+      "bngCatalogDate": "2020-06-25",
+      "threeOaksCatalogMonth": "2020-06",
+      "demoStatus": "not-verified",
+      "imageSha256": "682b5e0258bcf0924624e9323df1a763bfc84e490a9f18d84cf34c5ca91fb644",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/aztec_sun",
+        "https://3oaks.com/api/v1/games/aztec_sun",
+        "https://bng.games/game/aztec_sun/",
+        "https://bng.games/api/games/aztec_sun",
+        "https://asia.bng.games/api/games/aztec_sun",
+        "https://bng.games/media/public/aztec_sun/aztec_sun_banner_bejoc.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00056"
       ],
-      "officialName": "Gold-rush candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Hit More Gold Hold and Win",
+      "officialPageUrl": "https://3oaks.com/game/hit_more_gold",
+      "officialImageUrl": "https://bng.games/media/public/hit_more_gold/hit_more_gold_banner_zcfzf.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: BNG 官方目錄與單款 API HTTP 200；「瘋狂淘金樂」無原廠中文名或 Game ID，Grab More Gold、Hit More Gold 等候選無法唯一排除。"
+      "zhNames": [
+        "瘋狂淘金樂－集鴻運",
+        "瘋狂淘金樂-集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2022-11-24，3 Oaks 目錄標示 2022-12。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "hit_more_gold",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2022-11-24",
+      "threeOaksCatalogMonth": "2022-12",
+      "demoStatus": "not-verified",
+      "imageSha256": "14de60fb6ae8a45417c0b6400cb5d9787ee7c961896f0cb44d0f7a5b65be7984",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/hit_more_gold",
+        "https://3oaks.com/api/v1/games/hit_more_gold",
+        "https://bng.games/game/hit_more_gold/",
+        "https://bng.games/api/games/hit_more_gold",
+        "https://asia.bng.games/api/games/hit_more_gold",
+        "https://bng.games/media/public/hit_more_gold/hit_more_gold_banner_zcfzf.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00032"
       ],
-      "officialName": "Dragon-themed candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Treasures of Fire: Scatter Pays",
+      "officialPageUrl": "https://www.playson.com/game/treasures-of-fire-scatter-pays",
+      "officialImageUrl": "https://bng.games/media/public/treasures_fire/treasures_fire_banner_wmyfl.png",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-28 官方目錄 https://bng.games/api/games 與單款 API 可用；「火龍秘寶: 幸運奪寶」缺官方中文名或 Game ID，Dragon Wealth、Treasures of Fire、Fire Temple 等龍／火／寶藏候選不能唯一排除。"
+      "zhNames": [
+        "火龍秘寶：幸運奪寶",
+        "火龍秘寶: 幸運奪寶"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson 官方單款內容以公開網頁索引核對，直接請求 HTTP 403。BNG 雙語單款 API 與官方圖片均回 HTTP 200。 Playson 媒體網址直接請求 HTTP 403，採 BNG 發行目錄官方圖。 發行日期採工作室單款資料，BNG 目錄日期為 2025-05-02。",
+      "gameId": "treasures_fire",
+      "siteProvider": "playson",
+      "originalStudio": "Playson",
+      "releaseDate": "2022-11-10",
+      "bngCatalogDate": "2025-05-02",
+      "demoStatus": "not-verified",
+      "imageSha256": "3ede4dedeedb7a3274167ccce25625c6bba3d7903a0948b756a92db085db859b",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "text/plain",
+      "identitySources": [
+        "https://www.playson.com/game/treasures-of-fire-scatter-pays",
+        "https://bng.games/game/treasures_fire/",
+        "https://bng.games/api/games/treasures_fire",
+        "https://asia.bng.games/api/games/treasures_fire",
+        "https://bng.games/media/public/treasures_fire/treasures_fire_banner_wmyfl.png"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00067"
       ],
-      "officialName": "Three-symbol candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "3 Coins Hold and Win",
+      "officialPageUrl": "https://3oaks.com/game/3_coins",
+      "officialImageUrl": "https://bng.games/media/public/3_coins/3_coins_banner_crnpa.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-28 官方目錄 https://bng.games/api/games 可用；「大三元 - 集鴻運」缺官方中文名或 Game ID，3 Royal Coins、3 Coins、3 China Pots 等三符號／三罐系列不能唯一排除。"
+      "zhNames": [
+        "大三元－集鴻運",
+        "大三元 - 集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "3_coins",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2021-01-28",
+      "bngCatalogDate": "2021-01-28",
+      "threeOaksCatalogMonth": "2021-01",
+      "demoStatus": "not-verified",
+      "imageSha256": "756b196efc96c003704b948c0484d09d76b9d3973f8ef8905450382a2fe3dbea",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/3_coins",
+        "https://3oaks.com/api/v1/games/3_coins",
+        "https://bng.games/game/3_coins/",
+        "https://bng.games/api/games/3_coins",
+        "https://asia.bng.games/api/games/3_coins",
+        "https://bng.games/media/public/3_coins/3_coins_banner_crnpa.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00070"
       ],
-      "officialName": "Clover Hit the Bonus candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Clover Charm: Hit the Bonus",
+      "officialPageUrl": "https://www.playson.com/game/clover-charm-hit-the-bonus",
+      "officialImageUrl": "https://media.playson.com/fm/game/clover_charm/clover_charm.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-28 官方 https://bng.games/api/games/clover_charm HTTP 200，英文名 Clover Charm: Hit the Bonus、發行 2025-06-06、原圖 SHA256 437d86c58e6050406bcaeba7a5973bcd2925e09a63cc1727f8eef39937c3b654；https://bng.games/api/games/charge_clovers 同屬 Clover／Hit the Bonus，https://bng.games/api/games/magic_clovers 又吻合「魔幻四葉草」字面。沒有官方中文名或 Game ID 可唯一對應。/play/clover_charm/ 僅 HTTP 200 HTML，Demo 未目視核實。"
+      "zhNames": [
+        "魔幻四葉草：擊紅利",
+        "魔幻四葉草: 擊紅利"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Playson 官方單款內容以公開網頁索引核對，直接請求 HTTP 403。BNG 雙語單款 API 與官方圖片均回 HTTP 200。 Playson 官方媒體圖回 HTTP 200。 發行日期採工作室單款資料，BNG 目錄日期為 2025-06-06。",
+      "gameId": "clover_charm",
+      "siteProvider": "playson",
+      "originalStudio": "Playson",
+      "releaseDate": "2024-03-21",
+      "bngCatalogDate": "2025-06-06",
+      "demoStatus": "not-verified",
+      "imageSha256": "2438256c53ab7bdfa07d8cda8c6337aaef82954f7bed51ad6476b66c7c39444f",
+      "imageDimensions": [
+        603,
+        603
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://www.playson.com/game/clover-charm-hit-the-bonus",
+        "https://bng.games/game/clover_charm/",
+        "https://bng.games/api/games/clover_charm",
+        "https://asia.bng.games/api/games/clover_charm",
+        "https://media.playson.com/fm/game/clover_charm/clover_charm.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -4094,46 +4385,117 @@
       "queueIds": [
         "Q00073"
       ],
-      "officialName": "Unresolved BNG candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Tiger Stone",
+      "officialPageUrl": "https://bng.games/game/tiger_stone/",
+      "officialImageUrl": "https://bng.games/media/public/tiger_stone/tiger_stone_banner_mdgay.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-29 official BNG catalog and exact candidate API HTTP 200; Tiger Stone and Tigers Gold remain possible; no official Chinese/Game ID mapping for 金鑽霸虎. No page or image was assigned."
+      "zhNames": [
+        "金鑽霸虎－集鴻運",
+        "金鑽霸虎-集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語單款 API 回 HTTP 200，英文介紹明示 Booongo 或 BNG。3 Oaks 單款 API 回 HTTP 404，Playson 公開官方索引未見同名作品。",
+      "gameId": "tiger_stone",
+      "siteProvider": "bng",
+      "originalStudio": "BNG",
+      "releaseDate": "2020-11-26",
+      "bngCatalogDate": "2020-11-26",
+      "demoStatus": "not-verified",
+      "imageSha256": "5096a989527cea68d3c25332d6fd42f617e56470b5433d78dc024e8a6f325457",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://bng.games/api/games/tiger_stone",
+        "https://bng.games/game/tiger_stone/",
+        "https://asia.bng.games/api/games/tiger_stone",
+        "https://bng.games/media/public/tiger_stone/tiger_stone_banner_mdgay.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00076"
       ],
-      "officialName": "Unresolved BNG candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Hit the Gold Hold and Win",
+      "officialPageUrl": "https://3oaks.com/game/hit_the_gold",
+      "officialImageUrl": "https://bng.games/media/public/hit_the_gold/hit_the_gold_banner_smciy.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-29 official BNG catalog and exact candidate API HTTP 200; Hit the Gold and Hit More Gold remain possible; no official Chinese/Game ID mapping for 淘金樂. No page or image was assigned."
+      "zhNames": [
+        "淘金樂－集鴻運",
+        "淘金樂-集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "hit_the_gold",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2021-06-10",
+      "bngCatalogDate": "2021-06-10",
+      "threeOaksCatalogMonth": "2021-06",
+      "demoStatus": "not-verified",
+      "imageSha256": "79da5f46127e12c35ee4ea0185883ae08201f030bf6c6fbbe8dfc9eb18f223f2",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/hit_the_gold",
+        "https://3oaks.com/api/v1/games/hit_the_gold",
+        "https://bng.games/game/hit_the_gold/",
+        "https://bng.games/api/games/hit_the_gold",
+        "https://asia.bng.games/api/games/hit_the_gold",
+        "https://bng.games/media/public/hit_the_gold/hit_the_gold_banner_smciy.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
         "Q00082"
       ],
-      "officialName": "Unresolved BNG candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Super Hot Chilli",
+      "officialPageUrl": "https://3oaks.com/game/super_hot_chilli",
+      "officialImageUrl": "https://bng.games/media/public/super_hot_chilli/super_hot_chilli_banner_hvqrc.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-29 official BNG catalog and exact candidate API HTTP 200; Super Hot Chilli and Hot Chilli Joker remain possible; no official Chinese/Game ID mapping for 嗆辣魔鬼椒. No page or image was assigned."
+      "zhNames": [
+        "嗆辣魔鬼椒"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2024-06-13，3 Oaks 目錄標示 2024-07。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "super_hot_chilli",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2024-06-13",
+      "threeOaksCatalogMonth": "2024-07",
+      "demoStatus": "not-verified",
+      "imageSha256": "ba9b01c3c73792a7a9cd51ca76c1941877fa7fa6fc9a128c730ea3cb6b90c4c6",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/super_hot_chilli",
+        "https://3oaks.com/api/v1/games/super_hot_chilli",
+        "https://bng.games/game/super_hot_chilli/",
+        "https://bng.games/api/games/super_hot_chilli",
+        "https://asia.bng.games/api/games/super_hot_chilli",
+        "https://bng.games/media/public/super_hot_chilli/super_hot_chilli_banner_hvqrc.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -4169,16 +4531,41 @@
       "queueIds": [
         "Q00083"
       ],
-      "officialName": "Magic Apple / More Magic Apple candidates",
-      "officialPageUrl": null,
-      "officialImageUrl": null,
+      "officialName": "Magic Apple Hold and Win",
+      "officialPageUrl": "https://3oaks.com/game/magic_apple",
+      "officialImageUrl": "https://bng.games/media/public/magic_apple/magic_apple_banner_lqepi.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
-      "zhNames": [],
-      "matchConfidence": "low",
-      "matchNote": "name-uncertain: 2026-11-29 BNG bilingual channel posts 36 and 69 explicitly pair 瘋狂致命毒蘋果-集鴻運 with More Magic Apple, which is separate queue Q00143. Q00083 lacks that first word and BNG catalog lists magic_apple and more_magic_apple as separate IDs. No first-party evidence uniquely maps Q00083 to magic_apple or another exact game; do not use More Magic Apple image or page."
+      "zhNames": [
+        "致命毒蘋果－集鴻運",
+        "致命毒蘋果-集鴻運"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。",
+      "gameId": "magic_apple",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": "2021-03-25",
+      "bngCatalogDate": "2021-03-25",
+      "threeOaksCatalogMonth": "2021-03",
+      "demoStatus": "not-verified",
+      "imageSha256": "70659d4ac2736126aa9dcce6b55182fedb3f10a34d19fddc24fa2f49a17c1345",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/magic_apple",
+        "https://3oaks.com/api/v1/games/magic_apple",
+        "https://bng.games/game/magic_apple/",
+        "https://bng.games/api/games/magic_apple",
+        "https://asia.bng.games/api/games/magic_apple",
+        "https://bng.games/media/public/magic_apple/magic_apple_banner_lqepi.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -4733,19 +5120,40 @@
         "Q00241"
       ],
       "officialName": "3 Hot Teapots",
-      "officialGameId": "3_hot_teapots",
-      "officialPageUrl": "https://bng.games/game/3_hot_teapots/",
-      "officialImageUrl": null,
+      "officialPageUrl": "https://3oaks.com/game/3_hot_teapots",
+      "officialImageUrl": "https://bng.games/media/public/3_hot_teapots/3_hot_teapots_banner_zwcem.jpg",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
       "demoUrl": null,
       "zhNames": [
-        "3壺滿金:集鴻運",
-        "3壶满金:集鸿运"
+        "3壺滿金：集鴻運",
+        "3壺滿金:集鴻運"
       ],
-      "matchConfidence": "medium",
-      "matchNote": "2026-12-02 BNG exact API gameId 3_hot_teapots and Asia Chinese title match Q00241; BNG description does not name Playson. 3 Oaks official https://3oaks.com/api/v1/games/3_hot_teapots returned HTTP 200 with the same game. Playson game list contains no Teapots title. This is not Playson 3 Pots Riches Extra (gameId 3pots_extra). Original developer remains unconfirmed; no page created."
+      "matchConfidence": "high",
+      "matchNote": "BNG 雙語及 3 Oaks 官方單款 API 回 HTTP 200，Game ID 一致。 BNG 目錄日期為 2025-10-14，3 Oaks 目錄標示 2025-04。兩邊標示的月份不同，發行日期留空。",
+      "gameId": "3_hot_teapots",
+      "siteProvider": "bng-3-oaks-catalog",
+      "originalStudio": null,
+      "releaseDate": null,
+      "bngCatalogDate": "2025-10-14",
+      "threeOaksCatalogMonth": "2025-04",
+      "demoStatus": "not-verified",
+      "imageSha256": "a156580e4612512bcd1922e2f05539ef447859c63e23ecb4d7445d527932aac3",
+      "imageDimensions": [
+        768,
+        450
+      ],
+      "imageContentType": "image/jpeg",
+      "identitySources": [
+        "https://3oaks.com/game/3_hot_teapots",
+        "https://3oaks.com/api/v1/games/3_hot_teapots",
+        "https://bng.games/game/3_hot_teapots/",
+        "https://bng.games/api/games/3_hot_teapots",
+        "https://asia.bng.games/api/games/3_hot_teapots",
+        "https://bng.games/media/public/3_hot_teapots/3_hot_teapots_banner_zwcem.jpg"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -5419,8 +5827,8 @@
         "Q00333"
       ],
       "officialName": "Zeus Power",
-      "officialPageUrl": "https://bng.games/game/zeus_power/",
-      "officialImageUrl": "https://bng.games/media/public/zeus_power/zeus_power_banner_nltmm.jpg",
+      "officialPageUrl": "https://kendoo.com/games/zeus-power",
+      "officialImageUrl": "https://eu-west-2.graphassets.com/cm5nozsdr00h608l8gavz7aag/cmmah7ztug67606mhymqfk7qq",
       "rtp": null,
       "volatility": null,
       "maxWin": null,
@@ -5429,16 +5837,26 @@
         "宙斯之怒"
       ],
       "matchConfidence": "high",
-      "matchNote": "BNG 雙語單款 API HTTP 200，未列原開發商；3 Oaks 單款 API HTTP 404，Playson 單款、目錄和新聞 HTTP 403。",
+      "matchNote": "Kendoo 官方單款與圖檔回 HTTP 200，確認開發商。BNG 雙語單款 API 回 HTTP 200。 發行日期採工作室單款資料，BNG 目錄日期為 2025-08-19。",
       "gameId": "zeus_power",
-      "releaseDate": "2025-08-19",
+      "siteProvider": "kendoo",
+      "originalStudio": "Kendoo",
+      "releaseDate": "2025-06-12",
+      "bngCatalogDate": "2025-08-19",
       "demoStatus": "not-verified",
-      "originalStudio": null,
+      "imageSha256": "519b08d396b653303a393fa27034d1eb824af0b84125b014bc49828e6d354f8d",
+      "imageDimensions": [
+        2880,
+        1720
+      ],
+      "imageContentType": "image/webp",
       "identitySources": [
+        "https://kendoo.com/games/zeus-power",
         "https://bng.games/api/games/zeus_power",
         "https://asia.bng.games/api/games/zeus_power",
-        "https://3oaks.com/api/v1/games/zeus_power"
-      ]
+        "https://eu-west-2.graphassets.com/cm5nozsdr00h608l8gavz7aag/cmmah7ztug67606mhymqfk7qq"
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "queueIds": [
@@ -5695,6 +6113,43 @@
       "matchNote": "BNG and Playson match the official description, 5×3 layout, 5,000x Grand Jackpot and Extra Bonus Game.",
       "checkedAt": "2026-12-21",
       "duplicateOf": "flaming-bells-hold-and-win"
+    },
+    {
+      "queueIds": [
+        "Q00266"
+      ],
+      "officialName": "Pig Up",
+      "officialPageUrl": "https://kendoo.com/games/pig-up",
+      "officialImageUrl": "https://eu-west-2.graphassets.com/cm5nozsdr00h608l8gavz7aag/cmmah8xcyghbl07jr8bt05t70",
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "豬你發財：擊紅利",
+        "豬你發財 : 擊紅利"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "Kendoo 官方單款與圖檔回 HTTP 200，確認開發商。BNG 雙語單款 API 回 HTTP 200。 發行日期採工作室單款資料，BNG 目錄日期為 2025-08-19。",
+      "gameId": "pig_up",
+      "siteProvider": "kendoo",
+      "originalStudio": "Kendoo",
+      "releaseDate": "2025-04-10",
+      "bngCatalogDate": "2025-08-19",
+      "demoStatus": "not-verified",
+      "imageSha256": "a8bb052db12b76619530b57c7882bc54856b54c8f0012d5ae0297cd6eb94cb3a",
+      "imageDimensions": [
+        2880,
+        1720
+      ],
+      "imageContentType": "image/webp",
+      "identitySources": [
+        "https://kendoo.com/games/pig-up",
+        "https://bng.games/api/games/pig_up",
+        "https://asia.bng.games/api/games/pig_up",
+        "https://eu-west-2.graphassets.com/cm5nozsdr00h608l8gavz7aag/cmmah8xcyghbl07jr8bt05t70"
+      ],
+      "checkedAt": "2026-12-23"
     }
   ],
   "batch22Audit": {
@@ -7544,5 +7999,37 @@
       "JP",
       "KR"
     ]
+  },
+  "batch20261223Top20": {
+    "checkedAt": "2026-12-23",
+    "queueIds": [
+      "Q00008",
+      "Q00073",
+      "Q00015",
+      "Q00032",
+      "Q00070",
+      "Q00333",
+      "Q00266",
+      "Q00018",
+      "Q00024",
+      "Q00029",
+      "Q00141",
+      "Q00241",
+      "Q00041",
+      "Q00043",
+      "Q00045",
+      "Q00056",
+      "Q00067",
+      "Q00076",
+      "Q00082",
+      "Q00083"
+    ],
+    "catalogSources": [
+      "https://bng.games/api/games",
+      "https://asia.bng.games/api/games"
+    ],
+    "catalogCountPerLocale": 224,
+    "catalogEvidence": "兩份 BNG 官方目錄回 HTTP 200，20 筆均以 Game ID 連到對應的英文與亞洲站單款 API。",
+    "sourceAccess": "Playson 單款直連為 HTTP 403（Cloudflare 驗證畫面），內建瀏覽器無法連線。使用公開網頁索引中的原廠單款內容核對。美國、日本及韓國出口均未測試。Crystal Scarabs 的 3 Oaks 單款頁可由公開索引讀到遊戲內容，單款 API 回 HTTP 404。"
   }
 }

@@ -41,7 +41,7 @@ assert.ok(!/<(?:script|img|image|iframe|text)\b/.test(component), 'No scripts, c
 assert.ok(!/\sclient:|\son\w+\s*=|(?:^|[;{])\s*(?:animation|transition)\s*:/i.test(component), 'Understanding must not depend on interaction or motion');
 
 if (process.argv.includes('--built')) {
-  const environment = process.env.PUBLIC_SITE_ENV;
+  const environment = process.argv.includes('--production') ? 'production' : process.env.PUBLIC_SITE_ENV;
   assert.ok(['preview', 'production'].includes(environment), 'Built verification requires an explicit supported environment');
   const walk = async (directory) => (await Promise.all((await readdir(directory, { withFileTypes: true })).map(async (entry) => entry.isDirectory() ? walk(join(directory, entry.name)) : [join(directory, entry.name)]))).flat();
   const files = (await walk(join(site, 'dist'))).filter((file) => file.endsWith('.html'));
