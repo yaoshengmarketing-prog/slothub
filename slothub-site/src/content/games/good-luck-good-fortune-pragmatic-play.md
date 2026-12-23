@@ -12,6 +12,7 @@ features: [wild, free-spins, multiplier, bonus-buy, scatter]
 bonusFeatures: [5x3 grid with ten paylines, "含 Wild 的得獎組合乘以 2 倍，全部由 Wild 組成時除外", two Scatters award a random prize, three to five Scatters trigger ten to twenty Free Spins, bonus wins receive a randomly selected multiplier up to ten times, Wilds and Scatters can extend Free Spins]
 gameId: "vs10luckfort"
 rtp: 96.05
+rtpSourceType: official
 volatility: "high"
 volatilityOriginal: "High volatility"
 reels: "5"
@@ -35,5 +36,5 @@ sources:
   - { label: Pragmatic Play 官方英文玩法資源（第 3 部分）, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs10luckfort/desktop/game/game002.json?key=958989f40574434825ee443df9186e93", checkedAt: 2026-12-10 }
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-23
 ---

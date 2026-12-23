@@ -12,6 +12,9 @@ freeGameTrigger: "這是BONUS符號。它只會出現在第3轉軸上。出現BO
 features: [wild, multiplier, jackpot, free-spins]
 bonusFeatures: [three by three grid with nine paylines, wild three times multiplies line wins except jackpots, wilds on a payline can award four jackpot tiers, Bonus symbol on third reel awards ten free spins, free spin wins and jackpots receive random two to twenty times multiplier, bonus can retrigger]
 gameId: "vs9ridelightng"
+rtp: 96.5
+rtpSourceType: official
+maxWinMultiplier: 10000
 image: { src: /assets/games/ride-the-lightning-pragmatic-play.png, alt: Pragmatic Play 官方 Ride The Lightning 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Ride-The-Lightning_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,5 +25,5 @@ sources:
   - { label: Pragmatic Play 官方 Ride The Lightning 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Ride-The-Lightning_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/ride-the-lightning/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-23
 ---
