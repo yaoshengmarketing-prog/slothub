@@ -4,7 +4,7 @@ import { parse } from 'yaml';
 import { projectGameMedia, vimeoPlayerUrl } from '../src/lib/game-media.mjs';
 
 const registry = JSON.parse(await readFile(new URL('../data/game-media.json', import.meta.url), 'utf8'));
-const isProduction = process.env.PUBLIC_SITE_ENV === 'production';
+const isProduction = process.argv.includes('--production') || process.env.PUBLIC_SITE_ENV === 'production';
 const gameDir = new URL('../src/content/games/', import.meta.url);
 const games = await Promise.all((await readdir(gameDir)).filter(f => f.endsWith('.md')).map(async file => ({
   slug: file.slice(0, -3), data: parse((await readFile(new URL(file, gameDir), 'utf8')).match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]),

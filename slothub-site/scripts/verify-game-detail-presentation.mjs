@@ -282,10 +282,16 @@ assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy m
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
 const bigBassHtml = await readFile(join(distGamesDirectory, 'big-bass-bonanza', 'index.html'), 'utf8');
-for (const text of ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄玩家回報率數值', '接著探索', '資料來源與可信度']) {
+const mahjongV2 = mahjong.data.layoutVersion === 'v2';
+const mahjongSections = mahjongV2
+  ? ['data-game-layout="v2"', '玩法流程', '遊戲資料', '回報率（RTP）', '接著探索', '來源與資料狀態']
+  : ['30 秒看懂', '這款怎麼運作', '完整資料與版本', '已收錄玩家回報率數值', '接著探索', '資料來源與可信度'];
+for (const text of mahjongSections) {
   assert.ok(mahjongHtml.includes(text), `Mahjong Ways: missing ${text}`);
 }
-assert.match(mahjongHtml, /<dt>已收錄玩家回報率<\/dt><dd>96\.92%<\/dd>/);
+assert.match(mahjongHtml, mahjongV2
+  ? /<th scope="row">回報率（RTP）<\/th><td>96\.92%<\/td>/
+  : /<dt>已收錄玩家回報率<\/dt><dd>96\.92%<\/dd>/);
 for (const [slug, value] of [
   ['fortune-tiger', 96.81],
   ['mahjong-ways', 96.92],
@@ -294,7 +300,10 @@ for (const [slug, value] of [
   ['mahjong-ways-2', 96.95],
 ]) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
-  const rtpRow = html.match(/<dt>已收錄玩家回報率數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+  const isV2 = published.find((record) => record.slug === slug).data.layoutVersion === 'v2';
+  const rtpRow = html.match(isV2
+    ? /<th scope="row">回報率（RTP）<\/th>\s*<td>([\s\S]*?)<\/td>/
+    : /<dt>已收錄玩家回報率數值<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
   assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
 const bigBassDashboard = bigBassHtml.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)[0];
@@ -323,9 +332,16 @@ assert.match(fireSpinRow, /href="https:\/\/gameresource3\.rsg-games\.com\/WebUI3
 assert.match(fireSpinRow, />官方規則 ↗<\/a>/);
 assert.doesNotMatch(fireSpinRow, />原廠遊戲頁 ↗<\/a>/);
 const stormHtml = await readFile(join(distGamesDirectory, 'storm-of-seth', 'index.html'), 'utf8');
-const stormTrigger = published.find((record) => record.slug === 'storm-of-seth')?.data.freeGameTrigger?.trim();
+const storm = published.find((record) => record.slug === 'storm-of-seth');
+const stormTrigger = storm?.data.freeGameTrigger?.trim();
 assert.ok(stormTrigger, 'Storm of Seth must carry the recorded official free-game rule');
-assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${stormTrigger}</p>`), 'Storm of Seth: recorded free-game rule not rendered');
+if (storm.data.layoutVersion === 'v2') {
+  assert.match(stormHtml, /data-game-layout="v2"/);
+  const flow = stormHtml.match(/<ol class="gv2-steps">[\s\S]*?<\/ol>/)?.[0] ?? '';
+  assert.match(flow, /<p>集滿 4 隻聖甲蟲觸發免費遊戲；期間每次出現靈魂之火，倍數都可持續累積。<\/p>/, 'Storm of Seth: recorded free-game rule missing from the V2 mechanic flow');
+} else {
+  assert.ok(stormHtml.includes(`<strong>免費遊戲：</strong>${stormTrigger}</p>`), 'Storm of Seth: recorded free-game rule not rendered');
+}
 assert.ok(!stormHtml.includes(summaryPending), 'Storm of Seth: summary pending line still rendered');
 const gatesHtml = await readFile(join(distGamesDirectory, 'gates-of-olympus', 'index.html'), 'utf8');
 assert.match(gatesHtml, />高波動<\/dd>/);

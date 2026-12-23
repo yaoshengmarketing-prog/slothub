@@ -1,4 +1,12 @@
 ---
+layoutVersion: "v2"
+accentColor: "#a3453b"
+heroLead: "上方轉軸延續掉落組合，招財貓出現時再把當輪倍數往上推。"
+mechanicLabels: ["上下連鎖","途中百搭","貓咪加乘"]
+mechanicSteps: ["6 軸 5 列，另在第 2 至第 5 軸上方設有轉軸；贏獎符號消除後補入新符號，接續判定組合。","Wilds-on-the-Way 帶來符號轉百搭的變化；每個招財貓符號會替贏獎倍數增加 2。","至少 4 個 Scatter 觸發免費旋轉，起始提供至少 10 次；繼續留意招財貓與百搭對連鎖的影響。"]
+seoTitle: "招財喵老虎機｜PG SOFT 上方轉軸與招財貓倍數｜Slot Hub"
+seoDescription: "PG SOFT 招財喵玩法介紹，整理上方轉軸與招財貓倍數、官方規格與常見問題，附原廠資料來源與相關玩法教學。"
+v2Explore: {"games":["treasures-of-aztec-pg-soft","mahjong-ways-2"],"guides":["slot-cascading-tumble-avalanche-explained","slot-multiplier-explained"]}
 name: "Lucky Neko"
 originalName: "Lucky Neko"
 displayNameZhHant: 招財喵
@@ -7,7 +15,7 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "出現 4 個 Scatter 符號，觸發至少 10 次免費旋轉。"
-summary: "PG SOFT 官方單款頁確認 Lucky Neko 是 6 軸、5 列，並在第 2 至 5 軸上方各增設轉軸的電子遊戲，列 RTP 96.73%、Medium 波動度及最高可贏 100,000 倍。官方玩法說明提及招財貓倍數、免費旋轉和 Scatter；未明列賠線或 Ways 數，本站保留缺值。"
+summary: "6 軸 5 列並在第 2 至第 5 軸上方另設轉軸，結合連鎖消除、多路連消百搭與招財貓倍數；4 個 Scatter 可觸發至少 10 次免費旋轉。"
 rtp: 96.73
 volatilityOriginal: Medium
 volatilityNormalized: medium
@@ -25,5 +33,30 @@ sources:
   - { label: "PG SOFT 官方 Lucky Neko 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/1bb52586-61f5-41fc-a513-0164c34d0949.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-25
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>招財喵盤面上方的符號有什麼用？</summary>
+<p>第 2 至第 5 軸上方另有轉軸，與下方 6 軸 5 列盤面一起呈現連鎖掉落；它不是另一款遊戲或獨立獎金盤。</p>
+</details>
+
+<details>
+<summary>招財貓是 Scatter 嗎？</summary>
+<p>招財貓負責把贏獎倍數加 2，Scatter 則用於觸發免費旋轉；至少 4 個 Scatter 可取得至少 10 次免費旋轉。</p>
+</details>
+
+<details>
+<summary>百搭和招財貓的功能一樣嗎？</summary>
+<p>Wilds-on-the-Way 讓參與贏獎的銀框符號轉成隨機金框符號，金框再參與贏獎後變為百搭；招財貓則負責增加倍數，兩者影響獎勵的方式不同。</p>
+</details>
+
+<details>
+<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方規則與遊戲入口？</summary>
+<p>本站尚未核實可用的精確 Demo，不能把廠商首頁當作試玩入口。可閱讀<a href="https://www.pgsoft.com/en/games/78/">PG SOFT 該款官方頁</a>與<a href="https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_ZH.pdf">官方中文規則</a>，並從頁尾查看廠商官網。</p>
+</details>

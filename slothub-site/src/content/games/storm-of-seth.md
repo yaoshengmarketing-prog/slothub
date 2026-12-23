@@ -1,5 +1,13 @@
 ---
-pilotLayout: true
+layoutVersion: "v2"
+accentColor: "#b47a24"
+heroLead: "聖甲蟲開啟免費遊戲，靈魂之火讓倍數持續累積；先看懂全盤消除，再比較初代與覺醒之力。"
+mechanicLabels: ["全盤消除","靈魂之火","聖甲蟲免費"]
+mechanicSteps: ["盤面任意位置出現 8 個以上相同符號即可消除贏分，不必沿固定賠線排列。","靈魂之火隨機出現，為贏分提供最高 500 倍加乘；一般遊戲的保存與重置方式未在產品頁說明。","集滿 4 隻聖甲蟲觸發免費遊戲；期間每次出現靈魂之火，倍數都可持續累積。"]
+seoTitle: "戰神賽特老虎機｜ATG 無賠付線與靈魂之火｜Slot Hub"
+seoDescription: "ATG Games《戰神賽特》玩法介紹，整理無賠付線與靈魂之火、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
+v2Explore: {"games":["storm-of-seth-2-awakening","thunder-hammer-rsg","legend-of-lu-bu-rsg"],"guides":["slot-payout-mechanisms-explained","slot-multiplier-explained"]}
+v2Series: {"trigger":"4 隻聖甲蟲","feature":"初代：靈魂之火在免費遊戲中持續累積倍數"}
 name: Storm of Seth
 originalName: Storm of Seth
 displayNameZhHant: 戰神賽特
@@ -14,8 +22,6 @@ subtypes: [video-slots]
 freeGameTrigger: "轉輪集滿 4 隻聖甲蟲觸發免費遊戲；期間每次出現靈魂之火，倍數都會持續疊加。"
 summary: ATG Games《戰神賽特》原作採無賠付線的 Scatter Pays 說法：盤面任意位置出現 8 個以上相同符號可構成得獎；4 個 Scarab（聖甲蟲）符號觸發免費遊戲。原廠另說明靈魂之火的贏分加乘、免費遊戲中的倍數累積，以及購買免費遊戲功能。
 playSummary: 戰神賽特採用無賠付線機制，盤面任意位置出現 8 個以上相同符號即可消除贏分。集滿 4 隻聖甲蟲會觸發免費遊戲，期間出現的靈魂之火具有倍數累積效果。
-seoTitle: "戰神賽特老虎機｜ATG 免費遊戲、96.89% RTP 與二代差別｜Slot Hub"
-seoDescription: "ATG 戰神賽特怎麼玩？無賠付線玩法下，盤面任意位置出現 8 個以上相同符號即可消除贏分。整理 4 隻聖甲蟲的免費遊戲觸發條件、靈魂之火最高 500 倍、96.89% RTP 與戰神賽特2差異。"
 rtp: 96.89
 volatility: high
 volatilityOriginal: Advanced
@@ -41,88 +47,31 @@ sources:
   - { label: ATG Games 官方英文產品頁（Scatter Pays、Soul Fire、Free Games 與標示差異）, url: https://www.atg-games.com/en/games/slot/storm-of-seth, checkedAt: 2026-11-10 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://atg-games.com/zh-tw/games/slot/storm-of-seth","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-28
-updatedAt: 2026-11-10
+updatedAt: "2026-12-23"
+releaseDate: 2023-09-07
 ---
 
-遊戲商：ATG Games（Agile Titan Games）
+<details>
+<summary>聖甲蟲與一般消除符號有何不同？</summary>
+<p>一般符號依盤面任意位置的相同符號數量判定得分；聖甲蟲負責觸發免費遊戲，需要集滿 4 隻。</p>
+</details>
 
-戰神賽特是以古埃及神話為題材的老虎機，主要機制為無賠付線消除、靈魂之火倍數及免費遊戲。本頁介紹初代作品，續作資料請參考[戰神賽特2－覺醒之力](https://www.slothub.com.tw/games/storm-of-seth-2-awakening/)。
+<details>
+<summary>靈魂之火在免費遊戲中怎麼累積？</summary>
+<p>原廠描述免費遊戲中的靈魂之火可讓倍數持續疊加，但未交代相加或相乘、保存、重置與完整結算條件，不宜自行延伸公式。</p>
+</details>
 
-## 戰神賽特怎麼玩？8 個相同符號消除
+<details>
+<summary>初代與覺醒之力差在哪？</summary>
+<p>初代以靈魂之火累積為特色；二代使用 6×5 盤面，加入黃金散佈符號、分裂與鎖定倍數。兩款可在上方比較表對照。</p>
+</details>
 
-戰神賽特沒有固定賠付線的排列限制，採用無賠付線（Scatter Pays）玩法。只要盤面任意位置出現 8 個以上相同符號，即可形成符合條件的消除贏分組合。
+<details>
+<summary>官方英文標籤與盤面資料怎麼看？</summary>
+<p>英文頁資料格曾標示多路贏法，正文則稱無賠付線與散佈支付；繁中頁資料格與正文均稱無賠付線。初代產品頁未列出完整軸列數，本站保留此資料差異，不套用二代的 6×5 規格。</p>
+</details>
 
-一般消除符號與用於觸發免費遊戲的聖甲蟲，具有不同的遊戲功能。
-
-## 免費遊戲怎麼進？聖甲蟲與靈魂之火
-
-| 特色符號 | 功能 |
-| --- | --- |
-| 聖甲蟲（Scarab） | 轉軸上集滿 4 隻可觸發免費遊戲 |
-| 靈魂之火（Soul Fire） | 隨機出現，提供贏分倍數加乘 |
-
-### 靈魂之火的倍數與免費遊戲中的疊加
-
-- **戰局中**：戰神賽特會隨機釋放靈魂之火，為贏分帶來最高 500 倍的加乘。
-- **免費遊戲中**：若轉軸上集滿 4 隻聖甲蟲觸發免費遊戲，每次靈魂之火出現都會讓倍數無上限疊加。
-
-## 戰神賽特 RTP、波動度與遊戲規格
-
-| 項目 | 遊戲資料 |
-| --- | --- |
-| 遊戲商 | ATG Games |
-| 中獎方式 | 無賠付線 |
-| 消除條件 | 8 個以上相同符號 |
-| RTP | 96.89% |
-| 波動度 | 高 |
-| 發行日期 | 2023 年 9 月 7 日 |
-| 最高倍數 | 原廠標示最高 51,000 倍 |
-
-RTP 是遊戲的長期理論返還率，並非單次遊戲的實際返還比例。
-
-## 戰神賽特1與戰神賽特2差在哪？
-
-戰神賽特初代與 ATG 推出的《戰神賽特2－覺醒之力》是不同版本。兩款都採用無固定賠付線的消除機制，但續作另有明確的免費遊戲次數與追加回合規則。
-
-| 比較項目 | 戰神賽特（初代） | 戰神賽特2－覺醒之力（續作） |
-| --- | --- | --- |
-| 中獎方式 | 8 個以上相同符號 | 8 個以上相同符號 |
-| 免費遊戲觸發 | 4 隻聖甲蟲 | 4 個以上散佈符號 |
-| 本款特色 | 靈魂之火倍數累積 | 免費遊戲回合追加機制 |
-
-完整續作規則請參考[戰神賽特2－覺醒之力](https://www.slothub.com.tw/games/storm-of-seth-2-awakening/)。
-
-## 接著看
-
-- [雷神之錘](https://www.slothub.com.tw/games/thunder-hammer-rsg/)：同樣具有隨處支付、消除與免費遊戲倍數累積特色。
-- [戰神呂布](https://www.slothub.com.tw/games/legend-of-lu-bu-rsg/)：採用連續消除與倍數符號加乘機制。
-- [RTP 是什麼？](https://www.slothub.com.tw/guide/rtp-explained/)：了解長期理論返還率的意義。
-- [老虎機波動度](https://www.slothub.com.tw/guide/volatility-explained/)：認識不同波動度的統計特性。
-
-## 原廠資料來源
-
-- [ATG 戰神賽特官方遊戲介紹](https://atg-games.com/zh-tw/games/slot/storm-of-seth)
-- [ATG 戰神賽特2－覺醒之力官方遊戲介紹](https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening)
-- 資料整理日期：2026 年 12 月 4 日。
-
-## 戰神賽特常見問題
-
-### 戰神賽特要幾隻聖甲蟲才進免費遊戲？
-
-轉軸上集滿 4 隻聖甲蟲，即可觸發免費遊戲模式。
-
-### 戰神賽特與戰神賽特2有什麼不同？
-
-初代以靈魂之火的倍數累積為主要特色。ATG 的續作《戰神賽特2－覺醒之力》由 4 個以上散佈符號觸發免費遊戲，另有明確的免費遊戲回合與追加回合規則。
-
-### 戰神賽特可以免費試玩嗎？
-
-本頁上方提供 ATG 原廠遊戲介紹頁，可前往查看官方產品說明與規格。
-
-### 戰神賽特的靈魂之火倍數是多少？
-
-戰局中，靈魂之火可為贏分帶來最高 500 倍的加乘；免費遊戲中，每次靈魂之火出現都會讓倍數無上限疊加。
-
-### 戰神賽特的 RTP 是多少？
-
-ATG 官方標示的 RTP 為 96.89%，波動度為高。
+<details>
+<summary>哪裡可以看官方資料與遊戲入口？</summary>
+<p>下方<a href="https://atg-games.com/zh-tw/games/slot/storm-of-seth">ATG 官方單款頁</a>可核對本款資料。上方保留已核實的官方遊戲頁入口；它是站外介紹頁，實際試玩可用性仍依原廠與地區狀態為準。</p>
+</details>

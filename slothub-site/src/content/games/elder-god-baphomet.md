@@ -1,4 +1,12 @@
 ---
+layoutVersion: "v2"
+accentColor: "#73538c"
+heroLead: "五個相連符號開啟群組消除，真理之門免費遊戲則把連線與累積倍數結合。"
+mechanicLabels: ["群組消除","巨型符號","真理之門"]
+mechanicSteps: ["5×5 盤面採 5 個以上相連符號的群組支付，符合條件即可得分並消除。","原廠列有隨機倍數與巨型符號，另支援特殊功能購買與 JP 彩金小遊戲。","主遊戲出現 3、4 或 5 個免費遊戲符號，分別觸發 8、10 或 12 回合；期間連線可累積倍數，相同符號條件可再加對應回合，最多 48 回合。"]
+seoTitle: "古神巴風特老虎機｜ATG 群組消除與真理之門｜Slot Hub"
+seoDescription: "ATG Games《古神巴風特》玩法介紹，整理群組消除與真理之門、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
+v2Explore: {"games":["tiger-girl-atg","wuxia-atg"],"guides":["slot-payout-mechanisms-explained","slot-cascading-tumble-avalanche-explained"]}
 name: Elder God Baphomet
 originalName: Elder God Baphomet
 displayNameZhHant: 古神巴風特
@@ -30,5 +38,30 @@ sources:
   - { label: ATG Games 官方 Elder God Baphomet 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/elder-god-baphomet/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-24
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>群組支付和隨處支付一樣嗎？</summary>
+<p>不同。古神巴風特要求至少 5 個相同符號相連成群；隨處支付則依任意位置符號數判定。不能把本款的相連條件省略。</p>
+</details>
+
+<details>
+<summary>真理之門起始有幾回合？</summary>
+<p>3、4 或 5 個免費遊戲符號分別給 8、10 或 12 回合，依實際出現的符號數量判定。</p>
+</details>
+
+<details>
+<summary>免費遊戲可以追加到多少回合？</summary>
+<p>期間再次符合相同符號條件，可追加對應回合，原廠列出最多 48 回合；連線也可累積倍數。</p>
+</details>
+
+<details>
+<summary>巨型符號與 JP 小遊戲會固定出現嗎？</summary>
+<p>原廠列有巨型符號、隨機倍數及 JP 彩金小遊戲，但未公開可據以預測每局觸發的機率，不應視為固定流程。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方資料與遊戲入口？</summary>
+<p>下方<a href="https://www.atg-games.com/games/slot/elder-god-baphomet">ATG 官方單款頁</a>可核對本款資料。本站尚未核實本款精確試玩入口，因此不顯示試玩按鈕；這不代表原廠沒有提供試玩。</p>
+</details>

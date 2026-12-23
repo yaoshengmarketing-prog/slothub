@@ -1,4 +1,13 @@
 ---
+layoutVersion: "v2"
+accentColor: "#167167"
+heroLead: "金色麻將牌消除後化為百搭，搭配擴大的盤面與連鎖倍數，讓胡牌節奏一路延續。"
+mechanicLabels: ["麻將連鎖","金牌變百搭","免費倍數"]
+mechanicSteps: ["採 5 軸、4 個基礎列，第 2 至第 4 軸各多一列，共 2,000 路；贏獎符號消除後，新牌落下繼續判定。","第 2 至第 4 軸的金色麻將牌參與贏獎後，會在後續掉落轉成百搭；免費遊戲中，第 3 軸除百搭與奪寶外的符號為金色。","3 個奪寶符號觸發 10 次免費旋轉，每多 1 個加 2 次，期間可再觸發；同輪連鎖倍數依序為 2、4、6、10 倍。"]
+seoTitle: "麻將胡了2老虎機｜PG SOFT 金牌百搭與免費遊戲｜Slot Hub"
+seoDescription: "PG SOFT 麻將胡了2玩法介紹，整理金牌百搭與免費遊戲、官方規格與常見問題，附原廠資料來源及官方遊戲頁入口。"
+v2Explore: {"games":["mahjong-ways","lucky-neko-pg-soft"],"guides":["slot-ways-to-win-explained","slot-cascading-tumble-avalanche-explained"]}
+v2Series: {"trigger":"3 個奪寶符號起；每多 1 個加 2 次","feature":"2 代：2,000 路、起始 10 次；免費遊戲第 3 軸除百搭與奪寶外為金色"}
 name: Mahjong Ways 2
 originalName: Mahjong Ways 2
 displayNameZhHant: 麻將胡了2
@@ -36,5 +45,30 @@ sources:
   - { label: PG SOFT 官方 Mahjong Ways 2 續作介紹, url: https://www.pgsoft.com/en/news/93/, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/60/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-08-29
-updatedAt: 2026-08-29
+updatedAt: "2026-12-23"
 ---
+
+<details>
+<summary>麻將胡了2怎麼判定贏獎？</summary>
+<p>一般組合從最左軸起，向右連續計算符合規則的同款符號，不必沿固定賠線排列；消除後可接續贏獎，一般遊戲倍數依序為 1、2、3、5 倍。</p>
+</details>
+
+<details>
+<summary>金色麻將牌和奪寶符號有何不同？</summary>
+<p>金色牌參與贏獎後轉成百搭，可替代奪寶以外的符號；奪寶則負責觸發免費遊戲，3 個起給 10 次，每多 1 個加 2 次。</p>
+</details>
+
+<details>
+<summary>初代與二代怎麼選擇閱讀？</summary>
+<p>初代是 5 軸 4 行、1,024 路，免費遊戲起始 12 次；二代擴為 2,000 路，起始 10 次，並有免費遊戲第 3 軸金色符號規則，百搭與奪寶不在該轉換範圍。</p>
+</details>
+
+<details>
+<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+</details>
+
+<details>
+<summary>哪裡可以看官方規則與遊戲入口？</summary>
+<p>上方按鈕前往 PG SOFT 該款官方遊戲頁；它是站外介紹頁，實際 Demo 是否可開啟仍依原廠頁面與地區狀態為準。<a href="https://www.pgsoft.com/uploads/Games/Pdf/Mahjong_Ways_2_Gameinformation_ZH.pdf">官方中文規則</a>可核對詳細玩法。</p>
+</details>

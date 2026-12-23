@@ -9,7 +9,7 @@
     "https://www.playtech.com/marketplace/",
     "https://api.marketplace.playtech.com/login"
   ],
-  "skipNote": "Q01784–Q01786 連續三筆無可確認的原廠單款資料，Marketplace 公開入口指向登入頁，本輪換下一家。",
+  "skipNote": "Q01788、Q01790、Q01791 連續三筆缺精確單款或官方作品圖，本輪換下一家。",
   "games": [
     {
       "queueIds": [
@@ -764,6 +764,80 @@
       "officialSheetUrl": "https://clientarea.quickspin.com/wp-content/uploads/2024/08/Epic_Fish_Adventure_Game_Sheet_UPDATED.pdf",
       "imageSha256": "2a70cabc9cefb17a9c599cb0b9c05841aa0c47e55e935a174afbc101d654c624",
       "matchNote": "Quickspin 自有作品頁與 Game Sheet 確認開發商。作品集以相同單款路徑映射原圖。"
+    },
+    {
+      "queueIds": [
+        "Q01788"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "史詩猿猴II累積獎金閃電"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、網站地圖回 HTTP 200，未找到對應 Jackpot 版本的原廠單款資料；Marketplace 公開頁導向登入入口。",
+      "checkedAt": "2026-12-23",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/marketplace/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01790"
+      ],
+      "officialName": "Oink Oink Oink",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "哼哼哼"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "Playtech 官方訪談 HTTP 200，提到英名及小豬獎勵玩法；文章圖並非同款作品圖，公開官方產品與網站地圖未見同款封面。",
+      "checkedAt": "2026-12-23",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/marketplace/",
+        "https://www.playtech.com/pt/meet-jade-pecorella-head-of-casino-at-playtech/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01791"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "哼哼哼 : 法老"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、網站地圖回 HTTP 200，Oink Oink Oink 訪談未提法老版本；Marketplace 公開頁導向登入入口。",
+      "checkedAt": "2026-12-23",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/marketplace/",
+        "https://www.playtech.com/pt/meet-jade-pecorella-head-of-casino-at-playtech/"
+      ]
     }
   ]
 }
