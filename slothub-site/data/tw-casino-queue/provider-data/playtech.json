@@ -9,7 +9,7 @@
     "https://www.playtech.com/marketplace/",
     "https://api.marketplace.playtech.com/login"
   ],
-  "skipNote": "Q01792、Q01793、Q01794 三筆仍缺可核對的原廠單款，依連續三筆 blocked 規則暫緩此遊戲商。",
+  "skipNote": "Q01795–Q01797 連續三筆分別缺正式身分、版別辨識與官方圖，本輪換下一家。",
   "games": [
     {
       "queueIds": [
@@ -915,6 +915,77 @@
         "https://www.playtech.com/products-sitemap.xml",
         "https://www.playtech.com/post-sitemap.xml",
         "https://www.playtech.com/marketplace/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01795"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "大勝之道猛衝"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Playtech 官方產品、sitemap 與 Marketplace 公開頁 HTTP 200，未確認正式英文名或 Game ID。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://www.playtech.com/products/casino/",
+        "https://www.playtech.com/products-sitemap.xml",
+        "https://www.playtech.com/post-sitemap.xml",
+        "https://www.playtech.com/marketplace/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01796"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "大灰狼"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Quickspin 原版單款與 Playtech Big Bad Wolf Live 發行稿均 HTTP 200；站內另有 Quickspin 原版草稿。中文佇列列缺 Game ID，無法區分原版與 Live 版。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://quickspin.com/slots/big-bad-wolf/",
+        "https://www.playtech.com/big-bad-wolf-live-quickspin-and-playtech-stir-the-waters-of-live-casino-gaming/"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q01797"
+      ],
+      "officialName": "Sky Queen",
+      "officialPageUrl": "https://www.playtech.com/playtech-launches-new-fire-blaze-jackpot-suite-with-sky-queen/",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "天之女王"
+      ],
+      "matchConfidence": "medium",
+      "matchNote": "Playtech 發行稿 HTTP 200，核對 Rarestone Gaming 原版與 Hold and Respin。稿件只列公司通用圖，尚未核到原版專屬官圖。",
+      "checkedAt": "2026-12-24",
+      "candidateSources": [
+        "https://www.playtech.com/playtech-launches-new-fire-blaze-jackpot-suite-with-sky-queen/",
+        "https://www.playtech.com/products/casino/"
       ]
     }
   ]
