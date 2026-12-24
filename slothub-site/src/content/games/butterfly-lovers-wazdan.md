@@ -13,13 +13,16 @@ reels: "16 個轉軸（4 × 4 盤面）"
 rows: 4
 winMechanism: "pay-anywhere"
 rtp: 96.16
+rtpSourceType: official
 volatilityOriginal: "Medium-High"
 volatilityNormalized: "medium-high"
+volatilitySourceType: official
 maxWinMultiplier: 1600
 features: ["free-spins","wild","multiplier"]
 image: {"src":"/assets/games/butterfly-lovers-wazdan.webp","alt":"Butterfly Lovers™ 官方遊戲封面","sourceUrl":"https://wazdan.com/wp-content/uploads/ButterflyLovers_icon_600x450_webp90.webp","retrievedAt":"2026-12-20"}
 status: "draft"
-source: {"label":"Wazdan 原廠單款頁","url":"https://wazdan.com/games/butterfly-lovers","checkedAt":"2026-12-20"}
-lastVerifiedAt: "2026-12-20"
-updatedAt: "2026-12-20"
+source: {"label":"Wazdan 原廠單款頁","url":"https://wazdan.com/games/butterfly-lovers","checkedAt":"2026-12-25"}
+demo: {"status": "not-verified", "checkedAt": "2026-12-25", "iframeStatus": "not-tested", "note": "原廠單款頁列有精確遊戲碼的入口。唯讀 GET 最終回 HTTP 200 並導回原廠介紹頁，尚未驗證可操作畫面。"}
+lastVerifiedAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---

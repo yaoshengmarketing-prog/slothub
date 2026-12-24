@@ -13,13 +13,16 @@ reels: "5"
 winMechanism: "paylines"
 winCount: 20
 rtp: 96.37
+rtpSourceType: official
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
+volatilitySourceType: official
 maxWinMultiplier: 1650
 features: ["free-spins","wild","scatter","multiplier"]
 image: {"src":"/assets/games/beach-party-wazdan.webp","alt":"Beach Party 官方遊戲封面","sourceUrl":"https://wazdan.com/wp-content/uploads/BeachParty_icon_600x450_webp90.webp","retrievedAt":"2026-12-20"}
 status: "draft"
-source: {"label":"Wazdan 原廠單款頁","url":"https://wazdan.com/games/beach-party","checkedAt":"2026-12-20"}
-lastVerifiedAt: "2026-12-20"
-updatedAt: "2026-12-20"
+source: {"label":"Wazdan 原廠單款頁","url":"https://wazdan.com/games/beach-party","checkedAt":"2026-12-25"}
+demo: {"status": "not-verified", "checkedAt": "2026-12-25", "iframeStatus": "not-tested", "note": "原廠單款頁列有精確遊戲碼的入口。唯讀 GET 最終回 HTTP 200 並導回原廠介紹頁，尚未驗證可操作畫面。"}
+lastVerifiedAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
