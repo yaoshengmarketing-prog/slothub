@@ -12,6 +12,8 @@ freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並�
 features: [scatter, free-spins, multiplier, respins, cash-collection]
 bonusFeatures: [Panda collects all five noodle bowl values, seven consecutive respins trigger Free Spins with 2x wins, three to five Scatters grant ten to twenty Free Spins]
 gameId: "vs10noodles"
+rtp: 96.58
+rtpSourceType: official
 image: { src: /assets/games/oodles-of-noodles-pragmatic-play.png, alt: Pragmatic Play 官方 Oodles of Noodles 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Oodles-of-Noodles_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,5 +24,5 @@ sources:
   - { label: Pragmatic Play 官方 Oodles of Noodles 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Oodles-of-Noodles_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/oodles-of-noodles/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-23
 ---
