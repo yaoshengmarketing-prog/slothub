@@ -12,6 +12,8 @@ freeGameTrigger: "畫面任意位置出現3、4或5個BONUS符號，分別觸發
 features: [wild, free-spins, multiplier]
 bonusFeatures: [three to five jockey Bonus symbols award ten to fifteen Free Spins, horse symbols advance three racehorses during Free Spins, finished horses grant 3x then 6x then 12x multipliers and three extra Free Spins each]
 gameId: "vs10frontrun"
+rtp: 96.51
+rtpSourceType: official
 image: { src: /assets/games/odds-on-winner-pragmatic-play.png, alt: Pragmatic Play 官方 Odds On Winner 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/ODDS-ON-WINNER_339x180.png", retrievedAt: 2026-11-04 }
 editorialFeatured: false
 status: published
@@ -22,5 +24,5 @@ sources:
   - { label: Pragmatic Play 官方 Odds On Winner 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/05/ODDS-ON-WINNER_339x180.png", checkedAt: 2026-11-04 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-23
 ---
