@@ -3,7 +3,7 @@ name: "Queen of the Sun"
 originalName: "Queen of the Sun"
 displayNameZhHant: "烈日女神－集鴻運"
 aliases: ["烈日女神-集鸿运","烈日女神-集鴻運"]
-relatedGames: []
+relatedGames: ["queen-of-the-sun-at-gaming"]
 provider: bng
 primaryType: slots
 subtypes: [video-slots]
@@ -25,3 +25,5 @@ demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested, n
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
+
+[AT Gaming《烈日女神》](/games/queen-of-the-sun-at-gaming/)是另一家遊戲商的同名作品。
