@@ -4,7 +4,7 @@
   "catalogSources": [
     "https://www.1x2network.com/product-category/1x2gaming/"
   ],
-  "skipNote": "Q05687–Q05689 連續三筆缺可驗收官圖或同款身分，依規則暫緩此遊戲商。",
+  "skipNote": "本輪 Q05706、Q05707、Q05708 連續三筆原廠來源受限，轉下一家。",
   "games": [
     {
       "queueIds": [
@@ -1044,6 +1044,34 @@
         ]
       }
     ],
-    "notes": "原廠資產目錄可由公開索引核對檔名，指定圖片回應 HTML 403。未核到明示地區限制。"
+    "notes": "原廠資產目錄可由公開索引核對檔名，指定圖片回應 HTML 403。未核到明示地區限制。",
+    "routeStatus": {
+      "taiwanDirect": {
+        "tested": true,
+        "result": "精確原廠單款及圖片 URL 回傳 HTTP 403、Content-Type text/html。"
+      },
+      "publicTranslationProxy": {
+        "tested": true,
+        "result": "同一原廠 URL 由免費翻譯代理回傳 HTTP 403、Content-Type text/html。"
+      },
+      "desktopChrome": {
+        "tested": false,
+        "result": "同網域的 Iron Dog Studio 原廠路徑另有一般 Chrome 安全阻擋觀察；本批各 URL 只使用終端機及免費代理。"
+      },
+      "usOrEurope": {
+        "tested": false,
+        "reason": "排程限定在確認 IP／地區限制後使用付費換 IP。現有通用安全阻擋未確認為地區限制，沒有用其他出口繞過。"
+      },
+      "japan": {
+        "tested": false,
+        "reason": "桌面未切換日本出口，且本次未確認地區限制。"
+      },
+      "korea": {
+        "tested": false,
+        "reason": "本次沒有已確認可用的韓國出口。"
+      }
+    },
+    "queueDisposition": "保留 todo，這批只保存已核原廠資料和取得官圖的缺口。",
+    "nextAction": "下次從相同官方單款與圖片 URL 重試一般連線及公開免費來源。若原廠明確顯示地區限制，再依既定順序使用已授權出口。取得圖片後核對 MIME、同款映射及 SHA-256，再決定建頁。"
   }
 }
