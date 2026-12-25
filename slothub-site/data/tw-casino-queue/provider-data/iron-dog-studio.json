@@ -839,7 +839,7 @@
       "demoStatus": "not-verified"
     }
   ],
-  "skipNote": "Q06102–Q06104 連續三款未取得可驗收官圖，依規則暫緩此遊戲商。",
+  "skipNote": "Q05671、Q06100、Q06101 連續三筆官方單款／作品圖存取受限，換下一家。現有原廠索引證據已保留。",
   "officialCatalogAccess20261214": {
     "requestedUrl": "https://www.1x2network.com/product-category/iron-dog-studio/",
     "finalUrl": "https://www.1x2network.com/product-category/iron-dog-studio/",
@@ -1298,6 +1298,34 @@
         ]
       }
     ],
-    "notes": "免費直連與翻譯回退皆 HTML 403；今日 Chrome 直連 Bacon Banker 顯示 Cloudflare 通用安全阻擋。未核到地區限制。"
+    "notes": "免費直連與翻譯回退皆 HTML 403；今日 Chrome 直連 Bacon Banker 顯示 Cloudflare 通用安全阻擋。未核到地區限制。",
+    "routeStatus": {
+      "taiwanDirect": {
+        "tested": true,
+        "result": "精確原廠單款及圖片 URL 回傳 HTTP 403、Content-Type text/html。"
+      },
+      "publicTranslationProxy": {
+        "tested": true,
+        "result": "同一原廠 URL 由免費翻譯代理回傳 HTTP 403、Content-Type text/html。"
+      },
+      "desktopChrome": {
+        "tested": true,
+        "result": "直接開啟 Bacon Banker 原廠單款出現 Cloudflare 通用安全阻擋。"
+      },
+      "usOrEurope": {
+        "tested": false,
+        "reason": "排程限定在確認 IP／地區限制後使用付費換 IP。現有通用安全阻擋未確認為地區限制，沒有用其他出口繞過。"
+      },
+      "japan": {
+        "tested": false,
+        "reason": "桌面未切換日本出口，且本次未確認地區限制。"
+      },
+      "korea": {
+        "tested": false,
+        "reason": "本次沒有已確認可用的韓國出口。"
+      }
+    },
+    "queueDisposition": "保留 todo，這批只保存已核原廠資料和取得官圖的缺口。",
+    "nextAction": "下次從相同官方單款與圖片 URL 重試一般連線及公開免費來源。若原廠明確顯示地區限制，再依既定順序使用已授權出口。取得圖片後核對 MIME、同款映射及 SHA-256，再決定建頁。"
   }
 }
