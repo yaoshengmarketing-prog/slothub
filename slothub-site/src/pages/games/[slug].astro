@@ -22,10 +22,14 @@ import { projectGameMedia } from '../../lib/game-media.mjs';
 import GameDiagramLinks from '../../components/GameDiagramLinks.astro';
 import DenshoMultiplierStoryboard from '../../components/DenshoMultiplierStoryboard.astro';
 import GameDetailV2 from '../../components/game-v2/GameDetailV2.astro';
+import GameDiscoveryLinks from '../../components/GameDiscoveryLinks.astro';
+import IndependentSource from '../../components/IndependentSource.astro';
+import { loadGameDiscoveryLinks } from '../../lib/game-discovery-links';
 
 export async function getStaticPaths() {
   const games = (await getCollection('games')).filter((game) => game.data.status === 'published');
   const providers = new Map((await getCollection('providers')).map((provider) => [provider.id, provider.data.name]));
+  const discoveryLinks = await loadGameDiscoveryLinks();
   const candidates = games.map(({ id, data }) => ({
     slug: id,
     status: data.status,
@@ -43,11 +47,12 @@ export async function getStaticPaths() {
   }));
   return games.map((entry) => ({
     params: { slug: entry.id },
-    props: { entry, similarPlay: buildSimilarPlayPresentation(entry.id, candidates) },
+    props: { entry, similarPlay: buildSimilarPlayPresentation(entry.id, candidates), discoveryLinks: discoveryLinks.get(entry.id) ?? [] },
   }));
 }
 
-const { entry, similarPlay } = Astro.props;
+const { entry, similarPlay, discoveryLinks } = Astro.props;
+const supportsBonusBuy = entry.data.bonusBuy ?? entry.data.features.includes('bonus-buy');
 const providers = await getCollection('providers');
 const allGames = (await getCollection('games')).filter((game) => game.data.status === 'published');
 const provider = providers.find((item) => item.id === entry.data.provider);
@@ -261,7 +266,8 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 ---
 {entry.data.layoutVersion === 'v2'
   ? <GameDetailV2 entry={entry} allGames={allGames} provider={provider} pageTitle={pageTitle}
-      relatedGuideSlugs={(relationshipIndex.gameToGuides[entry.id] ?? []).map(({ guide }) => guide.slug)} />
+      relatedGuideSlugs={(relationshipIndex.gameToGuides[entry.id] ?? []).map(({ guide }) => guide.slug)}
+      {discoveryLinks} {supportsBonusBuy} />
   : <BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
   <article class="game-file-page shell" data-recent-game={entry.id}>
     <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
@@ -438,6 +444,9 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
     </section>}
 
     {catalogOverlapBody && <section class="game-provenance" aria-label="遊戲說明與來源歸屬"><catalogOverlapBody.Content /></section>}
+
+    <GameDiscoveryLinks links={discoveryLinks} bonusBuy={supportsBonusBuy} />
+    <IndependentSource />
 
     {(sources.length > 0 || entry.data.lastVerifiedAt || entry.data.image) && <section class="game-sources" aria-labelledby="source-title">
       <div><p class="eyebrow">資料來源</p><h2 id="source-title">資料來源與可信度</h2>{entry.data.lastVerifiedAt && <p>最後核對日期 <strong>{formatDate(entry.data.lastVerifiedAt)}</strong></p>}{dataMethodology && <a class="data-methodology-link" href={dataMethodology.url} data-methodology-entry="game-detail">資料說明 →</a>}</div>

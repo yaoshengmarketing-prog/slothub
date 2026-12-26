@@ -53,7 +53,8 @@ const getGame = async (file) => {
 };
 const files = (await readdir(content)).filter((file) => file.endsWith('.md'));
 const entries = new Map(await Promise.all(files.map(getGame)));
-const routes = (await readdir(dist, { withFileTypes: true })).filter((file) => file.isDirectory());
+const routes = (await readdir(dist, { withFileTypes: true }))
+  .filter((file) => file.isDirectory() && file.name !== 'page');
 const count = (html, pattern) => [...html.matchAll(pattern)].length;
 const flagged = [...entries].filter(([, data]) => data.layoutVersion === 'v2').map(([slug]) => slug);
 assert.deepEqual(flagged.sort(), [sample, ...rsgBatch, ...pgBatch, ...atgBatch].sort());

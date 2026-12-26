@@ -3,19 +3,19 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import FavoriteToggle from './FavoriteToggle';
 import type { ReactNode } from 'react';
 import { buildRecordedRtpPresentation, formatRecordedRtp, RTP_FILTER_NOTE, RTP_USAGE_NOTE } from '../lib/game-detail-presentation.mjs';
-import type { GameCatalogItem } from '../lib/game-catalog';
+import { loadExplorerGames, type ExplorerGame } from '../lib/explorer-catalog';
 import {
-  emptyExplorerState, explorerOptions, featureResultCount, filterAndSortGames, hasExplorerFilters,
+  emptyExplorerState, EXPLORER_PAGE_SIZE, explorerOptions, featureResultCount, filterAndSortGames, hasExplorerFilters,
   MAX_WIN_THRESHOLDS, paginateExplorerResults, parseExplorerState, RTP_THRESHOLDS,
   visibleExplorerPages, zeroResultRecoveryOptions, type ExplorerState,
 } from '../lib/game-explorer-state.mjs';
-import { gamesIndexUrl } from '../lib/urls';
+import { gameUrl, gamesIndexUrl, gamesPageUrl } from '../lib/urls';
 import { COMPARE_STORAGE_KEY, normalizeCompareSlugs, readStoredCompare, writeCanonicalHistory } from '../lib/core-flow-state.mjs';
 import type { ExplorerGuideLink } from '../lib/guide-relationship-catalog';
 import { featureLabels, primaryTypeLabels, subtypeLabels, volatilityLabels, winMechanismLabels } from '../lib/taxonomy';
 import { formatCatalogVolatility } from '../lib/game-detail-display.mjs';
 
-export type Game = GameCatalogItem;
+export type Game = ExplorerGame;
 
 const PRIMARY_FEATURES = ['free-spins', 'wild', 'scatter', 'multiplier', 'cascading', 'bonus-buy'];
 const FEATURE_ENGLISH: Record<string, string> = {
@@ -33,19 +33,22 @@ function load(valid: string[]) {
 
 function formatMultiplier(value: number) { return `${value.toLocaleString('en-US')}×`; }
 
-export function useCompare(valid: string[]) {
+export function useCompare(valid: string[], useLibrary = false) {
+  const validSlugs = () => useLibrary
+    ? document.querySelector<HTMLElement>('[data-valid-compare-slugs]')?.dataset.validCompareSlugs?.split(',') ?? valid
+    : valid;
   const [selected, setSelected] = useState<string[]>([]);
   useEffect(() => {
     const sync = () => {
-      const stored = load(valid);
+      const stored = load(validSlugs());
       if (stored) setSelected(stored);
     };
     sync();
     addEventListener('storage', sync); addEventListener('slothub:compare', sync);
     return () => { removeEventListener('storage', sync); removeEventListener('slothub:compare', sync); };
-  }, [valid.join('|')]);
+  }, [valid.join('|'), useLibrary]);
   const save = (next: string[]) => {
-    const clean = normalizeCompareSlugs(next, valid);
+    const clean = normalizeCompareSlugs(next, validSlugs());
     try {
       localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(clean));
       dispatchEvent(new Event('slothub:compare'));
@@ -63,34 +66,70 @@ function FeatureToggle({ feature, count, selected, onToggle }: { feature: string
   </button>;
 }
 
-export default function GameExplorer({ games, initialLimit, urlState = false, handoffDefaults = {}, relationshipLinks = [], resultAnchor, filterNote }: { games: GameCatalogItem[]; initialLimit?: number; urlState?: boolean; handoffDefaults?: Partial<ExplorerState>; relationshipLinks?: ExplorerGuideLink[]; resultAnchor?: string; filterNote?: string }) {
+type Props = {
+  initialGames: ExplorerGame[];
+  total: number;
+  staticPage?: number;
+  relationshipLinks?: ExplorerGuideLink[];
+  resultAnchor?: string;
+  filterNote?: string;
+};
+
+const explorerQueryKeys = ['q', 'provider', 'type', 'subtype', 'mechanism', 'features', 'rtp-min', 'volatility', 'max-win-min', 'sort', 'page'];
+
+export default function GameExplorer({ initialGames, total, staticPage = 1, relationshipLinks = [], resultAnchor, filterNote }: Props) {
   const [state, setState] = useState<ExplorerState>(() => emptyExplorerState());
-  const [urlReady, setUrlReady] = useState(!urlState);
+  const [catalog, setCatalog] = useState<ExplorerGame[]>();
+  const [loadStatus, setLoadStatus] = useState<'idle' | 'loading' | 'error'>('idle');
   const replaceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const resultHeadingRef = useRef<HTMLDivElement | null>(null);
-  const ids = useMemo(() => games.map((game) => game.slug), [games]);
-  const compare = useCompare(ids);
+  const searchRef = useRef<HTMLInputElement | null>(null);
+  const focusSearch = useRef(false);
+  const games = catalog ?? initialGames;
+  const compare = useCompare(useMemo(() => initialGames.map((game) => game.slug), [initialGames]), true);
   const options = useMemo(() => explorerOptions(games), [games]);
 
-  useEffect(() => {
-    if (!urlState) return;
-    const readUrl = () => {
-      if (replaceTimer.current) clearTimeout(replaceTimer.current);
-      const parsed = parseExplorerState(location.search, games);
-      const next = { ...parsed, page: paginateExplorerResults(filterAndSortGames(games, parsed), parsed.page).page };
-      setState(next);
+  const restoreUrl = (allGames: ExplorerGame[]) => {
+    if (replaceTimer.current) clearTimeout(replaceTimer.current);
+    const parsed = parseExplorerState(location.search, allGames);
+    const next = { ...parsed, page: paginateExplorerResults(filterAndSortGames(allGames, parsed), parsed.page).page };
+    setState(next);
+    if (explorerQueryKeys.some((key) => new URLSearchParams(location.search).has(key))) {
       writeCanonicalHistory(window, gamesIndexUrl(next), 'replace');
-    };
-    readUrl();
-    setUrlReady(true);
+    }
+  };
+
+  const openFilters = async (focus = false) => {
+    focusSearch.current ||= focus;
+    setLoadStatus('loading');
+    try {
+      const allGames = await loadExplorerGames();
+      restoreUrl(allGames);
+      setCatalog(allGames);
+      setLoadStatus('idle');
+    } catch {
+      setLoadStatus('error');
+    }
+  };
+
+  useEffect(() => {
+    if (staticPage !== 1) return;
+    const query = new URLSearchParams(location.search);
+    if (explorerQueryKeys.some((key) => query.has(key)) || location.hash === '#full-explorer') void openFilters();
+  }, [staticPage]);
+
+  useEffect(() => {
+    if (!catalog) return;
+    if (focusSearch.current) searchRef.current?.focus();
+    const readUrl = () => restoreUrl(catalog);
     addEventListener('popstate', readUrl);
     return () => {
       if (replaceTimer.current) clearTimeout(replaceTimer.current);
       removeEventListener('popstate', readUrl);
     };
-  }, [urlState, games]);
+  }, [catalog]);
 
-  const filtered = useMemo(() => filterAndSortGames(games, state), [games, state]);
+  const filtered = useMemo(() => catalog ? filterAndSortGames(catalog, state) : initialGames, [catalog, initialGames, state]);
   const providers = useMemo(() => [...new Map(games.map((game) => [game.provider, game.providerName])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'zh-Hant-TW')), [games]);
   const primaryTypes = [...options.primaryTypes];
   const subtypes = [...options.subtypes].sort((a, b) => (subtypeLabels[a] ?? a).localeCompare(subtypeLabels[b] ?? b, 'zh-Hant-TW'));
@@ -99,8 +138,20 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
   const primaryFeatures = PRIMARY_FEATURES.filter((feature) => options.features.has(feature));
   const advancedFeatures = availableFeatures.filter((feature) => !PRIMARY_FEATURES.includes(feature));
   const hasFilters = hasExplorerFilters(state);
-  const pagination = paginateExplorerResults(filtered, state.page);
-  const shown = urlState ? pagination.shown : initialLimit && !hasFilters ? filtered.slice(0, initialLimit) : filtered;
+  const pagination = catalog ? paginateExplorerResults(filtered, state.page) : {
+    page: staticPage,
+    totalPages: Math.max(1, Math.ceil(total / EXPLORER_PAGE_SIZE)),
+    start: (staticPage - 1) * EXPLORER_PAGE_SIZE,
+    shown: initialGames,
+  };
+  const shown = pagination.shown;
+  const resultCount = catalog ? filtered.length : total;
+  const pageHref = (page: number) => hasFilters ? gamesIndexUrl({ ...state, page }) : gamesPageUrl(page);
+  const pageClick = (page: number) => hasFilters
+    ? (event: React.MouseEvent<HTMLAnchorElement>) => {
+        if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) goToPage(event, page);
+      }
+    : undefined;
   const hasNumericFilter = state.rtpMin !== undefined || Boolean(state.volatility) || state.maxWinMin !== undefined;
   const advancedActive = Boolean(state.rtpMin !== undefined || state.volatility || state.maxWinMin !== undefined || state.subtype || advancedFeatures.some((feature) => state.features.includes(feature)));
   const activeGuideLinks = relationshipLinks.filter((link) =>
@@ -132,13 +183,13 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
   };
 
   useEffect(() => {
-    if (!resultAnchor || !urlReady || location.hash !== `#${resultAnchor}`) return;
+    if (!resultAnchor || !catalog || location.hash !== `#${resultAnchor}`) return;
     const frame = requestAnimationFrame(() => {
       resultHeadingRef.current?.focus({ preventScroll: true });
       resultHeadingRef.current?.scrollIntoView({ block: 'start' });
     });
     return () => cancelAnimationFrame(frame);
-  }, [resultAnchor, urlReady]);
+  }, [resultAnchor, catalog]);
 
   const update = (patch: Partial<ExplorerState>, historyMode: 'push' | 'replace-debounced' = 'push') => {
     const next = { ...state, ...patch, page: 1 };
@@ -147,7 +198,7 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
       if (state.q && !patch.q && state.sort === 'relevance') next.sort = 'name-asc';
     }
     setState(next);
-    if (!urlState || !urlReady) return;
+    if (!catalog) return;
     const nextUrl = gamesIndexUrl(next);
     if (historyMode === 'replace-debounced') {
       if (replaceTimer.current) clearTimeout(replaceTimer.current);
@@ -166,12 +217,12 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
   };
   const flushPendingQuery = () => {
     cancelPendingReplace();
-    if (urlState && urlReady) writeCanonicalHistory(window, gamesIndexUrl(state), 'replace');
+    if (catalog) writeCanonicalHistory(window, gamesIndexUrl(state), 'replace');
   };
   const submitQuery = (event: { preventDefault: () => void }) => {
     event.preventDefault();
     cancelPendingReplace();
-    if (urlState && urlReady) writeCanonicalHistory(window, gamesIndexUrl(state), 'push');
+    if (catalog) writeCanonicalHistory(window, gamesIndexUrl(state), 'push');
   };
   const goToPage = (event: { preventDefault: () => void }, page: number) => {
     event.preventDefault();
@@ -184,12 +235,19 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
       resultHeadingRef.current?.scrollIntoView({ block: 'start' });
     });
   };
-  const handoffState = handoffDefaults.primaryType && !state.primaryType ? { ...state, primaryType: handoffDefaults.primaryType } : state;
   const rtpRuleActive = state.rtpMin !== undefined || state.sort === 'rtp-asc' || state.sort === 'rtp-desc';
 
-  return <div className={`explorer explorer-v2 ${urlState && !urlReady ? 'url-state-loading' : ''}`}>
-    <div className="filter-console-v2">
-      <form className="filter-search-v2" onSubmit={submitQuery}><label htmlFor="game-filter">搜尋遊戲</label><div><span aria-hidden="true">⌕</span><input id="game-filter" value={state.q} onChange={(event) => update({ q: event.target.value }, 'replace-debounced')} onKeyDown={(event) => { if (event.key === 'Enter' && !event.nativeEvent.isComposing && event.keyCode !== 229) submitQuery(event); }} placeholder="遊戲、廠商、玩法或功能" autoComplete="off" /></div></form>
+  return <div className="explorer explorer-v2">
+    {!catalog && (staticPage > 1
+      ? <a className="button secondary" href={`${gamesIndexUrl()}#full-explorer`}>搜尋或篩選全部遊戲</a>
+      : <div className="explorer-load">
+          <button type="button" className="button secondary" disabled={loadStatus === 'loading'} onClick={() => void openFilters(true)}>
+            {loadStatus === 'loading' ? '正在載入遊戲篩選…' : '搜尋或篩選全部遊戲'}
+          </button>
+          {loadStatus === 'error' && <p role="status">暫時無法載入遊戲篩選，請再試一次。</p>}
+        </div>)}
+    {catalog && <div className="filter-console-v2">
+      <form className="filter-search-v2" onSubmit={submitQuery}><label htmlFor="game-filter">搜尋遊戲</label><div><span aria-hidden="true">⌕</span><input ref={searchRef} id="game-filter" value={state.q} onChange={(event) => update({ q: event.target.value }, 'replace-debounced')} onKeyDown={(event) => { if (event.key === 'Enter' && !event.nativeEvent.isComposing && event.keyCode !== 229) submitQuery(event); }} placeholder="遊戲、廠商、玩法或功能" autoComplete="off" /></div></form>
       <div className="primary-filters">
         <label>廠商<select value={state.provider} onChange={(event) => update({ provider: event.target.value })}><option value="">全部廠商</option>{providers.map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label>
         {primaryTypes.length > 1 && <label>主類型<select value={state.primaryType} onChange={(event) => update({ primaryType: event.target.value })}><option value="">全部主類型</option>{primaryTypes.map((type) => <option key={type} value={type}>{primaryTypeLabels[type] ?? type}</option>)}</select></label>}
@@ -208,15 +266,14 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
         </div>
         {advancedFeatures.length > 0 && <div className="advanced-feature-list"><p>更多遊戲功能</p><div>{advancedFeatures.map((feature) => <FeatureToggle key={feature} feature={feature} selected={state.features.includes(feature)} count={featureResultCount(games, state, feature)} onToggle={() => toggleFeature(feature)} />)}</div></div>}
       </details>
-    </div>
+    </div>}
 
-    <div className="result-heading explorer-result-heading" id={resultAnchor} ref={resultHeadingRef} tabIndex={resultAnchor ? -1 : undefined}><div><strong>{filtered.length}</strong><span>款符合目前條件</span>{urlState && filtered.length > 0 && <small>第 {pagination.page} 頁／共 {pagination.totalPages} 頁，顯示第 {pagination.start + 1}–{pagination.start + shown.length} 款</small>}{(filterNote || hasNumericFilter) && <small>{filterNote ?? '數值條件只包含已取得該欄位的遊戲'}</small>}</div>{hasFilters && <button type="button" className="clear-filters" onClick={clear}>清除全部條件</button>}{activeFilterLabels.length > 0 && <ul className="explorer-active-filters" aria-label="已套用條件">{activeFilterLabels.map((label) => <li key={label}>{label}</li>)}</ul>}</div>
+    <div className="result-heading explorer-result-heading" id={resultAnchor} ref={resultHeadingRef} tabIndex={resultAnchor ? -1 : undefined}><div><strong>{resultCount}</strong><span>{catalog ? '款符合目前條件' : '款已收錄遊戲'}</span>{resultCount > 0 && <small>第 {pagination.page} 頁／共 {pagination.totalPages} 頁，顯示第 {pagination.start + 1}–{pagination.start + shown.length} 款</small>}{(filterNote || hasNumericFilter) && <small>{filterNote ?? '數值條件只包含已取得該欄位的遊戲'}</small>}</div>{hasFilters && <button type="button" className="clear-filters" onClick={clear}>清除全部條件</button>}{activeFilterLabels.length > 0 && <ul className="explorer-active-filters" aria-label="已套用條件">{activeFilterLabels.map((label) => <li key={label}>{label}</li>)}</ul>}</div>
     {activeGuideLinks.length > 0 && <aside className="explorer-guide-links" aria-label="目前條件的相關教學">
       <span>看懂目前條件</span>
       <div>{activeGuideLinks.map((link) => <a key={`${link.type}-${link.value}`} href={link.guideUrl}><b>{link.label}</b><small>{link.guideTitle}</small><i>閱讀 →</i></a>)}</div>
     </aside>}
     {state.primaryType && primaryTypes.length === 1 && <div className="active-context">目前類型：<b>{primaryTypeLabels[state.primaryType] ?? state.primaryType}</b></div>}
-    {!urlState && <a className="explorer-share-link" href={gamesIndexUrl(handoffState)}>{hasFilters ? '在完整遊戲庫開啟這組條件 →' : '前往完整遊戲庫 →'}</a>}
     <div className="game-grid">{shown.map((game) => {
       const volatility = (game.volatilityNormalized && volatilityLabels[game.volatilityNormalized])
         || formatCatalogVolatility(game.volatilityOriginal);
@@ -232,18 +289,18 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
         volatility ? { label: '波動度', value: <>{volatility}{game.volatilitySourceType === 'industry' && <small className="metric-source-note">{INDUSTRY_SOURCE_NOTE}</small>}</> } : undefined,
         game.maxWinMultiplier !== undefined ? { label: '最高倍數', value: formatMultiplier(game.maxWinMultiplier) } : undefined,
       ].filter(Boolean) as { label: string; value: ReactNode; note?: string }[];
-      return <article className="game-card" key={game.slug}><a className="game-art" href={game.url} aria-label={`查看 ${game.name}`} onClick={flushPendingQuery}>{game.image ? <img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} loading="lazy" /> : <b>{game.name.slice(0, 1)}</b>}<small>{game.providerName}</small></a><div className="game-card-body"><p>{game.providerName}</p><h3><a href={game.url} onClick={flushPendingQuery}>{game.name}</a>{game.displayNameZhHant && <small>{game.originalName}</small>}</h3>{metrics.length > 0 && <dl className="game-metrics">{metrics.map((metric) => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}{metric.note && <small>{metric.note}</small>}</dd></div>)}</dl>}{game.mechanismLabel && <div className="game-mechanism"><span>賠付機制</span><b>{game.mechanismLabel}</b></div>}<div className="wave-card-actions"><FavoriteToggle slug={game.slug} /><button className={compare.selected.includes(game.slug) ? 'compare-add active' : 'compare-add'} onClick={() => compare.toggle(game.slug)} disabled={!compare.selected.includes(game.slug) && compare.selected.length >= 3}>{compare.selected.includes(game.slug) ? '✓ 已加入比較' : '＋ 加入比較'}</button></div></div></article>;
+      return <article className="game-card" key={game.slug} data-library-game={game.slug}><a className="game-art" href={game.url} aria-label={`查看 ${game.name}`} onClick={flushPendingQuery}>{game.image ? <img src={game.image.src} alt={game.image.alt} width={game.image.width} height={game.image.height} loading="lazy" /> : <b>{game.name.slice(0, 1)}</b>}<small>{game.providerName}</small></a><div className="game-card-body"><p>{game.providerName}</p><h3><a href={game.url} onClick={flushPendingQuery}>{game.name}</a>{game.displayNameZhHant && <small>{game.originalName}</small>}</h3>{metrics.length > 0 && <dl className="game-metrics">{metrics.map((metric) => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}{metric.note && <small>{metric.note}</small>}</dd></div>)}</dl>}{game.mechanismLabel && <div className="game-mechanism"><span>賠付機制</span><b>{game.mechanismLabel}</b></div>}<div className="wave-card-actions"><FavoriteToggle slug={game.slug} /><button className={compare.selected.includes(game.slug) ? 'compare-add active' : 'compare-add'} onClick={() => compare.toggle(game.slug)} disabled={!compare.selected.includes(game.slug) && compare.selected.length >= 3}>{compare.selected.includes(game.slug) ? '✓ 已加入比較' : '＋ 加入比較'}</button></div></div></article>;
     })}</div>
-    {urlState && filtered.length > 0 && <div className="explorer-pagination">
-      <p>顯示第 {pagination.start + 1}–{pagination.start + shown.length} 款，共 {filtered.length} 款</p>
+    {resultCount > 0 && <div className="explorer-pagination">
+      <p>顯示第 {pagination.start + 1}–{pagination.start + shown.length} 款，共 {resultCount} 款</p>
       {pagination.totalPages > 1 && <nav aria-label="遊戲結果分頁">
         <span className="explorer-page-summary">第 {pagination.page} 頁／共 {pagination.totalPages} 頁</span>
         <div className="explorer-page-links">
-          {pagination.page > 1 ? <a href={gamesIndexUrl({ ...state, page: pagination.page - 1 })} onClick={(event) => goToPage(event, pagination.page - 1)}>上一頁</a> : <span aria-disabled="true">上一頁</span>}
+          {pagination.page > 1 ? <a href={pageHref(pagination.page - 1)} onClick={pageClick(pagination.page - 1)}>上一頁</a> : <span aria-disabled="true">上一頁</span>}
           {visibleExplorerPages(pagination.page, pagination.totalPages).map((page, index) => page === null
             ? <span className="explorer-page-gap" aria-hidden="true" key={`gap-${index}`}>…</span>
-            : <a className="explorer-page-number" href={gamesIndexUrl({ ...state, page })} aria-label={`第 ${page} 頁`} aria-current={page === pagination.page ? 'page' : undefined} key={page} onClick={(event) => goToPage(event, page)}>{page}</a>)}
-          {pagination.page < pagination.totalPages ? <a href={gamesIndexUrl({ ...state, page: pagination.page + 1 })} onClick={(event) => goToPage(event, pagination.page + 1)}>下一頁</a> : <span aria-disabled="true">下一頁</span>}
+            : <a className="explorer-page-number" href={pageHref(page)} aria-label={`第 ${page} 頁`} aria-current={page === pagination.page ? 'page' : undefined} key={page} onClick={pageClick(page)}>{page}</a>)}
+          {pagination.page < pagination.totalPages ? <a href={pageHref(pagination.page + 1)} onClick={pageClick(pagination.page + 1)}>下一頁</a> : <span aria-disabled="true">下一頁</span>}
         </div>
       </nav>}
     </div>}
@@ -252,8 +309,11 @@ export default function GameExplorer({ games, initialLimit, urlState = false, ha
   </div>;
 }
 
-function CompareTray({ games, selected, remove, clear }: { games: GameCatalogItem[]; selected: string[]; remove: (slug: string) => void; clear: () => void }) {
+function CompareTray({ games, selected, remove, clear }: { games: ExplorerGame[]; selected: string[]; remove: (slug: string) => void; clear: () => void }) {
   const [open, setOpen] = useState(true);
-  const picked = selected.map((slug) => games.find((game) => game.slug === slug)).filter(Boolean) as GameCatalogItem[];
-  return <aside className={`compare-tray ${open ? 'open' : ''}`}><button className="tray-toggle" onClick={() => setOpen(!open)}>比較列 {selected.length}/3 <span>{open ? '收合' : '展開'}</span></button><div className="tray-body">{picked.map((game) => <div key={game.slug}><b>{game.name}</b><button onClick={() => remove(game.slug)} aria-label={`移除 ${game.name}`}>×</button></div>)}{[...Array(3 - picked.length)].map((_, index) => <div className="empty-slot" key={index}>選擇遊戲</div>)}<a className="button primary" href={`/compare/?games=${selected.join(',')}`}>開始比較</a><button className="text-button" onClick={clear}>清除</button></div></aside>;
+  const picked = selected.map((slug) => ({
+    slug,
+    name: games.find((game) => game.slug === slug)?.name ?? slug.replaceAll('-', ' '),
+  }));
+  return <aside className={`compare-tray ${open ? 'open' : ''}`}><button className="tray-toggle" onClick={() => setOpen(!open)}>比較列 {selected.length}/3 <span>{open ? '收合' : '展開'}</span></button><div className="tray-body">{picked.map((game) => <div key={game.slug}><b><a href={gameUrl(game.slug)}>{game.name}</a></b><button onClick={() => remove(game.slug)} aria-label={`移除 ${game.name}`}>×</button></div>)}{[...Array(3 - picked.length)].map((_, index) => <div className="empty-slot" key={index}>選擇遊戲</div>)}<a className="button primary" href={`/compare/?games=${selected.join(',')}`}>開始比較</a><button className="text-button" onClick={clear}>清除</button></div></aside>;
 }

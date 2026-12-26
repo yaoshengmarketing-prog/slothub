@@ -1,7 +1,9 @@
+import assert from 'node:assert/strict';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'parse5';
+import { emptyExplorerState, EXPLORER_PAGE_SIZE, filterAndSortGames } from '../src/lib/game-explorer-state.mjs';
 
 const root = new URL('../dist/', import.meta.url);
 const siteOrigin = 'https://www.slothub.com.tw';
@@ -24,6 +26,7 @@ const unsupportedGameClaims = new Set(['dateModified', 'inLanguage']);
 function expectedSchema(path) {
   if (path === '/') return { type: 'WebSite' };
   if (path === '/404.html') return { type: null };
+  if (/^\/games\/page\/\d+\/$/.test(path)) return { type: 'CollectionPage' };
   const [, section, slug] = path.split('/');
   if (slug && ['games', 'guide', 'providers', 'tools'].includes(section)) {
     const breadcrumb = `/${section}/`;
@@ -87,6 +90,34 @@ function htmlMetadata(html, pageUrl) {
   }
   visit(parse(html, { scriptingEnabled: false }));
   return { scripts, links };
+}
+
+async function verifyGameLibrary() {
+  const catalog = JSON.parse(await readFile(new URL('games-catalog.json', root), 'utf8'));
+  const games = filterAndSortGames(catalog, emptyExplorerState());
+  assert.ok(games.length > EXPLORER_PAGE_SIZE, 'Expected multiple library pages');
+  const totalPages = Math.ceil(games.length / EXPLORER_PAGE_SIZE);
+  const pathFor = (page) => page === 1 ? '/games/' : `/games/page/${page}/`;
+
+  for (let page = 1; page <= totalPages; page++) {
+    const path = pathFor(page);
+    const html = await readFile(new URL(`.${path}index.html`, root), 'utf8');
+    const cards = [...html.matchAll(/\bdata-library-game="([^"]+)"/g)].map(([, slug]) => slug);
+    const start = (page - 1) * EXPLORER_PAGE_SIZE;
+    assert.deepEqual(cards, games.slice(start, start + EXPLORER_PAGE_SIZE).map(({ slug }) => slug), `${path} SSR game cards`);
+    const head = html.split('</head>', 1)[0];
+    for (const [rel, neighbor] of [['prev', page - 1], ['next', page + 1]]) {
+      if (neighbor < 1 || neighbor > totalPages) {
+        assert.ok(!head.includes(`rel="${rel}"`), `${path} unexpected ${rel}`);
+        continue;
+      }
+      const neighborPath = pathFor(neighbor);
+      assert.ok(head.includes(`rel="${rel}" href="${siteOrigin}${neighborPath}"`), `${path} missing head ${rel}`);
+      const pagination = html.split('aria-label="遊戲結果分頁"')[1]?.split('</nav>', 1)[0];
+      assert.ok(pagination?.includes(`href="${neighborPath}"`), `${path} missing pagination link to ${neighborPath}`);
+    }
+  }
+  console.log(`Game library: ${games.length} games across ${totalPages} static pages with SSR cards and pagination links.`);
 }
 
 function validateList(node, at, pageUrl, links, report) {
@@ -333,4 +364,5 @@ if (failures.length) {
   process.exit(1);
 }
 
+await verifyGameLibrary();
 console.log(`PASS: ${expectedPages.length} outputs, ${expectedMedia.length} media files and ${checks.length} safeguards verified.`);

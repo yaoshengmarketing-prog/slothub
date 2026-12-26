@@ -145,13 +145,13 @@ for (const [slug, game] of [['agroculture', agro], ['ancient-tumble', ancient]])
   assert.ok(image.size > 100_000, `${game.data.name}: official image asset is unexpectedly small`);
 }
 
-const [moneyHtml, ironHtml, agroHtml, ancientHtml, providerHtml, gamesHtml, searchHtml, compareHtml] = await Promise.all([
+const [moneyHtml, ironHtml, agroHtml, ancientHtml, providerHtml, gamesJson, searchHtml, compareHtml] = await Promise.all([
   readFile(new URL('../dist/games/money-train-2/index.html', import.meta.url), 'utf8'),
   readFile(new URL('../dist/games/iron-bank/index.html', import.meta.url), 'utf8'),
   readFile(new URL('../dist/games/agroculture/index.html', import.meta.url), 'utf8'),
   readFile(new URL('../dist/games/ancient-tumble/index.html', import.meta.url), 'utf8'),
   readFile(new URL('../dist/providers/relax-gaming/index.html', import.meta.url), 'utf8'),
-  readFile(new URL('../dist/games/index.html', import.meta.url), 'utf8'),
+  readFile(new URL('../dist/games-catalog.json', import.meta.url), 'utf8'),
   readFile(new URL('../dist/search/index.html', import.meta.url), 'utf8'),
   readFile(new URL('../dist/compare/index.html', import.meta.url), 'utf8'),
 ]);
@@ -161,8 +161,9 @@ for (const [slug, html] of [['money-train-2', moneyHtml], ['iron-bank', ironHtml
   assert.match(html, /Relax Gaming/);
   assert.match(providerHtml, new RegExp(`/games/${slug}/`), `${slug}: missing from Provider Hub`);
 }
+const explorerSlugs = new Set(JSON.parse(gamesJson).map(({ slug }) => slug));
 for (const [name, slug] of [['Money Train 2', 'money-train-2'], ['Iron Bank', 'iron-bank'], ['AgroCulture', 'agroculture'], ['Ancient Tumble', 'ancient-tumble']]) {
-  assert.match(gamesHtml, new RegExp(slug), `${name}: missing from Explorer catalog`);
+  assert.ok(explorerSlugs.has(slug), `${name}: missing from Explorer catalog`);
   assert.match(searchHtml, new RegExp(slug), `${name}: missing from Search catalog`);
   assert.match(compareHtml, new RegExp(slug), `${name}: missing from Compare catalog`);
 }

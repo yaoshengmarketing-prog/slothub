@@ -1,0 +1,35 @@
+---
+interface Props { shell?: boolean }
+const { shell = false } = Astro.props;
+---
+<aside class:list={['source-promise', { shell }]} aria-label="Slot Hub 資料承諾" data-source-promise>
+  <div class="source-promise-card">
+    <div>
+      <strong>台灣獨立老虎機資料庫</strong>
+      <p>Slot Hub 不推廣娛樂城。遊戲數據優先核對原廠資料，採用業界資料時會明確標示。</p>
+    </div>
+    <a href="/about/">了解本站與資料來源 <span aria-hidden="true">→</span></a>
+  </div>
+</aside>
+
+<style>
+  .source-promise { margin-block: 24px; }
+  .source-promise-card {
+    display: grid;
+    gap: 10px 24px;
+    align-items: center;
+    padding: 16px 20px;
+    border: 1px solid #dce1e8;
+    border-inline-start: 3px solid #6555c9;
+    border-radius: 12px;
+    background: #fafbfc;
+    color: #273343;
+    overflow-wrap: anywhere;
+  }
+  strong { font-size: 1rem; }
+  p { margin: 4px 0 0; color: #3d4958; font-size: .9rem; line-height: 1.65; }
+  a { justify-self: start; color: #4938a4; font-size: .9rem; font-weight: 700; }
+  @media (min-width: 740px) {
+    .source-promise-card { grid-template-columns: minmax(0, 1fr) auto; }
+  }
+</style>

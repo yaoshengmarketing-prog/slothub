@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import GameExplorer from '../../../components/GameExplorer';
+import { loadPublishedGameCatalog } from '../../../lib/game-catalog';
+import { projectExplorerGame } from '../../../lib/explorer-catalog';
+import { EXPLORER_PAGE_SIZE, emptyExplorerState, filterAndSortGames } from '../../../lib/game-explorer-state.mjs';
+import { absoluteUrl, additionalGamesPages, gamesPageUrl } from '../../../lib/urls';
+
+export async function getStaticPaths() {
+  const { games } = await loadPublishedGameCatalog({ includeImageDimensions: true });
+  const sorted = filterAndSortGames(games, emptyExplorerState());
+  const additionalPages = additionalGamesPages(sorted.length);
+
+  return additionalPages.map((page) => {
+    const start = (page - 1) * EXPLORER_PAGE_SIZE;
+    return {
+      params: { page: String(page) },
+      props: {
+        page,
+        totalPages: additionalPages.length + 1,
+        total: sorted.length,
+        initialGames: sorted.slice(start, start + EXPLORER_PAGE_SIZE).map(projectExplorerGame),
+      },
+    };
+  });
+}
+
+const { page, totalPages, total, initialGames } = Astro.props;
+---
+<BaseLayout
+  title={`老虎機遊戲庫｜第 ${page} 頁｜Slot Hub`}
+  description={`瀏覽 Slot Hub 老虎機遊戲庫第 ${page} 頁，查看各款遊戲的廠商、玩法與已收錄的規格。`}
+  canonicalPath={gamesPageUrl(page)}
+  schema={{ '@type': 'CollectionPage' }}
+>
+  <Fragment slot="head">
+    <link rel="prev" href={absoluteUrl(gamesPageUrl(page - 1))} />
+    {page < totalPages && <link rel="next" href={absoluteUrl(gamesPageUrl(page + 1))} />}
+  </Fragment>
+  <section class="games-v3-intro shell">
+    <div><h1>老虎機遊戲庫</h1><p>第 {page} 頁，共 {totalPages} 頁</p></div>
+  </section>
+  <section class="games-v3-full shell" aria-label="本頁遊戲">
+    <GameExplorer {initialGames} {total} staticPage={page} resultAnchor="game-results" client:load />
+  </section>
+</BaseLayout>
