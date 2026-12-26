@@ -107,7 +107,7 @@ if (process.argv.includes('--built')) {
 
   const directory = new URL('../dist/games/', import.meta.url);
   for (const entry of await readdir(directory, { withFileTypes: true })) {
-    const html = entry.isDirectory() ? await read(`../dist/games/${entry.name}/index.html`) : null;
+    const html = entry.isDirectory() && entry.name !== 'page' ? await read(`../dist/games/${entry.name}/index.html`) : null;
     if (html) assert.doesNotMatch(html, /id="(?:mechanism-lab|screen-anatomy)"|\/(?:MechanismLab|ScreenAnatomy)\.[\w-]+\.js|wave-(?:lab|screen)-(?:panel|pin)/, entry.name);
   }
 }

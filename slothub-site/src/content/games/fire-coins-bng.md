@@ -30,4 +30,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-11-28, iframeStatus: not-tested, note: "官方單款 /play/ 入口僅以 HTTP GET 檢查（HTTP 200, text/html; charset=utf-8）；未目視確認實際載入。" }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
+screenshots:
+  - {"src": "/assets/games/screens/fire-coins-bng-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/fire-coins-bng-rules-1.webp", "alt": "獎金與百搭符號賠付表", "caption": "獎金與百搭符號賠付表", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/fire-coins-bng-rules-2.webp", "alt": "獎金遊戲重新旋轉規則", "caption": "獎金遊戲重新旋轉規則", "width": 1280, "height": 715}
 ---

@@ -34,4 +34,8 @@ metricOrigin:
 volatilityNormalized: medium
 volatilitySourceType: official
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/3-coin-wild-tiger-main.webp", "alt": "老虎符號擴展與倍數選擇規則", "caption": "老虎符號擴展與倍數選擇規則", "width": 1280, "height": 593}
+  - {"src": "/assets/games/screens/3-coin-wild-tiger-rules-1.webp", "alt": "高賠付符號賠付表", "caption": "高賠付符號賠付表", "width": 1280, "height": 593}
+  - {"src": "/assets/games/screens/3-coin-wild-tiger-rules-2.webp", "alt": "聚寶盆免費遊戲與追加回合規則", "caption": "聚寶盆免費遊戲與追加回合規則", "width": 1280, "height": 593}
 ---

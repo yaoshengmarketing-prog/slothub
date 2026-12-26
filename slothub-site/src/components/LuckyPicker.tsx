@@ -1,6 +1,7 @@
 import { INDUSTRY_SOURCE_NOTE } from '../lib/metric-source';
 import { useEffect, useRef, useState } from 'react';
 import type { LuckyGame } from '../lib/lucky-picker-pool';
+import { loadLuckyGames } from '../lib/explorer-catalog';
 import { gameUrl } from '../lib/urls';
 import FavoriteToggle from './FavoriteToggle';
 
@@ -12,23 +13,47 @@ function pick(pool: LuckyGame[]) {
   return pool[buffer[0] % pool.length];
 }
 
-export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
+export default function LuckyPicker({ pool: initialPool, lazy = false }: { pool: LuckyGame[]; lazy?: boolean }) {
+  const [pool, setPool] = useState(lazy ? undefined : initialPool);
+  const [loadError, setLoadError] = useState(false);
   const [hotOnly, setHotOnly] = useState(false);
   const [demoOnly, setDemoOnly] = useState(false);
   const [spinning, setSpinning] = useState(false);
-  const [reel, setReel] = useState(pool.slice(0, 3));
+  const [reel, setReel] = useState(initialPool.slice(0, 3));
   const [result, setResult] = useState<LuckyGame>();
   const [pullCount, setPullCount] = useState(0);
   const track = useRef<HTMLDivElement>(null);
   const pull = useRef<HTMLButtonElement>(null);
   const animation = useRef(0);
   const pending = useRef(false);
-  const eligible = pool.filter((game) => (!hotOnly || game.isTwHotProvider) && (!demoOnly || game.hasOfficialDemo));
+  const getEligible = (games: LuckyGame[]) => games.filter((game) => (!hotOnly || game.isTwHotProvider) && (!demoOnly || game.hasOfficialDemo));
+  const noEligibleGames = pool !== undefined && !getEligible(pool).length;
 
   useEffect(() => () => cancelAnimationFrame(animation.current), []);
 
-  function spin() {
-    if (pending.current || !eligible.length) return;
+  async function spin() {
+    if (pending.current || noEligibleGames) return;
+    pending.current = true;
+    setLoadError(false);
+    let games = pool;
+    if (!games) {
+      setSpinning(true);
+      try {
+        games = await loadLuckyGames();
+        setPool(games);
+      } catch {
+        setLoadError(true);
+        pending.current = false;
+        setSpinning(false);
+        return;
+      }
+    }
+    const eligible = getEligible(games);
+    if (!eligible.length) {
+      pending.current = false;
+      setSpinning(false);
+      return;
+    }
     const landed = pick(eligible);
     const stop = [pick(eligible), landed, pick(eligible)];
     const finish = () => {
@@ -45,7 +70,6 @@ export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
     }
 
     const steps = 12;
-    pending.current = true;
     setSpinning(true);
     setResult(undefined);
     const startFrames = reel.length === 3 ? reel : stop;
@@ -76,8 +100,9 @@ export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
           <label><input type="checkbox" checked={hotOnly} disabled={spinning} onChange={(event) => setHotOnly(event.target.checked)} />只抽台灣熱門館別</label>
           <label><input type="checkbox" checked={demoOnly} disabled={spinning} onChange={(event) => setDemoOnly(event.target.checked)} />只抽有原廠試玩</label>
         </div>
-        <button type="button" className="wave-pull" ref={pull} onClick={spin} aria-disabled={spinning || !eligible.length}>拉一下試手氣</button>
-        {!eligible.length && <p role="status">目前條件沒有可抽的遊戲，關掉一個條件再試試。</p>}
+        <button type="button" className="wave-pull" ref={pull} onClick={spin} aria-disabled={spinning || noEligibleGames}>拉一下試手氣</button>
+        {noEligibleGames && <p role="status">目前條件沒有可抽的遊戲，關掉一個條件再試試。</p>}
+        {loadError && <p role="status">暫時無法載入遊戲資料，請再試一次。</p>}
       </div>
     </div>
     <span className="wave-sr" role="status">{spinning ? '轉動中' : result && `抽到 ${result.name}，${result.provider}`}</span>
@@ -90,7 +115,7 @@ export default function LuckyPicker({ pool }: { pool: LuckyGame[] }) {
         <button type="button" className="wave-repeat" onClick={() => {
           pull.current?.focus();
           spin();
-        }} disabled={!eligible.length}>再抽一台</button>
+        }} disabled={spinning || noEligibleGames}>再抽一台</button>
       </div>
     </article>}
   </section>;

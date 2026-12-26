@@ -9,6 +9,7 @@ import { buildLuckyPickerPool } from '../lib/lucky-picker-pool';
 import LuckyPicker from '../components/LuckyPicker';
 import FavoriteButton from '../components/FavoriteButton.astro';
 import HomeDiscovery from '../components/HomeDiscovery.astro';
+import IndependentSource from '../components/IndependentSource.astro';
 import queueCsv from '../../data/tw-casino-queue/queue.csv?raw';
 const { games, providers: providerEntries } = await loadPublishedGameCatalog();
 const hotGames = rankTaiwanHotGames(games, queueCsv).slice(0, 24);
@@ -34,6 +35,7 @@ const schema = { '@type': 'WebSite', name: 'Slot Hub' };
     </div>
   </section>
 
+  <IndependentSource shell />
   <div class="shell wave-picker-shell"><LuckyPicker pool={luckyPool} client:visible /></div>
 
   <section class="home-hot-games shell" aria-labelledby="home-hot-games-title">

@@ -1,0 +1,28 @@
+---
+import type { GameDiscoveryLink } from '../lib/game-discovery-links';
+import { toolUrl } from '../lib/urls';
+
+interface Props {
+  links: GameDiscoveryLink[];
+  bonusBuy?: boolean;
+}
+
+const { links, bonusBuy } = Astro.props;
+const tools = [
+  ...(bonusBuy ? [{ href: toolUrl('bonus-buy-calculator'), label: '買免費遊戲計算器' }] : []),
+  { href: toolUrl('slot-finder'), label: '依玩法找遊戲' },
+];
+---
+<nav class="discovery-links" aria-labelledby="game-discovery-title">
+  <h2 id="game-discovery-title">延伸比較、合集與工具</h2>
+  <ul>{[...links, ...tools].map(({ href, label }) => <li><a href={href}>{label} <span aria-hidden="true">→</span></a></li>)}</ul>
+</nav>
+
+<style>
+  .discovery-links { margin-block: 24px; }
+  h2 { margin: 0 0 12px; color: #273343; font-size: 1.1rem; }
+  ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  li { min-width: 0; max-width: 100%; }
+  a { display: block; padding: 8px 12px; border: 1px solid #dce1e8; border-radius: 8px; background: #fff; color: #303b4d; font-size: .88rem; overflow-wrap: anywhere; }
+  a:hover { border-color: #6555c9; color: #4938a4; }
+</style>

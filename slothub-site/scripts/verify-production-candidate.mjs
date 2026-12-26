@@ -297,7 +297,7 @@ async function verifySite(directory, production, { entries, counts }) {
     sitemapUrls: rows.length,
     uniqueSitemapUrls: seen.size,
     sitemapCollectionUrls: Object.fromEntries(Object.entries(collectionRoutes).map(([key, route]) => [
-      key, [...seen].filter((url) => typeof url === 'string' && url.startsWith(origin + '/' + route + '/') && url !== origin + '/' + route + '/').length,
+      key, [...seen].filter((url) => entries.has(url) && url.startsWith(origin + '/' + route + '/')).length,
     ])),
     sitemapExpected: expected.size,
     matchingLastmod,
