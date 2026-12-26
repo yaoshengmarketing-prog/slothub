@@ -307,7 +307,12 @@ for (const [slug, value] of [
   assert.deepEqual(rtpRow?.match(/\d+\.\d+%/g), [formatRecordedRtp(value)], slug + ': scale marks must not appear as RTP values');
 }
 const bigBassDashboard = bigBassHtml.match(/<dl class="wave-specs"[^>]*>[\s\S]*?<\/dl>/)[0];
-assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+const bigBassHeroStats = bigBassHtml.match(/<dl class="vc-stats"[^>]*>[\s\S]*?<\/dl>/)?.[0];
+assert.ok(bigBassHeroStats, 'Big Bass Bonanza must show core metrics in the hero');
+assert.deepEqual([...bigBassHeroStats.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label),
+  ['回報率', '最高倍數', '波動度', '購買免費遊戲']);
+assert.equal(bigBassHeroStats.match(/原廠未公開/g)?.length, 3, 'A missing metric must stay unpublished in the hero');
+assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, '').replace(bigBassHeroStats, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
 for (const label of ['波動度', '最高倍數', '買免費遊戲']) {
   assert.match(bigBassDashboard, new RegExp(`<dt>${label}</dt>\\s*<dd class="wave-unknown">\\s*未公開\\s*</dd>`));
 }

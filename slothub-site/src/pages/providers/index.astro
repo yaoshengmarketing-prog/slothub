@@ -39,12 +39,11 @@ const schema = {
   schema={schema}
 >
   <section class="page-hero shell">
-    <p class="eyebrow">PROVIDER INDEX</p>
     <h1>遊戲廠商</h1>
-    <p>目前收錄 {providers.length} 家 Provider；廠商、發行商與聚合平台可具有多重角色。</p>
-    <p class="provider-scope-note">遊戲數量只代表 Slot Hub 目前已收錄、已有資料紀錄的作品，不是各 Provider 的完整遊戲目錄。</p>
+    <p>目前收錄 {providers.length} 家遊戲廠商；廠商、發行商與聚合平台可具有多重角色。</p>
+    <p class="provider-scope-note">遊戲數量只代表 Slot Hub 目前已收錄、已有資料紀錄的作品，不是各遊戲廠商的完整遊戲目錄。</p>
   </section>
-  <section class="section shell provider-list" aria-label="Provider 清單">
+  <section class="section shell provider-list" aria-label="遊戲廠商清單">
     {providers.map(({ providerSlug, provider, sampleSize }) => (
       <a href={providerUrl(providerSlug)}>
         {provider.logo
@@ -53,7 +52,7 @@ const schema = {
         <div>
           <small>{providerSlug === 'bng-3-oaks-catalog' ? '官方目錄交集' : provider.roles.map((role) => providerRoleLabels[role] ?? role).join(' / ')}</small>
           <h2>{provider.name}</h2>
-          <p>{provider.summary}</p>
+          <p>{provider.summary.replace(/\bProvider\b/gi, '遊戲廠商')}</p>
         </div>
         <b>Slot Hub 收錄 {sampleSize} 款 →</b>
       </a>

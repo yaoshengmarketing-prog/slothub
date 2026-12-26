@@ -9,6 +9,12 @@ mechanicSteps:
 v2Explore:
   games: [legend-of-lu-bu-rsg, happy-farm-rsg]
   guides: [slot-cascading-tumble-avalanche-explained, slot-multiplier-explained]
+screenshots:
+  - {"src": "/assets/games/screens/thunder-hammer-rsg-main.webp", "alt": "雷神之錘：雷神、盾牌與寶石符號的主盤面", "caption": "雷神、盾牌與寶石符號的主盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/thunder-hammer-rsg-rules-1.webp", "alt": "雷神之錘：免費遊戲符號與一般符號的賠付表", "caption": "免費遊戲符號與一般符號的賠付表", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/thunder-hammer-rsg-rules-2.webp", "alt": "雷神之錘：免費遊戲的觸發條件與盤面示意", "caption": "免費遊戲的觸發條件與盤面示意", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/thunder-hammer-rsg-rules-3.webp", "alt": "雷神之錘：藍色寶石的賠付與四色倍數球", "caption": "藍色寶石的賠付與四色倍數球", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/thunder-hammer-rsg-rules-4.webp", "alt": "雷神之錘：免費遊戲的倍數累積、再次觸發與購買特色", "caption": "免費遊戲的倍數累積、再次觸發與購買特色", "width": 1280, "height": 715}
 name: 雷神之錘
 originalName: Power of Thor
 displayNameZhHant: 雷神之錘

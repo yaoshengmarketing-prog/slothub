@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import { SITE } from '../consts';
-import { absoluteUrl, gameUrl, providerUrl, guideUrl } from '../lib/urls';
+import { absoluteUrl, additionalGamesPages, gamesPageUrl, gameUrl, providerUrl, guideUrl } from '../lib/urls';
 import { VS_MATCHUPS, vsPath } from '../lib/vs-matchups.mjs';
 import { calculator, finder, vs } from '../lib/wave3-copy.json';
 
@@ -29,7 +29,8 @@ export async function GET() {
       ...guides.map(({ id, data }) => ({ path: guideUrl(id), updatedAt: data.updatedAt })),
     ];
     urls.push(
-      ...staticPaths.map((path) => `  <url><loc>${absoluteUrl(path)}</loc></url>`),
+      ...[...staticPaths, ...additionalGamesPages(games.length).map(gamesPageUrl)]
+        .map((path) => `  <url><loc>${absoluteUrl(path)}</loc></url>`),
       ...content.map(({ path, updatedAt }) =>
         `  <url><loc>${absoluteUrl(path)}</loc><lastmod>${updatedAt.toISOString().slice(0, 10)}</lastmod></url>`),
     );

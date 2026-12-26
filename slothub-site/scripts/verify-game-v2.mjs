@@ -24,6 +24,14 @@ assert.ok(platformNames.size > 0, 'Expected platform names in internal provenanc
 const content = new URL('../src/content/games/', import.meta.url);
 const dist = new URL('../dist/games/', import.meta.url);
 const sample = 'thunder-hammer-rsg';
+const flagshipScreenshotCounts = new Map([
+  ['storm-of-seth', 2],
+  ['storm-of-seth-2-awakening', 2],
+  [sample, 5],
+  ['mahjong-ways', 5],
+  ['mahjong-ways-2', 5],
+  ['super-ace', 5],
+]);
 const rsgBatch = [
   'happy-farm-rsg',
   'thunder-hammer-2-thunderstorm-rsg',
@@ -53,16 +61,41 @@ const getGame = async (file) => {
 };
 const files = (await readdir(content)).filter((file) => file.endsWith('.md'));
 const entries = new Map(await Promise.all(files.map(getGame)));
-const routes = (await readdir(dist, { withFileTypes: true })).filter((file) => file.isDirectory());
+const routes = (await readdir(dist, { withFileTypes: true }))
+  .filter((file) => file.isDirectory() && file.name !== 'page');
 const count = (html, pattern) => [...html.matchAll(pattern)].length;
 const flagged = [...entries].filter(([, data]) => data.layoutVersion === 'v2').map(([slug]) => slug);
 assert.deepEqual(flagged.sort(), [sample, ...rsgBatch, ...pgBatch, ...atgBatch].sort());
 for (const slug of flagged) assert.ok(routes.some(({ name }) => name === slug), `${slug}: missing built route`);
 
+for (const [slug, expectedCount] of flagshipScreenshotCounts) {
+  const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
+  const gallery = html.match(/<section[^>]+aria-labelledby="game-screens-title"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(gallery, `${slug}: missing screenshot gallery`);
+  assert.equal(count(gallery, /<img\b/g), expectedCount, slug);
+  const { screenshots } = entries.get(slug);
+  assert.equal(screenshots.length, expectedCount, slug);
+  for (const [index, screenshot] of screenshots.entries()) {
+    const suffix = index === 0 ? 'main' : `rules-${index}`;
+    assert.equal(screenshot.src, `/assets/games/screens/${slug}-${suffix}.webp`);
+    assert.ok(gallery.includes(`href="${screenshot.src}"`), screenshot.src);
+    assert.ok(gallery.includes(`src="${screenshot.src}" alt="${screenshot.alt}" width="${screenshot.width}" height="${screenshot.height}" loading="lazy"`), screenshot.src);
+    assert.ok(gallery.includes(`<figcaption>${screenshot.caption}</figcaption>`), screenshot.src);
+    const bytes = await readFile(new URL(`../dist${screenshot.src}`, import.meta.url));
+    assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', screenshot.src);
+    assert.ok(screenshot.width <= 1280 && bytes.length < 250_000, screenshot.src);
+  }
+}
+
 for (const { name: slug } of routes) {
   const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
   assert.equal(html.includes(marker), entries.get(slug)?.layoutVersion === 'v2', `${slug}: V2 marker must match frontmatter`);
   if (!flagged.includes(slug)) continue;
+
+  const heroStats = html.match(/<dl class="vc-stats"[^>]*aria-label="核心遊戲規格"[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  assert.ok(heroStats, slug + ': missing hero metrics');
+  assert.deepEqual([...heroStats.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label),
+    ['回報率', '最高倍數', '波動度', '購買免費遊戲'], slug + ': incorrect hero metric labels');
 
   for (const name of platformNames) {
     assert.ok(!html.includes(name), `Leaked internal platform name: ${name}`);
@@ -129,12 +162,13 @@ for (const { name: slug } of routes) {
       describeMetric(data.volatilityNormalized ?? data.volatility ?? data.volatilityOriginal, data.volatilitySourceType ?? data.metricOrigin?.volatility),
       describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
     ];
-    assert.equal(count(html, /原廠未公布，參考業界資料/g), values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
+    assert.equal(count(html, /原廠未公布，參考業界資料/g), 2 * values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
     for (const index of [0, 2]) {
       const metric = values[index];
       if (metric.value) {
         assert.ok(specs.includes(metric.value), `${slug}: metric missing from specs`);
-        assert.equal(html.split(metric.value).length - 1, 1, `${slug}: metric must appear once`);
+        assert.ok(heroStats.includes(metric.value), `${slug}: metric missing from hero`);
+        assert.equal(html.split(metric.value).length - 1, 2, `${slug}: metric must appear in hero and specs`);
       } else assert.ok(specs.includes('原廠未公開'));
     }
     assert.ok(data.v2Explore.games.length && data.v2Explore.guides.length);
@@ -253,12 +287,13 @@ for (const { name: slug } of routes) {
       describeMetric(data.volatilityNormalized ?? data.volatility ?? data.volatilityOriginal, data.volatilitySourceType ?? data.metricOrigin?.volatility),
       describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
     ];
-    assert.equal(count(html, /原廠未公布，參考業界資料/g), values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
+    assert.equal(count(html, /原廠未公布，參考業界資料/g), 2 * values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
     for (const index of [0, 2]) {
       const metric = values[index];
       if (metric.value) {
         assert.ok(specs.includes(metric.value), `${slug}: metric missing from specs`);
-        assert.equal(html.split(metric.value).length - 1, 1, `${slug}: metric must appear once`);
+        assert.ok(heroStats.includes(metric.value), `${slug}: metric missing from hero`);
+        assert.equal(html.split(metric.value).length - 1, 2, `${slug}: metric must appear in hero and specs`);
       } else assert.ok(specs.includes('原廠未公開'));
     }
     assert.ok(data.v2Explore.games.length && data.v2Explore.guides.length);
@@ -303,10 +338,11 @@ for (const { name: slug } of routes) {
     assert.match(html, /class="gv2-panel gv2-faq"[\s\S]*?<details>/);
     assert.equal(html.includes('class="gv2-editions"'), data.relatedGames.length > 0);
     assert.equal(count(html, /原廠未公布，參考業界資料/g),
-      [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
+      2 * [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
     const visibleMax = formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal);
-    assert.equal(html.split(visibleMax).length - 1, 1, `${slug}: maximum win must appear once`);
-    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 1, `${slug}: RTP must appear once`);
+    assert.ok(heroStats.includes(visibleMax), `${slug}: maximum win missing from hero`);
+    assert.equal(html.split(visibleMax).length - 1, 2, `${slug}: maximum win must appear in hero and specs`);
+    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 2, `${slug}: RTP must appear in hero and specs`);
     continue;
   }
   assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料|原廠產品頁識別|51000X|25000X/);

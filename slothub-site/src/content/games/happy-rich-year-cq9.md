@@ -31,4 +31,8 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/72/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+screenshots:
+  - {"src": "/assets/games/screens/happy-rich-year-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/happy-rich-year-cq9-rules-1.webp", "alt": "觸發符號與百搭倍數說明", "caption": "觸發符號與百搭倍數說明", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/happy-rich-year-cq9-rules-2.webp", "alt": "符號賠付表與免費遊戲規則", "caption": "符號賠付表與免費遊戲規則", "width": 1280, "height": 715}
 ---
