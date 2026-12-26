@@ -1216,6 +1216,78 @@
       "matchConfidence": "high",
       "checkedAt": "2026-12-25",
       "matchNote": "原廠單款與圖 HTTP 200，中文名、現有草稿、遊戲碼與原廠數值一致。 原廠單款頁列有精確遊戲碼的入口。唯讀 GET 最終回 HTTP 200 並導回原廠介紹頁，尚未驗證可操作畫面。"
+    },
+    {
+      "queueIds": [
+        "Q06601"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "拉開序幕"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Wazdan 官方遊戲目錄 API HTTP 200。272 款遊戲中仍無可確認此譯名的單款或 Game ID。",
+      "checkedAt": "2026-12-25",
+      "candidateSources": [
+        "https://wazdan.com/gamesapi"
+      ]
+    },
+    {
+      "queueIds": [
+        "Q06602"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "東京夜狂歡"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Wazdan 官方目錄與 Midnight in Tokyo 單款皆 HTTP 200；原廠可確認候選 ID 393，仍缺該中文譯名、佇列遊戲碼或同款識別證據。",
+      "checkedAt": "2026-12-25",
+      "candidateSources": [
+        "https://wazdan.com/gamesapi",
+        "https://wazdan.com/games/midnight-in-tokyo"
+      ],
+      "candidateOfficialName": "Midnight in Tokyo",
+      "candidateGameId": 393
+    },
+    {
+      "queueIds": [
+        "Q06603"
+      ],
+      "officialName": "未確認",
+      "officialPageUrl": null,
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "demoStatus": "not-verified",
+      "zhNames": [
+        "果漾佳麗"
+      ],
+      "matchConfidence": "low",
+      "matchNote": "Wazdan 官方目錄與 Beauty Fruity 單款皆 HTTP 200；原廠可確認候選 ID 365，仍缺該中文譯名、佇列遊戲碼或同款識別證據。",
+      "checkedAt": "2026-12-25",
+      "candidateSources": [
+        "https://wazdan.com/gamesapi",
+        "https://wazdan.com/games/beauty-fruity"
+      ],
+      "candidateOfficialName": "Beauty Fruity™",
+      "candidateGameId": 365
     }
   ],
   "unmatchedQueueIds": [
@@ -1245,5 +1317,6 @@
       "demoStatus": "not-verified"
     }
   ],
-  "officialCatalogGames": 271
+  "officialCatalogGames": 271,
+  "skipNote": "Q06601–Q06603 連續三筆缺可確認中文譯名和原廠單款的同款證據，暫緩此遊戲商。"
 }
