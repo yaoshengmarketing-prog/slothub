@@ -12,6 +12,9 @@ freeGameTrigger: "基本遊戲同次旋轉出現SCATTER與COLLECT符號時，可
 features: [cascading, scatter, free-spins, cash-collection, respins, sticky-symbols, jackpot]
 bonusFeatures: [Scatter and collect symbols together trigger Free Spins, each Scatter can add up to five spins per collect symbol, sticky collect symbols award respins and prizes in the bonus]
 gameId: "vswaysgoldcol"
+maxWinMultiplier: 5000
+rtp: 96.46
+rtpSourceType: official
 image: { src: /assets/games/mustang-gold-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Mustang Gold Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Mustang-Gold-Megaways_339x180.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
 status: published
@@ -22,5 +25,5 @@ sources:
   - { label: Pragmatic Play 官方 Mustang Gold Megaways 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/08/Mustang-Gold-Megaways_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/mustang-gold-megaways/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-25
 ---

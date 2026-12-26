@@ -13,6 +13,8 @@ maxWinMultiplier: 4500
 features: [free-spins, wild]
 bonusFeatures: [5x4 reels, Money collect mechanic, Six or more golden coins trigger free spins, 4500x maximum win]
 gameId: "vs20trswild2"
+rtp: 96.51
+rtpSourceType: official
 rtpVariants: [96.51]
 image: { src: /assets/games/black-bull-pragmatic-play.png, alt: Pragmatic Play 官方 Black Bull 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Black-Bull_339x180.png", retrievedAt: 2026-11-07 }
 editorialFeatured: false
@@ -24,5 +26,5 @@ sources:
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/07/Black-Bull_339x180.png", checkedAt: 2026-11-07 }
 demo: { status: available, checkedAt: 2026-11-07, iframeStatus: not-tested, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20trswild2", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-11-07
-updatedAt: 2026-11-07
+updatedAt: 2026-12-25
 ---
