@@ -7,35 +7,40 @@ interface Props {
 const { screenshots } = Astro.props;
 ---
 
-<section class="gv2-panel" aria-labelledby="game-screens-title">
+<section class="gv2-panel screenshot-gallery" aria-labelledby="game-screens-title">
   <h2 id="game-screens-title">原廠試玩截圖</h2>
-  <ul class="gv2-screens">
+  <ul class="gv2-screens" tabindex="0" aria-label="左右捲動查看截圖">
     {screenshots.map(({ src, alt, caption, width, height }) => <li>
       <figure>
-        <a href={src} aria-label={`查看原尺寸：${alt}`}>
+        <a href={src} aria-label={'查看原尺寸：' + alt} data-screen-preview>
           <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
         </a>
         <figcaption>{caption}</figcaption>
       </figure>
     </li>)}
   </ul>
+  <dialog aria-label="原廠截圖預覽">
+    <form method="dialog"><button class="button secondary" type="submit">關閉預覽</button></form>
+    <div data-screen-image></div>
+  </dialog>
 </section>
 
-<style is:inline>
-  .gv2-screens {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: 1rem;
-    padding: 0;
-    margin: 0;
-    list-style: none;
+<script>
+  for (const gallery of document.querySelectorAll('.screenshot-gallery')) {
+    const dialog = gallery.querySelector('dialog');
+    const preview = gallery.querySelector('[data-screen-image]');
+    if (!dialog?.showModal || !preview) continue;
+    gallery.addEventListener('click', (event) => {
+      if (!(event instanceof MouseEvent) || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = (event.target as Element).closest<HTMLAnchorElement>('[data-screen-preview]');
+      if (!link) return;
+      event.preventDefault();
+      const image = new Image();
+      image.src = link.href;
+      image.alt = link.querySelector('img')?.alt ?? '';
+      preview.replaceChildren(image);
+      dialog.showModal();
+    });
+    dialog.addEventListener('close', () => preview.replaceChildren());
   }
-  .gv2-screens > :first-child { grid-column: 1 / -1; }
-  .gv2-screens figure { margin: 0; text-align: center; }
-  .gv2-screens a { display: block; width: fit-content; max-width: 100%; margin-inline: auto; border-radius: .55rem; }
-  .gv2-screens img { display: block; max-width: 100%; height: auto; border-radius: inherit; }
-  .gv2-screens img[width="604"] { max-width: min(100%, 21rem); margin-inline: auto; }
-  .gv2-screens figcaption { margin-top: .45rem; color: var(--muted); font-size: .85rem; }
-  @media (max-width: 760px) { .gv2-screens { grid-template-columns: minmax(0, 1fr); } }
-</style>
+</script>

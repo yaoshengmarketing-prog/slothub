@@ -91,9 +91,9 @@ for (const item of index) {
   assert.equal(parsed.provider, item.providerSlug, `${item.providerSlug}: Explorer hydration mismatch`);
   assert.equal(results.length, item.sampleSize, `${item.providerSlug}: Explorer result mismatch`);
   assert.ok(detailHtml.includes(`Slot Hub 收錄 ${item.sampleSize} 款`), `${item.providerSlug}: detail N missing`);
-  assert.ok(detailHtml.includes(`以下只整理 Slot Hub 目前收錄、歸類於此 Provider 的 ${item.sampleSize} 款遊戲`), `${item.providerSlug}: disclosure missing`);
+  assert.ok(detailHtml.includes(`以下只整理 Slot Hub 目前收錄、歸類於此 遊戲廠商 的 ${item.sampleSize} 款遊戲`), `${item.providerSlug}: disclosure missing`);
   assert.ok(detailHtml.includes(`/games/?provider=${item.providerSlug}`), `${item.providerSlug}: exact Provider CTA missing`);
-  assert.ok(detailHtml.includes('Provider 資料更新：'), `${item.providerSlug}: update label missing`);
+  assert.ok(detailHtml.includes('遊戲廠商資料更新：'), `${item.providerSlug}: update label missing`);
   if (item.provider.source) {
     assert.ok(detailHtml.includes(item.provider.source.url.replaceAll('&', '&amp;')), item.providerSlug + ': Provider source missing');
   }

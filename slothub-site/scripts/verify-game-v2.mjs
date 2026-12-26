@@ -65,6 +65,11 @@ for (const { name: slug } of routes) {
   assert.equal(html.includes(marker), entries.get(slug)?.layoutVersion === 'v2', `${slug}: V2 marker must match frontmatter`);
   if (!flagged.includes(slug)) continue;
 
+  const heroStats = html.match(/<dl class="vc-stats"[^>]*aria-label="核心遊戲規格"[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  assert.ok(heroStats, slug + ': missing hero metrics');
+  assert.deepEqual([...heroStats.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label),
+    ['回報率', '最高倍數', '波動度', '購買免費遊戲'], slug + ': incorrect hero metric labels');
+
   for (const name of platformNames) {
     assert.ok(!html.includes(name), `Leaked internal platform name: ${name}`);
   }
@@ -130,12 +135,13 @@ for (const { name: slug } of routes) {
       describeMetric(data.volatilityNormalized ?? data.volatility ?? data.volatilityOriginal, data.volatilitySourceType ?? data.metricOrigin?.volatility),
       describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
     ];
-    assert.equal(count(html, /原廠未公布，參考業界資料/g), values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
+    assert.equal(count(html, /原廠未公布，參考業界資料/g), 2 * values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
     for (const index of [0, 2]) {
       const metric = values[index];
       if (metric.value) {
         assert.ok(specs.includes(metric.value), `${slug}: metric missing from specs`);
-        assert.equal(html.split(metric.value).length - 1, 1, `${slug}: metric must appear once`);
+        assert.ok(heroStats.includes(metric.value), `${slug}: metric missing from hero`);
+        assert.equal(html.split(metric.value).length - 1, 2, `${slug}: metric must appear in hero and specs`);
       } else assert.ok(specs.includes('原廠未公開'));
     }
     assert.ok(data.v2Explore.games.length && data.v2Explore.guides.length);
@@ -254,12 +260,13 @@ for (const { name: slug } of routes) {
       describeMetric(data.volatilityNormalized ?? data.volatility ?? data.volatilityOriginal, data.volatilitySourceType ?? data.metricOrigin?.volatility),
       describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
     ];
-    assert.equal(count(html, /原廠未公布，參考業界資料/g), values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
+    assert.equal(count(html, /原廠未公布，參考業界資料/g), 2 * values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
     for (const index of [0, 2]) {
       const metric = values[index];
       if (metric.value) {
         assert.ok(specs.includes(metric.value), `${slug}: metric missing from specs`);
-        assert.equal(html.split(metric.value).length - 1, 1, `${slug}: metric must appear once`);
+        assert.ok(heroStats.includes(metric.value), `${slug}: metric missing from hero`);
+        assert.equal(html.split(metric.value).length - 1, 2, `${slug}: metric must appear in hero and specs`);
       } else assert.ok(specs.includes('原廠未公開'));
     }
     assert.ok(data.v2Explore.games.length && data.v2Explore.guides.length);
@@ -304,10 +311,11 @@ for (const { name: slug } of routes) {
     assert.match(html, /class="gv2-panel gv2-faq"[\s\S]*?<details>/);
     assert.equal(html.includes('class="gv2-editions"'), data.relatedGames.length > 0);
     assert.equal(count(html, /原廠未公布，參考業界資料/g),
-      [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
+      2 * [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
     const visibleMax = formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal);
-    assert.equal(html.split(visibleMax).length - 1, 1, `${slug}: maximum win must appear once`);
-    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 1, `${slug}: RTP must appear once`);
+    assert.ok(heroStats.includes(visibleMax), `${slug}: maximum win missing from hero`);
+    assert.equal(html.split(visibleMax).length - 1, 2, `${slug}: maximum win must appear in hero and specs`);
+    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 2, `${slug}: RTP must appear in hero and specs`);
     continue;
   }
   assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料|原廠產品頁識別|51000X|25000X/);
