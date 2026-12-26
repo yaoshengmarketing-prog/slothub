@@ -24,6 +24,10 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "尚未核實此款遊戲的官方 Demo 入口。" }
 lastVerifiedAt: 2026-12-06
 updatedAt: 2026-12-06
+screenshots:
+  - {"src": "/assets/games/screens/winning-mask-jdb-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 623}
+  - {"src": "/assets/games/screens/winning-mask-jdb-rules-1.webp", "alt": "面具與字母符號賠付表", "caption": "面具與字母符號賠付表", "width": 1280, "height": 623}
+  - {"src": "/assets/games/screens/winning-mask-jdb-rules-2.webp", "alt": "免費遊戲面具變換與追加回合規則", "caption": "免費遊戲面具變換與追加回合規則", "width": 1280, "height": 623}
 ---
 
 第 3 至第 5 軸各出現 1 個 Mask Reel 符號，即觸發臉譜轉輪獎勵（Mask Reel Bonus），最高為該次投注額的 200 倍。

@@ -26,6 +26,10 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
+screenshots:
+  - {"src": "/assets/games/screens/king-of-samba-avatarux-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/king-of-samba-avatarux-rules-1.webp", "alt": "百搭狂潮與百搭符號", "caption": "百搭狂潮與百搭符號", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/king-of-samba-avatarux-rules-2.webp", "alt": "行走百搭符號規則", "caption": "行走百搭符號規則", "width": 1280, "height": 715}
 ---
 
 Walking Wild 中獎後向下移動，並可能攜帶倍率。

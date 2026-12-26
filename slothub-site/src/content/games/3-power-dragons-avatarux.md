@@ -26,6 +26,10 @@ sources:
 demo: { status: available, url: "https://avatarux.com/games/3-power-dragons/", accessType: official-game-page, presentation: external, checkedAt: 2026-11-29, iframeStatus: blocked }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
+screenshots:
+  - {"src": "/assets/games/screens/3-power-dragons-avatarux-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/3-power-dragons-avatarux-rules-1.webp", "alt": "三種龍的倍數功能與百搭符號", "caption": "三種龍的倍數功能與百搭符號", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/3-power-dragons-avatarux-rules-2.webp", "alt": "賠付線與龍之功能說明", "caption": "賠付線與龍之功能說明", "width": 1280, "height": 715}
 ---
 
 翡翠、黃色與紅色龍主題，官方介紹列出 Wild 符號。
