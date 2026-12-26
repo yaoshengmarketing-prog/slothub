@@ -24,6 +24,9 @@ import DenshoMultiplierStoryboard from '../../components/DenshoMultiplierStorybo
 import GameDetailV2 from '../../components/game-v2/GameDetailV2.astro';
 import ScreenshotGallery from '../../components/game-v2/ScreenshotGallery.astro';
 import GameDiscoveryLinks from '../../components/GameDiscoveryLinks.astro';
+import GameHeroStats from '../../components/GameHeroStats.astro';
+import { describeMetric, formatMaxWin } from '../../components/game-v2/metric-display.mjs';
+import versionCStyles from '../../styles/version-c.css?url';
 import IndependentSource from '../../components/IndependentSource.astro';
 import { loadGameDiscoveryLinks } from '../../lib/game-discovery-links';
 
@@ -126,6 +129,11 @@ const seriesGames = [...explicitRelated, ...sameSeries]
   .filter((game, index, games) => games.findIndex((item) => item.id === game.id) === index);
 const switcherGames = [entry, ...seriesGames].sort((a, b) =>
   (a.data.installment ?? Infinity) - (b.data.installment ?? Infinity));
+const comparisonEditions = switcherGames.filter((game) => game.id === entry.id || sameSeries.some(({ id }) => id === game.id));
+const seriesRows = [
+  { label: '主要玩法', read: (game: typeof entry) => game.data.winMechanism && game.data.winMechanism !== 'other' ? winMechanismLabels[game.data.winMechanism] : undefined },
+  { label: '免費遊戲', read: (game: typeof entry) => game.data.freeGameTrigger },
+].filter(({ read }) => comparisonEditions.some((game) => read(game)));
 const hasMultipleVersions = (entry.data.rtpSourceType ? presentation.full.rtpValues.length : new Set(entry.data.rtpVariants).size) > 1;
 
 const quickStats = [
@@ -161,6 +169,15 @@ const quickStats = [
     guidePlacement: 'core-max-win' as const,
   },
 ] satisfies { label: string; value?: string; fullDataHref?: string; note: string; guidePlacement: GameDetailFieldPlacement }[];
+const heroMetric = (value?: string, origin?: 'official' | 'industry' | 'unpublished') => {
+  const metric = describeMetric(origin === 'unpublished' ? undefined : value, origin);
+  return metric.value && origin === 'official' ? { ...metric, note: '原廠公布' } : metric;
+};
+const heroMetrics = {
+  rtp: heroMetric(quickStats[1].value, entry.data.rtpSourceType ?? entry.data.metricOrigin?.rtp),
+  maxWin: heroMetric(formatMaxWin(presentation.quick.maxWin.value, presentation.quick.maxWin.original), entry.data.metricOrigin?.maxWin),
+  volatility: heroMetric(volatility ?? originalVolatility, entry.data.volatilitySourceType ?? entry.data.metricOrigin?.volatility),
+};
 const recordedQuickStats = quickStats.filter((stat) => stat.value?.trim());
 
 const demo = entry.data.demo;
@@ -269,25 +286,18 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
   ? <GameDetailV2 entry={entry} allGames={allGames} provider={provider} pageTitle={pageTitle}
       relatedGuideSlugs={(relationshipIndex.gameToGuides[entry.id] ?? []).map(({ guide }) => guide.slug)}
       {discoveryLinks} {supportsBonusBuy} />
-  : <BaseLayout title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
-  <article class="game-file-page shell" data-recent-game={entry.id}>
-    <a class="back-link game-file-back" href="/games/">前往遊戲庫 →</a>
+  : <BaseLayout stylesheets={[versionCStyles]} title={(pilotLayout ? entry.data.seoTitle : undefined) ?? pageTitle} description={pageDescription} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
+  <article class="game-file-page version-c" data-recent-game={entry.id}>
+    <div class="vc-showcase">
+      <div class="vc-wrap">
+    <a class="vc-back" href="/games/">前往遊戲庫 →</a>
 
     <header class="game-file-hero">
-      {seriesGames.length > 0 && <nav class="wave-series" aria-labelledby="series-switch-title">
-        <h2 id="series-switch-title">同系列版本</h2>
-        <ul>{switcherGames.map(({ id, data }) => <li>
-          <a href={gameUrl(id)} aria-current={id === entry.id ? 'page' : undefined}>
-            {data.displayNameZhHant ?? data.name}{data.installment && <small>{data.installment} 代</small>}
-          </a>
-        </li>)}</ul>
-      </nav>}
-      <figure class="game-file-art">
-        {entry.data.image ? <PublicImage src={entry.data.image.src} alt={entry.data.image.alt} /> : <div aria-hidden="true">{displayName.slice(0, 1)}</div>}
+      <figure class="game-file-art vc-game-art">
+        {entry.data.image ? <PublicImage src={entry.data.image.src} alt={entry.data.image.alt} loading="eager" /> : <div aria-hidden="true">{displayName.slice(0, 1)}</div>}
         <figcaption>{primaryTypeLabels[entry.data.primaryType] ?? entry.data.primaryType}</figcaption>
       </figure>
       <div class="game-file-identity">
-        <p class="eyebrow">遊戲資料</p>
         <h1 class={titleSizeClass}>{titlePrefix}{titleTail && <span class="game-title-tail">{titleTail}</span>}</h1>
         {entry.data.displayNameZhHant && originalName !== displayName && <p class="game-file-original">{originalName}</p>}
         <div class="game-file-meta">
@@ -304,22 +314,40 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
           {entry.data.seriesNameZhHant && <span>{entry.data.seriesNameZhHant}{entry.data.installment ? ` · 第 ${entry.data.installment} 代` : ''}</span>}
           {entry.data.lastVerifiedAt && <span>最後核對 {formatDate(entry.data.lastVerifiedAt)}</span>}
         </div>
+        <p class="game-file-summary">{entry.data.playSummary ?? entry.data.summary}</p>
+      </div>
+      <GameHeroStats rtp={heroMetrics.rtp} maxWin={heroMetrics.maxWin} volatility={heroMetrics.volatility}
+        bonusBuy={supportsBonusBuy ? true : entry.data.bonusBuy} />
+      <div class="vc-game-actions">
+      {seriesGames.length > 0 && <nav class="wave-series" aria-labelledby="series-switch-title">
+        <h2 id="series-switch-title">同系列版本</h2>
+        <ul>{switcherGames.map(({ id, data }) => <li>
+          <a href={gameUrl(id)} aria-current={id === entry.id ? 'page' : undefined}>
+            {data.displayNameZhHant ?? data.name}{data.installment && <small>{data.installment} 代</small>}
+          </a>
+        </li>)}</ul>
+      </nav>}
+        <div class="action-row">
+          <AddCompareButton game={{ slug: entry.id }} client:load />
+          <FavoriteButton slug={entry.id} />
+          <a class="button secondary" href="/compare/">查看比較頁</a>
+        </div>
         <section class="game-thirty-read" aria-labelledby="thirty-read-title">
           <h2 id="thirty-read-title">30 秒看懂</h2>
           <p>{entry.data.playSummary ?? entry.data.summary}</p>
           <p><strong>免費遊戲：</strong>{freeGame.text}{freeGameSource && <> <a href={freeGameSource.url} target="_blank" rel="nofollow noopener noreferrer">{freeGame.rulesSource ? '官方規則' : '原廠遊戲頁'} ↗</a></>}</p>
           {officialDemo && <p class="game-thirty-demo"><strong>遊戲入口：</strong><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoLinkText} ↗</a></p>}
         </section>
-        {!pilotLayout && <p class="game-file-summary">{entry.data.summary}</p>}
-        <div class="action-row">
-          <AddCompareButton game={{ slug: entry.id }} allSlugs={allGames.map((item) => item.id)} client:load />
-          <FavoriteButton slug={entry.id} />
-          <a class="button secondary" href="/compare/">查看比較頁</a>
-        </div>
       </div>
+    </header>
+      </div>
+    </div>
+    <div class="vc-wrap vc-reading">
+      {!pilotLayout && entry.data.playSummary && <p class="game-file-summary">{entry.data.summary}</p>}
       <GameSpecDashboard game={entry.data} officialDemoUrl={officialDemo?.url} />
       {hasMultipleVersions && <p class="wave-version-note" role="note">這款有多個版本，各版本的玩家回報率或最高倍數可能不同。進遊戲後打開規則頁（通常是「i」或選單裡的說明），確認你玩的是哪一個版本。</p>}
-    </header>{pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
+      {entry.data.screenshots?.length && <ScreenshotGallery screenshots={entry.data.screenshots} />}
+      {pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
       <style is:inline>
         .game-pilot-body { max-width: 76ch; min-width: 0; margin-block: 2.5rem; line-height: 1.75; overflow-wrap: anywhere; }
         .game-pilot-body h2 { margin-block: 2rem .5rem; font-size: clamp(1.25rem, 3vw, 1.65rem); }
@@ -338,8 +366,6 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
     </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
-
-    {entry.data.screenshots && <ScreenshotGallery screenshots={entry.data.screenshots} />}
 
     {!pilotLayout && officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
@@ -407,6 +433,28 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       </dl>
     </section>}
 
+    {comparisonEditions.length > 1 && seriesRows.length > 0 && <section class="vc-series-comparison" aria-labelledby="vc-series-title">
+      <h2 id="vc-series-title">同系列遊戲比較</h2>
+      <div class="vc-table-scroll" tabindex="0" role="region" aria-labelledby="vc-series-title">
+        <table class="game-series-table">
+          <thead><tr><th scope="col">比較項目</th>{comparisonEditions.map(({ data }) => <th scope="col">{data.displayNameZhHant ?? data.name}</th>)}</tr></thead>
+          <tbody>{seriesRows.map(({ label, read }) => <tr><th scope="row">{label}</th>{comparisonEditions.map((game) => <td>{read(game) || '尚未收錄'}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    </section>}
+
+    {(entry.data.freeGameTrigger || presentation.full.rtpValues.length > 1) && <section class="vc-game-faq" aria-labelledby="vc-faq-title">
+      <h2 id="vc-faq-title">常見問題</h2>
+      {entry.data.freeGameTrigger && <details>
+        <summary>如何觸發免費遊戲？</summary>
+        <p>{entry.data.freeGameTrigger}</p>
+      </details>}
+      {presentation.full.rtpValues.length > 1 && <details>
+        <summary>這款遊戲有哪些回報率版本？</summary>
+        <p>本站已收錄 {presentation.full.rtpValues.length} 個數值，可在<a href="#full-data-title">完整資料與版本</a>查看。</p>
+      </details>}
+    </section>}
+
     {(seriesGames.length > 0 || similarPlay.items.length > 0 || provider || similarExploreUrl) && <section class="game-next-explore" aria-labelledby="next-explore-title">
       <div class="game-section-heading"><p class="eyebrow">接著看</p><div><h2 id="next-explore-title">接著探索</h2><p>{isCatalogOverlap ? '從已確認的系列、主要玩法、玩法相近或目錄來源繼續找。' : '從已確認的系列、主要玩法、玩法相近或遊戲廠商繼續找。'}</p></div></div>
 
@@ -460,6 +508,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
         {!pilotLayout && officialDemo && <li><a href={officialDemo.url} target="_blank" rel="nofollow noopener noreferrer">{demoAccessLabel} ↗</a><small>核對 {formatDate(officialDemo.checkedAt)}</small></li>}
       </ul>
     </section>}
+    </div>
   </article>
 </BaseLayout>}
 

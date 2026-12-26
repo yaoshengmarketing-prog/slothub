@@ -17,7 +17,9 @@ import MechanicDiagram from './MechanicDiagram.astro';
 import MechanicFlow from './MechanicFlow.astro';
 import MetricValue from './MetricValue.astro';
 import ScreenshotGallery from './ScreenshotGallery.astro';
-import styles from './game-v2.css?raw';
+import GameHeroStats from '../GameHeroStats.astro';
+import v2Styles from './game-v2.css?url';
+import versionCStyles from '../../styles/version-c.css?url';
 import { describeMetric, formatMaxWin } from './metric-display.mjs';
 import { ui } from './strings';
 
@@ -81,6 +83,8 @@ const metrics = [
   { label: '波動度', shortLabel: '波動度', metric: describeMetric(volatility, data.volatilitySourceType ?? data.metricOrigin?.volatility) },
   { label: ui.summary[1], metric: describeMetric(maxWin(entry), data.metricOrigin?.maxWin) },
 ];
+const sourceNote = (metric: ReturnType<typeof describeMetric>, origin?: string) =>
+  metric.value && origin === 'official' ? { ...metric, note: '原廠公布' } : metric;
 const demo = data.demo;
 const officialDemo = demo?.status === 'available' && demo.url &&
   (demo.accessType === 'direct-demo' || demo.accessType === 'official-game-page') ? demo : undefined;
@@ -129,18 +133,27 @@ const schema = {
 };
 ---
 
-<BaseLayout title={data.seoTitle ?? pageTitle} description={data.seoDescription ?? data.summary} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
-  <article class="gv2 shell" data-game-layout="v2" data-recent-game={id} style={data.accentColor && `--game-accent:${data.accentColor}`}>
-    <a class="gv2-back" href="/games/">前往遊戲庫 →</a>
+<BaseLayout stylesheets={[v2Styles, versionCStyles]} title={data.seoTitle ?? pageTitle} description={data.seoDescription ?? data.summary} canonicalPath={canonicalPath} schema={schema} breadcrumbSection={{ name: '老虎機遊戲庫', path: '/games/' }}>
+  <article class="gv2 version-c" data-game-layout="v2" data-recent-game={id} style={data.accentColor && `--game-accent:${data.accentColor}`}>
+    <div class="vc-showcase">
+      <div class="vc-wrap">
+    <a class="gv2-back vc-back" href="/games/">前往遊戲庫 →</a>
     <header class="gv2-hero" data-v2-hero>
+      {data.image && <figure class="gv2-art vc-game-art"><PublicImage src={data.image.src} alt={data.image.alt} loading="eager" /></figure>}
       <div class="gv2-identity">
-        {provider && <a class="gv2-provider" href={providerUrl(provider.id)}>{provider.data.name}</a>}
+        {provider && <a class="gv2-provider" href={providerUrl(provider.id)}>遊戲廠商 · {provider.data.name}</a>}
         <h1>{displayName(entry)}</h1>
         <p class="gv2-subtitle">
           {data.originalName !== displayName(entry) && data.originalName && <span lang="en">{data.originalName}</span>}
           {aliases.length > 0 && <span>{ui.aliases}{aliases.join('、')}</span>}
         </p>
-        {data.heroLead && <p class="gv2-lead">{data.heroLead}</p>}
+        <p class="gv2-lead">{data.heroLead ?? data.summary}</p>
+      </div>
+      <GameHeroStats rtp={sourceNote(metrics[0].metric, data.rtpSourceType ?? data.metricOrigin?.rtp)}
+        volatility={sourceNote(metrics[1].metric, data.volatilitySourceType ?? data.metricOrigin?.volatility)}
+        maxWin={sourceNote(metrics[2].metric, data.metricOrigin?.maxWin)}
+        bonusBuy={supportsBonusBuy ? true : data.bonusBuy} />
+      <div class="vc-game-actions">
         {editions.length > 1 && <nav class="gv2-series" aria-label={ui.series}>
           {editions.map((game) => <a href={gameUrl(game.id)} aria-current={game.id === id ? 'page' : undefined}>{shortName(game)}</a>)}
         </nav>}
@@ -150,13 +163,16 @@ const schema = {
             : <p class="gv2-no-demo">{ui.noDemo}</p>}
           {officialDemo && <p>{ui.demoNote}</p>}
           <div class="gv2-actions">
-            <AddCompareButton game={{ slug: id }} allSlugs={allGames.map((game) => game.id)} client:load />
+            <AddCompareButton game={{ slug: id }} client:load />
             <FavoriteButton slug={id} />
           </div>
         </section>
       </div>
-      {data.image && <figure class="gv2-art"><PublicImage src={data.image.src} alt={data.image.alt} loading="eager" /></figure>}
     </header>
+      </div>
+    </div>
+
+    <div class="vc-wrap vc-reading">
 
     {isReferenceSample && <dl class="gv2-summary">
       {comparison.slice(0, 3).map(({ label, value, summaryId, metric }) => <div id={summaryId} tabindex="-1">
@@ -172,13 +188,15 @@ const schema = {
       </div>
     </dl>}
 
+    {data.screenshots?.length && <ScreenshotGallery screenshots={data.screenshots} />}
+
     {data.mechanicSteps && <section class="gv2-panel" id="mechanic" aria-labelledby="mechanic-title">
       <h2 id="mechanic-title">{data.mechanicLabels ? '玩法流程' : ui.diagramTitle}</h2>
       {data.mechanicLabels
         ? <MechanicFlow labels={data.mechanicLabels} steps={data.mechanicSteps} />
         : <MechanicDiagram steps={data.mechanicSteps} />}
       <GameDiagramLinks game={data} />
-    </section>}{data.screenshots && <ScreenshotGallery screenshots={data.screenshots} />}
+    </section>}
 
     <section class="gv2-panel" id="game-specifications" aria-labelledby="spec-title">
       <h2 id="spec-title">{ui.specs}</h2>
@@ -258,8 +276,8 @@ const schema = {
       <a href="#game-specifications">{ui.shortcuts[1]}</a>
       <a href="#try-game">{ui.shortcuts[2]}</a>
     </nav>
+    </div>
   </article>
-  <style is:inline set:html={styles}></style>
   <script is:inline>
     (() => {
       const page = document.querySelector('[data-game-layout="v2"]');

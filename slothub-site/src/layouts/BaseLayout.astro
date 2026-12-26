@@ -14,6 +14,7 @@ interface Props {
   schema?: (Record<string, unknown> & { name?: string }) | false;
   breadcrumbSection?: SchemaLink;
   robots?: string;
+  stylesheets?: string[];
 }
 
 const {
@@ -24,6 +25,7 @@ const {
   schema = {},
   breadcrumbSection,
   robots,
+  stylesheets = [],
 } = Astro.props;
 
 const canonical = absoluteUrl(canonicalPath);
@@ -74,6 +76,7 @@ const isPreview = SITE.environment !== 'production';
     <slot name="head" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href={globalStylesHref} />
+    {stylesheets.map((href) => <link rel="stylesheet" href={href} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:locale" content={SITE.locale} />
