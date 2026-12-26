@@ -1,0 +1,24 @@
+---
+import MetricValue from './game-v2/MetricValue.astro';
+import { describeMetric } from './game-v2/metric-display.mjs';
+
+type Metric = ReturnType<typeof describeMetric>;
+
+interface Props {
+  rtp: Metric;
+  maxWin: Metric;
+  volatility: Metric;
+  bonusBuy?: boolean;
+}
+
+const { rtp, maxWin, volatility, bonusBuy } = Astro.props;
+const stats = [
+  { label: '回報率', metric: rtp },
+  { label: '最高倍數', metric: maxWin },
+  { label: '波動度', metric: volatility },
+  { label: '購買免費遊戲', metric: describeMetric(bonusBuy === undefined ? undefined : bonusBuy ? '支援' : '不支援') },
+];
+---
+<dl class="vc-stats" aria-label="核心遊戲規格">
+  {stats.map(({ label, metric }) => <div><dt>{label}</dt><dd><MetricValue metric={metric} /></dd></div>)}
+</dl>

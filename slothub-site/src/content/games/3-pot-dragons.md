@@ -32,4 +32,8 @@ metricOrigin:
 volatilityNormalized: medium
 volatilitySourceType: official
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/3-pot-dragons-main.webp", "alt": "三色龍魂符號與免費遊戲模式對照", "caption": "三色龍魂符號與免費遊戲模式對照", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-pot-dragons-rules-1.webp", "alt": "百搭與高賠付符號賠付表", "caption": "百搭與高賠付符號賠付表", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-pot-dragons-rules-2.webp", "alt": "三種龍魂的免費遊戲效果", "caption": "三種龍魂的免費遊戲效果", "width": 456, "height": 764}
 ---

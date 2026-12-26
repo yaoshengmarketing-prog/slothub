@@ -32,4 +32,8 @@ metricOrigin:
 volatilityNormalized: medium-high
 volatilitySourceType: official
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/3-coin-treasures-main.webp", "alt": "幸運金幣與特殊免費遊戲對照", "caption": "幸運金幣與特殊免費遊戲對照", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-coin-treasures-rules-1.webp", "alt": "賠付表與百搭符號說明", "caption": "賠付表與百搭符號說明", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-coin-treasures-rules-2.webp", "alt": "特殊免費遊戲與金幣重設回合規則", "caption": "特殊免費遊戲與金幣重設回合規則", "width": 456, "height": 764}
 ---

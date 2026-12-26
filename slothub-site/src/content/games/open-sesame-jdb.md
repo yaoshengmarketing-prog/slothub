@@ -24,4 +24,8 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested, presentation: external, note: "尚未核實此款遊戲的官方 Demo 入口。" }
 lastVerifiedAt: 2026-12-06
 updatedAt: 2026-12-06
+screenshots:
+  - {"src": "/assets/games/screens/open-sesame-jdb-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 623}
+  - {"src": "/assets/games/screens/open-sesame-jdb-rules-1.webp", "alt": "百搭與高賠付符號說明", "caption": "百搭與高賠付符號說明", "width": 1280, "height": 623}
+  - {"src": "/assets/games/screens/open-sesame-jdb-rules-2.webp", "alt": "免費遊戲倍數與追加回合規則", "caption": "免費遊戲倍數與追加回合規則", "width": 1280, "height": 623}
 ---

@@ -30,4 +30,8 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/160/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+screenshots:
+  - {"src": "/assets/games/screens/fa-cai-shen-2-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/fa-cai-shen-2-cq9-rules-1.webp", "alt": "符號賠付表", "caption": "符號賠付表", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/fa-cai-shen-2-cq9-rules-2.webp", "alt": "免費遊戲功能與追加回合規則", "caption": "免費遊戲功能與追加回合規則", "width": 1280, "height": 715}
 ---

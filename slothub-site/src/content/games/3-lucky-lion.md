@@ -32,4 +32,8 @@ metricOrigin:
 volatilityNormalized: medium
 volatilitySourceType: official
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/3-lucky-lion-main.webp", "alt": "三色觸發符號說明", "caption": "三色觸發符號說明", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-lucky-lion-rules-1.webp", "alt": "各級頭獎賠付表", "caption": "各級頭獎賠付表", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/3-lucky-lion-rules-2.webp", "alt": "免費遊戲三色效果與結算規則", "caption": "免費遊戲三色效果與結算規則", "width": 456, "height": 764}
 ---

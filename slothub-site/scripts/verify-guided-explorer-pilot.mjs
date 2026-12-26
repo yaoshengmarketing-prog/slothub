@@ -72,7 +72,7 @@ assert.match(positiveGamesHtml, /id="game-results"/, 'Games owner must expose on
 assert.match(emptyGamesHtml, /data-react-props|遊戲庫/);
 
 const source = await readFile(new URL('../src/components/GuidedExplorerPilot.tsx', import.meta.url), 'utf8');
-assert.match(source, /result\.count === 0/);
+assert.match(source, /result\?\.count === 0/);
 assert.match(source, /canOpen \? <a/);
 assert.match(source, />清除條件<\/button>/, 'A zero-result selection must expose a reversible clear action');
 assert.match(source, /resultAnchor/);

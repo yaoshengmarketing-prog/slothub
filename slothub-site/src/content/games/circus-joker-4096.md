@@ -34,4 +34,8 @@ metricOrigin:
 volatilityNormalized: medium
 volatilitySourceType: official
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/circus-joker-4096-main.webp", "alt": "金框轉換百搭符號規則", "caption": "金框轉換百搭符號規則", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/circus-joker-4096-rules-1.webp", "alt": "馬戲團符號賠付表", "caption": "馬戲團符號賠付表", "width": 456, "height": 764}
+  - {"src": "/assets/games/screens/circus-joker-4096-rules-2.webp", "alt": "免費遊戲觸發與追加回合規則", "caption": "免費遊戲觸發與追加回合規則", "width": 456, "height": 764}
 ---

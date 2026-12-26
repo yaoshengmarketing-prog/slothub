@@ -37,4 +37,8 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/74/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-12-14
+screenshots:
+  - {"src": "/assets/games/screens/treasure-bowl-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/treasure-bowl-cq9-rules-1.webp", "alt": "百搭與免費遊戲觸發符號說明", "caption": "百搭與免費遊戲觸發符號說明", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/treasure-bowl-cq9-rules-2.webp", "alt": "賠付表與免費遊戲功能", "caption": "賠付表與免費遊戲功能", "width": 1280, "height": 715}
 ---

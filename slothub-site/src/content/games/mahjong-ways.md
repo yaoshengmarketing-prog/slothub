@@ -8,6 +8,12 @@ seoTitle: "麻將胡了老虎機｜PG SOFT 金牌轉換與初代玩法｜Slot Hu
 seoDescription: "PG SOFT 麻將胡了玩法介紹，整理金牌轉換與初代玩法、官方規格與常見問題，附原廠資料來源及官方遊戲頁入口。"
 v2Explore: {"games":["mahjong-ways-2","super-ace"],"guides":["slot-ways-to-win-explained","slot-cascading-tumble-avalanche-explained","rtp-explained"]}
 v2Series: {"trigger":"3 個奪寶符號起；每多 1 個加 2 次","feature":"初代：1,024 路、起始 12 次；第 2、3、4 軸金牌贏獎後轉百搭"}
+screenshots:
+  - {"src": "/assets/games/screens/mahjong-ways-main.webp", "alt": "麻將胡了：麻將牌、胡牌與元寶百搭的主盤面", "caption": "麻將牌、胡牌與元寶百搭的主盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-rules-1.webp", "alt": "麻將胡了：麻將牌賠付表、百搭與奪寶符號", "caption": "麻將牌賠付表、百搭與奪寶符號", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-rules-2.webp", "alt": "麻將胡了：連續消除的倍數與免費旋轉觸發規則", "caption": "連續消除的倍數與免費旋轉觸發規則", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-rules-3.webp", "alt": "麻將胡了：中獎路線與獎金算法圖解", "caption": "中獎路線與獎金算法圖解", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-rules-4.webp", "alt": "麻將胡了：初代的盤面配置、遊戲設定與計分規則", "caption": "初代的盤面配置、遊戲設定與計分規則", "width": 1280, "height": 715}
 name: Mahjong Ways
 originalName: Mahjong Ways
 displayNameZhHant: 麻將胡了

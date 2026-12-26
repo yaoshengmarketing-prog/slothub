@@ -8,6 +8,12 @@ seoTitle: "麻將胡了2老虎機｜PG SOFT 金牌百搭與免費遊戲｜Slot H
 seoDescription: "PG SOFT 麻將胡了2玩法介紹，整理金牌百搭與免費遊戲、官方規格與常見問題，附原廠資料來源及官方遊戲頁入口。"
 v2Explore: {"games":["mahjong-ways","lucky-neko-pg-soft"],"guides":["slot-ways-to-win-explained","slot-cascading-tumble-avalanche-explained"]}
 v2Series: {"trigger":"3 個奪寶符號起；每多 1 個加 2 次","feature":"2 代：2,000 路、起始 10 次；免費遊戲第 3 軸除百搭與奪寶外為金色"}
+screenshots:
+  - {"src": "/assets/games/screens/mahjong-ways-2-main.webp", "alt": "麻將胡了2：擴大盤面的麻將牌、胡牌與元寶百搭", "caption": "擴大盤面的麻將牌、胡牌與元寶百搭", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-2-rules-1.webp", "alt": "麻將胡了2：麻將牌賠付表與金色麻將牌的出現位置", "caption": "麻將牌賠付表與金色麻將牌的出現位置", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-2-rules-2.webp", "alt": "麻將胡了2：連續消除的倍數與免費旋轉起始次數", "caption": "連續消除的倍數與免費旋轉起始次數", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-2-rules-3.webp", "alt": "麻將胡了2：相鄰轉軸的中獎路線與獎金算法", "caption": "相鄰轉軸的中獎路線與獎金算法", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/mahjong-ways-2-rules-4.webp", "alt": "麻將胡了2：第二代的額外符號列、遊戲設定與計分規則", "caption": "第二代的額外符號列、遊戲設定與計分規則", "width": 1280, "height": 715}
 name: Mahjong Ways 2
 originalName: Mahjong Ways 2
 displayNameZhHant: 麻將胡了2
