@@ -8,6 +8,9 @@ seoTitle: "戰神賽特2－覺醒之力老虎機｜ATG 覺醒之力與倍數鎖�
 seoDescription: "ATG Games《戰神賽特2－覺醒之力》玩法介紹，整理覺醒之力與倍數鎖定、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
 v2Explore: {"games":["storm-of-seth","tiger-girl-atg"],"guides":["slot-payout-mechanisms-explained","slot-cascading-tumble-avalanche-explained"]}
 v2Series: {"trigger":"4 個以上散佈符號；含黃金符號進入覺醒之力","feature":"2 代：起始 15 回合，倍數分裂與鎖定；再出現 3 個以上散佈符號加 5 回合"}
+screenshots:
+  - {"src": "/assets/games/screens/storm-of-seth-2-awakening-main.webp", "alt": "戰神賽特2－覺醒之力：含聖甲蟲、荷魯斯之眼與寶石的主盤面", "caption": "含聖甲蟲、荷魯斯之眼與寶石的主盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/storm-of-seth-2-awakening-rules-1.webp", "alt": "戰神賽特2－覺醒之力：符號消除、贏分與總倍數的算法", "caption": "符號消除、贏分與總倍數的算法", "width": 1280, "height": 715}
 name: "Storm of Seth 2: Awakening"
 originalName: "Storm of Seth 2: Awakening"
 displayNameZhHant: 戰神賽特2－覺醒之力

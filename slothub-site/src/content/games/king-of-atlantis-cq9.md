@@ -30,4 +30,7 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-10-30, iframeStatus: not-tested }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+screenshots:
+  - {"src": "/assets/games/screens/king-of-atlantis-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/king-of-atlantis-cq9-rules-1.webp", "alt": "購買免費遊戲視窗", "caption": "購買免費遊戲視窗", "width": 1280, "height": 715}
 ---

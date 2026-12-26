@@ -32,6 +32,10 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "原廠精確 /play/ 單款入口由終端機 GET 轉至官方 HTML，但無法目視確認遊戲載入；維持未驗證。 2026-12-10：官方入口可連線且遊戲 ID 相符，但尚未確認實際遊戲畫面完成載入。" }
 lastVerifiedAt: 2026-12-10
 updatedAt: 2026-12-10
+screenshots:
+  - {"src": "/assets/games/screens/pearl-diver-2-treasure-chest-bng-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/pearl-diver-2-treasure-chest-bng-rules-1.webp", "alt": "高賠付符號賠付表", "caption": "高賠付符號賠付表", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/pearl-diver-2-treasure-chest-bng-rules-2.webp", "alt": "免費遊戲觸發與功能說明", "caption": "免費遊戲觸發與功能說明", "width": 1280, "height": 715}
 ---
 
 ## 免費旋轉中的收集功能
