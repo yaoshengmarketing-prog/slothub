@@ -22,6 +22,7 @@ import { projectGameMedia } from '../../lib/game-media.mjs';
 import GameDiagramLinks from '../../components/GameDiagramLinks.astro';
 import DenshoMultiplierStoryboard from '../../components/DenshoMultiplierStoryboard.astro';
 import GameDetailV2 from '../../components/game-v2/GameDetailV2.astro';
+import ScreenshotGallery from '../../components/game-v2/ScreenshotGallery.astro';
 import GameDiscoveryLinks from '../../components/GameDiscoveryLinks.astro';
 import IndependentSource from '../../components/IndependentSource.astro';
 import { loadGameDiscoveryLinks } from '../../lib/game-discovery-links';
@@ -337,6 +338,8 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
     </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
+
+    {entry.data.screenshots && <ScreenshotGallery screenshots={entry.data.screenshots} />}
 
     {!pilotLayout && officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">

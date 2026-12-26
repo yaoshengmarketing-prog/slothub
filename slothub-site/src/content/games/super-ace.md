@@ -1,5 +1,11 @@
 ---
 pilotLayout: true
+screenshots:
+  - {"src": "/assets/games/screens/super-ace-main.webp", "alt": "超級王牌：撲克牌符號與上方的連續消除倍數", "caption": "撲克牌符號與上方的連續消除倍數", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/super-ace-rules-1.webp", "alt": "超級王牌：百搭替代規則與高牌符號賠率", "caption": "百搭替代規則與高牌符號賠率", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/super-ace-rules-2.webp", "alt": "超級王牌：黃金撲克牌變成鬼牌的圖示", "caption": "黃金撲克牌變成鬼牌的圖示", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/super-ace-rules-3.webp", "alt": "超級王牌：黃金撲克牌的出現位置與翻牌規則", "caption": "黃金撲克牌的出現位置與翻牌規則", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/super-ace-rules-4.webp", "alt": "超級王牌：大小鬼牌模式與大鬼牌複製示意", "caption": "大小鬼牌模式與大鬼牌複製示意", "width": 1280, "height": 715}
 name: Super Ace
 originalName: Super Ace
 displayNameZhHant: 超級王牌
