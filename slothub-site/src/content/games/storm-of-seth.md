@@ -8,6 +8,11 @@ seoTitle: "戰神賽特老虎機｜ATG 無賠付線與靈魂之火｜Slot Hub"
 seoDescription: "ATG Games《戰神賽特》玩法介紹，整理無賠付線與靈魂之火、官方規格與常見問題，保留原廠資料來源及已核實的遊戲入口狀態。"
 v2Explore: {"games":["storm-of-seth-2-awakening","thunder-hammer-rsg","legend-of-lu-bu-rsg"],"guides":["slot-payout-mechanisms-explained","slot-multiplier-explained"]}
 v2Series: {"trigger":"4 隻聖甲蟲","feature":"初代：靈魂之火在免費遊戲中持續累積倍數"}
+screenshots:
+  - {"src": "/assets/games/screens/storm-of-seth-main.webp", "alt": "戰神賽特：賽特與寶石符號的主盤面", "caption": "賽特與寶石符號的主盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/storm-of-seth-rules-1.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/storm-of-seth-rules-2.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/storm-of-seth-rules-3.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
 name: Storm of Seth
 originalName: Storm of Seth
 displayNameZhHant: 戰神賽特

@@ -39,7 +39,7 @@ const games = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src
     caption: z.string().min(1),
     width: z.number().int().positive(),
     height: z.number().int().positive(),
-  })).min(2).max(3).optional(),
+  })).min(2).max(5).optional(),
   heroLead: z.string().min(1).optional(),
   v2Aliases: z.array(z.string().min(1)).optional(),
   v2Series: z.object({ trigger: z.string().min(1), feature: z.string().min(1) }).optional(),

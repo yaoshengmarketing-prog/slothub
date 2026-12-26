@@ -24,6 +24,14 @@ assert.ok(platformNames.size > 0, 'Expected platform names in internal provenanc
 const content = new URL('../src/content/games/', import.meta.url);
 const dist = new URL('../dist/games/', import.meta.url);
 const sample = 'thunder-hammer-rsg';
+const flagshipScreenshotCounts = new Map([
+  ['storm-of-seth', 4],
+  ['storm-of-seth-2-awakening', 4],
+  [sample, 5],
+  ['mahjong-ways', 5],
+  ['mahjong-ways-2', 5],
+  ['super-ace', 5],
+]);
 const rsgBatch = [
   'happy-farm-rsg',
   'thunder-hammer-2-thunderstorm-rsg',
@@ -59,6 +67,25 @@ const count = (html, pattern) => [...html.matchAll(pattern)].length;
 const flagged = [...entries].filter(([, data]) => data.layoutVersion === 'v2').map(([slug]) => slug);
 assert.deepEqual(flagged.sort(), [sample, ...rsgBatch, ...pgBatch, ...atgBatch].sort());
 for (const slug of flagged) assert.ok(routes.some(({ name }) => name === slug), `${slug}: missing built route`);
+
+for (const [slug, expectedCount] of flagshipScreenshotCounts) {
+  const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
+  const gallery = html.match(/<section[^>]+aria-labelledby="game-screens-title"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(gallery, `${slug}: missing screenshot gallery`);
+  assert.equal(count(gallery, /<img\b/g), expectedCount, slug);
+  const { screenshots } = entries.get(slug);
+  assert.equal(screenshots.length, expectedCount, slug);
+  for (const [index, screenshot] of screenshots.entries()) {
+    const suffix = index === 0 ? 'main' : `rules-${index}`;
+    assert.equal(screenshot.src, `/assets/games/screens/${slug}-${suffix}.webp`);
+    assert.ok(gallery.includes(`href="${screenshot.src}"`), screenshot.src);
+    assert.ok(gallery.includes(`src="${screenshot.src}" alt="${screenshot.alt}" width="${screenshot.width}" height="${screenshot.height}" loading="lazy"`), screenshot.src);
+    assert.ok(gallery.includes(`<figcaption>${screenshot.caption}</figcaption>`), screenshot.src);
+    const bytes = await readFile(new URL(`../dist${screenshot.src}`, import.meta.url));
+    assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', screenshot.src);
+    assert.ok(screenshot.width <= 1280 && bytes.length < 250_000, screenshot.src);
+  }
+}
 
 for (const { name: slug } of routes) {
   const html = await readFile(new URL(`${slug}/index.html`, dist), 'utf8');
