@@ -339,6 +339,8 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
 
+    {entry.data.screenshots && <ScreenshotGallery screenshots={entry.data.screenshots} />}
+
     {!pilotLayout && officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
         <p class="eyebrow">官方入口</p>
