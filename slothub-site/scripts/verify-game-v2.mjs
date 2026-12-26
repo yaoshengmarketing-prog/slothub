@@ -25,8 +25,8 @@ const content = new URL('../src/content/games/', import.meta.url);
 const dist = new URL('../dist/games/', import.meta.url);
 const sample = 'thunder-hammer-rsg';
 const flagshipScreenshotCounts = new Map([
-  ['storm-of-seth', 4],
-  ['storm-of-seth-2-awakening', 4],
+  ['storm-of-seth', 2],
+  ['storm-of-seth-2-awakening', 2],
   [sample, 5],
   ['mahjong-ways', 5],
   ['mahjong-ways-2', 5],

@@ -11,8 +11,6 @@ v2Series: {"trigger":"4 個以上散佈符號；含黃金符號進入覺醒之�
 screenshots:
   - {"src": "/assets/games/screens/storm-of-seth-2-awakening-main.webp", "alt": "戰神賽特2－覺醒之力：含聖甲蟲、荷魯斯之眼與寶石的主盤面", "caption": "含聖甲蟲、荷魯斯之眼與寶石的主盤面", "width": 1280, "height": 715}
   - {"src": "/assets/games/screens/storm-of-seth-2-awakening-rules-1.webp", "alt": "戰神賽特2－覺醒之力：符號消除、贏分與總倍數的算法", "caption": "符號消除、贏分與總倍數的算法", "width": 1280, "height": 715}
-  - {"src": "/assets/games/screens/storm-of-seth-2-awakening-rules-2.webp", "alt": "戰神賽特2－覺醒之力：符號消除、贏分與總倍數的算法", "caption": "符號消除、贏分與總倍數的算法", "width": 1280, "height": 715}
-  - {"src": "/assets/games/screens/storm-of-seth-2-awakening-rules-3.webp", "alt": "戰神賽特2－覺醒之力：符號消除、贏分與總倍數的算法", "caption": "符號消除、贏分與總倍數的算法", "width": 1280, "height": 715}
 name: "Storm of Seth 2: Awakening"
 originalName: "Storm of Seth 2: Awakening"
 displayNameZhHant: 戰神賽特2－覺醒之力

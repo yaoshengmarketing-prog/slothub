@@ -11,8 +11,6 @@ v2Series: {"trigger":"4 隻聖甲蟲","feature":"初代：靈魂之火在免費�
 screenshots:
   - {"src": "/assets/games/screens/storm-of-seth-main.webp", "alt": "戰神賽特：賽特與寶石符號的主盤面", "caption": "賽特與寶石符號的主盤面", "width": 1280, "height": 715}
   - {"src": "/assets/games/screens/storm-of-seth-rules-1.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
-  - {"src": "/assets/games/screens/storm-of-seth-rules-2.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
-  - {"src": "/assets/games/screens/storm-of-seth-rules-3.webp", "alt": "戰神賽特：消除得分與倍數加總規則", "caption": "消除得分與倍數加總規則", "width": 1280, "height": 715}
 name: Storm of Seth
 originalName: Storm of Seth
 displayNameZhHant: 戰神賽特
