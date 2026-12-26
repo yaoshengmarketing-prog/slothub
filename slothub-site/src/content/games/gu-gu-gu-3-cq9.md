@@ -32,4 +32,8 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/180/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+screenshots:
+  - {"src": "/assets/games/screens/gu-gu-gu-3-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/gu-gu-gu-3-cq9-rules-1.webp", "alt": "符號賠付表與主遊戲倍數規則", "caption": "符號賠付表與主遊戲倍數規則", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/gu-gu-gu-3-cq9-rules-2.webp", "alt": "重新旋轉與免費遊戲功能", "caption": "重新旋轉與免費遊戲功能", "width": 1280, "height": 715}
 ---

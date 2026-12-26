@@ -32,4 +32,8 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://h5c.cqgame.games/h5/138/?language=en&token=guest", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
+screenshots:
+  - {"src": "/assets/games/screens/move-n-jump-cq9-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/move-n-jump-cq9-rules-1.webp", "alt": "觸發符號與百搭說明", "caption": "觸發符號與百搭說明", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/move-n-jump-cq9-rules-2.webp", "alt": "免費遊戲倍數與交換輪軸規則", "caption": "免費遊戲倍數與交換輪軸規則", "width": 1280, "height": 715}
 ---
