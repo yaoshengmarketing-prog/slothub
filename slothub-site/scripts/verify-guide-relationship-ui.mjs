@@ -172,7 +172,7 @@ for (const [name, html] of [['game', bigBass], ['guide', rtp], ['explorer', game
 }
 
 const gameDirectories = (await readdir(new URL('games/', root), { withFileTypes: true }))
-  .filter((entry) => entry.isDirectory())
+  .filter((entry) => entry.isDirectory() && entry.name !== 'page')
   .map((entry) => entry.name)
   .sort();
 const publishedSourceGames = sourceGames.filter((game) => game.status === 'published');

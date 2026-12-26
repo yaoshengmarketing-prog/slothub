@@ -4,6 +4,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AddCompareButton from '../AddCompareButton';
 import FavoriteButton from '../FavoriteButton.astro';
 import GameDiagramLinks from '../GameDiagramLinks.astro';
+import GameDiscoveryLinks from '../GameDiscoveryLinks.astro';
+import IndependentSource from '../IndependentSource.astro';
+import type { GameDiscoveryLink } from '../../lib/game-discovery-links';
 import PublicImage from '../PublicImage.astro';
 import { SITE } from '../../consts';
 import { compareGridLabel } from '../../lib/compare-presentation.mjs';
@@ -25,9 +28,11 @@ interface Props {
   provider?: CollectionEntry<'providers'>;
   pageTitle: string;
   relatedGuideSlugs: string[];
+  discoveryLinks: GameDiscoveryLink[];
+  supportsBonusBuy: boolean;
 }
 
-const { entry, allGames, provider, pageTitle, relatedGuideSlugs } = Astro.props;
+const { entry, allGames, provider, pageTitle, relatedGuideSlugs, discoveryLinks, supportsBonusBuy } = Astro.props;
 const { id, data } = entry;
 // Keep the original V2 sample's published presentation intact.
 const isReferenceSample = id === 'thunder-hammer-rsg';
@@ -244,6 +249,9 @@ const schema = {
         {methodology && <li><a href={guideUrl(methodology.id)} data-methodology-entry="game-detail">{methodology.data.title}</a></li>}
       </ul>
     </section>
+
+    <GameDiscoveryLinks links={discoveryLinks} bonusBuy={supportsBonusBuy} />
+    <IndependentSource />
 
     <nav class="gv2-shortcuts" aria-label="頁面捷徑" data-v2-shortcuts hidden>
       {data.mechanicSteps && <a href="#mechanic">{ui.shortcuts[0]}</a>}

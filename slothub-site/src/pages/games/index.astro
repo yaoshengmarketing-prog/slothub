@@ -7,7 +7,9 @@ import { buildLuckyPickerPool } from '../../lib/lucky-picker-pool';
 import GuidedExplorerPilot from '../../components/GuidedExplorerPilot';
 import { loadPublishedGameCatalog } from '../../lib/game-catalog';
 import { createGuideRelationshipIndex, explorerGuideLinks } from '../../lib/guide-relationship-catalog';
-import { gamesIndexUrl } from '../../lib/urls';
+import { absoluteUrl, gamesIndexUrl, gamesPageUrl } from '../../lib/urls';
+import { emptyExplorerState, filterAndSortGames, paginateExplorerResults } from '../../lib/game-explorer-state.mjs';
+import { projectExplorerGame } from '../../lib/explorer-catalog';
 import { itemList } from '../../lib/structured-data';
 import { GUIDED_EXPLORER_MECHANISMS } from '../../lib/guided-explorer-pilot.mjs';
 import { selectRecentlyVerifiedGames } from '../../lib/recently-verified-games.mjs';
@@ -15,7 +17,8 @@ import { winMechanismLabels } from '../../lib/taxonomy';
 import { getCollection } from 'astro:content';
 
 const { games } = await loadPublishedGameCatalog({ includeImageDimensions: true });
-const luckyPool = await buildLuckyPickerPool(games);
+const firstPage = paginateExplorerResults(filterAndSortGames(games, emptyExplorerState()), 1);
+const luckyPool = (await buildLuckyPickerPool(games)).slice(0, 3);
 const providerCount = new Set(games.map((game) => game.provider)).size;
 const relationships = createGuideRelationshipIndex(await getCollection('guides'), games);
 const relationshipLinks = explorerGuideLinks(relationships);
@@ -33,6 +36,9 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
 });
 ---
 <BaseLayout title="老虎機遊戲庫｜依廠商、玩法與功能找遊戲｜Slot Hub" description="搜尋 Slot Hub 已收錄的老虎機，依遊戲名稱、廠商、主要玩法、功能及已取得的數據條件縮小範圍，再查看單款資料、來源與相關教學。" canonicalPath="/games/" schema={schema}>
+  <Fragment slot="head">
+    {firstPage.totalPages > 1 && <link rel="next" href={absoluteUrl(gamesPageUrl(2))} />}
+  </Fragment>
   <section class="games-v3-intro shell">
     <p class="eyebrow">GAME LIBRARY</p>
     <div><h1>老虎機遊戲庫</h1><p>依遊戲名稱、廠商、玩法或功能，找到想了解的老虎機，再查看遊戲規格、資料來源與相關教學。也可以將感興趣的遊戲加入比較，並排查閱差異。</p></div>
@@ -40,7 +46,7 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
     <nav class="games-v3-mode-links" aria-label="選擇找遊戲方式"><a href="#guided-explorer">從玩法開始</a><a href="#full-explorer">直接調整完整條件</a></nav>
   </section>
 
-  <div class="shell wave-picker-shell"><LuckyPicker pool={luckyPool} client:visible /></div>
+  <div class="shell wave-picker-shell"><LuckyPicker pool={luckyPool} lazy client:load /></div>
 
   <section class="games-recent-verified shell" aria-labelledby="recently-verified-title">
     <header class="games-v3-section-head">
@@ -65,12 +71,13 @@ const verifiedDateFormatter = new Intl.DateTimeFormat('zh-TW', {
 
   <section class="games-v3-guided shell" id="guided-explorer" aria-labelledby="guided-explorer-title">
     <header class="games-v3-section-head"><div><p class="eyebrow">GUIDED START</p><h2 id="guided-explorer-title">先用主要玩法與一項功能縮小範圍</h2></div><p>選擇後先確認條件、真實結果數與遊戲庫網址，再前往同一個完整 Explorer。0 款時不會提供假結果入口。</p></header>
-    <GuidedExplorerPilot games={games} resultAnchor="game-results" client:load />
+    <GuidedExplorerPilot resultAnchor="game-results" client:load />
     <noscript><div class="guided-explorer-noscript"><strong>關閉 JavaScript 時仍可依主要玩法前往遊戲庫</strong><p>完整互動篩選需要 JavaScript；下方入口會各自套用一項主要玩法條件。</p><ul>{GUIDED_EXPLORER_MECHANISMS.map((mechanism) => <li><a href={gamesIndexUrl({ mechanism })}>{winMechanismLabels[mechanism]}</a></li>)}</ul></div></noscript>
   </section>
 
   <section class="games-v3-full shell" id="full-explorer" aria-labelledby="full-explorer-title">
     <header class="games-v3-section-head"><div><p class="eyebrow">FULL EXPLORER</p><h2 id="full-explorer-title">完整遊戲篩選</h2></div><p>依名稱、廠商、主要玩法、功能與已取得的數值欄位調整。網址會保存正式條件，Reload 與上一頁／下一頁都能恢復。</p></header>
-    <GameExplorer games={games} relationshipLinks={relationshipLinks} resultAnchor="game-results" filterNote="篩選依本站已取得的資料進行；未取得的欄位不代表數值為零或功能不存在。" urlState client:load/>
+    <noscript><p>搜尋與篩選需要 JavaScript。可用下方頁碼瀏覽全部遊戲。</p></noscript>
+    <GameExplorer initialGames={firstPage.shown.map(projectExplorerGame)} total={games.length} relationshipLinks={relationshipLinks} resultAnchor="game-results" filterNote="篩選依本站已取得的資料進行；未取得的欄位不代表數值為零或功能不存在。" client:load />
   </section>
 </BaseLayout>

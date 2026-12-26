@@ -81,9 +81,9 @@ assert.match(explorer, /location\.hash !== `#\$\{resultAnchor\}`/, 'Explorer mus
 assert.match(explorer, /explorer-active-filters/, 'Explorer must expose a readable summary of active conditions');
 assert.match(styles, /\.explorer-result-heading\{[^}]*flex-wrap:wrap/, 'Explorer result heading must wrap its full-width filter summary instead of widening the page');
 assert.match(styles, /\.explorer-active-filters\{[^}]*flex:1 1 100%;[^}]*min-width:0/, 'Explorer active filters must be allowed to shrink within the result heading');
-assert.match(explorer, /handoffDefaults\.primaryType/);
-assert.match(gamesIndex, /<GuidedExplorerPilot games=\{games\} resultAnchor="game-results" client:load \/>/, 'Games must hand the guided mode to the shared result target');
-assert.match(gamesIndex, /<GameExplorer games=\{games\} relationshipLinks=\{relationshipLinks\} resultAnchor="game-results" filterNote="篩選依本站已取得的資料進行；未取得的欄位不代表數值為零或功能不存在。" urlState client:load\/>/, 'Games must keep the existing full Explorer as the only state owner with its approved filter note');
+assert.match(explorer, /parseExplorerState\(location\.search, allGames\)/, 'Explorer must restore handed-off criteria against the full catalog');
+assert.match(gamesIndex, /<GuidedExplorerPilot resultAnchor="game-results" client:load \/>/, 'Games must hand the guided mode to the shared result target');
+assert.match(gamesIndex, /<GameExplorer initialGames=\{firstPage\.shown\.map\(projectExplorerGame\)\}.*resultAnchor="game-results" filterNote="篩選依本站已取得的資料進行；未取得的欄位不代表數值為零或功能不存在。" client:load \/>/, 'Games must keep one full Explorer with the approved filter note and pass only the first static slice');
 assert.doesNotMatch(slots, /<GameExplorer\b/, 'Slots must not duplicate the full Explorer owner');
 assert.match(slots, /gamesIndexUrl\(\{ primaryType: 'slots' \}\)/, 'Slots must hand the complete catalog task to Games');
 for (const anchor of ['mechanisms', 'features', 'data-topics']) assert.match(slots, new RegExp(`id="${anchor}"`), `Slots ${anchor} section missing`);

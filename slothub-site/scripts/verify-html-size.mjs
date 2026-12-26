@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url';
 
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const pageLimit = 1_500_000;
-const homeLimit = 500_000;
-const tracked = new Set(['/', '/games/', '/search/', '/compare/']);
+const smallPageLimit = 500_000;
+const tracked = new Set(['/', '/games/', '/games/page/2/', '/search/', '/compare/']);
 
 async function* htmlFiles(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
@@ -33,14 +33,11 @@ for await (const file of htmlFiles(dist)) {
   const route = '/' + relative(dist, file).split(sep).join('/').replace(/(^|\/)index\.html$/, '$1');
   const { size } = await stat(file);
   let result = 'pass';
-  if (route === '/' && size >= homeLimit) {
-    result = 'fail (homepage target)';
+  const gameLibrary = route === '/games/' || /^\/games\/page\/\d+\/$/.test(route);
+  if ((route === '/' || gameLibrary) && size >= smallPageLimit) {
+    result = `fail (${gameLibrary ? 'game library' : 'homepage'} target)`;
   } else if (size > pageLimit) {
-    if (route === '/games/') {
-      result = 'warn (game library follow-up)';
-    } else {
-      result = hasNoindex(await readFile(file, 'utf8')) ? 'warn (noindex)' : 'fail (indexable)';
-    }
+    result = hasNoindex(await readFile(file, 'utf8')) ? 'warn (noindex)' : 'fail (indexable)';
   }
   rows.push({ route, bytes: size, result });
 }

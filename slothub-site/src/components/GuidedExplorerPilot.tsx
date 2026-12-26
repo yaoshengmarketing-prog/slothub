@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import type { GameCatalogItem } from '../lib/game-catalog';
+import { loadExplorerGames, type ExplorerGame } from '../lib/explorer-catalog';
 import {
   buildGuidedExplorerResult,
   GUIDED_EXPLORER_FEATURES,
@@ -8,18 +8,25 @@ import {
 import { featureLabels, winMechanismLabels } from '../lib/taxonomy';
 import { gamesIndexUrl } from '../lib/urls';
 
-type Props = { games: GameCatalogItem[]; resultAnchor?: string };
+type Props = { resultAnchor?: string };
 
-export default function GuidedExplorerPilot({ games, resultAnchor }: Props) {
+export default function GuidedExplorerPilot({ resultAnchor }: Props) {
+  const [games, setGames] = useState<ExplorerGame[]>();
+  const [loadError, setLoadError] = useState(false);
   const [mechanism, setMechanism] = useState('');
   const [feature, setFeature] = useState('');
+  const load = () => {
+    if (games) return;
+    setLoadError(false);
+    void loadExplorerGames().then(setGames, () => setLoadError(true));
+  };
   const result = useMemo(
-    () => buildGuidedExplorerResult(games, mechanism, feature),
+    () => games && buildGuidedExplorerResult(games, mechanism, feature),
     [games, mechanism, feature],
   );
-  const explorerUrl = result.explorerState ? gamesIndexUrl(result.explorerState) : undefined;
+  const explorerUrl = result?.explorerState ? gamesIndexUrl(result.explorerState) : undefined;
   const destinationUrl = explorerUrl && resultAnchor ? `${explorerUrl}#${resultAnchor}` : explorerUrl;
-  const canOpen = result.complete && Boolean(result.count) && explorerUrl;
+  const canOpen = result?.complete && Boolean(result.count) && explorerUrl;
 
   return <div className="guided-explorer-pilot" data-guided-explorer-pilot>
     <div className="guided-explorer-choices">
@@ -27,7 +34,7 @@ export default function GuidedExplorerPilot({ games, resultAnchor }: Props) {
         <legend><b>1</b><span>選擇主要玩法<small>必選一項</small></span></legend>
         <div className="guided-choice-grid">
           {GUIDED_EXPLORER_MECHANISMS.map((value) => <label key={value}>
-            <input type="radio" name="guided-mechanism" value={value} checked={mechanism === value} onChange={() => setMechanism(value)} />
+            <input type="radio" name="guided-mechanism" value={value} checked={mechanism === value} onChange={() => { setMechanism(value); load(); }} />
             <span>{winMechanismLabels[value]}</span>
           </label>)}
         </div>
@@ -48,9 +55,11 @@ export default function GuidedExplorerPilot({ games, resultAnchor }: Props) {
       </fieldset>
     </div>
 
-    <aside className={`guided-explorer-receipt${result.complete ? '' : ' is-incomplete'}${result.count === 0 ? ' is-empty' : ''}`} aria-live="polite" aria-atomic="true">
+    <aside className={`guided-explorer-receipt${result?.complete ? '' : ' is-incomplete'}${result?.count === 0 ? ' is-empty' : ''}`} aria-live="polite" aria-atomic="true">
       <p className="guided-receipt-label">EXPLORER 條件</p>
-      {!result.complete ? <div className="guided-receipt-prompt">
+      {mechanism && !result ? <div className="guided-receipt-prompt">
+        {loadError ? <><p>暫時無法載入遊戲資料。</p><button type="button" onClick={load}>重新載入</button></> : <p>正在載入遊戲資料…</p>}
+      </div> : !result?.complete ? <div className="guided-receipt-prompt">
         <strong>先選一種主要玩法</strong>
         <p>選擇後，這裡會顯示實際結果數與即將開啟的遊戲庫條件。</p>
       </div> : <>

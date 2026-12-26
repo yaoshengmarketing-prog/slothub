@@ -1,6 +1,6 @@
 import { SITE } from '../consts';
 import { compareStateUrl, searchStateUrl } from './core-flow-state.mjs';
-import { emptyExplorerState, serializeExplorerState } from './game-explorer-state.mjs';
+import { emptyExplorerState, EXPLORER_PAGE_SIZE, serializeExplorerState } from './game-explorer-state.mjs';
 import type { ExplorerState } from './game-explorer-state.mjs';
 
 const slugSegment = (slug: string) => {
@@ -22,6 +22,9 @@ export const gamesIndexUrl = (filters?: Partial<ExplorerState>) => {
 export const gameUrl = (slug: string) => `/games/${slugSegment(slug)}/`;
 export const providersIndexUrl = () => '/providers/';
 export const providerUrl = (slug: string) => `/providers/${slugSegment(slug)}/`;
+export const gamesPageUrl = (page: number) => page === 1 ? gamesIndexUrl() : `/games/page/${page}/`;
+export const additionalGamesPages = (gameCount: number) =>
+  Array.from({ length: Math.max(0, Math.ceil(gameCount / EXPLORER_PAGE_SIZE) - 1) }, (_, index) => index + 2);
 export const toolsIndexUrl = () => '/tools/';
 export const toolUrl = (slug: string) => `/tools/${slugSegment(slug)}/`;
 export const slotsUrl = () => '/slots/';

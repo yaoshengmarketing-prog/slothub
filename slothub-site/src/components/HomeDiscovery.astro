@@ -10,7 +10,7 @@ import { fillCopy, tally } from '../lib/wave4-collections.mjs';
 import { home, index } from '../lib/wave4-copy.json';
 import { calculator, finder, vs } from '../lib/wave3-copy.json';
 import { resolveMatchups, VS_MATCHUPS, vsPath } from '../lib/vs-matchups.mjs';
-import { providersIndexUrl, providerUrl } from '../lib/urls';
+import { providersIndexUrl, providerUrl, toolsIndexUrl } from '../lib/urls';
 
 interface Props { providers: CatalogProvider[] }
 const { providers } = Astro.props;
@@ -64,6 +64,7 @@ const tools = [
       </li>)}
     </ul>
     <a class="w4-home-more" href={vs.indexPath}>{fillCopy(showcase.versusAll, { n: VS_MATCHUPS.length })}</a>
+    <a class="w4-home-more" href={toolsIndexUrl()}>查看工具總覽</a>
   </section>
 
   <section class="w4-home-collections" aria-labelledby="w4-home-collections" data-w4-home="collections">
