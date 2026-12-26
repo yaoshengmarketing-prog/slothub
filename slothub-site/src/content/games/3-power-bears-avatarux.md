@@ -30,6 +30,10 @@ sources:
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
 updatedAt: 2026-11-29
+screenshots:
+  - {"src": "/assets/games/screens/3-power-bears-avatarux-main.webp", "alt": "遊戲主畫面盤面", "caption": "遊戲主畫面盤面", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/3-power-bears-avatarux-rules-1.webp", "alt": "熊的倍數功能與百搭符號", "caption": "熊的倍數功能與百搭符號", "width": 1280, "height": 715}
+  - {"src": "/assets/games/screens/3-power-bears-avatarux-rules-2.webp", "alt": "熊的倍數功能盤面示例", "caption": "熊的倍數功能盤面示例", "width": 1280, "height": 715}
 ---
 
 3×3、5 條支付線的遊戲；熊與熊貓百搭符號帶不同倍率，對應的 Feature Spin 保證出現指定熊的百搭符號。
