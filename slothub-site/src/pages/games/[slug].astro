@@ -319,7 +319,7 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
       </div>
       <GameSpecDashboard game={entry.data} officialDemoUrl={officialDemo?.url} />
       {hasMultipleVersions && <p class="wave-version-note" role="note">這款有多個版本，各版本的玩家回報率或最高倍數可能不同。進遊戲後打開規則頁（通常是「i」或選單裡的說明），確認你玩的是哪一個版本。</p>}
-    </header>{entry.data.screenshots && <ScreenshotGallery screenshots={entry.data.screenshots} />}{pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
+    </header>{pilotBody && <section class="game-pilot-body" aria-label="完整遊戲介紹">
       <style is:inline>
         .game-pilot-body { max-width: 76ch; min-width: 0; margin-block: 2.5rem; line-height: 1.75; overflow-wrap: anywhere; }
         .game-pilot-body h2 { margin-block: 2rem .5rem; font-size: clamp(1.25rem, 3vw, 1.65rem); }
@@ -338,6 +338,8 @@ const pageTitle = `${displayName}${entry.data.displayNameZhHant && originalName 
     </section>}
 
       {(!isCatalogOverlap || mediaItems.length > 0) && <GameMedia items={mediaItems} />}
+
+    {entry.data.screenshots && <ScreenshotGallery screenshots={entry.data.screenshots} />}
 
     {!pilotLayout && officialDemo && <section class="game-demo-access" aria-labelledby="game-access-title">
       <div class="game-demo-copy">
