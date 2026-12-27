@@ -25,3 +25,5 @@ demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-10-30
 ---
+
+[AT Gaming《元素連結火》](/games/element-blaze-at-gaming/)是另一家遊戲商的作品。
