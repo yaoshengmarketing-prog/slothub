@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: 古墓秘寶（FA CHAI Gaming）
 displayNameZhHant: 古墓秘寶（FA CHAI Gaming）
 originalName: TREASURE RAIDERS

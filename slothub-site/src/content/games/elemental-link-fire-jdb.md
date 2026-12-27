@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: Elemental Link Fire
 aliases: [元素連結火, 元素连结火]
 relatedGames: []

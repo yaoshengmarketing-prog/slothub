@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Treasure Raiders"
 originalName: "Treasure Raiders"
 displayNameZhHant: "奪寶奇兵（AT Gaming）"
@@ -24,7 +25,6 @@ source: {"label": "AT Gaming 原廠繁中單款與玩法", "url": "https://www.a
 sources: [{"label": "AT Gaming 原廠英文單款與規格", "url": "https://www.at-gaming.app/en/games/ajdb/", "checkedAt": "2026-12-25"}]
 image: {"src": "/assets/games/treasure-raiders-at-gaming.jpg", "alt": "AT Gaming Treasure Raiders 原廠作品圖", "sourceUrl": "https://at-gaming.app/static/img/games/og/ajdb.jpg", "retrievedAt": "2026-12-25"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-25"}
-relatedGames: ["treasure-raiders"]
 ---
 
 AT Gaming《奪寶奇兵》與站內 [FA CHAI Gaming《古墓秘寶》](/games/treasure-raiders/) 是不同廠商的作品。

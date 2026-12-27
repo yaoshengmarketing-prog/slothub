@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: "Element Blaze"
 originalName: "Element Blaze"
 displayNameZhHant: "元素連結火（AT Gaming）"
@@ -25,7 +26,6 @@ source: {"label": "AT Gaming 原廠繁中單款與玩法", "url": "https://www.a
 sources: [{"label": "AT Gaming 原廠英文單款與規格", "url": "https://www.at-gaming.app/en/games/ysljh/", "checkedAt": "2026-12-25"}]
 image: {"src": "/assets/games/element-blaze-at-gaming.jpg", "alt": "AT Gaming Element Blaze 原廠作品圖", "sourceUrl": "https://at-gaming.app/static/img/games/og/ysljh.jpg", "retrievedAt": "2026-12-25"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-25"}
-relatedGames: ["elemental-link-fire-jdb"]
 ---
 
 AT Gaming《元素連結火》與站內 [JDB《元素連結火》](/games/elemental-link-fire-jdb/) 是不同廠商的作品。
