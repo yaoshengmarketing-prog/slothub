@@ -4,7 +4,7 @@ seoTitle: "宙斯（CQ9 Gaming）｜官方玩法資料｜Slot Hub"
 originalName: Zeus
 displayNameZhHant: "宙斯（CQ9 Gaming）"
 aliases: []
-relatedGames: ["zeus-jili"]
+relatedGames: ["zeus-jili", "zeus-simpleplay"]
 provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
@@ -34,3 +34,6 @@ demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url:
 lastVerifiedAt: 2026-10-30
 updatedAt: 2026-12-10
 ---
+
+
+[SimplePlay 的《宙斯》](/games/zeus-simpleplay/)是另一款同名遊戲。
