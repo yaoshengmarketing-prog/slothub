@@ -11,6 +11,7 @@ summary: Pragmatic Play 官方 Snow Party 在 7×7 盤面以 5 個以上相同�
 freeGameTrigger: "出現3個或更多SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。 在回合期間出現3個或更多SCATTER符號將再次觸發功能並贏得5次額外免費旋轉。"
 features: [wild, multiplier, scatter, free-spins, respins]
 bonusFeatures: [7x7 grid, five-plus matching clusters, cluster prizes up to 1250x, Wild multipliers up to 100x, Wild cluster respins, three-to-seven Scatters trigger ten Free Spins, feature minimum Wild multiplier up to 10x, sticky feature Wilds]
+rtp: 96.5
 gameId: "vs20clustersw"
 image: { src: /assets/games/snow-party-pragmatic-play.png, alt: Pragmatic Play 官方 Snow Party 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/03/Snow-Party_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
@@ -21,7 +22,7 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Snow Party 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/03/Snow-Party_339x180_EN.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/snow-party/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2026-12-28
+updatedAt: 2026-12-28
 ---
 
