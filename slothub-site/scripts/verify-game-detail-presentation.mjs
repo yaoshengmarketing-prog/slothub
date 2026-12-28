@@ -323,6 +323,18 @@ assert.ok(mahjongHtml.includes(`<strong>免費遊戲：</strong>${mahjongTrigger
 assert.doesNotMatch(mahjongHtml, /詳細觸發條件仍在對照官方規則確認中。/);
 for (const slug of ['10-sparkling-crown', 'fortune-gems-jili', 'coin-tree', '3x5-joker-hold-the-spin']) {
   const html = await readFile(join(distGamesDirectory, slug, 'index.html'), 'utf8');
+  const record = published.find((item) => item.slug === slug);
+  // V2 pages no longer render the legacy free-game paragraph. Keep the same guarantee:
+  // no unsupported free-game rule is recorded, and the official game page stays linked.
+  if (record?.data.layoutVersion === 'v2') {
+    assert.match(html, /data-game-layout="v2"/, `${slug}: expected the V2 layout`);
+    assert.ok(!record.data.freeGameTrigger?.trim(), `${slug}: unsupported free-game feature`);
+    assert.doesNotMatch(html, /<strong>免費遊戲：<\/strong>/, `${slug}: legacy free-game row leaked into V2`);
+    const officialUrl = record.data.demo?.url ?? record.data.source?.url;
+    assert.ok(officialUrl && html.includes(officialUrl.replaceAll('&', '&amp;')), `${slug}: official game page link missing`);
+    assert.doesNotMatch(html, />官方規則 ↗<\/a>/, `${slug}: official game page must not be labelled as official rules`);
+    continue;
+  }
   const row = html.match(/<p><strong>免費遊戲：<\/strong>(.*?)<\/p>/s)?.[1];
   assert.ok(row?.startsWith(noRecord), `${slug}: unsupported free-game feature`);
   assert.match(row, />原廠遊戲頁 ↗<\/a>/);
@@ -353,9 +365,20 @@ assert.match(gatesHtml, />高波動<\/dd>/);
 assert.match(gatesHtml, /<li>累進全域倍數<\/li>/);
 assert.doesNotMatch(gatesHtml, /<li>TUMBLE FEATURE<\/li>|<dd>highly volatile<\/dd>/i);
 const aceHtml = await readFile(join(distGamesDirectory, 'super-ace', 'index.html'), 'utf8');
-assert.match(aceHtml, />低至中波動<\/dd>/);
-assert.match(aceHtml, /<p>1,024 路<\/p>/);
-assert.match(aceHtml, /<li>金色卡牌<\/li>/);
+const ace = published.find(({ slug }) => slug === 'super-ace');
+if (ace?.data.layoutVersion === 'v2') {
+  // V2 keeps the same recorded facts in its hero stats, spec table and mechanic flow.
+  assert.match(aceHtml, /data-game-layout="v2"/);
+  assert.match(aceHtml, /<dt>波動度<\/dt><dd>低至中波動/);
+  assert.match(aceHtml, /<th scope="row">波動度<\/th><td>低至中波動<\/td>/);
+  assert.match(aceHtml, /主要玩法<\/th><td>1,024 路<\/td>/);
+  assert.ok(ace.data.bonusFeatures?.includes('Golden Card'), 'super-ace: recorded Golden Card feature missing');
+  assert.match(aceHtml, /黃金撲克/, 'super-ace: Golden Card feature not described');
+} else {
+  assert.match(aceHtml, />低至中波動<\/dd>/);
+  assert.match(aceHtml, /<p>1,024 路<\/p>/);
+  assert.match(aceHtml, /<li>金色卡牌<\/li>/);
+}
 const noFreeGame = published.find(({ slug }) => slug === 'fire-coins-bng');
 assert.ok(noFreeGame?.data.freeGameTrigger.includes('官方規則沒有免費遊戲功能'));
 const noFreeGameHtml = await readFile(join(distGamesDirectory, 'fire-coins-bng', 'index.html'), 'utf8');
