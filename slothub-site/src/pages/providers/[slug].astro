@@ -1,6 +1,6 @@
 ---
 import PublicImage from "../../components/PublicImage.astro";
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
 import GameDiscoveryLinks from '../../components/GameDiscoveryLinks.astro';
 import IndependentSource from '../../components/IndependentSource.astro';
 import versionCStyles from '../../styles/version-c.css?url';
@@ -48,6 +48,8 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const renderedBody = entry.body?.trim() ? await render(entry) : undefined;
+const Content = renderedBody?.Content;
 const gameEntries = await getCollection('games');
 const presentation = buildProviderHubProjection(entry, gameEntries, {
   mechanismLabels: winMechanismLabels,
@@ -178,6 +180,12 @@ const schema = {
 
     <div class="vc-wrap vc-reading">
       <IndependentSource />
+
+      {Content && (
+        <section class="provider-knowledge" aria-label={`${provider.name} 玩法與資料說明`}>
+          <Content />
+        </section>
+      )}
 
     {hasGames && (
       <section class="section provider-games" data-provider-catalog aria-labelledby="provider-games-title">
@@ -311,6 +319,19 @@ const schema = {
     </div>
   </article>
 </BaseLayout>
+
+<style>
+  .provider-knowledge { min-width: 0; margin-block: 1.5rem 2.5rem; line-height: 1.85; overflow-wrap: anywhere; }
+  .provider-knowledge :global(h2) { margin-block: 2rem 0.75rem; font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.4; }
+  .provider-knowledge :global(h3) { margin-block: 1.5rem 0.5rem; }
+  .provider-knowledge :global(p), .provider-knowledge :global(ul) { margin-block: 0.75rem; }
+  .provider-knowledge :global(ul) { padding-inline-start: 1.5rem; }
+  .provider-knowledge :global(.vc-table-scroll) { margin-block: 1rem; }
+  .provider-knowledge :global(table) { width: 100%; min-width: 46rem; border-collapse: collapse; font-size: 0.9375rem; }
+  .provider-knowledge :global(th), .provider-knowledge :global(td) { padding: 0.75rem; border: 1px solid var(--vc-line); text-align: start; vertical-align: top; }
+  .provider-knowledge :global(th) { background: var(--vc-tag); }
+  .provider-knowledge :global(small) { display: block; color: var(--vc-muted); font-size: 0.8125rem; line-height: 1.5; }
+</style>
 
 <script>
   const pageSize = 16;
