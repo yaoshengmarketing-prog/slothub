@@ -12,6 +12,7 @@ freeGameTrigger: "畫面任意位置出現4個BONUS符號即可觸發免費旋�
 winMechanism: cluster-pays
 features: [cascading, multiplier, scatter, free-spins, cash-collection]
 bonusFeatures: [7x7 grid, five-plus symbol clusters, Tumble spot multipliers, golden dragon coin collect, coins up to 500x, four Scatter and eight Free Spins, enhanced bonus levels from 5-7 Scatter]
+rtp: 96.5
 gameId: "vs20jademrich"
 image: { src: /assets/games/jade-legends-pragmatic-play.png, alt: Pragmatic Play 官方 Jade Legends 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/07/Jade-Legends_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
@@ -22,6 +23,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Jade Legends 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/07/Jade-Legends_339x180_EN.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/jade-legends/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2026-12-27
+updatedAt: 2026-12-27
 ---
