@@ -57,3 +57,5 @@ releasePeriod: "2024-01"
 <summary>原廠介紹的「喜從天降」是什麼？</summary>
 <p>RSG 提到每次轉動都有機會觸發寶箱特色。免費遊戲則看盤面下方的消除進度。</p>
 </details>
+
+[AT Gaming《有請財神》](/games/fortune-god-arrives-at-gaming/)是另一家遊戲商的作品。

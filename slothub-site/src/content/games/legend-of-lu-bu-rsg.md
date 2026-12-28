@@ -58,3 +58,5 @@ v2Explore: {"games": ["happy-farm-rsg", "thunder-hammer-rsg"], "guides": ["slot-
 <summary>戰神呂布需要下載嗎？</summary>
 <p>本頁上方的原廠免費試玩會開啟 RSG 網頁遊戲客戶端。</p>
 </details>
+
+[AT Gaming《戰神呂布》](/games/legend-of-lu-bu-at-gaming/)是另一家遊戲商的作品。

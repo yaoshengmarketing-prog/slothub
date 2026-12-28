@@ -1,4 +1,5 @@
 ---
+pilotLayout: true
 name: 古墓秘寶（FA CHAI Gaming）
 displayNameZhHant: 古墓秘寶（FA CHAI Gaming）
 originalName: TREASURE RAIDERS
@@ -88,3 +89,5 @@ paylines: 5 Lines
 | 發布日期 | 2022-07-25 |
 
 以上規格取自原廠單款頁。官方 Demo 本次尚未確認可載入，入口狀態保留未驗證。
+
+[AT Gaming《奪寶奇兵》](/games/treasure-raiders-at-gaming/)是另一家遊戲商的作品。
