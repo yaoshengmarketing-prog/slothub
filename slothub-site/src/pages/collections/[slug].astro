@@ -4,6 +4,7 @@ import CollectionFilters from '../../components/CollectionFilters.astro';
 import CollectionGameCard from '../../components/CollectionGameCard.astro';
 import CollectionMosaic from '../../components/CollectionMosaic.astro';
 import CollectionNavigation from '../../components/CollectionNavigation.astro';
+import CollectionExplainer from '../../components/CollectionExplainer.astro';
 import { collectionDetails, loadCollectionCatalog, packCollection } from '../../lib/wave4-catalog';
 import { fillCopy, FAMILY_BATCH, GAME_BATCH, GAME_REVEAL_THRESHOLD } from '../../lib/wave4-collections.mjs';
 import { collectionSlugs, type CollectionSlug } from '../../lib/wave4-paths';
@@ -46,6 +47,7 @@ const more = payload.f ? payload.f.length > FAMILY_BATCH : count > GAME_REVEAL_T
       <CollectionMosaic games={games.slice(0, 5)} layout="hero" eager />
       <CollectionNavigation current={slug} />
     </header>
+    <CollectionExplainer {slug} />
     <CollectionFilters {payload} />
     <p tabindex="-1" class="w4-summary" aria-live="polite" data-w4-summary data-w4-record>{fillCopy(filters.summary, { shown: initialCards.length, total: count })}</p>
     <div class:list={[initialFamilies ? 'w4-families' : 'w4-game-grid']} data-w4-results>

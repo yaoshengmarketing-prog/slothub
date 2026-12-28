@@ -9,6 +9,7 @@ import { buildGuideReadingSections, GUIDE_READING_PATHS } from '../../lib/guide-
 import CascadingDemo from '../../components/CascadingDemo.astro';
 import PayoutMechanismDemo from '../../components/PayoutMechanismDemo.astro';
 import MechanismLab from '../../components/MechanismLab';
+import SlotsVisualGuide from '../../components/SlotsVisualGuide.astro';
 
 const catalog = await loadPublishedGameCatalog();
 const games = catalog.games.filter((game) => game.primaryType === 'slots');
@@ -100,6 +101,8 @@ const dataTopics = dataTopicDefinitions.flatMap((definition) => {
       <a href="/guide/#screen-anatomy">看懂遊戲畫面</a>
     </nav>
   </section>
+
+  <SlotsVisualGuide gameNames={Object.fromEntries(catalog.games.map((game) => [game.slug, game.name]))} />
 
   <section class="wave-diagram-section shell" id="mechanism-lab" aria-labelledby="mechanism-lab-title">
     <header class="wave-diagram-heading">

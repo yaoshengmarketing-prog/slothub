@@ -18,7 +18,8 @@ export async function getStaticPaths() {
 
 const { matchup: { slug, a, b, teaser }, others } = Astro.props;
 const games = [a, b];
-const title = `${a.name}與${b.name}差別：最高倍數與玩法比較｜Slot Hub`;
+const content = vs.matchupContent[slug as keyof typeof vs.matchupContent];
+const title = `${content.heading}｜Slot Hub`;
 const description = `並排比較《${a.name}》與《${b.name}》的最高倍數、玩家回報率、盤面、買免費遊戲與原廠試玩資料。`;
 const metrics = [
   { label: vs.maxMultiplier, values: [a.maxWinMultiplier!, b.maxWinMultiplier!], unit: ' 倍' },
@@ -38,10 +39,30 @@ if (notes.length !== 2) throw new Error(`Expected two documented differences for
   <article class="shell w3-vs-page">
     <header class="w3-vs-hero">
       <p>{vs.stage}</p>
-      <h1>{a.name} 對決 {b.name}：最高倍數與玩法並排看</h1>
+      <h1>{content.heading}</h1>
       <p>{teaser}</p>
       <VsStage {a} {b} />
     </header>
+
+    <section class="w3-vs-section" aria-labelledby="sh51-why">
+      <h2 id="sh51-why">為什麼玩家會拿這兩款來比</h2>
+      <p>{content.why}</p>
+    </section>
+    <section class="w3-vs-section" aria-labelledby="sh51-differences">
+      <h2 id="sh51-differences">盤面與功能，差別在哪裡</h2>
+      <div class="sh51-vs-pair">
+        {content.cards.map((card, index) => <article class="w3-vs-sheet">
+          <h3>{games[index].name}</h3><strong>{card.focus}</strong>
+          <h4>盤面怎麼判定</h4><p>{card.board}</p>
+          <h4>特殊功能看哪裡</h4><p>{card.feature}</p>
+        </article>)}
+      </div>
+    </section>
+    <section class="w3-vs-section" aria-labelledby="sh51-style">
+      <h2 id="sh51-style">哪一種玩法風格適合誰</h2>
+      <div class="sh51-vs-pair">{content.cards.map((card, index) => <article class="w3-vs-sheet"><h3>{games[index].name}</h3><p>{card.style}</p></article>)}</div>
+      <p>以上依盤面閱讀與功能偏好區分。波動度描述結果分布；最高倍數是規則上限，都不能用來推算下一局會發生什麼。</p>
+    </section>
 
     <section class="w3-vs-section" aria-labelledby="w3-vs-numbers">
       <h2 id="w3-vs-numbers">{vs.barsTitle}</h2>
@@ -87,5 +108,24 @@ if (notes.length !== 2) throw new Error(`Expected two documented differences for
       <a class="w3-vs-return" href={vs.indexPath}>{vs.back}</a>
     </section>
     <p class="w3-vs-note">{vs.disclaimer}</p>
+    <section class="w3-vs-section" aria-labelledby="sh51-reading">
+      <h2 id="sh51-reading">看懂差異後，接著查什麼</h2>
+      <ul>
+        <li><a href="/guide/slot-payout-mechanisms-explained/">賠付機制：先分清賠線、多路與任意位置</a></li>
+        <li><a href="/guide/rtp-explained/">玩家回報率：核對版本與長期理論值</a></li>
+        <li><a href="/guide/volatility-explained/">波動度：理解獎項分布與起伏</a></li>
+        <li><a href="/guide/slot-max-win-explained/">最高倍數：確認基準與適用範圍</a></li>
+        {(a.bonusBuy || b.bonusBuy) && <li><a href="/guide/slot-bonus-buy-explained/">購買免費遊戲：先看價格與模式條件</a></li>}
+        <li><a href={`/collections/${content.collection}/`}>{content.collectionLabel}</a></li>
+      </ul>
+    </section>
   </article>
 </BaseLayout>
+
+<style>
+  .sh51-vs-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .sh51-vs-pair article { min-width: 0; overflow-wrap: anywhere; }
+  .sh51-vs-pair h4 { margin-bottom: .4rem; }
+  .sh51-vs-pair p { line-height: 1.85; margin-top: .4rem; }
+  @media (max-width: 680px) { .sh51-vs-pair { grid-template-columns: minmax(0, 1fr); } }
+</style>
