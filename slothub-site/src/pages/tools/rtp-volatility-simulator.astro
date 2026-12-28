@@ -1,0 +1,61 @@
+---
+import ToolPage from '../../components/ToolPage.astro';
+import RtpVolatilitySimulator from '../../components/RtpVolatilitySimulator';
+import { volatilityModels } from '../../lib/rtp-volatility-simulator.mjs';
+import simulatorStyles from '../../styles/rtp-volatility-simulator.css?url';
+
+const format = new Intl.NumberFormat('zh-TW', { maximumFractionDigits: 2 });
+---
+<ToolPage title="回報率 96% 為什麼短期拿不回 96%？回報率與波動模擬器"
+  description="回報率（RTP）是長期理論平均。用簡化模型比較低、中、高與極高波動下的累積實際回報率，看看短期結果能和理論值差多少。"
+  path="/tools/rtp-volatility-simulator/" name="回報率與波動模擬器" stylesheets={[simulatorStyles]}>
+  <Fragment slot="answer">回報率（RTP）是大量旋轉下的長期理論平均。用 96% 當例子，短短一段的實際回報率可能遠高於或遠低於 96%。同樣的理論回報率下，波動度越高，回報起伏通常越大。</Fragment>
+  <p class="rtp-notice" slot="notice"><strong>這是數學概念模擬器。</strong>它用來理解長期平均和短期起伏的差別，無法預測實際輸贏或判斷哪款遊戲、哪台機器會派彩，也不提供下注建議。</p>
+  <a href="/tools/">返回工具總覽</a>
+  <RtpVolatilitySimulator client:load />
+  <noscript><p>請開啟瀏覽器的指令碼功能使用模擬器。下方仍可閱讀操作範例與模型說明。</p></noscript>
+
+  <div class="tool-reading">
+    <section aria-labelledby="rtp-usage">
+      <h2 id="rtp-usage">怎麼用</h2>
+      <ol>
+        <li>用 96% 當理論回報率的例子，選「低」波動度與 50 次旋轉。</li>
+        <li>每轉押注用 10 點當計算單位，按「開始模擬」，比較各條線和理論回報率的虛線。</li>
+        <li>把波動度改成「極高」，再按「開始模擬」比較起伏。也可以延長旋轉次數，或按「再跑一次」看同一設定的另一組結果。</li>
+      </ol>
+      <p>結果的淨輸贏是累積派回點數減去總押注點數。即使拉長旋轉次數，每條路線的結果也可能和理論值有差距。</p>
+    </section>
+
+    <section aria-labelledby="rtp-model">
+      <h2 id="rtp-model">這個模擬怎麼算</h2>
+      <p>下表是本站自訂的簡化教學模型。每次旋轉依表中機率獨立抽出一個結果。四種波動度的差別在於有派彩的頻率和獎項大小，實際遊戲則有各自的賠付表與機率。</p>
+      <table>
+        <caption>本站簡化模型的假設值（調整回報率前）</caption>
+        <thead><tr><th scope="col">波動度</th><th scope="col">無派彩</th><th scope="col">小獎</th><th scope="col">大獎</th></tr></thead>
+        <tbody>
+          {volatilityModels.map(({ label, outcomes }) => (
+            <tr>
+              <th scope="row">{label}</th>
+              {outcomes.map(([multiplier, probability]) => (
+                <td>{format.format(multiplier)} 倍<br />機率 {format.format(probability * 100)}%</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>先用「各派彩倍數 × 出現機率」加總算出原始平均，再把所有派彩倍數乘上「設定的回報率 ÷ 原始平均」。例如，表中的每組原始平均都是每押 1 點派回 1 點。設定 96% 時，所有派彩倍數乘上 0.96，平均就變成每押 1 點派回 0.96 點。這些數字只描述本站模型，無法套用到任何實際遊戲。</p>
+      <p>曲線上的每個點是截至該次旋轉的累積派回點數除以累積押注點數。結果表列出各條路線最後一次旋轉後的比例，再把各條路線的結果取平均。</p>
+    </section>
+
+    <section aria-labelledby="rtp-related">
+      <h2 id="rtp-related">延伸閱讀與工具</h2>
+      <ul>
+        <li><a href="/guide/rtp-explained/">老虎機回報率怎麼看</a></li>
+        <li><a href="/guide/volatility-explained/">老虎機波動度怎麼看</a></li>
+        <li><a href="/tools/net-result-calculator/">淨輸贏計算器</a></li>
+        <li><a href="/tools/bonus-buy-calculator/">買免費遊戲成本換算器</a></li>
+        <li><a href="/tools/slot-finder/">30 秒找下一款</a></li>
+      </ul>
+    </section>
+  </div>
+</ToolPage>

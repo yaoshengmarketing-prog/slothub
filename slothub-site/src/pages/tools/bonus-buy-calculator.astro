@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolPage from '../../components/ToolPage.astro';
 import BonusBuyCalculator from '../../components/BonusBuyCalculator';
 import PublicImage from '../../components/PublicImage.astro';
 import { calculatorShortcuts } from '../../lib/bonus-buy-calculator.mjs';
@@ -9,14 +9,27 @@ import { calculator as copy } from '../../lib/wave3-copy.json';
 
 const shortcuts = calculatorShortcuts(await loadWaveGames(), coverExists);
 ---
-<BaseLayout title="買免費遊戲成本換算器｜買一次等於平轉幾把｜Slot Hub" description={copy.intro}
-  canonicalPath={copy.path} schema={{ name: copy.title }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}>
-  <section class="shell w3-calc-page">
+<ToolPage title="購買免費遊戲 100 倍要多少錢？買免費遊戲成本換算器"
+  description="每轉押注 20、購買價格是 100 倍時，買一次免費遊戲要 2,000。輸入每轉押注與購買倍數，換算購買價格和買一次等於平轉幾把。"
+  path={copy.path} name={copy.title} workspaceClass="w3-calc-page">
+  <Fragment slot="answer">把每轉押注乘上遊戲顯示的購買倍數，就是買一次免費遊戲的價格。假如每轉押注 20 元、價格是 100 倍，買一次要 20 × 100＝2,000 元，等於用同樣押注平轉 100 把的成本。</Fragment>
     <a class="w3-calc-return" href="/tools/">返回工具總覽</a>
-    <h1>{copy.title}</h1>
     <p class="w3-calc-intro">{copy.intro}</p>
     <BonusBuyCalculator client:visible />
     <p class="w3-calc-note">{copy.note}</p>
+    <section class="tool-reading">
+      <h2>怎麼用</h2>
+      <ol>
+        <li>輸入遊戲畫面的每轉總押注。</li>
+        <li>選擇或輸入畫面顯示的購買倍數。</li>
+        <li>查看買一次的價格，以及等同多少把平轉的成本。</li>
+      </ol>
+      <h2>常見問題</h2>
+      <h3>購買倍數等於會玩幾把免費遊戲嗎？</h3>
+      <p>購買倍數用來算價格。免費遊戲的轉數要看該遊戲的功能說明。</p>
+      <h3>換算結果和遊戲畫面價格不同怎麼辦？</h3>
+      <p>確認輸入的是每轉總押注和當前購買倍數。實際價格以遊戲畫面顯示的金額為準。</p>
+    </section>
     <section class="w3-calc-shortcuts" aria-labelledby="w3-calc-shortcuts">
       <h2 id="w3-calc-shortcuts">{copy.shortcutsTitle}</h2>
       <p>{copy.shortcutsIntro}</p>
@@ -28,5 +41,11 @@ const shortcuts = calculatorShortcuts(await loadWaveGames(), coverExists);
         </a></li>)}
       </ul>
     </section>
-  </section>
-</BaseLayout>
+    <section class="tool-reading">
+      <h2>延伸閱讀</h2>
+      <ul>
+        <li><a href="/guide/slot-paytable-and-betting-risk-explained/">賠付表與押注怎麼讀</a></li>
+        <li><a href="/tools/net-result-calculator/">淨輸贏計算器</a></li>
+      </ul>
+    </section>
+</ToolPage>

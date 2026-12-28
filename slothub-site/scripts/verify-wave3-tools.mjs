@@ -190,7 +190,7 @@ if (process.argv.includes('--built')) {
       }
     }
     if (route === '/tools/') {
-      assert.deepEqual(links, ['/search/', '/games/', '/compare/', '/tools/net-result-calculator/', copy.finder.path, copy.vs.indexPath, copy.calculator.path]);
+      assert.deepEqual(links, ['/search/', '/games/', '/compare/', '/tools/net-result-calculator/', copy.finder.path, copy.vs.indexPath, copy.calculator.path, '/tools/rtp-volatility-simulator/']);
       assert.deepEqual(schemas[0].mainEntity.itemListElement.map(({ url }) => url), links.map((link) => origin + link));
     } else if (route === copy.finder.path) {
       const [island] = tags(main, 'astro-island');

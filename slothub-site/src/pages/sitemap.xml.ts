@@ -9,7 +9,7 @@ import { index as collectionsIndex } from '../lib/wave4-copy.json';
 
 const staticPaths = [
   '/', '/games/', '/providers/', '/guide/', '/tools/', '/slots/', '/fishing-games/',
-  '/about/', '/tools/net-result-calculator/',
+  '/about/', '/tools/net-result-calculator/', '/tools/rtp-volatility-simulator/',
   finder.path, calculator.path, vs.indexPath, ...VS_MATCHUPS.map(({ slug }) => vsPath(slug)),
   collectionsIndex.path, ...collectionSlugs.map(collectionPath),
 ];

@@ -11,13 +11,18 @@ const tools = [
 ];
 const wave3Paths = [finder.path, vs.indexPath, calculator.path];
 const newTools = wave3.cards.map((card, index) => ({ ...card, href: wave3Paths[index] }));
+newTools.push({
+  code: '回報率與波動度', title: '回報率與波動模擬器',
+  text: '用簡化教學模型看看，同樣的理論回報率下，短期結果能差多少。',
+  href: '/tools/rtp-volatility-simulator/', action: '前往模擬器',
+});
 const schema = {
   '@type': 'CollectionPage',
   mainEntity: itemList([...tools, ...newTools].map((tool) => ({ name: tool.title, path: tool.href }))),
 };
 ---
-<BaseLayout title="遊戲搜尋、探索與計算工具｜Slot Hub" description="使用 Slot Hub 的搜尋、遊戲探索、比較及淨輸贏計算工具。" canonicalPath="/tools/" schema={schema}>
-  <section class="tools-v3-stage shell"><div><p class="eyebrow">TOOLS</p><h1>工具總覽</h1><p>搜尋遊戲、依條件探索、比較候選資料，也能自行核算畫面贏分扣除押注後的淨結果。</p></div><p>遊戲資料缺少的欄位會明確保留未知；計算器只處理你輸入的金額。</p></section>
+<BaseLayout title="遊戲搜尋、探索與計算工具｜Slot Hub" description="搜尋與比較老虎機遊戲、核算淨輸贏與買免費遊戲成本，或模擬回報率和波動度的差別。" canonicalPath="/tools/" schema={schema}>
+  <section class="tools-v3-stage shell"><div><h1>工具總覽</h1><p>搜尋遊戲、依條件探索、比較候選資料，也能自行核算畫面贏分扣除押注後的淨結果。</p></div><p>遊戲資料缺少的欄位會明確保留未知；計算器只處理你輸入的金額。</p></section>
   <section class="tools-v3-list shell tool-grid" aria-label="Slot Hub 工具">
     {tools.map((tool) => <a href={tool.href}><span>{tool.code}</span><h2>{tool.title}</h2><p>{tool.text}</p><b>{tool.action} →</b></a>)}
     {newTools.map((tool) => <a class="w3-finder-hub-card" href={tool.href}><span>{tool.code}</span><h2>{tool.title}</h2><p>{tool.text}</p><b>{tool.action}</b></a>)}
