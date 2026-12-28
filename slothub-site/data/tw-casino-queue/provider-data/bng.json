@@ -6707,19 +6707,37 @@
       }
     ]
   },
+  "freeSpinRulesAudit": {
+    "checkedAt": "2026-12-28",
+    "scope": "既有 BNG／3 Oaks 目錄重疊遊戲的免費旋轉門檻與追加次數",
+    "games": [
+      {
+        "queueId": "Q00003",
+        "gameId": "lady_fortune",
+        "sourceUrl": "https://bng.games/api/games/lady_fortune",
+        "freeGameTrigger": "主遊戲出現 4 個天宮聖女 Scatter 時觸發免費旋轉。免費旋轉期間再出現 3 個 Scatter 可增加 5 次，落下的倍數會持續累積至回合結束。"
+      },
+      {
+        "queueId": "Q00004",
+        "gameId": "lucky_penny",
+        "sourceUrl": "https://3oaks.com/news/new-release-lucky-penny",
+        "freeGameTrigger": "主遊戲出現至少 4 個 Scatter 時觸發免費旋轉。免費旋轉期間再出現至少 3 個 Scatter 可增加 5 次，落下的倍數會持續累積至回合結束。超級免費旋轉的倍數至少為 10 倍。"
+      }
+    ]
+  },
   "latestCatalogQueueComparison": {
     "checkedAt": "2026-12-05",
     "method": "Compared every BNG queue row to bilingual official catalog titles and carried forward recorded Game IDs. A literal title candidate is not a verified identity; untranslated variants can remain unmatched.",
     "rows": [
       {
         "queueId": "Q00003",
-        "gameId": null,
-        "match": "no-literal-match"
+        "gameId": "lady_fortune",
+        "match": "previously-mapped"
       },
       {
         "queueId": "Q00004",
-        "gameId": null,
-        "match": "no-literal-match"
+        "gameId": "lucky_penny",
+        "match": "previously-mapped"
       },
       {
         "queueId": "Q00005",
