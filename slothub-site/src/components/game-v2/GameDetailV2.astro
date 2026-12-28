@@ -11,6 +11,7 @@ import PublicImage from '../PublicImage.astro';
 import { SITE } from '../../consts';
 import { compareGridLabel } from '../../lib/compare-presentation.mjs';
 import { buildGameDetailPresentation, formatRecordedRtp } from '../../lib/game-detail-presentation.mjs';
+import { formatCatalogWinDescription } from '../../lib/game-detail-display.mjs';
 import { primaryTypeLabels, volatilityLabels, winMechanismLabels } from '../../lib/taxonomy';
 import { absoluteUrl, gameUrl, guideUrl, providerUrl } from '../../lib/urls';
 import MechanicDiagram from './MechanicDiagram.astro';
@@ -44,7 +45,11 @@ const shortName = (game: Game) => displayName(game).split('：')[0];
 const canonicalPath = gameUrl(id);
 const externalRel = 'nofollow noopener noreferrer';
 const formatDate = (date?: Date) => date?.toISOString().slice(0, 10);
-const mechanism = (game: Game) => game.data.paylines || (game.data.winMechanism && winMechanismLabels[game.data.winMechanism]);
+// Catalog notes such as "Official field label: Paylines; value: ..." are internal wording.
+// Show the same localized payline text the previous layout used, without changing stored data.
+const mechanism = (game: Game) => (game.data.paylines && (game.data.provider === 'jili-games' || /official\s+field\s+label/i.test(game.data.paylines))
+  ? formatCatalogWinDescription(game.data.paylines)
+  : game.data.paylines) || (game.data.winMechanism && winMechanismLabels[game.data.winMechanism]);
 const maxWin = (game: Game) => formatMaxWin(game.data.maxWinMultiplier, game.data.maxWinLabelOriginal);
 const release = (game: Game) => {
   const date = formatDate(game.data.releaseDate);
