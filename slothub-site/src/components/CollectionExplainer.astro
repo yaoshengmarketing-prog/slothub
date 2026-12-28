@@ -1,0 +1,57 @@
+---
+import type { CollectionSlug } from '../lib/wave4-paths';
+const { slug } = Astro.props as { slug: CollectionSlug };
+---
+<section class="sh51-collection-explainer" aria-label="合輯閱讀說明">
+  {slug === 'official-demo' && <>
+    <h2>老虎機原廠試玩是什麼？</h2>
+    <p>原廠試玩是遊戲開發商提供的體驗入口，讓你先認識盤面、賠付表與功能流程。試玩不涉及真實金額；本站整理入口與資料，開啟後的畫面、版本與地區可用性，仍以各遊戲實際狀態為準。</p>
+    <div class="sh51-collection-cards">
+      <article><h3>怎麼確認是原廠提供？</h3><p>從本站遊戲頁的資料來源與試玩連結查起，核對遊戲名稱、開發商，以及入口是否有原廠來源可追溯。只看到「免費試玩」字樣，還不足以確認來源；原廠產品介紹頁也不等於可直接操作的試玩。</p></article>
+      <article><h3>試玩和正式版差在哪？</h3><p>畫面與規則可以先看，但試玩餘額不是真實金額。版本設定、可用功能與參與條件可能不同；不要把試玩的得獎頻率或餘額變化當成正式版的結果預測。</p></article>
+    </div>
+    <p>使用下面清單時，先選廠商或波動度，再進入單款頁確認入口與核對日期。想分清可比較與不可推論的部分，接著讀<a href="/guide/slot-demo-vs-real-money/">老虎機試玩與正式版差異</a>。</p>
+  </>}
+  {slug === 'bonus-buy' && <>
+    <h2>購買免費遊戲是什麼？先確認買進哪個模式</h2>
+    <p>有些老虎機讓你支付指定費用，直接進入免費遊戲或指定獎勵功能。「免費」指該功能內的旋轉名稱，購買入口本身需要付費；有購買功能也不表示每個版本都開放。</p>
+    <div class="sh51-collection-cards">
+      <article><h3>成本怎麼算？</h3><p class="sh51-formula">單轉金額 × 購買倍數 → 一次購買成本</p><p>先在畫面確認金額基準、購買倍數和幣別，再用<a href="/tools/bonus-buy-calculator/">購買免費遊戲成本換算器</a>做乘法。換算只回答需要花多少，不會預測能拿回多少。</p></article>
+      <article><h3>比較前要核對什麼？</h3><p>確認買進的是一般免費遊戲還是特殊模式、起始條件是否相同，以及玩家回報率與最高倍數適用哪個模式。價格不同，不能直接視為內容相同或結果較好。</p></article>
+    </div>
+    <p>例如<a href="/games/storm-of-seth/">戰神賽特</a>與<a href="/games/storm-of-seth-2-awakening/">戰神賽特2－覺醒之力</a>都有購買功能，但二代另有覺醒之力規則。先讀<a href="/guide/slot-bonus-buy-explained/">購買免費遊戲完整教學</a>，或看<a href="/vs/storm-of-seth-vs-storm-of-seth-2-awakening/">賽特一代二代差異</a>，再用下方清單找其他款。</p>
+  </>}
+  {slug === 'pay-anywhere' && <>
+    <h2>全盤消除老虎機：不用賠線，也要分清相鄰條件</h2>
+    <p>「全盤消除」是常見的玩法稱呼，本合輯收錄任意位置、群集與散佈賠付。它們都不能只沿固定賠線閱讀，但不是每款都能在任意位置湊數，也不能只因符號會消除，就認定賠付機制相同。</p>
+    <div class="sh51-collection-cards">
+      <article><h3>任意位置賠付</h3><p>全盤核對相同符號的數量，不必沿賠線排列。例如<a href="/games/gates-of-olympus/">奧林匹斯之門</a>與<a href="/games/sweet-bonanza/">甜入心扉</a>，仍要各自查最低數量與賠付表。</p></article>
+      <article><h3>群集賠付</h3><p>相同符號必須依規則相鄰成群，不能把分散在各處的符號直接相加。例如<a href="/games/reactoonz/">Reactoonz</a>與<a href="/games/hand-of-anubis/">阿努比斯之手</a>。</p></article>
+      <article><h3>散佈賠付</h3><p>看原廠是否以盤面符號數量計獎。例如<a href="/games/storm-of-seth/">戰神賽特</a>描述任意位置相同符號達條件可消除；本站保留原廠標籤差異。觸發免費遊戲的分散符號是另一件事。</p></article>
+      <article><h3>賠線與連鎖消除各管什麼？</h3><p>賠線要求組合落在指定路線；連鎖消除則是在得獎後清掉符號並補位。多路玩法也能連鎖，所以消除動畫不能代替賠付規則。</p></article>
+    </div>
+    <p>完整判讀可讀<a href="/guide/slot-payout-mechanisms-explained/">賠付機制圖解</a>與<a href="/guide/slot-cascading-tumble-avalanche-explained/">連鎖消除教學</a>。想用同廠作品看差別，可看<a href="/vs/gates-of-olympus-vs-sweet-bonanza/">奧林匹斯之門與甜入心扉比較</a>。</p>
+  </>}
+  {slug === 'popular-series' && <>
+    <h2>老虎機系列、續作、二代是什麼意思？</h2>
+    <p>系列是作品間有已記錄的關係；續作與二代則要有明確的前後代依據。本合輯也包含同廠已記錄的關聯作品或變體，因此同一組清單不一定都是依序推出的正式代數。題材相似或名字多一個數字，都不足以自行認定續作。</p>
+    <p>比較時先看盤面與賠付方式是否延續，再看新增功能、免費遊戲觸發及倍數結算。二代、千倍版或其他變體，各有自己的規則，不能直接搬用原作的數字。</p>
+    <div class="sh51-collection-cards">
+      <article><h3>戰神賽特系列</h3><p><a href="/games/storm-of-seth/">初代戰神賽特</a>以靈魂之火為重點；<a href="/games/storm-of-seth-2-awakening/">二代覺醒之力</a>加入倍數分裂與鎖定。可先看<a href="/vs/storm-of-seth-vs-storm-of-seth-2-awakening/">一代二代差在哪</a>。</p></article>
+      <article><h3>麻將胡了</h3><p><a href="/games/mahjong-ways/">麻將胡了</a>與<a href="/games/mahjong-ways-2/">麻將胡了2</a>都採多路與連鎖，盤面列高、路數與免費遊戲條件仍有差別。用<a href="/vs/mahjong-ways-vs-mahjong-ways-2/">兩代比較</a>分開核對。</p></article>
+      <article><h3>雷神之錘系列</h3><p>合輯收錄<a href="/games/thunder-hammer-rsg/">雷神之錘</a>與<a href="/games/thunder-hammer-2-thunderstorm-rsg/">雷神之錘2</a>。這組是 RSG 的作品；別與 CQ9 的《雷神》混淆，先進各款頁看隨處支付及功能說明。</p></article>
+      <article><h3>奧林匹斯之門與甜入心扉系列</h3><p>各自包含<a href="/games/gates-of-olympus/">奧林匹斯之門原作</a>與<a href="/games/gates-of-olympus-1000/">千倍版</a>、<a href="/games/sweet-bonanza/">甜入心扉原作</a>與<a href="/games/sweet-bonanza-1000/">千倍版</a>等已收錄作品。兩個系列可以互相比玩法，但不屬於同一套前後代。</p></article>
+    </div>
+    <p>下方按目前資料分組；可用廠商篩選縮小範圍。規格數字的基準可先讀<a href="/guide/slot-max-win-explained/">最高倍數教學</a>，整體玩法則回到<a href="/slots/">老虎機玩法總覽</a>。</p>
+  </>}
+</section>
+<style>
+  .sh51-collection-explainer { margin-block: 2rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #d4e0e5; border-radius: 1rem; background: #f8fafb; line-height: 1.85; }
+  .sh51-collection-explainer h2 { margin-top: 0; }
+  .sh51-collection-explainer a { color: var(--navy); text-underline-offset: .2em; }
+  .sh51-collection-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .sh51-collection-cards article { background: white; border-radius: .75rem; padding: 1rem; min-width: 0; }
+  .sh51-collection-cards h3 { margin-top: 0; }
+  .sh51-formula { padding: .8rem; background: #edf4f6; font-weight: 700; border-radius: .5rem; }
+  @media (max-width: 680px) { .sh51-collection-cards { grid-template-columns: minmax(0, 1fr); } }
+</style>

@@ -6,12 +6,47 @@ level: beginner
 tags: [Jackpot, 累積彩金, Progressive, 獎池]
 status: published
 publishedAt: 2026-09-19
-updatedAt: 2026-12-14
+updatedAt: 2026-12-28
 ---
 
 **Jackpot 的意思是「彩金」或「大獎」：老虎機裡的 Jackpot（簡稱 JP）是遊戲另外設定的特別獎項，通常分成 Mini、Minor、Major、Grand 幾個獎級（有些遊戲還有 Mega），不等於一般贏分，也不一定等於整款遊戲的最高倍數。** 中了拿多少，要看賠付表寫的是固定金額、押注倍數，還是會累積的獎池；怎麼中，要看這把的押注與模式有沒有資格，以及盤面要出現什麼才算開獎。名稱本身看不出是固定獎還是累積獎，每款遊戲都要回到它自己的規則看。
 
+<section aria-label="彩金算法快速圖解" style="margin-block: 1.5rem; padding: 1rem; border: 1px solid #cddce4; border-radius: 1rem; background: #f5f8fa;">
+  <h2>先看圖：彩金的三種算法</h2>
+  <p>以下是概念示意，不是特定遊戲的開獎畫面。獎級名稱不能代替賠付表。</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem;">
+    <article style="padding: 1rem; background: white; border-radius: .75rem;">
+      <h3>固定金額</h3>
+      <p><strong>規則列出金額 → 符合條件 → 按該金額派彩</strong></p>
+      <p>先看幣別或點數單位，不要把畫面上的金額誤讀成押注倍數。</p>
+    </article>
+    <article style="padding: 1rem; background: white; border-radius: .75rem;">
+      <h3>固定倍數</h3>
+      <p><strong>規定的押注基準 × 獎級倍數 → 派彩金額</strong></p>
+      <p><a href="/games/queenie-pragmatic-play/">Queenie</a>的 Mini 是總押注的 20 倍；押注變動，顯示金額也會變，仍是固定獎。</p>
+    </article>
+    <article style="padding: 1rem; background: white; border-radius: .75rem;">
+      <h3>累積彩金</h3>
+      <p><strong>依規則增加獎池 → 開獎 → 按規則重設</strong></p>
+      <p><a href="/games/divine-fortune/">Divine Fortune</a>的 Mega 屬累積彩金。重設不一定歸零，顯示金額也不能用來倒數何時開。</p>
+    </article>
+  </div>
+  <h3>再把兩個問題拆開</h3>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem;">
+    <div style="padding: 1rem; border-left: .25rem solid #31637b; background: white;"><strong>錢怎麼增加？</strong><p>固定金額／固定倍數 ← 看算法 → 累積獎池</p><p>回答金額是依既定規則計算，還是由獎池持續增加。</p></div>
+    <div style="padding: 1rem; border-left: .25rem solid #31637b; background: white;"><strong>哪些機台共用？</strong><p>單機／獨立系統 ← 看範圍 → 指定聯網</p><p>回答參與範圍，不能單靠「累積」二字判定是否跨機台或跨遊戲。</p></div>
+  </div>
+</section>
+
 Jackpot 不一定是整款遊戲的最高派彩，也不一定有持續累積的共同獎池。先別只看畫面上的大數字，要確認的是：獎金怎麼算、哪些遊戲或機台共用、這把押注有沒有資格，以及開出後怎麼結算。
+
+## 看畫面數字的三步驟
+
+1. **先認單位**：畫面是金額、點數還是倍數？若是倍數，要找它乘的是總押注還是另一個基準。
+2. **再查資格與條件**：這局金額、模式是否有資格？進入彩金關，不代表已拿到畫面上最大的獎級。
+3. **最後核對結算**：看整局總贏分是否已包含彩金，並分清單一獎級與整回合最高派彩；已包含的項目不要再加一次。
+
+想用不同觸發流程對照，可看 [Queenie](/games/queenie-pragmatic-play/) 的轉盤與翻牌、[3 Magic Eggs](/games/3-magic-eggs-pragmatic-play/) 的紅蛋與固定彩金、[3 Dragon Pots](/games/3-dragon-pots/) 的鎖定重轉，以及 [Divine Fortune](/games/divine-fortune/) 的填排條件。以下原有表格會逐款說明。
 
 ## 彩金有三種算法
 
@@ -104,6 +139,8 @@ RTP 要確認是否已包含彩金部分，以及你正在看的押注條件有�
 
 ## 常見誤解
 
+先找自己正在想的那一句，再核對後面的限制；這五種說法都不能用來推算下一把結果。
+
 - **「很久沒開，下一把該中了」**：固定條件下的獨立判定沒有補償記憶；規則另有狀態或 Must-hit-by 時，按該規則讀。
 - **「Must-hit-by 表示等下去就是我的」**：它描述系統須在指定範圍內開出，不保證由某一位參與者取得。
 - **「獎池越大，越值得追」**：顯示金額不足以推算個人期望回報、成本或機率。
@@ -140,3 +177,5 @@ RTS 9 是英國的技術標準，列出獎池起始值、上限、資格、RTP �
 - [最高倍數怎麼判讀](/guide/slot-max-win-explained/)
 - [符號與 Feature 的角色](/guide/slot-symbols-and-features/)
 - [淨輸贏計算器](/tools/net-result-calculator/)
+
+想先把彩金放回整體玩法理解，可回到[老虎機玩法總覽](/slots/)；想找可先看畫面與規則的入口，可逛[原廠試玩合輯](/collections/official-demo/)，並逐款確認是否提供試玩。

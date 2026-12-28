@@ -1,0 +1,75 @@
+---
+import { VS_MATCHUPS, vsPath } from '../lib/vs-matchups.mjs';
+const { gameNames } = Astro.props as { gameNames: Record<string, string> };
+const catalogName = (slug: string) => gameNames[slug];
+const flow = [
+  ['旋轉', '開始一局，先確認這局金額與模式。'],
+  ['停下判定', '依賠線、相鄰轉軸或全盤數量找有效組合。'],
+  ['中獎', '只有符合賠付表的組合才計入贏分；沒有則依規則結束。'],
+  ['消除／補位', '有連鎖的款才會消除贏獎符號、補入新符號，再判定。'],
+  ['倍數', '有倍數功能時，確認乘在哪筆贏分、何時結算。'],
+  ['免費遊戲／特殊功能', '符合條件才進入，按該模式規則另行判定。'],
+];
+const cards = [
+  { title: '賠線：沿指定路線找組合', cells: '000111000', diagram: ['指定路線', '核對線上符號', '成立才給獎'], text: '示意亮格是一條路線，不代表所有遊戲都用同一條。虎虎生財與星爆都以賠線判定，但星爆另有雙向贏獎規則。', games: [['fortune-tiger', '虎虎生財'], ['starburst', '星爆']] },
+  { title: '多路：跨相鄰轉軸找組合', cells: '100011100', diagram: ['相鄰轉軸', '有效符號位置', '組成多路'], text: '不必排在同一列，仍要符合起算方向與相鄰軸條件。麻將胡了兩代都是多路賠付，並搭配連鎖掉落。', games: [['mahjong-ways', '麻將胡了'], ['mahjong-ways-2', '麻將胡了2'], ['thor-cq9', '雷神']] },
+  { title: 'Megaways：每轉可見格數會變', cells: '101111011', diagram: ['各軸格數變動', '本轉贏法改變', '按當前盤面判定'], text: '亮格只示意不同列高。Bonanza 與 Extra Chilli 的動態盤面不能當成固定路數；最高路數也不是每一轉都有。', games: [['bonanza', 'Bonanza'], ['extra-chilli', 'Extra Chilli']] },
+  { title: '群集：看相鄰同符號成團', cells: '110110000', diagram: ['相鄰同符號', '達群集門檻', '計算群組贏分'], text: '亮格示意一團相鄰位置，實際最低數量與相鄰方向依各款規則。Reactoonz 與阿努比斯之手採群集賠付，不可當成全盤任意湊數。', games: [['reactoonz', 'Reactoonz'], ['hand-of-anubis', '阿努比斯之手']] },
+  { title: '任意位置：看全盤相同符號數量', cells: '101000101', diagram: ['全盤找同符號', '湊足規定數量', '不必沿賠線'], text: '亮格示意分散位置，不是實際得獎門檻。奧林匹斯之門、甜入心扉與雷神之錘都記載任意位置／隨處支付，所需數量仍要分款查。', games: [['gates-of-olympus', '奧林匹斯之門'], ['sweet-bonanza', '甜入心扉'], ['thunder-hammer-rsg', '雷神之錘']] },
+  { title: '連鎖消除：得獎後補位再判定', diagram: ['得獎組合', '消除並補位', '再判定或結束'], text: '它描述得獎後的過程，不是另一套賠付方式。麻將胡了以多路判定；甜入心扉與雷神之錘以任意位置判定，都可搭配連續消除。', games: [['mahjong-ways', '麻將胡了'], ['sweet-bonanza', '甜入心扉'], ['thunder-hammer-rsg', '雷神之錘']] },
+  { title: '鎖定重轉：留下符號再收集', diagram: ['特殊符號留下', '空位再重轉', '依條件結算'], text: '3 Magic Eggs 的金蛋金錢符號會固定並重設重轉次數；3 Dragon Pots 記載鎖定重轉與龍幣。重轉次數、結束條件和彩金門檻各自不同。', games: [['3-magic-eggs-pragmatic-play', '3 Magic Eggs'], ['3-dragon-pots', '3 Dragon Pots']] },
+  { title: '購買免費遊戲：付費進入指定功能', diagram: ['查看購買價格', '確認購買模式', '進入指定功能'], text: '「免費」是功能名稱，購買入口本身有成本。戰神賽特、奧林匹斯之門與甜入心扉都有此功能，實際價格與開放狀態以遊戲畫面為準。', games: [['storm-of-seth', '戰神賽特'], ['gates-of-olympus', '奧林匹斯之門'], ['sweet-bonanza', '甜入心扉']] },
+  { title: '彩金：先分獎金算法與觸發條件', diagram: ['確認參與資格', '達成開獎條件', '按獎級規則派彩'], text: 'Queenie 記載固定彩金；3 Dragon Pots 的獎級以倍數標示；Divine Fortune 的 Mega 是累積彩金。獎級名稱相同，算法與資格仍可能不同。', games: [['queenie-pragmatic-play', 'Queenie'], ['3-dragon-pots', '3 Dragon Pots'], ['divine-fortune', 'Divine Fortune']] },
+];
+const guides = [
+  ['slot-beginners-guide', '老虎機新手入門'], ['slot-payout-mechanisms-explained', '賠付方式完整圖解'],
+  ['slot-ways-to-win-explained', '多路贏法怎麼看'], ['slot-cascading-tumble-avalanche-explained', '連鎖消除怎麼進行'],
+  ['slot-hold-and-win-explained', '鎖定重轉怎麼看'], ['slot-bonus-buy-explained', '購買免費遊戲的成本與規則'],
+  ['slot-jackpot-explained', '固定獎與累積彩金的差別'], ['rtp-explained', '玩家回報率與版本'],
+  ['volatility-explained', '波動度怎麼讀'], ['slot-max-win-explained', '最高倍數的基準'],
+];
+const collections = [['official-demo', '老虎機原廠試玩'], ['bonus-buy', '可買免費遊戲'], ['pay-anywhere', '全盤消除老虎機'], ['popular-series', '系列與續作']];
+---
+<section class="shell sh51-slots" aria-labelledby="sh51-round">
+  <h2 id="sh51-round">一局怎麼進行？先看通用流程</h2>
+  <p>這是一般概念示意，不是任何一款遊戲的固定順序。倍數與功能可能在不同階段生效，也可能沒有消除、倍數或免費遊戲；請以各款規則為準。</p>
+  <ol class="sh51-flow">{flow.map(([title, text]) => <li><strong>{title}</strong><p>{text}</p></li>)}</ol>
+  <p>消除後可能回到「停下判定」繼續同一輪；沒有新組合就結算。進入免費遊戲後，則按該模式重新走判定流程。</p>
+  <h2>老虎機種類怎麼分？用示意與遊戲對照</h2>
+  <p>先分清「怎樣才中獎」的賠付方式，再看「得獎前後做什麼」的功能。以下格位、符號與箭頭只說明概念，不代表遊戲實際盤面或中獎數量。</p>
+  <div class="sh51-mechanics">{cards.map((card) => <article>
+    <h3>{card.title}</h3>
+    {card.cells && <div class="sh51-grid" aria-hidden="true">{[...card.cells].map((cell) => <span class:list={[cell === '1' && 'sh51-lit']}>{cell === '1' ? '●' : '·'}</span>)}</div>}
+    <ol class="sh51-mini">{card.diagram.map((step) => <li>{step}</li>)}</ol>
+    <p>{card.text}</p>
+    <ul>{card.games.map(([slug, name]) => <li><a href={`/games/${slug}/`}>{name}：看本站遊戲規則</a></li>)}</ul>
+  </article>)}</div>
+  <nav class="sh51-next" aria-label="從玩法繼續查教學、比較、合輯與工具">
+    <h2>看懂玩法後，接著找什麼？</h2>
+    <div class="sh51-mechanics">
+      <section><h3>把概念讀完整</h3><ul>{guides.map(([slug, name]) => <li><a href={`/guide/${slug}/`}>{name}</a></li>)}</ul></section>
+      <section><h3><a href="/vs/">六組熱門遊戲比較</a></h3><ul>{VS_MATCHUPS.map(({ slug, a, b }) => <li><a href={vsPath(slug)}>{catalogName(a)}與{catalogName(b)}差在哪</a></li>)}</ul></section>
+      <section><h3><a href="/collections/">依主題找老虎機</a></h3><ul>{collections.map(([slug, name]) => <li><a href={`/collections/${slug}/`}>{name}合輯</a></li>)}</ul></section>
+      <section><h3><a href="/tools/">使用站內工具</a></h3><ul><li><a href="/tools/slot-finder/">依玩法偏好找遊戲</a></li><li><a href="/tools/bonus-buy-calculator/">購買免費遊戲成本換算</a></li><li><a href="/tools/net-result-calculator/">淨輸贏計算器</a></li></ul></section>
+    </div>
+  </nav>
+</section>
+<style>
+  .sh51-slots { padding-block: 2.5rem; line-height: 1.85; }
+  .sh51-slots h2 { margin-top: 2rem; }
+  .sh51-slots a { color: var(--navy); text-underline-offset: .2em; }
+  .sh51-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; counter-reset: step; }
+  .sh51-flow > li { counter-increment: step; padding: 1.1rem; background: #f2f6f8; border: 1px solid #cddce4; border-radius: 1rem; }
+  .sh51-flow > li::before { content: counter(step) ' → '; color: #47616f; font-weight: 700; }
+  .sh51-flow p { margin-bottom: 0; }
+  .sh51-mechanics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .sh51-mechanics > article, .sh51-next section { border: 1px solid #d6e0e5; border-radius: 1rem; padding: 1.25rem; min-width: 0; }
+  .sh51-mechanics h3 { margin-top: 0; }
+  .sh51-grid { display: grid; grid-template-columns: repeat(3, 2rem); gap: .2rem; margin-bottom: 1rem; }
+  .sh51-grid span { background: #eef2f5; color: #5d7180; text-align: center; border-radius: .25rem; }
+  .sh51-grid .sh51-lit { background: #1c5367; color: white; }
+  .sh51-mini { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; list-style: none; }
+  .sh51-mini li { background: #edf4f6; padding: .3rem .6rem; border-radius: .4rem; }
+  .sh51-mini li + li::before { content: '→ '; }
+  @media (max-width: 680px) { .sh51-flow, .sh51-mechanics { grid-template-columns: minmax(0, 1fr); } }
+</style>
