@@ -391,13 +391,17 @@ for (const { name: slug } of routes) {
   for (const label of ['回報率（RTP）', '波動度']) {
     assert.ok(pending.includes(`<dt>${label}</dt><dd><small class="gv2-metric-note">原廠未公開</small></dd>`));
   }
-  for (const label of ['盤面大小', '命中率', '完整符號賠付表', '購買免費遊戲']) {
+  for (const label of ['盤面大小', '命中率', '完整符號賠付表']) {
     assert.ok(pending.includes(`<dt>${label}</dt><dd>待查</dd>`));
   }
   const faq = html.match(/<section[^>]+class="gv2-panel gv2-faq"[\s\S]*?<\/section>/)?.[0];
   assert.ok(faq, 'Missing FAQ');
   const details = [...faq.matchAll(/<details\b[^>]*>[\s\S]*?<\/details>/g)].map(([item]) => item);
   assert.equal(details.length, 5);
+  assert.equal(entries.get(slug).bonusBuy, true);
+  assert.ok(html.includes('<dt>購買免費遊戲</dt><dd>支援</dd>'));
+  assert.ok(!pending.includes('<dt>購買免費遊戲</dt>'));
+  assert.ok(details[3].includes('當前投注額的 100 倍'));
   assert.match(details[0], /^<details open[^>]*>\s*<summary>/);
   assert.ok(details[1].includes('<p>RSG 原廠介紹沒有列出 RTP，本站目前也還沒有找到可採用的業界資料，所以標示為「原廠未公開」。找到可靠資料後會補上並註明來源類型。</p>'));
   assert.ok(details.slice(1).every((item) => item.startsWith('<details>')));

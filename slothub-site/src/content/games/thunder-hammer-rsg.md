@@ -25,13 +25,14 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots]
 summary: RSG 官方列為熱門推薦的老虎機；原廠單款頁標示隨處支付、最高 51,000 倍與免費遊戲，並說明連鎖消除後的倍數符號會累積。
-playSummary: 雷神之錘採用隨處支付，符合條件的贏分組合可以連續消除，並透過倍數符號增加贏分。出現 4 個英靈殿免費遊戲符號時，會進入免費遊戲模式，其中的倍數可以持續累積至模式結束。
-freeGameTrigger: 出現 4 個英靈殿免費遊戲符號時，進入免費遊戲。
+playSummary: 雷神之錘採用隨處支付，符合條件的贏分組合可以連續消除，並透過倍數符號增加贏分。出現至少 4 個英靈殿符號時會進入免費遊戲模式。免費遊戲中，帶有新倍數符號且形成贏分的回合，會把這些倍數加入總倍數並用於該回合結算。
+freeGameTrigger: 主遊戲出現 4、5 或 6 個英靈殿符號時，觸發 15 次免費遊戲。免費遊戲期間出現 3 至 6 個英靈殿符號時，再加 5 次，總計最多 100 次。
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 winMechanism: pay-anywhere
 paylines: 隨處支付
-features: [free-spins, multiplier, cascading, scatter]
+features: [free-spins, multiplier, cascading, scatter, bonus-buy]
+bonusBuy: true
 bonusFeatures: [英靈殿免費遊戲, 免費遊戲倍數累積]
 releaseDate: 2022-03-23
 gameId: "112"
@@ -43,10 +44,10 @@ sources:
   - { label: RSG 官方《雷神之錘》單款頁（身份、類型、隨處支付、最高倍數、發行時間與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_112.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《雷神之錘》作品圖, url: https://www.rsg-games.com/assets/images/games/112/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=112", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
-updatedAt: 2026-10-28
+lastVerifiedAt: 2026-12-28
+updatedAt: 2026-12-28
 seoTitle: "雷神之錘（雷神之鎚）老虎機試玩｜RSG 免費遊戲與倍數玩法｜Slot Hub"
-seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌，採用隨處支付與連續消除玩法。整理 4 個英靈殿符號的免費遊戲觸發條件、倍數累積機制、初代與續作差異及原廠免費試玩入口。"
+seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌，採用隨處支付與連續消除玩法。整理英靈殿符號的免費遊戲觸發與追加次數、倍數累積機制、初代與續作差異及原廠免費試玩入口。"
 ---
 
 <details open>
@@ -66,7 +67,7 @@ seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌�
 
 <details>
 <summary>可以直接買免費遊戲嗎？</summary>
-<p>待查。原廠公開介紹沒有提供足夠資料，目前不能回答支援或不支援。</p>
+<p>可以。已收錄的遊戲內規則顯示，主遊戲的購買功能需支付當前投注額的 100 倍，可直接開啟免費遊戲。</p>
 </details>
 
 <details>
