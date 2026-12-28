@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "轉軸任意位置出現至少 3 個鑽石 Scatter 時，觸發免費旋轉。鑽石越多，次數越多，單次觸發最多 30 次。"
 name: "Lucky Reels™"
 originalName: "Lucky Reels™"
 displayNameZhHant: "幸運轉軸"
@@ -15,8 +16,8 @@ volatilitySourceType: "official"
 source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/lucky-reels", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/lucky-reels-wazdan.webp", "alt": "Lucky Reels™ 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/LuckyReels_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+lastVerifiedAt: "2026-12-27"
+updatedAt: "2026-12-27"
 releaseDate: "2019-09-06"
 maxWinMultiplier: 900
 ---

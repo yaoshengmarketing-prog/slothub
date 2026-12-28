@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "至少 3 個虎形 Scatter 觸發免費旋轉。出現 6 個虎形 Scatter 時可獲得 30 次免費旋轉。"
 name: "Dragons Lucky 8™"
 originalName: "Dragons Lucky 8™"
 displayNameZhHant: "幸運威龍8"
@@ -15,8 +16,8 @@ volatilitySourceType: "official"
 source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/dragons-lucky-8", "checkedAt": "2026-12-22"}
 image: {"src": "/assets/games/dragons-lucky-8-wazdan.webp", "alt": "Dragons Lucky 8™ 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/DragonsLucky8_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+lastVerifiedAt: "2026-12-27"
+updatedAt: "2026-12-27"
 releaseDate: "2019-08-20"
 maxWinMultiplier: 1150
 ---
