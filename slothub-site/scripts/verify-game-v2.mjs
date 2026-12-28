@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import { parse } from 'yaml';
 import { describeMetric, formatMaxWin } from '../src/components/game-v2/metric-display.mjs';
+import { formatCatalogVolatility } from '../src/lib/game-detail-display.mjs';
 import provenance from '../data/internal-casino-provenance.json' with { type: 'json' };
 
 assert.deepEqual(describeMetric('96.50%'), { value: '96.50%', note: undefined });
@@ -53,6 +54,18 @@ const atgBatch = [
   'flaming-three-kingdoms-atg', 'sun-wu-kong', 'tiger-girl-atg', 'elder-god-baphomet',
   'vampire-atg', 'jinlian-atg',
 ];
+const jiliBatch = [
+  "money-coming",
+  "super-ace",
+  "golden-empire",
+  "boxing-king-title-match",
+  "money-coming-expand-bets",
+  "fortune-gems-jili",
+  "boxing-king-jili",
+  "crazy-777-jili",
+  "ali-baba-jili",
+  "roma-x-jili"
+];
 const marker = 'data-game-layout="v2"';
 const getGame = async (file) => {
   const raw = await readFile(new URL(file, content), 'utf8');
@@ -65,7 +78,7 @@ const routes = (await readdir(dist, { withFileTypes: true }))
   .filter((file) => file.isDirectory() && file.name !== 'page');
 const count = (html, pattern) => [...html.matchAll(pattern)].length;
 const flagged = [...entries].filter(([, data]) => data.layoutVersion === 'v2').map(([slug]) => slug);
-assert.deepEqual(flagged.sort(), [sample, ...rsgBatch, ...pgBatch, ...atgBatch].sort());
+assert.deepEqual(flagged.sort(), [sample, ...rsgBatch, ...pgBatch, ...atgBatch, ...jiliBatch].sort());
 for (const slug of flagged) assert.ok(routes.some(({ name }) => name === slug), `${slug}: missing built route`);
 
 for (const [slug, expectedCount] of flagshipScreenshotCounts) {
@@ -308,6 +321,79 @@ for (const { name: slug } of routes) {
     }
     continue;
   }
+  // JILI official-page entries retain optional galleries and existing long-form facts.
+  if (jiliBatch.includes(slug)) {
+    const data = entries.get(slug);
+    assert.equal(data.provider, 'jili-games');
+    assert.doesNotMatch(html, /原廠產品頁識別|\b\d{3,}[xX]\b/u, slug);
+    const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
+    assert.ok(footer, `${slug}: missing footer`);
+    assert.doesNotMatch(footer, /(?<!\d)(?:1925|165)(?!\d)/u, slug);
+    const hero = html.match(/<header[^>]+data-v2-hero[\s\S]*?<\/header>/)?.[0];
+    assert.ok(data.heroLead && hero?.includes(data.heroLead), `${slug}: missing hero lead`);
+    if (data.demo?.status === 'available') {
+      assert.ok(['direct-demo', 'official-game-page'].includes(data.demo.accessType));
+      assert.equal(new URL(data.demo.url).hostname, 'jiligames.com');
+      assert.ok(hero.includes(data.demo.url.replaceAll('&', '&amp;')), `${slug}: missing official entry`);
+    } else {
+      assert.doesNotMatch(hero, /class="gv2-launch-link"/, `${slug}: unverified demo button`);
+    }
+    const mechanic = html.match(/<section[^>]+id="mechanic"[\s\S]*?<\/section>/)?.[0];
+    assert.ok(mechanic, `${slug}: missing mechanic`);
+    assert.equal(count(mechanic, /<button\b[^>]*\bdata-step-button=/g), 3);
+    assert.equal(count(mechanic, /<li\b[^>]*\bdata-step-panel\b/g), 3);
+    assert.equal(data.mechanicSteps.length, 3);
+    assert.equal(data.mechanicLabels.length, 3);
+    for (const label of data.mechanicLabels) {
+      assert.match(label, /^[\p{Script=Han}]{4,6}$/u);
+      assert.ok(mechanic.includes(label));
+    }
+    for (const step of data.mechanicSteps) assert.ok(mechanic.includes(step), `${slug}: missing mechanic step`);
+    const gallery = html.match(/<section[^>]+aria-labelledby="game-screens-title"[\s\S]*?<\/section>/)?.[0];
+    assert.equal(Boolean(gallery), Boolean(data.screenshots), `${slug}: optional screenshot gallery`);
+    if (data.screenshots) {
+      assert.equal(count(gallery, /<img\b/g), data.screenshots.length);
+      for (const screenshot of data.screenshots) {
+        assert.ok(screenshot.src.startsWith(`/assets/games/screens/${slug}-`));
+        assert.ok(gallery.includes(screenshot.src));
+        assert.ok(gallery.includes(`alt="${screenshot.alt}" width="${screenshot.width}" height="${screenshot.height}" loading="lazy"`));
+        assert.ok(gallery.includes(`<figcaption>${screenshot.caption}</figcaption>`));
+        const bytes = await readFile(new URL(`../public${screenshot.src}`, import.meta.url));
+        assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
+      }
+    }
+    assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
+    const specs = html.match(/<table[^>]+class="gv2-specs"[\s\S]*?<\/table>/)?.[0];
+    const faq = html.match(/<section[^>]+class="gv2-panel gv2-faq"[\s\S]*?<\/section>/)?.[0];
+    assert.ok(faq, `${slug}: missing FAQ`);
+    const details = [...faq.matchAll(/<details\b[^>]*>[\s\S]*?<\/details>/g)].map(([item]) => item);
+    assert.ok(details.length >= 4 && details.length <= 5);
+    for (const item of details) assert.match(item, /<summary>.+<\/summary>\s*<p>/);
+    const values = [
+      describeMetric(data.rtp ? `${data.rtp.toFixed(2)}%` : undefined, data.rtpSourceType ?? data.metricOrigin?.rtp),
+      describeMetric(formatCatalogVolatility(data.volatilityOriginal), data.volatilitySourceType ?? data.metricOrigin?.volatility),
+      describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
+    ];
+    assert.equal(count(html, /原廠未公布，參考業界資料/g), 2 * values.filter(({ note }) => note === '原廠未公布，參考業界資料').length);
+    for (const index of [0, 1, 2]) {
+      const metric = values[index];
+      if (metric.value) {
+        assert.ok(specs.includes(metric.value), `${slug}: metric missing from specs`);
+        assert.ok(heroStats.includes(metric.value), `${slug}: metric missing from hero`);
+      } else assert.ok(specs.includes('原廠未公開'));
+    }
+    assert.ok(data.v2Explore.games.length && data.v2Explore.guides.length);
+    for (const game of data.v2Explore.games) {
+      assert.equal(entries.get(game)?.status, 'published');
+      assert.ok(html.includes(`href="/games/${game}/"`));
+    }
+    for (const guide of data.v2Explore.guides) {
+      const raw = await readFile(new URL(`../src/content/guides/${guide}.md`, import.meta.url), 'utf8');
+      assert.equal(parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1]).status, 'published');
+      assert.ok(html.includes(`href="/guide/${guide}/"`));
+    }
+    continue;
+  }
   if (slug !== sample) {
     const data = entries.get(slug);
     assert.doesNotMatch(html, /原廠產品頁識別|\b\d{3,}[xX]\b/u, slug);
@@ -417,4 +503,4 @@ for (const { name: slug } of routes) {
   assert.deepEqual(videoGame.alternateName, ['Power of Thor', '雷神之鎚', '雷神之槌']);
 }
 
-console.log(`PASS: ${routes.length} game routes checked, including the Thunder Hammer sample, nine RSG, ten PG SOFT and ten ATG V2 pages.`);
+console.log(`PASS: ${routes.length} game routes checked, including the Thunder Hammer sample, nine RSG, ten PG SOFT and ten ATG and ten JILI V2 pages.`);
