@@ -1,0 +1,76 @@
+.tool-page {
+  --tool-ink: #10182a;
+  --tool-accent: #5b43a1;
+  --tool-line: #deddeb;
+  --tool-tint: #f0ecfa;
+  color: var(--tool-ink);
+  background: #f8fafc;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.tool-page .tool-page-width { max-width: 1080px; }
+
+.tool-hero {
+  padding-block: clamp(28px, 5vw, 64px);
+  background: radial-gradient(ellipse at 85% 0%, #41336880, transparent 62%),
+    linear-gradient(110deg, #0f172a, #1e1b4b);
+  color: #fff;
+}
+
+.tool-hero .tool-kicker { margin: 0 0 .55rem; color: #d9cffa; font-weight: 750; }
+.tool-hero h1 { max-width: 900px; margin: 0; color: inherit; font-size: clamp(1.85rem, 4.4vw, 3.15rem); line-height: 1.2; text-wrap: balance; }
+.tool-hero .tool-answer { max-width: 730px; margin: .95rem 0 0; color: #e7e2f4; font-size: clamp(1rem, 2vw, 1.125rem); }
+
+.tool-page .tool-workspace { padding-block: clamp(22px, 4vw, 46px) clamp(42px, 6vw, 80px); }
+.tool-workspace > a:first-child { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: .7rem; }
+.tool-workspace a { color: var(--tool-accent); }
+.tool-workspace :is(a, button, input, select):focus-visible { outline: 3px solid var(--tool-accent); outline-offset: 3px; }
+.tool-reading { max-width: 760px; margin-top: 2rem; }
+.tool-reading h2 { margin-top: 1.6em; }
+.tool-reading h3 { margin-bottom: .35rem; }
+.tool-reading :is(ul, ol) { padding-inline-start: 1.5em; }
+.tool-reading table { width: 100%; border-collapse: collapse; table-layout: fixed; background: white; }
+.tool-reading :is(th, td) { padding: clamp(5px, 1.5vw, 12px); border: 1px solid var(--tool-line); text-align: start; vertical-align: top; }
+.tool-reading th { background: var(--tool-tint); }
+.tool-reading figure { margin: 1rem 0; }
+
+.net-panel { max-width: 760px; padding: clamp(14px, 3vw, 30px); border: 1px solid var(--tool-line); border-radius: 14px; background: white; }
+.net-panel > p:first-child { margin-top: 0; }
+.net-panel form { display: grid; gap: 1rem; margin: 1.5rem 0; }
+.net-panel label { display: grid; gap: .35rem; font-weight: 700; }
+.net-panel input { width: 100%; min-width: 0; padding: .75rem; border: 1px solid #8b819e; border-radius: .5rem; font: inherit; }
+.net-panel button { width: fit-content; min-height: 44px; padding: .65rem 1.1rem; border: 0; border-radius: .5rem; background: var(--tool-accent); color: white; font: inherit; cursor: pointer; }
+.net-panel section { margin-block: 1rem; padding: 1rem; border-radius: 10px; background: var(--tool-tint); }
+.net-panel section p { margin: .5rem 0; }
+.net-panel .note { font-size: .9rem; }
+
+.tool-page :is(.w3-finder-page, .w3-calc-page) {
+  --w3-stage: #f8fafc;
+  --w3-surface: #f4f1fb;
+  --w3-border: #d6cfe8;
+  --w3-cream: #10182a;
+  --wave-amber: #5b43a1;
+  --coral: #ddd2f5;
+}
+
+.tool-page :is(.w3-finder-stage, .w3-calc-panel, .w3-calc-shortcuts a) {
+  border-color: var(--tool-line);
+  border-radius: 14px;
+  background: white;
+}
+
+.tool-page :is(.w3-finder-options button[aria-checked="true"], .w3-calc-presets button[aria-pressed="true"], .w3-finder-chips li) {
+  border-color: var(--tool-accent);
+  background: var(--tool-tint);
+  color: var(--tool-accent);
+}
+
+.tool-page .w3-finder-options button[aria-checked="true"] { box-shadow: inset 4px 0 var(--tool-accent); }
+.tool-page .w3-finder-chips li[data-unmatched] { background: #fce7eb; color: #872f46; }
+.tool-page .w3-finder-results > li { background: #fff; }
+.tool-page .w3-finder-result-copy p { color: var(--tool-ink); }
+.tool-page .w3-calc-input input { background: white; }
+.tool-page .w3-calc-output { background: var(--tool-tint); }
+.tool-page .w3-calc-purchase { background: #ded4f5; }
+.tool-page .w3-calc-blocks i { --w3-surface: #d8cfe9; }

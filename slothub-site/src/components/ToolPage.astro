@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import toolStyles from '../styles/tool-pages.css?url';
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  name: string;
+  workspaceClass?: string;
+  stylesheets?: string[];
+}
+
+const { title, description, path, name, workspaceClass, stylesheets = [] } = Astro.props;
+---
+<BaseLayout title={`${title}｜Slot Hub`} description={description}
+  canonicalPath={path} schema={{ name }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}
+  stylesheets={[toolStyles, ...stylesheets]}>
+  <div class="tool-page">
+    <header class="tool-hero">
+      <div class="shell tool-page-width">
+        <p class="tool-kicker">{name}</p>
+        <h1>{title}</h1>
+        <p class="tool-answer"><slot name="answer" /></p>
+        <slot name="notice" />
+      </div>
+    </header>
+    <div class:list={['shell tool-page-width tool-workspace', workspaceClass]}>
+      <slot />
+    </div>
+  </div>
+</BaseLayout>

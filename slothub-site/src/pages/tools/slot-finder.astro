@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolPage from '../../components/ToolPage.astro';
 import SlotFinder from '../../components/SlotFinder';
 import { coverExists, loadWaveGames, waveCover } from '../../lib/wave3-catalog';
 import { boardOptions } from '../../lib/slot-finder.mjs';
@@ -23,15 +23,33 @@ const pool = await Promise.all((await loadWaveGames()).filter((game) => hasCoreD
     hotRank: game.hotRank,
   })));
 ---
-<BaseLayout title="30 秒找下一款｜老虎機遊戲配對精靈｜Slot Hub"
-  description="回答四道題，依偏好的波動度、盤面、免費遊戲購買功能與原廠試玩入口配對已收錄的老虎機遊戲。"
-  canonicalPath={finder.path} schema={{ name: finder.title }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}>
-  <section class="shell w3-finder-page">
+<ToolPage title="下一款老虎機玩什麼？30 秒依波動度與玩法找遊戲"
+  description="回答四道題，依波動度、盤面玩法、免費遊戲購買功能與原廠試玩入口找老虎機，再比較符合偏好的遊戲規格。"
+  path={finder.path} name={finder.title} workspaceClass="w3-finder-page">
+    <Fragment slot="answer">先挑你喜歡的起伏和玩法，再用想要的功能縮小範圍。比如想找起伏較小、符號不用連線的遊戲，前 2 題就選「穩健常出小獎」和「全盤消除」，再回答是否需要買免費遊戲與原廠試玩入口。</Fragment>
     <a class="w3-finder-return" href="/tools/">返回工具總覽</a>
-    <h1>{finder.title}</h1>
     <p class="w3-finder-intro">{finder.intro}</p>
     <SlotFinder client:visible pool={pool} />
     <noscript><p>{finderResults.noscript} <a class="w3-finder-return" href="/games/">{finderResults.noscriptLink}</a></p></noscript>
     <p class="w3-finder-note">{finder.disclaimer}</p>
-  </section>
-</BaseLayout>
+    <section class="tool-reading">
+      <h2>怎麼用</h2>
+      <ol>
+        <li>先選你偏好的波動度與盤面玩法。</li>
+        <li>再選是否需要購買免費遊戲功能與原廠試玩入口。</li>
+        <li>查看每款相符的條件，或把前 3 款並排比較。</li>
+      </ol>
+      <h2>常見問題</h2>
+      <h3>配對結果為什麼有不完全符合的遊戲？</h3>
+      <p>完全符合的遊戲不足 5 款時，工具會補上最接近的結果，並標出有落差的條件。</p>
+      <h3>沒有特別偏好的條件要怎麼選？</h3>
+      <p>選「不限」，讓配對保留不同波動度、玩法或功能的遊戲。</p>
+      <h2>延伸閱讀與遊戲</h2>
+      <ul>
+        <li><a href="/guide/volatility-explained/">老虎機波動度怎麼看</a></li>
+        <li><a href="/guide/rtp-explained/">回報率與版本怎麼讀</a></li>
+        <li><a href="/games/reactoonz/">全盤消除範例《Reactoonz》</a></li>
+        <li><a href="/games/">查看遊戲庫</a></li>
+      </ul>
+    </section>
+</ToolPage>

@@ -1,11 +1,11 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolPage from '../../components/ToolPage.astro';
 ---
 
-<BaseLayout title="淨輸贏計算器｜Slot Hub" description="輸入每局押注與畫面顯示贏分，算出這局淨贏、淨虧或打平，以及多局總押注、總贏分與淨結果。只計算輸入的數字。" canonicalPath="/tools/net-result-calculator/" schema={{ name: '淨輸贏計算器' }} breadcrumbSection={{ name: '工具總覽', path: '/tools/' }}>
-  <section class="shell net-tool">
-    <p class="eyebrow">TOOLS</p>
-    <h1>淨輸贏計算器</h1>
+<ToolPage title="老虎機這局是贏還是輸？淨輸贏怎麼算" description="用畫面贏分減掉這局押注，算出淨贏、淨虧或打平。淨輸贏計算器也能加總多局押注、贏分與淨結果。"
+  path="/tools/net-result-calculator/" name="淨輸贏計算器" workspaceClass="net-tool">
+    <Fragment slot="answer">用畫面顯示的贏分減掉同一局的押注，就知道這局是贏、輸還是打平。像是押 10 點、畫面顯示贏 6 點，6 − 10＝−4 點，所以這局淨虧 4 點。</Fragment>
+    <section class="net-panel" aria-label="淨輸贏計算器">
     <p><strong>這局淨結果＝畫面顯示贏分－這局押注。</strong> 畫面上的 WIN 是這局派回多少，不是扣掉押注後的獲利；押 10、顯示贏 6，這局就是淨虧 4。把同一局的兩個數字填進下方欄位，按「加入這局」，就能看到這局結果和已加入各局的合計。</p>
     <form id="net-form">
       <label>這局押注<input id="bet" type="number" min="0" step="any" inputmode="decimal" required /></label>
@@ -22,6 +22,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <button id="clear-spins" type="button">清除紀錄</button>
     </section>
     <p class="note">只計算你輸入的數字；不預測結果，也不模擬 RTP。資料只留在本頁，重新整理後會清除。</p>
+    </section>
+    <div class="tool-reading">
+    <h2>怎麼用</h2>
+    <ol>
+      <li>填入這一局的實際總押注。</li>
+      <li>用相同單位填入同一局畫面顯示的贏分。</li>
+      <li>按「加入這局」，查看單局結果與多局合計。</li>
+    </ol>
     <h2>兩個欄位各填哪個數字？</h2>
     <table>
       <thead><tr><th scope="col">欄位</th><th scope="col">填什麼</th><th scope="col">最容易填錯的地方</th></tr></thead>
@@ -72,10 +80,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <li><a href="/guide/slot-screen-beginners-guide/">老虎機畫面怎麼看：餘額、押注與贏分</a></li>
       <li><a href="/guide/slot-jackpot-explained/">Jackpot 是什麼？</a></li>
       <li><a href="/guide/rtp-explained/">RTP 與版本怎麼讀</a></li>
+      <li><a href="/games/bomb-bonanza-pragmatic-play/">範例遊戲《轟炸富礦》</a></li>
+      <li><a href="/games/queenie-pragmatic-play/">範例遊戲《女王》</a></li>
+      <li><a href="/games/">查看遊戲庫</a></li>
     </ul>
     <p><a href="/tools/">← 返回工具總覽</a></p>
-  </section>
-</BaseLayout>
+    </div>
+</ToolPage>
 
 <script>
   const form = document.querySelector<HTMLFormElement>('#net-form')!;
@@ -115,14 +126,3 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     betInput.focus();
   });
 </script>
-
-<style>
-  .net-tool { max-width: 760px; padding-block: 3rem 5rem; }
-  .net-tool form { display: grid; gap: 1rem; margin: 2rem 0; }
-  .net-tool label { display: grid; gap: .35rem; font-weight: 700; }
-  .net-tool input { width: 100%; padding: .75rem; border: 1px solid #8c959d; border-radius: .5rem; font: inherit; }
-  .net-tool button { width: fit-content; padding: .7rem 1.1rem; border: 0; border-radius: .5rem; background: #185c4c; color: white; font: inherit; cursor: pointer; }
-  .net-tool section { margin: 2rem 0; padding: 1.5rem; border: 1px solid #b5c7c0; border-radius: .75rem; }
-  .net-tool section p { margin: .5rem 0; }
-  .note { font-size: .9rem; }
-</style>
