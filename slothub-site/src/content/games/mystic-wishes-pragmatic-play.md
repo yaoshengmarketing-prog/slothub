@@ -11,6 +11,7 @@ summary: Pragmatic Play POP 官方 Mystic Wishes 在三軸遊戲中，若兩軸�
 features: [wild, respins, jackpot]
 bonusFeatures: [two wild reels trigger a free respin on the third reel, three jackpot-badged lamp symbols trigger the jackpot game, matching three jackpot prizes awards 38x or 88x or 888x the total bet]
 freeGameTrigger: "3 軸中有 2 軸落下 Wild 時，缺少 Wild 的 1 軸免費重新旋轉 1 次。"
+rtp: 96.5
 gameId: "vs7fire88fp"
 image: { src: /assets/games/mystic-wishes-pragmatic-play.png, alt: Pragmatic Play 官方 Mystic Wishes 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2025/10/Mystic-Wishes_339x180_NB.png", retrievedAt: 2026-11-02 }
 editorialFeatured: false
@@ -21,6 +22,6 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Mystic Wishes 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/10/Mystic-Wishes_339x180_NB.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/mystic-wishes/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
-updatedAt: 2026-11-02
+lastVerifiedAt: 2026-12-28
+updatedAt: 2026-12-28
 ---
