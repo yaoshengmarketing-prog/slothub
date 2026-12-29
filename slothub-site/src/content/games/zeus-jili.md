@@ -3,7 +3,7 @@ name: Zeus
 seoTitle: "宙斯（JILI）｜官方玩法資料｜Slot Hub"
 displayNameZhHant: "宙斯（JILI）"
 aliases: []
-relatedGames: ["zeus-cq9"]
+relatedGames: ["zeus-cq9", "zeus-simpleplay"]
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
@@ -35,3 +35,6 @@ volatilitySourceType: official
 updatedAt: 2026-12-14
 freeGameTrigger: 累積 3 個散佈符號時，進入免費遊戲；免費遊戲中持續收集散佈符號可擴大盤面並增加旋轉，額外旋轉沒有上限。
 ---
+
+
+[SimplePlay 的《宙斯》](/games/zeus-simpleplay/)是另一款同名遊戲。

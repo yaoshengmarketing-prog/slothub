@@ -1,8 +1,8 @@
 ---
 name: 財神到
-displayNameZhHant: 財神到
-aliases: []
-relatedGames: []
+displayNameZhHant: 財神到（RSG）
+aliases: ["財神到"]
+relatedGames: ["cai-shen-dao-simpleplay"]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
@@ -29,3 +29,6 @@ metricOrigin:
 volatilityNormalized: "low"
 volatilitySourceType: "industry"
 ---
+
+
+[SimplePlay 的《財神到》](/games/cai-shen-dao-simpleplay/)是另一款同名遊戲。

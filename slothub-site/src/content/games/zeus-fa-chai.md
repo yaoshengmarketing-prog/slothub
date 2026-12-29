@@ -70,6 +70,7 @@ seoTitle: 宙斯（FA CHAI Gaming）｜50 線玩法與官方規格｜Slot Hub
 relatedGames:
   - zeus-cq9
   - zeus-jili
+  - zeus-simpleplay
 ---
 
 遊戲商：FA CHAI Gaming
@@ -105,3 +106,5 @@ RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不�
 - [官方中文單款頁](https://fachaigaming.com/zh/games/slot/zeus)
 
 資料核對日期：2026 年 12 月 14 日。
+
+[SimplePlay 的《宙斯》](/games/zeus-simpleplay/)是另一款同名遊戲。
