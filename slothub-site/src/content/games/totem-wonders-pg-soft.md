@@ -22,7 +22,6 @@ sources:
   - { label: "PG SOFT 官方 Totem Wonders 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/624b2c4e-24c0-4597-a84a-8da5a8aaabbc.png", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Totem Wonders 發表公告（原廠公告日期 2022-09-05）", url: "https://www.pgsoft.com/it/news/148/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
-releaseDate: 2022-09-05
 lastVerifiedAt: 2026-11-01
 updatedAt: 2026-12-29
 ---

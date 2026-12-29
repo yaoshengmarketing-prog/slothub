@@ -24,7 +24,6 @@ sources:
   - { label: "PG SOFT 官方 Fruity Candy 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/43d9adea-7937-4517-9b18-de5c2d38ac5e.png", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Fruity Candy 發表公告（原廠公告日期 2023-07-10）", url: "https://www.pgsoft.com/en/news/163/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
-releaseDate: 2023-07-10
 lastVerifiedAt: 2026-11-01
 updatedAt: 2026-12-29
 ---

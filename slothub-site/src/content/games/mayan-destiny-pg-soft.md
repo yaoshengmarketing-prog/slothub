@@ -25,7 +25,6 @@ sources:
   - { label: "PG SOFT 官方 Mayan Destiny 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/27b785eb-2713-48f6-95ec-c12149a63f89.png", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Mayan Destiny 發表公告（原廠公告日期 2026-03-17）", url: "https://www.pgsoft.com/news/237/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-releaseDate: 2026-03-17
 lastVerifiedAt: 2026-10-31
 updatedAt: 2026-12-29
 ---

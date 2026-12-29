@@ -23,7 +23,6 @@ sources:
   - { label: "PG SOFT 官方 Shark Bounty 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/f72762b7-4de3-4560-b4af-f7ef3407e82b.webp", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Shark Bounty 發表公告（原廠公告日期 2024-07-15）", url: "https://www.pgsoft.com/en/news/184/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-releaseDate: 2024-07-15
 lastVerifiedAt: 2026-10-31
 updatedAt: 2026-12-29
 ---

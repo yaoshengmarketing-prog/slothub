@@ -23,7 +23,6 @@ sources:
   - { label: "PG SOFT 官方 Pinata Wins 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/5065b967-4b74-40f9-918a-470557b9b942.png", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Pinata Wins 發表公告（原廠公告日期 2024-04-08）", url: "https://www.pgsoft.com/en/news/178/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-releaseDate: 2024-04-08
 lastVerifiedAt: 2026-10-31
 updatedAt: 2026-12-29
 ---

@@ -23,7 +23,6 @@ sources:
   - { label: "PG SOFT 官方 Safari Wilds 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/ee6e5685-a253-4522-a178-17af607f1242.png", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Safari Wilds 發表公告（原廠公告日期 2023-08-23）", url: "https://www.pgsoft.com/pt/news/165/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-releaseDate: 2023-08-23
 lastVerifiedAt: 2026-10-31
 updatedAt: 2026-12-29
 ---

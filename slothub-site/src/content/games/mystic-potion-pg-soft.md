@@ -23,7 +23,6 @@ sources:
   - { label: "PG SOFT 官方 Mystic Potion 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/45caaf2d-d977-4cb9-ba41-da5ed5b9ddd2.png", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Mystic Potion 發表公告（原廠公告日期 2024-04-29）", url: "https://www.pgsoft.com/news/179/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
-releaseDate: 2024-04-29
 lastVerifiedAt: 2026-10-31
 updatedAt: 2026-12-29
 ---
