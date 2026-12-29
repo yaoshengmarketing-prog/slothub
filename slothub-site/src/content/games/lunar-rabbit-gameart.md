@@ -1,4 +1,5 @@
 ---
+freeGameTrigger: "同一轉出現月兔百搭與月亮百搭時，觸發免費旋轉。免費旋轉期間每轉出現月兔百搭，累積月亮百搭可擴大月兔百搭，填滿 7×7 盤面時帶有 10 倍乘數。"
 name: Lunar Rabbit
 displayNameZhHant: "月兔"
 aliases: []
@@ -21,6 +22,6 @@ editorialFeatured: false
 status: published
 source: { label: GameArt 官方 Lunar Rabbit 單款頁, url: "https://gameart.net/game/lunar-rabbit/", checkedAt: 2026-11-30 }
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-30
-updatedAt: 2026-11-30
+lastVerifiedAt: 2026-12-28
+updatedAt: 2026-12-28
 ---
