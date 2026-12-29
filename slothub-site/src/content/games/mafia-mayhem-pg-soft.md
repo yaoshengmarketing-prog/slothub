@@ -21,7 +21,9 @@ source: { label: "PG SOFT 官方 Mafia Mayhem 單款頁", url: "https://www.pgso
 sources:
   - { label: "PG SOFT 官方 Mafia Mayhem 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/145/", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Mafia Mayhem 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/99b8a358-9dcb-4ffe-b32f-750dee2da5df.png", checkedAt: 2026-10-31 }
+  - { label: "PG SOFT 官方 Mafia Mayhem 發表公告（原廠公告日期 2023-12-04）", url: "https://www.pgsoft.com/en/news/170/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
+releaseDate: 2023-12-04
 lastVerifiedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-29
 ---

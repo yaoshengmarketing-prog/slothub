@@ -21,7 +21,9 @@ source: { label: "PG SOFT 官方 Rio Fantasia 單款頁", url: "https://www.pgso
 sources:
   - { label: "PG SOFT 官方 Rio Fantasia 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/165/", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Rio Fantasia 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/b8dd914d-11cf-40d4-8e03-c718ddd424c3.webp", checkedAt: 2026-10-31 }
+  - { label: "PG SOFT 官方 Rio Fantasia 發表公告（原廠公告日期 2024-11-04）", url: "https://www.pgsoft.com/en/news/192/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
+releaseDate: 2024-11-04
 lastVerifiedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-29
 ---
