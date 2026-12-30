@@ -19,6 +19,7 @@ paylines: 10 paylines
 features: [wild, scatter, free-spins]
 bonusFeatures: [Tomb Scatter and Wild, Free Spins, Special Expanding Symbol, Retrigger, "Official product page: up to 250000 coins", "Official article: up to 5,000× initial bet", "Official article conditional description: up to 25,000× when all expanding symbols are active"]
 releaseDate: 2020-01-02
+gameId: "416"
 image: { src: /assets/games/legacy-of-dead.webp, alt: Legacy of Dead 官方作品圖, sourceUrl: "https://static.wixstatic.com/media/47c2af_667385683f1e4438b985bed2b1fcc396~mv2.webp/v1/fill/w_500,h_350,al_c/47c2af_667385683f1e4438b985bed2b1fcc396~mv2.webp", retrievedAt: 2026-08-29 }
 editorialFeatured: false
 status: published
@@ -28,7 +29,8 @@ sources:
   - { label: Play’n GO 官方 Dead Series 說明, url: https://www.playngo.com/posts/why-is-the-dead-series-so-popular, checkedAt: 2026-08-29 }
   - { label: "Play’n GO 官方 Dead Series 文章（最高倍數另述 5,000× 及全 Expanding Symbols 條件 25,000×）", url: https://www.playngo.com/post/top-dead-series-slots-play-n-go, checkedAt: 2026-08-29 }
   - { label: Play’n GO 官方 Open Graph 作品圖（原始 CDN 輸出 500×350 WebP；官方 fill 輸出，未另行裁切或轉檔）, url: "https://static.wixstatic.com/media/47c2af_667385683f1e4438b985bed2b1fcc396~mv2.webp/v1/fill/w_500,h_350,al_c/47c2af_667385683f1e4438b985bed2b1fcc396~mv2.webp", checkedAt: 2026-08-29 }
+  - { label: "Play’n GO 官方遊戲識別 API（Game ID 416；GID legacyofdead）", url: "https://released.playngonetwork.com/games/getgamebygid/legacyofdead", checkedAt: 2026-12-30 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"verified","url":"https://asccw.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legacyofdead&lang=en_GB&practice=1&channel=mobile&demo=2","accessType":"direct-demo","presentation":"external"}
 lastVerifiedAt: 2026-08-29
-updatedAt: 2026-10-15
+updatedAt: 2026-12-30
 ---
