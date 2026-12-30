@@ -9,7 +9,7 @@ provider: netent
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "第 1、2、3 轉輪出現 3 個 Free Fall Scatter 時觸發 10 次免費旋轉，Wild 可代替 Scatter；期間得分倍數最高 15 倍，出現 Free Fall Scatter 可再觸發。"
-summary: NetEnt 的 Gonzo’s Quest 原作以 20 條賠線判定得獎；Avalanche™ 會清除得獎圖示，再由上方符號落下補位。連續 Avalanche 可提高功能倍數；第 1、2、3 軸出現 3 個 Free Fall Scatter 時，可進入起始 10 次免費旋轉的 Free Fall。
+summary: "NetEnt 的 Gonzo’s Quest 原作以 20 條賠線判定得獎；Avalanche™ 會清除得獎圖示，再由上方符號落下補位。連續 Avalanche 可提高功能倍數；第 1、2、3 軸出現 3 個 Free Fall Scatter 時，可進入起始 10 次免費旋轉的 Free Fall。PAGCOR 2026-03-19 登錄資料列出遊戲 ID eldorado00000000、版本 2.6.0；此為特定登錄紀錄，並非全球統一設定。"
 rtp: 95.97
 volatility: medium
 volatilityNormalized: medium
