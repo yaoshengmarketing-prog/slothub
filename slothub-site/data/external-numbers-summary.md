@@ -480,3 +480,4 @@
 | wizard-store-gold-rsg | volatility | high | two-or-more-sources |
 | wizard-store-rsg | rtp | 96.45% | single-source |
 | wizard-store-rsg | volatility | high | single-source |
+| chicken-chase-pragmatic-play | rtp | 96.48%（文件預設；另有 94.55%、95.48% 測試設定） | two-or-more-sources |
