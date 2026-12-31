@@ -7,7 +7,7 @@ relatedGames: []
 provider: gameart
 primaryType: slots
 subtypes: [video-slots]
-summary: "《月兔》以農曆兔年為主題，採 7×7 群集消除盤面，水平或垂直相連至少 5 個相同符號即可得分，原廠標示極高波動。單轉每消除 25 顆符號充能 1 段右側蓄能槽，共 5 段、125 顆；依業界規則資料，第 2～5 段將總贏分依序乘以 2、3、5、10 倍，滿槽觸發主遊戲玉兔獎勵，並非免費遊戲，且每轉歸零。玉兔百搭與月亮百搭同轉出現才觸發免費旋轉，收集月亮可讓玉兔逐步擴大至 7×7 滿盤並帶 10 倍乘數，此功能倍數不等於業界資料所列整款 20,000 倍上限。業界資料列出 100 倍購買免費旋轉，以及 50～550 倍購買 2～5 項蓄能功能，是否開放依實際版本而定。RTP 可見 96.59% 與 96.55% 版本，核對時應區分本作與衍生作《Lunar Rabbit: Full Moon》。"
+summary: "《月兔》以農曆兔年為主題，採 7×7 群集消除盤面，水平或垂直相連至少 5 個相同符號即可得分，原廠標示極高波動。單轉每消除 25 顆符號充能 1 段右側蓄能槽，共 5 段、125 顆；依業界規則資料，第 2～5 段將總贏分依序乘以 2、3、5、10 倍，滿槽觸發主遊戲玉兔獎勵，並非免費遊戲，且每轉歸零。玉兔百搭與月亮百搭同轉出現才觸發免費旋轉，收集月亮可讓玉兔逐步擴大至 7×7 滿盤並帶 10 倍乘數，此功能倍數不等於業界資料所列整款 20,000 倍上限。業界資料列出 100 倍購買免費旋轉，以及 50～550 倍購買 2～5 項蓄能功能，是否開放依實際版本而定。回報率可見 96.59% 與 96.55% 版本，核對時應區分本作與衍生作《Lunar Rabbit: Full Moon》。"
 volatilityOriginal: "Very High"
 volatilityNormalized: "very-high"
 reels: "7"
@@ -22,7 +22,7 @@ editorialFeatured: false
 status: published
 source: { label: GameArt 官方 Lunar Rabbit 單款頁, url: "https://gameart.net/game/lunar-rabbit/", checkedAt: 2026-11-30 }
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.59
 rtpVariants: [96.59,96.55]

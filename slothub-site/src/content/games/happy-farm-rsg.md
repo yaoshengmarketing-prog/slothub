@@ -37,7 +37,7 @@ sources:
   - { label: RSG 官方《開心農場》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_111.html, checkedAt: 2026-11-29 }
   - { label: RSG 官方《開心農場》作品圖, url: https://www.rsg-games.com/assets/images/games/111/slot-HappyFarm-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=111", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-11-29
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 seoTitle: "開心農場老虎機試玩｜RSG 免費遊戲與雲朵雞玩法｜Slot Hub"
 seoDescription: "RSG 開心農場試玩介紹，整理隨處支付、雲朵雞免費遊戲和雞蛋倍數，附原廠盤面與規則截圖。"

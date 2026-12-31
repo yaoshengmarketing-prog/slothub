@@ -44,7 +44,7 @@ sources:
   - { label: RSG 官方《雷神之錘》單款頁（身份、類型、隨處支付、最高倍數、發行時間與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_112.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《雷神之錘》作品圖, url: https://www.rsg-games.com/assets/images/games/112/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=112", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 seoTitle: "雷神之錘（雷神之鎚）老虎機試玩｜RSG 免費遊戲與倍數玩法｜Slot Hub"
 seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌，採用隨處支付與連續消除玩法。整理英靈殿符號的免費遊戲觸發與追加次數、倍數累積機制、初代與續作差異及原廠免費試玩入口。"
@@ -67,7 +67,7 @@ metricOrigin:
 </details>
 
 <details>
-<summary>雷神之錘的 RTP 是多少？</summary>
+<summary>雷神之錘的回報率是多少？</summary>
 <p>本站採用的業界資料為 96.19%；原廠未公布，參考業界資料。這是長期理論數值，不代表單次或短期結果。</p>
 </details>
 

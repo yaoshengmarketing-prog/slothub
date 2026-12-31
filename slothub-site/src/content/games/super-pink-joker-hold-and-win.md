@@ -26,7 +26,7 @@ sources:
   - { label: "BNG 官方發行目錄單款 API（同款 ID 與圖片）", url: https://bng.games/api/games/super_pink_joker, checkedAt: 2026-12-11 }
   - { label: "BNG 官方發行目錄圖片", url: https://bng.games/media/public/super_pink_joker/super_pink_joker_banner_bxpbs.jpg, checkedAt: 2026-12-11 }
 demo: { status: not-verified, checkedAt: 2026-12-11, iframeStatus: not-tested, note: "已核對原廠單款頁；可操作的試玩畫面尚未核實。" }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 95.74
 rtpSourceType: "industry"

@@ -11,7 +11,7 @@ relatedGames: []
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming《奢華》採黑金奢華題材、5×4 盤面與 14 條固定賠付線，沒有連消，官方最高獎金為投注額的 20,000 倍。黃金方框（Golden Frames）可開出 2～100 倍乘數並於同線相加，或開出 MINI 25 倍、MAJOR 100 倍、MEGA 500 倍及 MAX WIN 20,000 倍固定彩金；四葉草水晶（Clover Crystal）則不需連線即可收取全盤方框數值。3、4、5 個奪寶符號分別啟動 Black and Gold、Golden Hits 與隱藏的 Velvet Nights，三者皆以 10 次免費旋轉開始，方框配置與成長規則不同。原廠有雙波動版本：標準版為 2/5 低波動、對應 RTP 96.34%，另有 5/5 極高波動的 H.V. 版、對應 96.33%，並包含 2,000 倍高額單轉選項。支援 5／80／250 倍購買選項，價目參考業界資料；另有 94.24%、92.18%、88.45% 等 RTP 檔位，應先核對版本與遊戲內資訊。"
+summary: "Hacksaw Gaming《奢華》採黑金奢華題材、5×4 盤面與 14 條固定賠付線，沒有連消，官方最高獎金為投注額的 20,000 倍。黃金方框（Golden Frames）可開出 2～100 倍乘數並於同線相加，或開出 MINI 25 倍、MAJOR 100 倍、MEGA 500 倍及 MAX WIN 20,000 倍固定彩金；四葉草水晶（Clover Crystal）則不需連線即可收取全盤方框數值。3、4、5 個奪寶符號分別啟動 Black and Gold、Golden Hits 與隱藏的 Velvet Nights，三者皆以 10 次免費旋轉開始，方框配置與成長規則不同。原廠有雙波動版本：標準版為 2/5 低波動、對應回報率 96.34%，另有 5/5 極高波動的 H.V. 版、對應 96.33%，並包含 2,000 倍高額單轉選項。支援 5／80／250 倍購買選項，價目參考業界資料；另有 94.24%、92.18%、88.45% 等回報率檔位，應先核對版本與遊戲內資訊。"
 maxWinMultiplier: 20000
 maxWinLabelOriginal: "MAX WIN: 20 000x"
 winMechanism: "paylines"
@@ -23,7 +23,7 @@ source: { label: Hacksaw Gaming 官方 The Luxe 單款頁, url: "https://www.hac
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
 sources:
   - { label: Hacksaw Gaming 原廠遊戲目錄（波動）, url: "https://www.hacksawgaming.com/games/slots", checkedAt: 2026-12-29 }
-lastVerifiedAt: 2026-11-30
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.34
 rtpVariants: [96.34,96.33,94.24,92.18,88.45]

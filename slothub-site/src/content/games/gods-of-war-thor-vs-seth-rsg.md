@@ -32,7 +32,7 @@ sources:
   - { label: RSG 官方《諸神之戰：雷神VS戰神》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_133.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《諸神之戰：雷神VS戰神》作品圖, url: https://www.rsg-games.com/assets/images/games/133/slot-GodsofWarThorVSSeth-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=133&lang=zh-TW", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-29
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.22
 rtpSourceType: "industry"

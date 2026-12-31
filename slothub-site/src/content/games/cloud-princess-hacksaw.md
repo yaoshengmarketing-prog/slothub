@@ -9,7 +9,7 @@ displayNameZhHant: "雲公主"
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming《雲公主》採雲端公主題材、6×5 隨處支付連消與 3/5 中波動設計，任意位置 8 個以上同款符號即可成獎，全場沒有百搭，官方最高獎金為投注額的 10,000 倍。單轉獎金先累計於上方贏分條，盤面乘數先相加再套用：一般乘數由 2～4 倍起、每消增加 1，超級乘數由 5～20 倍起、每消增加 2，史詩乘數由 5～100 倍起、每消翻倍且單顆上限為 10,000 倍。3 個奪寶符號啟動 Cloud Surge，4 個啟動 Divine Boost；後者累積的神聖總乘數，須該轉同時得獎並出現乘數符號才會累加及套用。支援 3／50／100／200 倍購買選項，價目參考業界資料；RTP 有 96.24%、94.21%、92.26% 與 88.29% 四檔，應核對實際版本，單顆乘數上限也不可與整款最高獎金混為一談。"
+summary: "Hacksaw Gaming《雲公主》採雲端公主題材、6×5 隨處支付連消與 3/5 中波動設計，任意位置 8 個以上同款符號即可成獎，全場沒有百搭，官方最高獎金為投注額的 10,000 倍。單轉獎金先累計於上方贏分條，盤面乘數先相加再套用：一般乘數由 2～4 倍起、每消增加 1，超級乘數由 5～20 倍起、每消增加 2，史詩乘數由 5～100 倍起、每消翻倍且單顆上限為 10,000 倍。3 個奪寶符號啟動 Cloud Surge，4 個啟動 Divine Boost；後者累積的神聖總乘數，須該轉同時得獎並出現乘數符號才會累加及套用。支援 3／50／100／200 倍購買選項，價目參考業界資料；回報率有 96.24%、94.21%、92.26% 與 88.29% 四檔，應核對實際版本，單顆乘數上限也不可與整款最高獎金混為一談。"
 reels: "6"
 rows: 5
 winMechanism: "pay-anywhere"
@@ -30,7 +30,7 @@ sources:
   - { label: "Hacksaw Gaming 官方目錄波動度", url: "https://www.hacksawgaming.com/games/slots", checkedAt: 2026-12-28 }
 
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.24
 rtpVariants: [96.24,94.21,92.26,88.29]

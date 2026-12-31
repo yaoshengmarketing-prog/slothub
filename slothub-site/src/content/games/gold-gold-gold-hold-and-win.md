@@ -5,7 +5,7 @@ aliases: [Gold Gold Gold]
 provider: booming-games
 primaryType: slots
 subtypes: [video-slots]
-summary: "《Gold Gold Gold Hold and Win》是 Booming Games 於 2026 年 2 月推出的金幣主題老虎機，採 5×3 盤面、25 條固定賠付線，業界資料列為高波動，原廠公布最高 2,000 倍。核心獎勵包含初始 8 次的高賠限定免費旋轉，以及收集 6 枚金幣啟動的集鴻運鎖定重轉。鎖定重轉由 3 次開始，新金幣可重設次數，填滿 15 格額外獲得 1,000 倍 Grand 固定彩金，此彩金應與整款 2,000 倍上限區分。業界資料列出兩種獎勵模式均可各以 70 倍押注購買，是否提供依實際版本而定，RTP 95.6% 亦為業界資料。本作與 2023 年初代《Gold Gold Gold》不同，移除初代 2,000 倍奪寶即時獎，改以集鴻運重轉為核心。"
+summary: "《Gold Gold Gold Hold and Win》是 Booming Games 於 2026 年 2 月推出的金幣主題老虎機，採 5×3 盤面、25 條固定賠付線，業界資料列為高波動，原廠公布最高 2,000 倍。核心獎勵包含初始 8 次的高賠限定免費旋轉，以及收集 6 枚金幣啟動的集鴻運鎖定重轉。鎖定重轉由 3 次開始，新金幣可重設次數，填滿 15 格額外獲得 1,000 倍 Grand 固定彩金，此彩金應與整款 2,000 倍上限區分。業界資料列出兩種獎勵模式均可各以 70 倍押注購買，是否提供依實際版本而定，回報率 95.6% 亦為業界資料。本作與 2023 年初代《Gold Gold Gold》不同，移除初代 2,000 倍奪寶即時獎，改以集鴻運重轉為核心。"
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "maximum win of 2,000x a bet"
 reels: 5x3
@@ -24,7 +24,7 @@ sources:
   - { label: "Booming Games 官方發布稿（發行日、5×3、25 paylines、2,000× 與功能）", url: https://booming-games.com/news/jxim9en1egtnixcj9s34fnft, checkedAt: 2026-09-03 }
   - { label: "Booming Games 官方發布圖（未裁切、未加字）", url: https://strapi-dev.booming-games.com/PR_2_1200x800_Gold_Gold_Gold_Hold_and_Win_8f424aaa39.png, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://operator.play.booming-games.com/promotion/play/67d9503160b217f36e5855de/desktop/website/en","accessType":"direct-demo","presentation":"external"}
-lastVerifiedAt: 2026-09-03
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 95.6
 rtpSourceType: "industry"

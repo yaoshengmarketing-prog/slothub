@@ -36,7 +36,7 @@ sources:
   - { label: RSG 官方《戰神呂布》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_121.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《戰神呂布》作品圖, url: https://www.rsg-games.com/assets/images/games/121/slot-LegendofLuBu-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=121", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-29
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.19
 rtpSourceType: "industry"

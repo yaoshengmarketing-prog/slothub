@@ -60,7 +60,7 @@ for (const slug of slugs) {
     assert.equal(game.gameId, 'divinemegaways00');
     assert.equal(game.sources.filter(isMegawaysRegistry).length, 1, 'Megaways must have one exact dated registry source');
   }
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'gold-gold-gold-hold-and-win' ? '2026-12-31' : '2026-09-03');
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 25_000, `${slug}: image asset is unexpectedly small`);
   const built = readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');

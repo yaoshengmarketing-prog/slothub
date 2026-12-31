@@ -8,7 +8,7 @@ provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "主遊戲出現 4、5 或 6 個奪寶符號，分別觸發 15、20 或 25 次免費旋轉；期間再出現 3 個以上奪寶符號可追加 5 次，落下的幸運幣倍數持續累積至總倍數，直到回合結束。4、5、6 個符號對應的初始場次參考業界資料；至少 4 個觸發、至少 3 個再觸發並追加 5 次為原廠確認規則。"
-summary: "《幸運幣大亨》以愛爾蘭精靈與彩虹金幣為主題，採 6×5 隨處支付盤面，任意位置至少 8 個相同符號即可得分並連鎖消除，另有彩虹百搭符號。特殊幸運幣帶有 2～1,000 倍乘數，同時出現多顆時先相加，再乘上該輪得分；1,000 倍是單顆硬幣上限，並非業界資料所列整款 20,000 倍上限。奪寶符號可觸發 15、20 或 25 次免費旋轉，期間幸運幣倍數持續累積至總乘數，不會逐轉歸零。業界資料列出 100 倍一般購買與 500 倍超級購買，超級模式的倍數至少為 10 倍，是否開放依實際版本而定。RTP 可見 95.64% 與 94.77% 版本，核對規則時亦應區分續作《幸運幣大亨2》及同系列集鴻運衍生作。"
+summary: "《幸運幣大亨》以愛爾蘭精靈與彩虹金幣為主題，採 6×5 隨處支付盤面，任意位置至少 8 個相同符號即可得分並連鎖消除，另有彩虹百搭符號。特殊幸運幣帶有 2～1,000 倍乘數，同時出現多顆時先相加，再乘上該輪得分；1,000 倍是單顆硬幣上限，並非業界資料所列整款 20,000 倍上限。奪寶符號可觸發 15、20 或 25 次免費旋轉，期間幸運幣倍數持續累積至總乘數，不會逐轉歸零。業界資料列出 100 倍一般購買與 500 倍超級購買，超級模式的倍數至少為 10 倍，是否開放依實際版本而定。回報率可見 95.64% 與 94.77% 版本，核對規則時亦應區分續作《幸運幣大亨2》及同系列集鴻運衍生作。"
 reels: "6"
 rows: 5
 bonusFeatures: ["連鎖消除","幸運幣倍數","彩虹百搭","免費旋轉","購買特色"]
@@ -25,7 +25,7 @@ sources:
   - { label: "BNG 官方 Lucky Penny 單款 JSON（目錄來源）", url: "https://bng.games/api/games/lucky_penny", checkedAt: 2026-12-02 }
   - { label: "BNG 官方目錄圖片", url: "https://asia.bng.games/media/public/lucky_penny/lucky_penny_logo_ykaea.png", checkedAt: 2026-12-02 }
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtpSourceType: "industry"
 volatilitySourceType: "industry"
