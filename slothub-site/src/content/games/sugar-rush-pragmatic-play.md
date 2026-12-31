@@ -9,6 +9,7 @@ primaryType: slots
 subtypes: [video-slots, cluster-pays, cascading-reels, bonus-buy]
 summary: Pragmatic Play 官方確認 Sugar Rush 是 7×7 叢集賠付 Slot，至少 5 個相鄰同符號得獎。得獎符號消除後，同一位置再次得獎會累積最高 128 倍位置倍數；3 至 7 個 Scatter 可觸發 10 至 30 次免費旋轉。
 freeGameTrigger: "屏幕上任意位置出現3、4、5、6或7個SCATTER符號，即可分別贏得10、12、15、20或30次免費旋轉。 在回合期間，屏幕上任意位置出現3、4、5、6或7個SCATTER符號， 即可分別額外贏得10、12、15、20或30次免費旋轉。"
+playSummary: "免費旋轉期間，觸發得獎的標記格與格上的倍數會跨轉保留到回合結束；同一格後續再參與得獎時，倍數可從 2 倍往上加倍，最高 128 倍。"
 rtp: 96.50
 reels: "7"
 rows: 7
@@ -24,10 +25,10 @@ status: published
 source: { label: Pragmatic Play 官方 Sugar Rush 單款頁, url: "https://www.pragmaticplay.com/en/games/sugar-rush/", checkedAt: 2026-11-24 }
 sources:
   - { label: "Pragmatic Play 官方中文版 Sugar Rush™ 遊戲頁（極速糖果）", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/sugar-rush/", checkedAt: 2026-11-25 }
-  - { label: Pragmatic Play 官方 Sugar Rush 單款玩法與 Basic Game Info RTP, url: "https://www.pragmaticplay.com/en/games/sugar-rush/", checkedAt: 2026-11-24 }
+  - { label: Pragmatic Play 官方 Sugar Rush 單款玩法與 Basic Game Info RTP, url: "https://www.pragmaticplay.com/en/games/sugar-rush/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方發布稿（7×7、叢集玩法、Buy Feature 與日期）, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-delivers-a-real-treat-in-sugar-rush/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方單款作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/06/Sugar_Rush_EN_339x180.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-24, iframeStatus: not-tested, url: "https://demogamesfree-asia.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sugarrush&websiteUrl=https://demogamesfree.pragmaticplay.net&jurisdiction=99&lang=zh&cur=USD", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-11-24
-updatedAt: 2026-11-25
+updatedAt: 2027-01-01
 ---
