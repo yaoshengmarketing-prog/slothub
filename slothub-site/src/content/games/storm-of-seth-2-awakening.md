@@ -22,7 +22,7 @@ relatedGames: [storm-of-seth]
 provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
-freeGameTrigger: "主遊戲出現 4 個以上 SCATTER 得 15 回合，若其中有黃金 SCATTER 則進入覺醒之力；兩種模式再出現 3 個以上 SCATTER 均可加 5 回合，一般免費遊戲最多 100 回合。"
+freeGameTrigger: "主遊戲出現 4 個以上 SCATTER 得 15 回合，若其中有黃金 SCATTER 則進入覺醒之力；兩種模式再出現 3 個以上 SCATTER 均可加 5 回合，一般免費遊戲最多 100 回合。原廠列出的購買功能為當前投注額的 100 倍，啟動後隨機進入一般免費遊戲或覺醒之力。"
 summary: ATG 戰神賽特正式續作，採 6×5 無賠付線與全盤消除，加入覺醒之力、倍數分裂及鎖定。
 rtp: 96.89
 volatility: high
@@ -46,10 +46,10 @@ source: { label: ATG Games 官方繁中產品頁, url: https://www.atg-games.com
 sources:
   - { label: ATG Games 官方產品頁, url: https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }
   - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
+  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-28 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/storm-of-seth-2-awakening","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-12-14
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2026-12-28
+updatedAt: "2026-12-28"
 ---
 
 <details>
@@ -59,7 +59,7 @@ updatedAt: "2026-12-23"
 
 <details>
 <summary>黃金散佈符號有什麼用途？</summary>
-<p>主遊戲出現 4 個以上散佈符號可觸發免費遊戲，其中有黃金散佈符號便進入覺醒之力，兩種模式起始均為 15 回合。</p>
+<p>主遊戲出現 4 個以上散佈符號可觸發免費遊戲，其中有黃金散佈符號便進入覺醒之力，兩種模式起始均為 15 回合。原廠列出的免費遊戲購買費用為當前投注額的 100 倍，啟動後隨機進入一般免費遊戲或覺醒之力。</p>
 </details>
 
 <details>
