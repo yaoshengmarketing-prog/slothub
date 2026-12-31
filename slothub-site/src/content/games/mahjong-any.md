@@ -4,7 +4,7 @@ originalName: MAHJONG ANY
 displayNameZhHant: 麻將旺旺旺
 aliases: ["MAHJONG ANY","麻将旺旺旺","麻將旺旺旺"]
 provider: fa-chai-gaming
-freeGameTrigger: 出現 3 個 Scatter 可進入免費遊戲，獎勵倍數持續累積而不重設。
+freeGameTrigger: 出現 3 個 Scatter 時，初始免費遊戲為 5 次，獎勵倍數持續累積而不重設。
 primaryType: slots
 subtypes: [video-slots]
 summary: "FA CHAI Gaming《麻將旺旺旺》以麻將為主題，採全盤計獎，金色符號、金元寶與保留倍數共同推進連消。"
@@ -32,6 +32,12 @@ source:
   url: https://fachaigaming.com/en/games/slot/mahjong-any
   checkedAt: 2026-12-14
 sources:
+  - label: FA CHAI Gaming 官方英文發行公告（2026-12-01；初始免費遊戲回合數）
+    url: https://fachaigaming.com/en/news/game/mahjong-any
+    checkedAt: 2026-12-30
+  - label: FA CHAI Gaming 官方中文發行公告（2026-12-01；初始免費遊戲回合數）
+    url: https://fachaigaming.com/zh/news/game/mahjong-any
+    checkedAt: 2026-12-30
   - label: FA CHAI Gaming 官方英文單款頁
     url: https://fachaigaming.com/en/games/slot/mahjong-any
     checkedAt: 2026-12-14
@@ -43,7 +49,7 @@ demo:
   checkedAt: 2026-12-14
   iframeStatus: not-tested
 lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-30
 ---
 
 遊戲商：FA CHAI Gaming
@@ -56,7 +62,7 @@ updatedAt: 2026-12-14
 
 ## 免費遊戲與特色規則
 
-出現 3 個 Scatter 可進入免費遊戲。免費遊戲的第 3、4 輪軸每次旋轉都以 2X 或以上的金色符號開始，獎勵倍數持續累積而不重設。初始回合與再次觸發條件尚未取得；官方發行欄目前仍寫 Coming soon。
+出現 3 個 Scatter 時，初始免費遊戲為 5 次（原廠發行公告）。免費遊戲的第 3、4 輪軸每次旋轉都以 2X 或以上的金色符號開始，獎勵倍數持續累積而不重設。再次觸發條件尚未取得。原廠於 2026 年 12 月 1 日刊登本款遊戲的發行公告；該日期僅為公告日期，遊戲的實際發行日期尚未確認。
 
 ## 麻將旺旺旺遊戲規格
 
@@ -67,7 +73,8 @@ updatedAt: 2026-12-14
 | RTP | 96.5% |
 | 波動度 | 中高（Medium High） |
 | 最高倍數 | 10,000 倍 |
-| 發行日期 | 原廠未公開 |
+| 發行日期 | 尚未確認 |
+| 發行公告日期 | 2026-12-01（原廠發行公告） |
 
 RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
@@ -75,5 +82,7 @@ RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不�
 
 - [官方英文單款頁](https://fachaigaming.com/en/games/slot/mahjong-any)
 - [官方中文單款頁](https://fachaigaming.com/zh/games/slot/mahjong-any)
+- [官方英文發行公告](https://fachaigaming.com/en/news/game/mahjong-any)
+- [官方中文發行公告](https://fachaigaming.com/zh/news/game/mahjong-any)
 
-資料核對日期：2026 年 12 月 14 日。
+原始資料核對日期：2026 年 12 月 14 日；發行公告與初始免費遊戲回合數補充日期：2026 年 12 月 30 日。

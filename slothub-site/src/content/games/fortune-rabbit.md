@@ -30,18 +30,20 @@ winCount: 10
 paylines: 3 Reels, 10 Lines / Winning Bet Lines
 features: [wild]
 bonusFeatures: [Fortune Rabbit Feature, 8 Fortune Spins, "Wild substitutes all symbols except Prize Symbol", "Official EUR bet range: €0.20／€200.00"]
+gameId: "PG SOFT gid: 129 / pgid: 1543462"
 image: { src: /assets/games/fortune-rabbit.png, alt: Fortune Rabbit 金錢兔官方遊戲主圖, sourceUrl: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_ZH.pdf, retrievedAt: 2026-09-03 }
 editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Fortune Rabbit 遊戲頁, url: https://www.pgsoft.com/en/games/129/, checkedAt: 2026-09-03 }
 sources:
+  - { label: "PG SOFT 官方 API 識別資料（2026-10-31 快照：gid 129／pgid 1543462；兩者原欄名保留）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/129/language/1/live/true", checkedAt: 2026-10-31 }
   - { label: PG SOFT 官方 Fortune Rabbit 遊戲頁, url: https://www.pgsoft.com/en/games/129/, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 英文 Game Information, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_EN.pdf, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 中文 Game Information（主圖為第一頁內嵌 1686×1192 PNG；未裁切、未轉檔）, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_ZH.pdf, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 介紹, url: https://www.pgsoft.com/news/153/, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/129/","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2026-09-03
-updatedAt: "2026-12-23"
+updatedAt: 2026-12-30
 ---
 
 <details>

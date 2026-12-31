@@ -8,7 +8,12 @@ relatedGames: []
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: Hacksaw Gaming 原廠《2 Wild 2 Die》為 5×4 賠線老虎機，以 Revolver 百搭機制和兩種獎勵玩法為主；最高獎金為投注額 15,000 倍。
+summary: Hacksaw Gaming 原廠《2 Wild 2 Die》為 5×4 賠線老虎機，以 Revolver 百搭機制和兩種獎勵玩法為主；最高獎金為投注額 15,000 倍。 原廠遊戲目錄同一 Game ID 的波動度指標為 5／5；原廠月報記載於 2024 年 1 月發行。
+volatility: very-high
+volatilityOriginal: "5 / 5"
+volatilityNormalized: very-high
+volatilitySourceType: official
+releasePeriod: "2024-01"
 maxWinMultiplier: 15000
 maxWinLabelOriginal: "15,000 times your bet"
 reels: 5x4
@@ -19,7 +24,11 @@ image: { src: /assets/games/2-wild-2-die-hacksaw-gaming.png, alt: Hacksaw Gaming
 editorialFeatured: false
 status: published
 source: { label: Hacksaw Gaming 官方 2 Wild 2 Die 單款頁, url: "https://www.hacksawgaming.com/games/2-wild-2-die", checkedAt: 2026-11-30 }
+sources:
+  - { label: Hacksaw Gaming 官方 2 Wild 2 Die 單款頁, url: "https://www.hacksawgaming.com/games/2-wild-2-die", checkedAt: 2026-11-30 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄（Game ID 1400，波動度圖示白 5／灰 0）", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-12-30 }
+  - { label: "Hacksaw Gaming 2024 年 1 月發行月報（文章於 2024-02-15 發布）", url: "https://www.hacksawgaming.com/news/january-game-release-roundup", checkedAt: 2026-12-30 }
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-30
 ---
