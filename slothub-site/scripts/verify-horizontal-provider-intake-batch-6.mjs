@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-17', `${gameSlug}: verification date mismatch`);
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), gameSlug === 'spinions-game-day' ? '2026-12-30' : '2026-09-17', `${gameSlug}: verification date mismatch`);
   assert.ok(game.sources.length >= 2, `${gameSlug}: source and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -49,7 +49,15 @@ assert.equal(flaming.jackpotType, 'multiple');
 
 const spinions = (await readEntry('games', 'spinions-game-day')).data;
 assert.equal(spinions.rtp, undefined, 'RTP models must not be promoted to one primary value');
-assert.deepEqual(spinions.rtpVariants, [96, 94, 87]);
+assert.deepEqual(spinions.rtpVariants, [96.07, 94.19, 87.15], 'Use exact official PDF values for the three configurations');
+assert.equal(spinions.volatilityOriginal, '3.5（1–5；96%／94% 模型）／2.5（1–5；87% 模型）');
+assert.equal(spinions.volatilityNormalized, undefined, 'Different configurations must not imply a single normalized volatility');
+assert.equal(spinions.maxWinMultiplier, undefined, 'Observed simulation maxima must not become a theoretical cap');
+assert.match(spinions.summary, /96%、94%、87% 三種 RTP 模型/);
+assert.match(spinions.summary, /spinionsgameday 為 96\.07%／波動度 3\.5（1–5）；spinionsgameday94 為 94\.19%／3\.5；spinionsgameday87 為 87\.15%／2\.5/);
+assert.match(spinions.summary, /原廠單款頁標示 10 條賠線，三版技術文件均標示 25 條，兩種來源的差異尚未取得明確解釋/);
+const spinionsPdf = 'https://clientarea.quickspin.com/wp-content/uploads/2022/08/Spinions_Game_Day_Game_Sheet_96_94_87.pdf';
+assert.deepEqual(spinions.sources.filter(({ url }) => url.startsWith(spinionsPdf)).map(({ url }) => url), [1, 2, 3].map(page => `${spinionsPdf}#page=${page}`));
 assert.equal(spinions.winCount, 10);
 assert.equal(spinions.bonusBuy, true);
 
