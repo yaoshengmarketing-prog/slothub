@@ -922,20 +922,74 @@
     {
       "queueId": "Q04702",
       "queueTitle": "百家樂",
-      "match": "unresolved"
+      "match": "out-of-scope",
+      "officialType": "Table Games"
     },
     {
       "queueId": "Q04703",
       "queueTitle": "深海歷險",
-      "match": "unresolved"
+      "match": "out-of-scope",
+      "officialType": "Fishing Games"
     },
     {
       "queueId": "Q04731",
       "queueTitle": "越式魚蝦蟹",
-      "match": "unresolved"
+      "match": "out-of-scope",
+      "officialType": "Table Games"
     }
   ],
   "games": [
+    {
+      "queueIds": [
+        "Q04702"
+      ],
+      "officialName": "Baccarat",
+      "officialPageUrl": "https://www.simpleplay.com/Table/Baccarat?lang=zh-CN",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "百家樂"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "SimplePlay 官方單款頁回 HTTP 200，簡中標題與列名相符，原廠歸類為 Table Games。"
+    },
+    {
+      "queueIds": [
+        "Q04703"
+      ],
+      "officialName": "Lustrous Ocean",
+      "officialPageUrl": "https://www.simpleplay.com/Fishing/Lustrous-Ocean?lang=zh-CN",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "深海歷險"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "SimplePlay 官方單款頁回 HTTP 200，簡中標題與列名相符，原廠歸類為 Fishing Games。"
+    },
+    {
+      "queueIds": [
+        "Q04731"
+      ],
+      "officialName": "Vietnamese Fish Prawn Crab",
+      "officialPageUrl": "https://demo.simpleplay.com/Table/Vietnamese-Fish-Prawn-Crab?lang=zh-CN",
+      "officialImageUrl": null,
+      "rtp": null,
+      "volatility": null,
+      "maxWin": null,
+      "demoUrl": null,
+      "zhNames": [
+        "越式魚蝦蟹"
+      ],
+      "matchConfidence": "high",
+      "matchNote": "SimplePlay 官方單款頁回 HTTP 200，簡中標題與列名相符，原廠歸類為 Table Games。"
+    },
     {
       "queueIds": [
         "Q02746"
@@ -2784,5 +2838,5 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "skipNote": "Q02865–Q02867 連續三款由 SimplePlay 歸類桌遊，這輪於 Q02867 後換家。"
+  "skipNote": "Q02865–Q02867 連續三款由 SimplePlay 歸類桌遊，這輪於 Q02867 後換家。 2026-12-29 回查 Q04702、Q04703、Q04731：原廠分類為桌遊或捕魚遊戲，連續三筆確認超出範圍。"
 }
