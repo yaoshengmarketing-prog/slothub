@@ -13,9 +13,10 @@ volatilitySourceType: "official"
 maxWinMultiplier: 10771
 metricOrigin:
   maxWin: official
+releaseDate: "2024-01-18"
 source: {"label": "Kalamba Games 官方單款與玩法頁", "url": "https://kalambagames.com/ninjaz-vs-narcos/", "checkedAt": "2026-12-19"}
 image: {"src": "/assets/games/ninjaz-vs-narcos-kalamba-games.jpg", "alt": "Ninjaz vs Narcos 原廠作品圖", "sourceUrl": "https://kalambagames.com/wp-content/uploads/2024/01/ninjas-vs-narcos-product-thumbnail.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-30"
+updatedAt: "2026-12-30"
 ---
