@@ -19,8 +19,6 @@ paylines: "243–7,776 Ways（動態）"
 source: {"label": "Peter & Sons 原廠單款與玩法頁", "url": "https://peterandsonsgames.com/games/xibalba", "checkedAt": "2026-12-21"}
 sources:
   - {"label":"Peter & Sons 原廠單款與玩法頁","url":"https://peterandsonsgames.com/games/xibalba","checkedAt":"2026-12-30"}
-  - {"label":"Peter & Sons Xibalba 原廠技術文件第 1 頁（243 至 7,776 路、5×3 至 5×6）","url":"https://peterandsonsgames.com/wp-content/uploads/2023/10/Xibalba_96_gameSheet.pdf#page=1","checkedAt":"2026-12-30"}
-  - {"label":"Peter & Sons Xibalba 原廠技術文件第 5–6 頁（版本 1.2.1、RTP 與波動度）","url":"https://peterandsonsgames.com/wp-content/uploads/2023/10/Xibalba_96_gameSheet.pdf#page=5","checkedAt":"2026-12-30"}
 image: {"src": "/assets/games/xibalba-peter-and-sons.jpg", "alt": "Xibalba 原廠作品圖", "sourceUrl": "https://res.cloudinary.com/dvdvr52pj/image/upload/pas-media/Xibalba_background-jpg.jpg", "retrievedAt": "2026-12-21"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-21"}
 lastVerifiedAt: "2026-12-21"

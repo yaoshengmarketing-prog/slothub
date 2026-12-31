@@ -19,7 +19,6 @@ paylines: "最多 117,649 Ways（動態，技術文件）"
 source: {"label": "Peter & Sons 原廠單款與玩法頁", "url": "https://peterandsonsgames.com/games/evil-devil", "checkedAt": "2026-12-21"}
 sources:
   - {"label":"Peter & Sons 原廠單款與玩法頁","url":"https://peterandsonsgames.com/games/evil-devil","checkedAt":"2026-12-30"}
-  - {"label":"Peter & Sons Evil Devil 原廠技術文件第 4 頁（版本 1.0.16、動態 117,649 路上限）","url":"https://peterandsonsgames.com/wp-content/uploads/2024/08/Evil-Devil_96_gameSheet.pdf#page=4","checkedAt":"2026-12-30"}
 image: {"src": "/assets/games/evil-devil-peter-and-sons.jpg", "alt": "Evil Devil 原廠作品圖", "sourceUrl": "https://res.cloudinary.com/dvdvr52pj/image/upload/pas-media/evildevil_Background-jpg.jpg", "retrievedAt": "2026-12-21"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-21"}
 lastVerifiedAt: "2026-12-21"

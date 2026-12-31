@@ -20,8 +20,6 @@ paylines: "729 基礎 Ways；符號分裂可增加路數"
 source: {"label": "Peter & Sons 原廠單款與玩法頁", "url": "https://peterandsonsgames.com/games/hammer-of-gods", "checkedAt": "2026-12-19"}
 sources:
   - {"label":"Peter & Sons 原廠單款與玩法頁","url":"https://peterandsonsgames.com/games/hammer-of-gods","checkedAt":"2026-12-30"}
-  - {"label":"Peter & Sons Hammer of Gods 原廠技術文件第 3 頁（6×3、729 基礎路數）","url":"https://peterandsonsgames.com/wp-content/uploads/2023/10/Hammer-of-Gods_96_gameSheet.pdf#page=3","checkedAt":"2026-12-30"}
-  - {"label":"Peter & Sons Hammer of Gods 原廠技術文件第 5 頁（版本 1.1.2、RTP 與波動度）","url":"https://peterandsonsgames.com/wp-content/uploads/2023/10/Hammer-of-Gods_96_gameSheet.pdf#page=5","checkedAt":"2026-12-30"}
 image: {"src": "/assets/games/hammer-of-gods-peter-and-sons.jpg", "alt": "Hammer of Gods 原廠作品圖", "sourceUrl": "https://res.cloudinary.com/dvdvr52pj/image/upload/pas-media/hammer-of-gods_background-jpg.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
 lastVerifiedAt: "2026-12-19"
