@@ -32,11 +32,20 @@ assert.equal(megaways.volatilityOriginal, undefined, 'missing official volatilit
 for (const slug of ['gold-gold-gold-hold-and-win', 'ultra-buffalo-hold-and-win']) {
   const game = entries[slug].data;
   assert.equal(game.provider, 'booming-games');
-  assert.equal(game.rtp, undefined, `${slug}: missing RTP must stay unknown`);
-  assert.equal(game.volatilityOriginal, undefined, `${slug}: missing volatility must stay unknown`);
   assert.ok(game.features.includes('hold-and-spin'));
   assert.ok(game.features.includes('respins'));
 }
+
+const gold = entries['gold-gold-gold-hold-and-win'].data;
+assert.equal(gold.rtp, 95.6);
+assert.equal(gold.rtpSourceType, 'industry');
+assert.equal(gold.volatilityNormalized, 'high');
+assert.equal(gold.volatilityOriginal, 'High');
+assert.equal(gold.volatilitySourceType, 'industry');
+
+const buffalo = entries['ultra-buffalo-hold-and-win'].data;
+assert.equal(buffalo.rtp, undefined, 'ultra-buffalo-hold-and-win: missing RTP must stay unknown');
+assert.equal(buffalo.volatilityOriginal, undefined, 'ultra-buffalo-hold-and-win: missing volatility must stay unknown');
 
 for (const slug of slugs) {
   const game = entries[slug].data;
