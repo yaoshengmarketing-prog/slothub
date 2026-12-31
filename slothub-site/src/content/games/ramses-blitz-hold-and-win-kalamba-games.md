@@ -13,9 +13,14 @@ volatilitySourceType: "official"
 maxWinMultiplier: 10645
 metricOrigin:
   maxWin: official
+releaseDate: "2024-05-16"
+reels: "6×4"
+rows: 4
+winMechanism: "paylines"
+winCount: 25
 source: {"label": "Kalamba Games 官方單款與玩法頁", "url": "https://kalambagames.com/ramses-blitz-hold-and-win/", "checkedAt": "2026-12-19"}
 image: {"src": "/assets/games/ramses-blitz-hold-and-win-kalamba-games.jpg", "alt": "Ramses Blitz Hold and Win 原廠作品圖", "sourceUrl": "https://kalambagames.com/wp-content/uploads/2024/05/ramses-blitz-hw-1200x630-1.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-30"
+updatedAt: "2026-12-30"
 ---

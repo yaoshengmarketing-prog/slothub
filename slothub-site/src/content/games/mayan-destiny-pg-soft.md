@@ -23,7 +23,8 @@ sources:
   - { label: "PG SOFT 官方 Mayan Destiny 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/190/", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Mayan Destiny 遊戲資訊 PDF（賠線與玩法）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Mayan_Destiny_Gameinformation_EN.pdf", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Mayan Destiny 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/27b785eb-2713-48f6-95ec-c12149a63f89.png", checkedAt: 2026-10-31 }
+  - { label: "PG SOFT 官方 Mayan Destiny 發表公告（原廠公告日期 2026-03-17）", url: "https://www.pgsoft.com/news/237/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
 lastVerifiedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-29
 ---

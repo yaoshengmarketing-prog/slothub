@@ -102,7 +102,7 @@ for (const slug of ['storm-of-seth-2-awakening', 'sun-wu-kong']) {
     requireText(explore, [`href="/guide/${guide}/" data-guide-slug="${guide}" data-guide-placement="v2-explore"`], `${slug} Explore`);
   }
 }
-if (representativePages['legacy-of-dead'].includes('data-guide-placement="core-max-win"')) failures.push('Legacy of Dead: missing Max Win rendered a Guide CTA');
+requireText(representativePages['legacy-of-dead'], ['data-guide-placement="core-max-win"'], 'Legacy of Dead Max Win Guide CTA');
 
 if (failures.length) {
   console.error(failures.map((failure) => `FAIL: ${failure}`).join('\n'));

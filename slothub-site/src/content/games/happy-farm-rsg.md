@@ -18,14 +18,14 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "以農場、蔬果與雞蛋為主題，採隨處支付，免費遊戲有雞蛋倍數符號。"
-playSummary: "開心農場按盤面上的同款符號數量判定贏分。達到雲朵雞的觸發條件後，可在免費遊戲中看到雞蛋倍數符號。"
-freeGameTrigger: "盤面任意出現 4、5 或 6 個雲朵雞免費遊戲符號，觸發 10 場免費遊戲。"
+summary: "《開心農場》以農場蔬果與雞蛋為主題，採 6×5 隨處支付，任意位置有 8 個以上同款符號即可得分，消除後補落新符號。雲朵雞可觸發 10 場免費遊戲，期間雞蛋提供 2～100 倍加乘，當轉連消結束後先加總倍數，再乘上該轉得分。單顆雞蛋的 100 倍上限與整款最高 39,000 倍是不同數值，倍數是否跨場累積請以遊戲內規則為準。業界資料列有以 100 倍押注購買免費遊戲的功能。"
+playSummary: "6×5 盤面任意出現 8 個以上同款符號即可得分並消除補落。雲朵雞觸發免費遊戲後，2～100 倍的雞蛋倍數在當轉連消結束時先加總，再乘該轉得分；跨場累積方式請以遊戲內規則為準。單顆雞蛋上限為 100 倍，整款最高獎勵為 39,000 倍。"
+freeGameTrigger: "盤面任意出現 4、5 或 6 個雲朵雞免費遊戲符號觸發 10 場免費遊戲（4/5/6 個並分別直接賠付總投注 3/5/100 倍）；免費遊戲中再出現 3～6 個雲朵雞可加 5 場，累計上限 100 場；雞蛋倍數為 2～100 倍，當轉連消結束後先加總再乘該轉得分（部分外部資料對是否跨場累積說法不一，請以遊戲內規則為準）。"
 winMechanism: pay-anywhere
 paylines: 隨處支付
 maxWinMultiplier: 39000
 maxWinLabelOriginal: "最大倍數 39000X"
-features: [free-spins, multiplier]
+features: [free-spins, multiplier, bonus-buy, cascading]
 bonusFeatures: ["雲朵雞免費遊戲", "雞蛋倍數符號"]
 releaseDate: 2022-03-23
 gameId: "111"
@@ -37,8 +37,8 @@ sources:
   - { label: RSG 官方《開心農場》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_111.html, checkedAt: 2026-11-29 }
   - { label: RSG 官方《開心農場》作品圖, url: https://www.rsg-games.com/assets/images/games/111/slot-HappyFarm-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=111", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-11-29
-updatedAt: "2026-12-19"
+lastVerifiedAt: 2026-12-31
+updatedAt: "2026-12-31"
 seoTitle: "開心農場老虎機試玩｜RSG 免費遊戲與雲朵雞玩法｜Slot Hub"
 seoDescription: "RSG 開心農場試玩介紹，整理隨處支付、雲朵雞免費遊戲和雞蛋倍數，附原廠盤面與規則截圖。"
 rtp: 96.25
@@ -46,9 +46,14 @@ rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
   volatility: industry
+  maxWin: official
 volatilityNormalized: "medium"
 volatilitySourceType: "industry"
 v2Explore: {"games": ["legend-of-lu-bu-rsg", "thunder-hammer-rsg"], "guides": ["slot-multiplier-explained"]}
+reels: "6"
+bonusBuy: true
+rows: 5
+volatilityOriginal: "中（3/5）"
 ---
 
 <details>
