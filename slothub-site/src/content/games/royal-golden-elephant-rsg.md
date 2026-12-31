@@ -11,17 +11,17 @@ screenshots:
   - {"src": "/assets/games/screens/royal-golden-elephant-rsg-main.webp", "alt": "皇家金象：象神、金框牌、蓮花奪寶與轉輪上方乘數", "caption": "象神、金框牌、蓮花奪寶與轉輪上方乘數", "width": 604, "height": 1072}
   - {"src": "/assets/games/screens/royal-golden-elephant-rsg-rules-1.webp", "alt": "皇家金象：蓮花奪寶與一般符號的賠付表", "caption": "蓮花奪寶與一般符號的賠付表", "width": 1200, "height": 670}
   - {"src": "/assets/games/screens/royal-golden-elephant-rsg-rules-2.webp", "alt": "皇家金象：主遊戲、免費遊戲的乘數與蓮花再觸發規則", "caption": "主遊戲、免費遊戲的乘數與蓮花再觸發規則", "width": 1200, "height": 670}
-freeGameTrigger: "任意出現 3 個免費遊戲符號，觸發 10 場免費遊戲；每多 1 個符號增加 2 場。免費遊戲期間可再次觸發，最多 200 場；首輪贏分乘數從 8 倍起遞增，最高 1024 倍。"
+freeGameTrigger: "任意出現 3 個粉紅蓮花免費遊戲符號觸發 10 場免費遊戲，每多 1 個再加 2 場，可再觸發累計上限 200 場；免費遊戲每場連消乘數直接從 8 倍起跳並隨連消翻倍至最高 1,024 倍（無連線仍為 0 分；場次與 200 場上限參考業界規則資料）。"
 name: 皇家金象
 displayNameZhHant: 皇家金象
 originalName: "Royal Ganesha"
-aliases: []
+aliases: ["Royal Ganesha"]
 relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "泰式神殿與象神題材，金框符號消除後可轉為百搭，免費遊戲的連鎖乘數有較高起點。"
-features: [cascading, wild, multiplier, free-spins]
+summary: "《皇家金象》以泰式神殿與象神寶藏為主題，採 6 軸不等高盤面（3-4-5-5-4-3），共 3,600 路，連續同款符號成獎後消除補落。第 3、4 軸金框符號須參與中獎消除，才會轉為象神百搭；主遊戲連消乘數由 1 倍起，每次連消翻倍，最高至 1,024 倍。蓮花符號可觸發免費遊戲，每場連消改從 8 倍起跳，但 1,024 倍僅是連消乘數上限，整款單局仍封頂於原廠公布的 5,000 倍，觸頂即結束。業界資料列有 75 倍押注購買免費遊戲，沒有形成贏分時仍為 0 分。"
+features: [cascading, wild, multiplier, free-spins, bonus-buy]
 maxWinMultiplier: 5000
 maxWinLabelOriginal: "最大倍數 5000X"
 gameId: "137"
@@ -37,11 +37,22 @@ sources:
   - { label: RSG 官方《皇家金象》作品圖, url: https://www.rsg-games.com/assets/images/games/137/slot-RoyalGanesha-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: {"status": "available", "checkedAt": "2026-12-19", "iframeStatus": "not-tested", "url": "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=137", "accessType": "direct-demo", "presentation": "external"}
 lastVerifiedAt: 2026-11-29
-updatedAt: "2026-12-30"
-rtpSourceType: "unpublished"
-volatilitySourceType: "unpublished"
+updatedAt: "2026-12-31"
+rtpSourceType: "industry"
+volatilitySourceType: "industry"
 paylines: "3,600 路"
-releaseDate: "2026-09-23"
+releaseDate: 2026-09-23
+reels: "6"
+bonusBuy: true
+rtp: 96.16
+volatilityNormalized: "high"
+volatilityOriginal: "高（4/5）"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+  maxWin: official
+winMechanism: ways-to-win
+winCount: 3600
 ---
 
 <details>
