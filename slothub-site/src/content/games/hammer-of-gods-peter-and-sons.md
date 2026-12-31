@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠技術文件列出 6×3 盤面及 729 基礎路數。特定標記位置出現的符號會分裂，收集到的特別百搭可在重轉時回到盤面。"
+summary: "原廠技術文件列出 6×3 盤面及 729 基礎路數。特定標記位置出現的符號會分裂，收集到的特別百搭可在重轉時回到盤面。原廠頁規格表另列 243 路，正文與技術文件 v1.1.2 同列 729 基礎路；文件 RTP 95.9%、高波動，現行頁則為 95.91%、極高波動，未確認為同一設定。"
 releaseDate: "2023-10-12"
 rtp: 95.91
 rtpSourceType: "official"

@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠玩法說明列出 6 個轉軸，每軸可有 2 至 7 個符號；原廠技術文件列最多 117,649 路。功能包含免費旋轉、倍數和重轉。"
+summary: "原廠玩法說明列出 6 個轉軸，每軸可有 2 至 7 個符號；原廠技術文件列最多 117,649 路。功能包含免費旋轉、倍數和重轉。原廠頁規格表另列 243 路，與同頁正文及技術文件 v1.0.16 的動態上限不同。"
 releaseDate: "2024-09-15"
 rtp: 96.09
 rtpSourceType: "official"

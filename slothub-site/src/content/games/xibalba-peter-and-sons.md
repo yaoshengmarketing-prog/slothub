@@ -6,7 +6,7 @@ provider: "peter-and-sons"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "原廠規格為 5×3 起始盤面，最多擴展至 5×6，採 243 至 7,776 路動態組合計獎。得獎符號消除後，盤面可以繼續形成新組合。"
+summary: "原廠規格為 5×3 起始盤面，最多擴展至 5×6，採 243 至 7,776 路動態組合計獎。得獎符號消除後，盤面可以繼續形成新組合。現行原廠頁 RTP 為 95.84%，技術文件 v1.2.1 為 95.9%，未確認兩者為同一數學設定。"
 releaseDate: "2023-10-15"
 rtp: 95.84
 rtpSourceType: "official"
