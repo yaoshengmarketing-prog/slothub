@@ -41,7 +41,13 @@ for (const slug of ['rise-of-olympus', 'moon-princess-100']) {
 for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
-  assert.ok(game.sources.every((source) => /hacksawgaming\.com|playngo\.com|wixstatic\.com/.test(source.url)), `${slug}: non-first-party source`);
+  const moonPrincess100IdSource = 'https://released.playngonetwork.com/games/getgamebygid/moonprincess100';
+  assert.ok(game.sources.every((source) => /hacksawgaming\.com|playngo\.com|wixstatic\.com/.test(source.url) ||
+    (slug === 'moon-princess-100' && source.url === moonPrincess100IdSource)), `${slug}: non-first-party source`);
+  if (slug === 'moon-princess-100') {
+    assert.equal(game.gameId, '603');
+    assert.ok(game.sources.some((source) => source.url === moonPrincess100IdSource), 'Moon Princess 100: missing official ID API evidence');
+  }
   assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 25_000, `${slug}: image asset is unexpectedly small`);

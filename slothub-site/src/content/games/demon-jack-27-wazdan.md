@@ -12,11 +12,17 @@ rtp: 96.09
 rtpSourceType: "official"
 volatilityOriginal: "High"
 volatilitySourceType: "official"
+reels: "3"
+winMechanism: paylines
+winCount: 27
+paylines: "27 paylines"
 source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/demon-jack-27", "checkedAt": "2026-12-19"}
+sources:
+  - {"label":"Wazdan 官方單款頁（Reels / Lines：3 軸、27 條賠線）","url":"https://wazdan.com/games/demon-jack-27","checkedAt":"2026-12-30"}
 image: {"src": "/assets/games/demon-jack-27-wazdan.webp", "alt": "Demon Jack 27 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/DemonJack27_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
 lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-30"
 releaseDate: "2016-02-11"
 maxWinMultiplier: 1104
 ---

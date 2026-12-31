@@ -7,11 +7,11 @@ relatedGames: []
 provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "主遊戲出現 4 個天宮聖女 Scatter 時觸發免費旋轉。免費旋轉期間再出現 3 個 Scatter 可增加 5 次，落下的倍數會持續累積至回合結束。"
-summary: "BNG 目錄中英文頁顯示《天宮聖女》（Lady Fortune）為老虎機。Scatter Pays 與連鎖消除；乘數最高 500 倍，免費旋轉中累積。"
-reels: 6x5
+freeGameTrigger: "主遊戲出現 4、5 或 6 個天宮聖女奪寶符號，分別觸發 15、20 或 25 次免費旋轉。免費旋轉期間落下的倍數會加入累積總倍數，不會逐轉歸零；再出現 3 個以上奪寶符號可追加 5 次，初始場次細項參考業界資料。"
+summary: "《天宮聖女》以東方仙女宮殿為背景，採 6×5 隨處支付盤面，任意位置至少 8 個相同符號即可得分並連鎖消除，各軸皆可出現百搭符號。隨機乘數為 5～500 倍，其中 500 倍是單顆倍數上限，並非業界資料所列整款 10,000 倍上限。奪寶符號可觸發 15、20 或 25 次免費旋轉，期間落下的倍數持續加入累積總乘數，不會逐轉歸零。業界資料列出增加 25% 押注的雙倍機會加注，以及 100、200、300 倍購買選項，分別對應 15、20、25 次免費旋轉，是否開放依地區版本而定。回報率可見 95.72% 與 95.60% 兩種版本，實際設定應以遊戲內說明為準。"
+reels: "6"
 rows: 5
-bonusFeatures: ["Scatter Pays", "Collapsing Symbols", "Multiplier Symbols", "Free Spins", "Bonus Buy"]
+bonusFeatures: ["隨處支付","連鎖消除","倍數符號","免費旋轉","購買特色"]
 image: { src: /assets/games/bng-lady-fortune.png, alt: "Lady Fortune BNG 官方目錄圖片", sourceUrl: "https://asia.bng.games/media/public/lady_fortune/lady_fortune_logo_fkcoi.png", retrievedAt: 2026-12-02 }
 editorialFeatured: false
 status: published
@@ -24,8 +24,18 @@ sources:
   - { label: "BNG 官方 Lady Fortune 單款 JSON（目錄來源）", url: "https://bng.games/api/games/lady_fortune", checkedAt: 2026-12-28 }
   - { label: "BNG 官方目錄圖片", url: "https://asia.bng.games/media/public/lady_fortune/lady_fortune_logo_fkcoi.png", checkedAt: 2026-12-02 }
 demo: { status: not-verified, checkedAt: 2026-11-30, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-28
-updatedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
+updatedAt: "2026-12-31"
+rtpSourceType: "industry"
+volatilitySourceType: "industry"
+metricOrigin: {"rtp":"industry","volatility":"industry","maxWin":"industry"}
+winMechanism: "pay-anywhere"
+bonusBuy: true
+rtp: 95.72
+rtpVariants: [95.72,95.6]
+maxWinMultiplier: 10000
+volatilityNormalized: "high"
+volatilityOriginal: "高（High）"
 ---
 
 ## 來源與開發者
