@@ -34,6 +34,11 @@ assert.equal(fortune.winMechanism, 'paylines');
 assert.equal(fortune.winCount, 10);
 assert.deepEqual(fortune.features, ['wild']);
 assert.ok(!fortune.features.includes('free-spins'), 'Fortune Spins must not be inferred as Free Spins');
+assert.equal(fortune.gameId, 'PG SOFT gid: 129 / pgid: 1543462');
+const fortuneIdentifierSource = 'https://api.pgsoft.com/Game/GetGameDetails/game/129/language/1/live/true';
+const fortuneIdentifierSources = fortune.sources.filter((source) => source.url === fortuneIdentifierSource);
+assert.equal(fortuneIdentifierSources.length, 1, 'Fortune Rabbit should preserve exactly one official ID evidence source');
+assert.match(fortuneIdentifierSources[0].label, /gid 129／pgid 1543462/);
 
 const dead = entries['dead-or-alive-2'].data;
 assert.equal(dead.provider, 'netent');
@@ -82,8 +87,11 @@ for (const slug of gameSlugs) {
   for (const source of game.sources) {
     const isDeadOrAlive2PressRelease = slug === 'dead-or-alive-2' && source.url ===
       'https://www.netent.com/en/wp-content/uploads/sites/2/2019/04/netent-netent-heads-back-to-the-wild-west-with-dead-or-alive-2-the-sequel-to-one-its-most-iconic-games-190424.pdf';
-    // The later volatility evidence was checked separately from the original intake.
-    assert.equal(String(source.checkedAt).slice(0, 10), isDeadOrAlive2PressRelease ? '2026-12-10' : '2026-09-03', `${slug}: unexpected source date`);
+    const isFortuneRabbitIdentifierSource = slug === 'fortune-rabbit' && source.url === fortuneIdentifierSource;
+    // Later evidence is recorded on its own source date; keep all original intake dates pinned.
+    const expectedDate = isDeadOrAlive2PressRelease ? '2026-12-10'
+      : isFortuneRabbitIdentifierSource ? '2026-10-31' : '2026-09-03';
+    assert.equal(String(source.checkedAt).slice(0, 10), expectedDate, `${slug}: unexpected source date`);
   }
   assert.ok(game.sources.every((source) => /pgsoft\.com|netent\.com|nolimitcity\.com|relax-gaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }
