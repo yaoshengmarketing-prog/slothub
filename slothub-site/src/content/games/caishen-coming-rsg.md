@@ -18,15 +18,15 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
-summary: "固定線消除玩法，依消除次數決定免費遊戲場次，再累積消除解鎖百搭與倍數。"
-freeGameTrigger: "累計消除達 5、6、7 或至少 8 次，依序觸發 5、6、7 或 8 場免費遊戲。"
+summary: "《有請財神》以財神招財為主題，採 5×3 盤面、20 條固定賠付線，沿線成獎後連鎖消除，業界評級為低波動，原廠最高獎勵為 4,000 倍。主遊戲可隨機觸發「喜從天降」神秘寶箱，同一轉連消達 5 次起則開啟免費遊戲。免費遊戲跨場累積消除進度，依序將 J、Q、K、A 納入百搭，並提升得分倍數。本作無購買免費遊戲功能，與同廠《聚寶財神》及他廠同名作品各有不同規則。"
+freeGameTrigger: "同一轉連續消除 5、6、7 或 8 次以上，分別獲得 5、6、7 或 8 場免費遊戲；免費遊戲期間消除次數跨場累積，達 3 次時 J 轉百搭並套用 2 倍、6 次時 J/Q 轉百搭並套用 4 倍、9 次時 J/Q/K 轉百搭並套用 6 倍、12 次以上時 J/Q/K/A 全轉百搭並套用 8 倍（場次與階梯細項參考業界規則資料，原廠未明載可否再觸發）。"
 maxWinMultiplier: 4000
 maxWinLabelOriginal: "最大倍數 4000X"
 winMechanism: paylines
 winCount: 20
 paylines: "20 線"
 features: [free-spins, wild, multiplier, cascading]
-bonusFeatures: ["依消除次數啟動免費遊戲", "免費遊戲累積倍數", "指定符號轉為 Wild"]
+bonusFeatures: ["依消除次數啟動免費遊戲", "免費遊戲累積倍數", "指定符號轉為百搭"]
 gameId: "120"
 image: { src: /assets/games/caishen-coming-rsg.webp, alt: RSG 官方《有請財神》作品圖, sourceUrl: https://www.rsg-games.com/assets/images/games/120/slot-CaishenComing-rsg-detail-banner-desktop-bg.webp, retrievedAt: 2026-10-28 }
 editorialFeatured: false
@@ -36,16 +36,21 @@ sources:
   - { label: RSG 官方《有請財神》單款頁（身份、類型、20 線、最高倍數、發行時間與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_120.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《有請財神》作品圖, url: https://www.rsg-games.com/assets/images/games/120/slot-CaishenComing-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=120", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
-updatedAt: "2026-12-19"
+lastVerifiedAt: 2026-12-31
+updatedAt: "2026-12-31"
 rtp: 96.13
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
   volatility: industry
-volatilityNormalized: "medium"
+  maxWin: official
+volatilityNormalized: "low"
 volatilitySourceType: "industry"
 releasePeriod: "2024-01"
+reels: "5"
+bonusBuy: false
+rows: 3
+volatilityOriginal: "低（1/5）"
 ---
 
 <details>

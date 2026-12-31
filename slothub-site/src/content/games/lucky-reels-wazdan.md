@@ -13,11 +13,17 @@ rtp: 96.6
 rtpSourceType: "official"
 volatilityOriginal: "Low"
 volatilitySourceType: "official"
+reels: "6"
+winMechanism: paylines
+winCount: 20
+paylines: "20 paylines"
 source: {"label": "Wazdan 官方單款與功能頁", "url": "https://wazdan.com/games/lucky-reels", "checkedAt": "2026-12-22"}
+sources:
+  - {"label":"Wazdan 官方單款頁（Reels / Lines：6 軸、20 條賠線）","url":"https://wazdan.com/games/lucky-reels","checkedAt":"2026-12-30"}
 image: {"src": "/assets/games/lucky-reels-wazdan.webp", "alt": "Lucky Reels™ 原廠作品圖", "sourceUrl": "https://wazdan.com/wp-content/uploads/LuckyReels_icon_600x450_webp90.webp", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
 lastVerifiedAt: "2026-12-27"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-30"
 releaseDate: "2019-09-06"
 maxWinMultiplier: 900
 ---

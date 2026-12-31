@@ -11,9 +11,15 @@ rtp: 96.07
 rtpSourceType: "official"
 volatilityOriginal: "High"
 volatilitySourceType: "official"
+reels: "5×3"
+rows: 3
+winMechanism: "paylines"
+winCount: 30
+volatilityNormalized: "high"
+releaseDate: "2021-04-22"
 source: {"label": "SimplePlay 官方單款與玩法資料", "url": "https://www.simpleplay.com/Slot/Vanessa", "checkedAt": "2026-12-19"}
 image: {"src": "/assets/games/vanessa-simpleplay.jpg", "alt": "Vanessa 原廠作品圖", "sourceUrl": "https://www.simpleplay.com/Source/c97f91c5-ceae-4c14-a4f9-ae193103345d.jpg", "retrievedAt": "2026-12-19"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-19"}
-lastVerifiedAt: "2026-12-19"
-updatedAt: "2026-12-19"
+lastVerifiedAt: "2026-12-30"
+updatedAt: "2026-12-30"
 ---
