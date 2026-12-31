@@ -11985,6 +11985,35 @@
         }
       ],
       "note": "Official detail verified the English title and ID 35. The statistics catalog lists the same RSG title and x7,500 cap. SpinScout's Low conflicts and its catalog record explicitly lacks provider verification. 2026-12-14 review for Wizard Store (RSG ID 35). Eligible votes: high 1 (SlotsDiscovery); low 1 (SpinScout). Tie with no eligible source carrying the official game code; retain the prior record. RSG title/rules pages supply no vote for this field."
+    },
+    {
+      "slug": "chicken-chase-pragmatic-play",
+      "gameId": "vs10chkchase",
+      "providerOfficialName": "Chicken Chase",
+      "field": "rtp",
+      "value": 96.48,
+      "tier": "two-or-more-sources",
+      "sources": [
+        {
+          "url": "https://cdn-sp.kertn.net/assets/cms/App_Data/20e8c524-e223-48de-9382-7401c87cd065/PDFs/GameRules/Pragmatic120/GameRulesEN/Game-overview-Chicken-Chase-1-1.pdf#page=4",
+          "siteName": "Pragmatic Play branded Game Overview (third-party document mirror)",
+          "valueSeen": "p. 4: matching vs10chkchase; default RTP 96.48%; 10 paylines; no explicit build version on the sheet.",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://static.everymatrix.com/cms2/maxbet/_casino/0/0B3F1F5D1BDA2C05EE8311808C3F051E.pdf#page=5",
+          "siteName": "GLI Europe B.V. evaluation report, Romanian translation (third-party document mirror)",
+          "valueSeen": "MO-246-PPL-22-12, 2022-03-28, p. 2 version 100027 and cv77-1.0.50681; p. 5 vs10chkchase_cv77-94.55, -95.48 and -96.48, vendor and independent results agree.",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.pragmaticplay.com/en/games/chicken-chase/",
+          "siteName": "Pragmatic Play official current game page",
+          "valueSeen": "Same game; no published RTP number on the current page.",
+          "retrievedAt": "2026-12-30"
+        }
+      ],
+      "note": "96.48% is the default reported in the mirrored studio-branded document, not a verified current worldwide value. GLI report translation lists three tested configurations for game version 100027 on cv77-1.0.50681. Store all three as rtpVariants and leave the primary rtp absent so no single historical configuration is treated as current or used for filtering. Both external URLs are technical document mirrors, not first-party publication URLs; no external operator link is included in public game content."
     }
   ]
 }
