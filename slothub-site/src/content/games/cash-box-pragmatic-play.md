@@ -5,6 +5,8 @@ originalName: Cash Box™
 aliases: [Cash Box]
 relatedGames: []
 provider: pragmatic-play
+rtp: 96.02
+rtpSourceType: official
 primaryType: slots
 subtypes: [video-slots]
 summary: Pragmatic Play 官方 Cash Box™ 採 5x3 盤面，保險箱符號可能打開顯示現金獎值；同次出現至少三個現金獎值可獲得其合計獎金。作品另有 Mini、Major、Grand 獎項，以及免費旋轉功能。
@@ -17,10 +19,11 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Cash Box™ 單款頁, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-11-05 }
 sources:
+  - { label: Pragmatic Play 官方單款 Basic Game Info（RTP）, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-12-29 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Cash-Box_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
 lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-29
 ---
