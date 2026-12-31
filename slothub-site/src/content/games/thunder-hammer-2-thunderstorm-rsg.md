@@ -18,13 +18,13 @@ relatedGames: [thunder-hammer-rsg]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "《雷神之錘》續作，採隨處支付，加入超級免費遊戲符號和免費遊戲倍數升級。"
-freeGameTrigger: 出現 4 個雷神免費遊戲符號時，進入免費遊戲；若同時出現超級免費遊戲符號，會帶來額外倍數。
+summary: "《雷神之錘 II：雷霆風暴》延續北歐雷神主題與 6×5 隨處支付連消，任意 8 個以上同款符號成獎，單顆倍數球上限提高至 1,000 倍，整款最高獎勵則封頂 25,000 倍，觸頂即提前結束，低於初代的 51,000 倍。免費遊戲新增倍數升級，觸發同轉併出 1～4 顆超級免費遊戲符號時，另有 100～25,000 倍即時獎。業界價目列有一般購買 100 倍、超級購買 500 倍，以及主遊戲單轉購買入口「神運一擊」4,000 倍押注。「神運一擊」只轉 1 次，若出現倍數球必為 1,000 倍，但不保證出現倍數球，也可能零中獎。"
+freeGameTrigger: "盤面出現 4、5 或 6 個雷神符號觸發 15 場免費遊戲（獨立賠付 3/5/100 倍），免遊內再出 3～6 個加 5 場、上限 100 場；若觸發同轉併出 1～4 個超級免費遊戲符號另給 100×/500×/5,000×/25,000× 即時獎；回合內倍數球併入總倍數前可連續升級最高至 1,000 倍（場次與價目參考業界規則資料）。"
 maxWinMultiplier: 25000
 maxWinLabelOriginal: "最大倍數 25000X"
 winMechanism: pay-anywhere
 paylines: 隨處支付
-features: [free-spins, multiplier, scatter]
+features: [free-spins, multiplier, scatter, bonus-buy, cascading]
 bonusFeatures: [雷神免費遊戲, 超級免費遊戲, 免費遊戲倍數累積]
 gameId: "129"
 image: { src: /assets/games/thunder-hammer-2-thunderstorm-rsg.webp, alt: RSG 官方《雷神之錘 II 雷霆風暴》作品圖, sourceUrl: https://www.rsg-games.com/assets/images/games/129/slot-PowerofThorIIThunderStorm-rsg-detail-banner-desktop-bg.webp, retrievedAt: 2026-10-28 }
@@ -35,21 +35,27 @@ sources:
   - { label: RSG 官方《雷神之錘 II 雷霆風暴》單款頁（身份、類型、隨處支付、最高倍數、發行日期與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_129.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《雷神之錘 II 雷霆風暴》作品圖, url: https://www.rsg-games.com/assets/images/games/129/slot-PowerofThorIIThunderStorm-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=129", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
-updatedAt: "2026-12-19"
+lastVerifiedAt: 2026-12-31
+updatedAt: "2026-12-31"
 rtp: 96.05
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
   volatility: industry
-volatilityNormalized: "high"
+  maxWin: official
+volatilityNormalized: "very-high"
 volatilitySourceType: "industry"
 v2Series: {"trigger": "雷神免費遊戲符號", "feature": "倍數可升級並累積，另有超級免費遊戲符號"}
+reels: "6"
+bonusBuy: true
+rows: 5
+volatilityOriginal: "極高（5/5）"
+releaseDate: 2026-01-28
 ---
 
 <details>
 <summary>神運一擊是什麼？</summary>
-<p>這是原廠替續作標示的特色，可出現 1,000 倍的倍數效果。</p>
+<p>「神運一擊」是主遊戲的單轉購買入口，業界價目為 4,000 倍押注，只旋轉 1 次。若出現倍數球必為 1,000 倍，但不保證出現倍數球，也可能零中獎。</p>
 </details>
 
 <details>
