@@ -25,9 +25,9 @@ gameId: "19095"
 image: {"src": "/assets/games/dead-mans-crew.png", "alt": "Slotmill 官方 Dead Man's Crew 遊戲標誌", "sourceUrl": "https://cms.slotmill.com/uploads/Dead_Man_s_Crew_Horisontal_fd2ac52dea.png", "retrievedAt": "2026-12-04"}
 status: "published"
 source: {"label": "Slotmill 官方 Dead Man's Crew 單款頁", "url": "https://slotmill.com/games/dead-mans-crew", "checkedAt": "2026-12-04"}
-sources: [{"label": "Slotmill 官方開發者遊戲清單（版本 Game ID、中文名與發行日期）", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-04"}]
+sources: [{"label": "Slotmill 官方開發者遊戲清單（版本 Game ID、中文名與發行日期）", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-04"}, {"label": "Slotmill 官方 Dead Man’s Crew 規格表 v1.0", "url": "https://cms.slotmill.com/uploads/Slotmill_Dead_Man_s_Crew_Product_Sheet_v1_0_a66f8d75a0.pdf", "checkedAt": "2026-12-30"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-04", "iframeStatus": "not-tested"}
-lastVerifiedAt: 2026-12-04
-updatedAt: 2026-12-04
-freeGameTrigger: "三個以上 Wild Scatter 觸發 8 次免費旋轉，期間 Wild 倍數會延續至下一轉。"
+lastVerifiedAt: 2026-12-30
+updatedAt: 2026-12-30
+freeGameTrigger: "三個以上 Wild Scatter 觸發 8 次免費旋轉，Wild 倍數會延續至下一轉。原廠規格表也列出 Wild 倍數強化、倍數加倍及額外旋轉功能，未列追加旋轉的門檻或次數。"
 ---
