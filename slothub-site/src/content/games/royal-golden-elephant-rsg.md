@@ -14,6 +14,7 @@ screenshots:
 freeGameTrigger: "任意出現 3 個免費遊戲符號，觸發 10 場免費遊戲；每多 1 個符號增加 2 場。免費遊戲期間可再次觸發，最多 200 場；首輪贏分乘數從 8 倍起遞增，最高 1024 倍。"
 name: 皇家金象
 displayNameZhHant: 皇家金象
+originalName: "Royal Ganesha"
 aliases: []
 relatedGames: []
 provider: rsg
@@ -29,12 +30,14 @@ editorialFeatured: false
 status: published
 source: { label: RSG 官方《皇家金象》單款頁, url: https://www.rsg-games.com/zh-TW/games_detail_137.html, checkedAt: 2026-10-29 }
 sources:
+  - { label: "RSG 官方英文單款頁（Royal Ganesha、規格與發行時間 2026-09-23）", url: "https://www.rsg-games.com/en-US/games_detail_137.html", checkedAt: 2026-12-30 }
+  - { label: "RSG 原廠整合文件 Appendix A（Game Code 137、Royal Ganesha／皇家金象）", url: "https://docs.rsg-games.com/seamless/en-us/", checkedAt: 2026-12-30 }
   - {"label": "RSG 原廠試玩規則（免費遊戲）", "url": "https://gameresource3.rsg-games.com/WebUI3/help/RoyalGanesha/help.html", "checkedAt": "2026-12-19"}
   - { label: RSG 官方《皇家金象》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_137.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《皇家金象》作品圖, url: https://www.rsg-games.com/assets/images/games/137/slot-RoyalGanesha-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: {"status": "available", "checkedAt": "2026-12-19", "iframeStatus": "not-tested", "url": "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=137", "accessType": "direct-demo", "presentation": "external"}
 lastVerifiedAt: 2026-11-29
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-30"
 rtpSourceType: "unpublished"
 volatilitySourceType: "unpublished"
 paylines: "3,600 路"
