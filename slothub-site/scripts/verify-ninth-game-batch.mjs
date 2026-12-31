@@ -32,17 +32,35 @@ assert.equal(megaways.volatilityOriginal, undefined, 'missing official volatilit
 for (const slug of ['gold-gold-gold-hold-and-win', 'ultra-buffalo-hold-and-win']) {
   const game = entries[slug].data;
   assert.equal(game.provider, 'booming-games');
-  assert.equal(game.rtp, undefined, `${slug}: missing RTP must stay unknown`);
-  assert.equal(game.volatilityOriginal, undefined, `${slug}: missing volatility must stay unknown`);
   assert.ok(game.features.includes('hold-and-spin'));
   assert.ok(game.features.includes('respins'));
 }
 
+const gold = entries['gold-gold-gold-hold-and-win'].data;
+assert.equal(gold.rtp, 95.6);
+assert.equal(gold.rtpSourceType, 'industry');
+assert.equal(gold.volatilityNormalized, 'high');
+assert.equal(gold.volatilityOriginal, 'High');
+assert.equal(gold.volatilitySourceType, 'industry');
+
+const buffalo = entries['ultra-buffalo-hold-and-win'].data;
+assert.equal(buffalo.rtp, undefined, 'ultra-buffalo-hold-and-win: missing RTP must stay unknown');
+assert.equal(buffalo.volatilityOriginal, undefined, 'ultra-buffalo-hold-and-win: missing volatility must stay unknown');
+
 for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
-  assert.ok(game.sources.every((source) => /netent\.com|nolimitcity\.com|booming-games\.com/.test(source.url)), `${slug}: non-first-party source`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  // Precisely scope the approved registry evidence to this title and dated ID only.
+  const isMegawaysRegistry = (source) => slug === 'divine-fortune-megaways' &&
+    source.url === 'https://www.pagcor.ph/regulatory/pdf/App%20Kits/EVOLUTION-NETENT.pdf#page=2' &&
+    String(source.checkedAt).slice(0, 10) === '2026-12-30' &&
+    source.label.includes('divinemegaways00') && source.label.includes('1.1.0');
+  assert.ok(game.sources.every((source) => /netent\.com|nolimitcity\.com|booming-games\.com/.test(source.url) || isMegawaysRegistry(source)), `${slug}: non-first-party source or unverified registry source`);
+  if (slug === 'divine-fortune-megaways') {
+    assert.equal(game.gameId, 'divinemegaways00');
+    assert.equal(game.sources.filter(isMegawaysRegistry).length, 1, 'Megaways must have one exact dated registry source');
+  }
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'gold-gold-gold-hold-and-win' ? '2026-12-31' : '2026-09-03');
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 25_000, `${slug}: image asset is unexpectedly small`);
   const built = readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');

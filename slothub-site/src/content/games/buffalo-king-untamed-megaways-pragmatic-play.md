@@ -6,6 +6,8 @@ originalName: Buffalo King Untamed Megaways
 aliases: ["Buffalo King Untamed Megaways™","Buffalo King Untamed Megaways"]
 relatedGames: []
 provider: pragmatic-play
+rtp: 96.02
+rtpSourceType: official
 primaryType: slots
 subtypes: [video-slots, megaways]
 playSummary: "原廠發布稿列出最多 86,436 條得獎路線。免費旋轉中，百搭參與獲勝組合時，後續百搭倍數增加 1 倍。原廠公布的整款最高倍數為 10,000 倍。"
@@ -19,10 +21,11 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Buffalo King Untamed Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/buffalo-king-untamed-megaways/", checkedAt: 2026-12-09 }
 sources:
+  - { label: Pragmatic Play 官方單款 Basic Game Info（RTP）, url: "https://www.pragmaticplay.com/en/games/buffalo-king-untamed-megaways/", checkedAt: 2026-12-29 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/buffalo-king-untamed-megaways/", checkedAt: 2026-11-02 }
   - { label: "Pragmatic Play 官方 Buffalo King Untamed Megaways 發布稿", url: "https://www.pragmaticplay.com/en/news/pragmatic-play-unleashes-wild-multipliers-in-buffalo-king-untamed-megaways/", checkedAt: 2026-12-09 }
   - { label: Pragmatic Play 官方 Buffalo King Untamed Megaways 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/06/Buffalo-King-Untamed-Megaways_339x180_EN.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/buffalo-king-untamed-megaways/", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-11-02
-updatedAt: 2026-12-09
+updatedAt: 2026-12-29
 ---

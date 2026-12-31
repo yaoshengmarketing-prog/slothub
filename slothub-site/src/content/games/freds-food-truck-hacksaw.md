@@ -6,7 +6,7 @@ displayNameZhHant: "弗雷德的行動餐車"
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming 官方單款頁說明 Green Chilies 會增加當回合的 Global Multiplier；Big Menu 免費旋轉會保留逐次累積的倍數。"
+summary: "Hacksaw Gaming 官方單款頁說明 Green Chilies 會增加當回合的 Global Multiplier；Big Menu 免費旋轉會保留逐次累積的倍數。原廠月報記載本作於 2023 年 6 月 29 日透過 Light & Wonder 獨家發行合作推出；其他通路的發行日期尚未確認。"
 bonusFeatures: ["Global Multiplier","Small Menu","Big Menu"]
 reels: "5"
 rows: 5
@@ -23,6 +23,7 @@ editorialFeatured: false
 status: published
 source: { label: "Hacksaw Gaming 官方 Freds Food Truck 單款頁", url: "https://www.hacksawgaming.com/games/freds-food-truck", checkedAt: 2026-12-10 }
 sources:
+  - { label: "Hacksaw Gaming 原廠 2023 年 6 月月報（特定獨家發行合作日期 2023-06-29）", url: "https://www.hacksawgaming.com/news/june-monthly-round-up-at-hacksaw", checkedAt: 2026-12-30 }
   - { label: "Hacksaw Gaming 官方 Freds Food Truck 單款玩法", url: "https://www.hacksawgaming.com/games/freds-food-truck", checkedAt: 2026-12-10 }
   - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-12-10 }
   - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1229.jpg", checkedAt: 2026-12-10 }
@@ -30,5 +31,5 @@ sources:
 
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
 lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-30
 ---

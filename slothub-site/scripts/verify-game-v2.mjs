@@ -239,7 +239,6 @@ for (const { name: slug } of routes) {
   }
 
   // PG official-page entries and optional screenshots differ from RSG's direct demos.
-  // Keep the existing sample and RSG assertions below unchanged.
   if (pgBatch.includes(slug)) {
     const data = entries.get(slug);
     assert.equal(data.provider, 'pg-soft');
@@ -421,25 +420,45 @@ for (const { name: slug } of routes) {
       assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
     }
     assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
+    const specs = html.match(/<table[^>]+class="gv2-specs"[\s\S]*?<\/table>/)?.[0];
+    assert.ok(specs, `${slug}: missing specs`);
     assert.match(html, /class="gv2-panel gv2-faq"[\s\S]*?<details>/);
     assert.equal(html.includes('class="gv2-editions"'), data.relatedGames.length > 0);
-    assert.equal(count(html, /原廠未公布，參考業界資料/g),
-      2 * [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length);
+    const industryMetrics = [data.rtpSourceType, data.volatilitySourceType].filter((type) => type === 'industry').length;
+    assert.equal(count(heroStats, /原廠未公布，參考業界資料/g), industryMetrics, `${slug}: hero industry notes`);
+    assert.equal(count(specs, /原廠未公布，參考業界資料/g), industryMetrics, `${slug}: specs industry notes`);
     const visibleMax = formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal);
     assert.ok(heroStats.includes(visibleMax), `${slug}: maximum win missing from hero`);
-    assert.equal(html.split(visibleMax).length - 1, 2, `${slug}: maximum win must appear in hero and specs`);
-    if (data.rtp) assert.equal(html.split(`${data.rtp.toFixed(2)}%`).length - 1, 2, `${slug}: RTP must appear in hero and specs`);
+    assert.ok(specs.includes(visibleMax), `${slug}: maximum win missing from specs`);
+    if (data.rtp) {
+      const rtp = `${data.rtp.toFixed(2)}%`;
+      assert.ok(heroStats.includes(rtp), `${slug}: RTP missing from hero`);
+      assert.ok(specs.includes(rtp), `${slug}: RTP missing from specs`);
+    }
     continue;
   }
-  assert.doesNotMatch(html, /原廠未公布，待查|原廠未公布，參考業界資料|原廠產品頁識別|51000X|25000X/);
+  assert.doesNotMatch(html, /原廠未公布，待查|原廠產品頁識別|51000X|25000X/);
+  const sampleData = entries.get(slug);
+  assert.equal(sampleData.rtp, 96.19);
+  assert.equal(sampleData.rtpSourceType, 'industry');
+  assert.equal(sampleData.volatilityNormalized, 'very-high');
+  assert.equal(sampleData.volatilitySourceType, 'industry');
+  const industryNote = '<small class="gv2-metric-note"> 原廠未公布，參考業界資料</small>';
+  const rtp = `96.19%${industryNote}`;
+  const volatility = `極高／極高（5/5）${industryNote}`;
+  assert.ok(heroStats.includes(`<dt>回報率</dt><dd>${rtp}</dd>`));
+  assert.ok(heroStats.includes(`<dt>波動度</dt><dd>${volatility}</dd>`));
   const summary = html.match(/<dl class="gv2-summary">[\s\S]*?<\/dl>/)?.[0] ?? '';
   assert.match(summary, /id="summary-max-win"[^>]*>\s*<dt>最高倍數<\/dt><dd>51,000 倍<\/dd>/);
-  assert.match(summary, /RTP\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
-  assert.match(summary, /波動度\s*<\/small>\s*<small class="gv2-metric-note">原廠未公開<\/small>/);
+  assert.ok(summary.includes(rtp));
+  assert.ok(summary.includes(volatility));
 
   assert.equal(count(html, /<table\b[^>]*class="gv2-specs"/g), 1);
   const specs = html.match(/<table[^>]+class="gv2-specs"[\s\S]*?<\/table>/)?.[0] ?? '';
   assert.match(specs, /<th scope="row">最高倍數<\/th><td>51,000 倍<\/td>/);
+  assert.ok(specs.includes(`<th scope="row">回報率（RTP）</th><td>${rtp}</td>`));
+  assert.ok(specs.includes(`<th scope="row">波動度</th><td>${volatility}</td>`));
+  assert.ok(specs.includes('<th scope="row">盤面大小</th><td>6 × 5</td>'));
   assert.match(html, /<h2 id="spec-title">遊戲資料<\/h2>/);
   assert.equal(count(html, /最後核對/g), 1);
   assert.equal(count(html, />接著探索<\/h2>/g), 1);
@@ -470,14 +489,12 @@ for (const { name: slug } of routes) {
     assert.equal(cell?.split('</span>').at(-1).trim(), ['51,000 倍', '25,000 倍'][index], `${edition}: incorrect max win in comparison`);
   }
   assert.match(comparison, /2022 年 3 月 23 日/);
-  assert.match(comparison, /待查/);
+  assert.match(comparison, /2026 年 1 月 28 日/);
 
   const pending = html.match(/<summary>查看待查項目<\/summary>[\s\S]*?<\/details>/)?.[0];
   assert.ok(pending);
-  for (const label of ['回報率（RTP）', '波動度']) {
-    assert.ok(pending.includes(`<dt>${label}</dt><dd><small class="gv2-metric-note">原廠未公開</small></dd>`));
-  }
-  for (const label of ['盤面大小', '命中率', '完整符號賠付表']) {
+  assert.doesNotMatch(pending, /<dt>(?:回報率（RTP）|波動度|盤面大小)<\/dt>/);
+  for (const label of ['命中率', '完整符號賠付表']) {
     assert.ok(pending.includes(`<dt>${label}</dt><dd>待查</dd>`));
   }
   const faq = html.match(/<section[^>]+class="gv2-panel gv2-faq"[\s\S]*?<\/section>/)?.[0];
@@ -489,7 +506,7 @@ for (const { name: slug } of routes) {
   assert.ok(!pending.includes('<dt>購買免費遊戲</dt>'));
   assert.ok(details[3].includes('當前投注額的 100 倍'));
   assert.match(details[0], /^<details open[^>]*>\s*<summary>/);
-  assert.ok(details[1].includes('<p>RSG 原廠介紹沒有列出 RTP，本站目前也還沒有找到可採用的業界資料，所以標示為「原廠未公開」。找到可靠資料後會補上並註明來源類型。</p>'));
+  assert.match(details[1], /<p>[^<]*96\.19%[^<]*原廠未公布，參考業界資料/);
   assert.ok(details.slice(1).every((item) => item.startsWith('<details>')));
   assert.match(details[4], /<a href="https:\/\/www\.rsg-games\.com\/zh-TW\/games_detail_112\.html"/);
 

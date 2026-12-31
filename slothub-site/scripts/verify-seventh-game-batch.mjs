@@ -22,6 +22,8 @@ assert.equal(white.maxWinMultiplier, 17420);
 assert.equal(white.rtp, undefined, 'RTP range must not become a false primary value');
 assert.equal(white.rtpVariants, undefined, 'RTP range endpoints must not become variants');
 assert.equal(white.bonusBuy, true);
+assert.match(white.summary, /96\.42%、Max payout 17,416 倍/);
+assert.match(white.summary, /97\.24%、非 Feature Drop 97\.24–97\.77%，最高倍數 17,420 倍/);
 
 const lil = entries['lil-devil'].data;
 assert.equal(lil.winMechanism, 'ways-to-win');
@@ -30,6 +32,10 @@ assert.equal(lil.maxWinMultiplier, 100504);
 assert.equal(lil.volatilityOriginal, 'Extremely volatile');
 assert.equal(lil.volatilityNormalized, undefined, 'provider wording must not be forced into a shared scale');
 assert.equal(lil.rtpVariants, undefined, 'official RTP range is not a variants list');
+assert.equal(lil.rtp, undefined, 'conflicting RTP sources must not become a single primary value');
+assert.equal(lil.reels, '6');
+assert.equal(lil.rows, 4);
+assert.match(lil.summary, /96\.47%、6×4 盤面.*96\.31–96\.43%/);
 
 const vegas = entries['vegas-gold'].data;
 assert.equal(vegas.rtp, 96.36);
@@ -48,7 +54,24 @@ for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 3, `${slug}: insufficient first-party sources`);
   assert.ok(game.sources.every((source) => /bigtimegaming\.com|squarespace-cdn\.com|slotmill\.com/.test(source.url)), `${slug}: non-first-party source`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  const verifiedSourcesBySlug = {
+    'white-rabbit': [
+      'https://beta.bigtimegaming.com/games/white-rabbit',
+      'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623302799958-HFE2B5HIP7IDN1NIB983/WhiteRabbit_GameStats_MaxWin.png',
+      'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623735126530-87AXQ7KA6M9SU0QRW27L/WhiteRabbit_GameStats_RTP.png',
+    ],
+    'lil-devil': [
+      'https://beta.bigtimegaming.com/games/lil-devil',
+      'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623292436675-AB2E5XMGYBKD2O5VABDZ/LilDevil_GameStats_MaxWin.png',
+      'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623292436680-F5WY9XGA7M92FOZ1YI44/LilDevil_GameStats_RTP.png',
+    ],
+  };
+  const verifiedSources = verifiedSourcesBySlug[slug];
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), verifiedSources ? '2026-12-30' : '2026-09-03');
+  if (verifiedSources) {
+    assert.equal(game.sources.filter((source) => verifiedSources.includes(source.url)).length, verifiedSources.length);
+    assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0,10) === (verifiedSources.includes(source.url) ? '2026-12-30' : '2026-09-03')));
+  }
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 40_000, `${slug}: image asset is unexpectedly small`);
   const built = readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');
