@@ -6,7 +6,7 @@ provider: relax-gaming
 gameId: "bookofpower"
 primaryType: slots
 subtypes: [video-slots, multi-rtp]
-summary: Relax Gaming 與 CasinoGrounds 的 10 fixed lines 老虎機；官方產品頁確認 Free Spins、Power Free Spins、Wild、Multiplier、Buy Feature、Power Bet 與最高 15,000×。官方列出 German RTP 90% 與 Alternative RTP 94%，兩個版本分開保存。原廠 2023-03-08 發布公告確認高波動。
+summary: Relax Gaming 的 10 fixed lines 老虎機；官方產品頁確認 Free Spins、Power Free Spins、Wild、Multiplier、Buy Feature、Power Bet 與最高 15,000×。官方列出 German RTP 90% 與 Alternative RTP 94%，兩個版本分開保存。原廠 2023-03-08 發布公告確認高波動。
 volatility: high
 volatilityOriginal: "high volatility"
 volatilityNormalized: high
