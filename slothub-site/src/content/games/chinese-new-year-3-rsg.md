@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "5 個滾輪均出現免費遊戲符號時觸發免費遊戲，可選 18 場／2 倍（上限 8 倍）、13 場／3 倍（上限 12 倍）、8 場／6 倍（上限 24 倍）、5 場／9 倍（上限 36 倍）或 3 場／18 倍（上限 72 倍）。免費遊戲中再次於 5 個滾輪出現該符號，可獲相同場次與額外倍數，最多 100 場。"
+freeGameTrigger: "5 軸均出現免費遊戲符號時觸發，可自選 18 場／2 倍起至 8 倍、13 場／3 倍起至 12 倍、8 場／6 倍起至 24 倍、5 場／9 倍起至 36 倍，或 3 場／18 倍起至 72 倍。五種方案細項參考業界試玩規則資料，再觸發可累加至最高 100 場與 72 倍，這兩項上限已由原廠公開。"
 name: 大過年3
 displayNameZhHant: 大過年3
 aliases: []
@@ -7,7 +7,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: RSG 官方單款頁確認《大過年3》為老虎機，標示243 路及最高 16800 倍。
+summary: "《大過年3》以農曆新年的舞獅、鞭炮與紅包慶典為主題，採 5×3 盤面、243 路，由左至右連續同款符號成獎，百搭僅出現於第 2～5 軸。五軸均出現免費遊戲符號時，可從 5 種場次與倍率方案擇一，再觸發可累加至最高 100 場及 72 倍，整款最高獎勵為 16,800 倍。業界資料列有 50 倍押注購買免費遊戲，另可加付 50% 使用額外押注。這筆加付金額不計入賠付基準，比例也不同於常見的 25%，應先確認遊戲內價目。"
 winMechanism: ways-to-win
 winCount: 243
 paylines: 243路
@@ -23,12 +23,18 @@ sources:
   - { label: RSG 官方《大過年3》作品圖, url: https://www.rsg-games.com/assets/images/games/127/slot-ChineseNewYear3-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_127.html", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: "2026-12-31"
 rtp: 96.1
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
   volatility: industry
+  maxWin: official
 volatilityNormalized: "medium"
 volatilitySourceType: "industry"
+reels: "5"
+bonusBuy: true
+rows: 3
+volatilityOriginal: "中（3/5）"
+features: [free-spins, bonus-buy]
 ---

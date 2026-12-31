@@ -24,9 +24,9 @@ relatedGames: [thunder-hammer-2-thunderstorm-rsg]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: RSG 官方列為熱門推薦的老虎機；原廠單款頁標示隨處支付、最高 51,000 倍與免費遊戲，並說明連鎖消除後的倍數符號會累積。
-playSummary: 雷神之錘採用隨處支付，符合條件的贏分組合可以連續消除，並透過倍數符號增加贏分。出現至少 4 個英靈殿符號時會進入免費遊戲模式。免費遊戲中，帶有新倍數符號且形成贏分的回合，會把這些倍數加入總倍數並用於該回合結算。
-freeGameTrigger: 主遊戲出現 4、5 或 6 個英靈殿符號時，觸發 15 次免費遊戲。免費遊戲期間出現 3 至 6 個英靈殿符號時，再加 5 次，總計最多 100 次。
+summary: "《雷神之錘》以北歐神話雷神為主題，採 6×5 隨處支付，任意 8 個以上同款符號即可成獎並連消補落。倍數符號每顆隨機為 2～500 倍，主遊戲單轉連消結束後先相加，再乘該轉得分；500 倍是單顆上限，整款最高獎勵則為 51,000 倍。英靈殿符號可觸發 15 場免費遊戲，期間在得分且出現新倍數符號時，才累加總倍數並套用。業界資料列有 100 倍押注購買免費遊戲；二代《雷神之錘 II：雷霆風暴》則將整款上限改為 25,000 倍、單球上限提高至 1,000 倍，兩代數值不可混用。"
+playSummary: "6×5 盤面任意 8 個以上同款符號成獎後連消，主遊戲將當轉 2～500 倍的倍數符號先加總，再乘得分。英靈殿符號觸發免費遊戲後，當轉須有得分且出現新倍數符號，才累加並套用總倍數。單球 500 倍與整款最高 51,000 倍是不同上限。"
+freeGameTrigger: "盤面任意出現 4、5 或 6 個英靈殿免費遊戲符號觸發 15 場免費遊戲（同時分別賠付總投注 3/5/100 倍）；免費遊戲中再出現 3～6 個加 5 場，累計上限 100 場；得分且出現新倍數符號時累積至總倍數並套用至結束（場次與獨立賠付參考業界規則資料）。"
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 winMechanism: pay-anywhere
@@ -45,9 +45,20 @@ sources:
   - { label: RSG 官方《雷神之錘》作品圖, url: https://www.rsg-games.com/assets/images/games/112/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=112", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-12-28
-updatedAt: 2026-12-28
+updatedAt: "2026-12-31"
 seoTitle: "雷神之錘（雷神之鎚）老虎機試玩｜RSG 免費遊戲與倍數玩法｜Slot Hub"
 seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌，採用隨處支付與連續消除玩法。整理英靈殿符號的免費遊戲觸發與追加次數、倍數累積機制、初代與續作差異及原廠免費試玩入口。"
+reels: "6"
+rtpSourceType: "industry"
+rows: 5
+rtp: 96.19
+volatilitySourceType: "industry"
+volatilityNormalized: "very-high"
+volatilityOriginal: "極高（5/5）"
+metricOrigin:
+  rtp: industry
+  volatility: industry
+  maxWin: official
 ---
 
 <details open>
@@ -57,7 +68,7 @@ seoDescription: "RSG 雷神之錘又常被搜尋為雷神之鎚、雷神之槌�
 
 <details>
 <summary>雷神之錘的 RTP 是多少？</summary>
-<p>RSG 原廠介紹沒有列出 RTP，本站目前也還沒有找到可採用的業界資料，所以標示為「原廠未公開」。找到可靠資料後會補上並註明來源類型。</p>
+<p>本站採用的業界資料為 96.19%；原廠未公布，參考業界資料。這是長期理論數值，不代表單次或短期結果。</p>
 </details>
 
 <details>

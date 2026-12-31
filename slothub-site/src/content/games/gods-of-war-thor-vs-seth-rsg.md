@@ -11,7 +11,7 @@ screenshots:
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-main.webp", "alt": "諸神之戰：雷神VS戰神：雷神模式的轉輪、百搭符號及模式切換區", "caption": "雷神模式的轉輪、百搭符號及模式切換區", "width": 1200, "height": 670}
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-rules-1.webp", "alt": "諸神之戰：雷神VS戰神：兩種模式的奪寶符號位置及配分表", "caption": "兩種模式的奪寶符號位置及配分表", "width": 1200, "height": 670}
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-rules-2.webp", "alt": "諸神之戰：雷神VS戰神：兩種模式的免費旋轉與金框收集條示意", "caption": "兩種模式的免費旋轉與金框收集條示意", "width": 1200, "height": 670}
-freeGameTrigger: "第 1、3、5 轉輪各出現免費旋轉符號時觸發 6 場；每完成一個金框收集階段增加 2 場，最多 16 場。"
+freeGameTrigger: "第 1、3、5 軸同時出現免費旋轉符號觸發 6 場免費旋轉；期間收集金框神印釋放 5 顆戰源寶石能量（每 5 個完成 1 階段），每階段增加 2 場免費旋轉並在下一轉新增 1 軸終極擴展鎖定百搭，5 階段全完成最高可達 16 場（場數與顆數細項參考業界規則資料）。"
 name: 諸神之戰：雷神VS戰神
 displayNameZhHant: 諸神之戰：雷神VS戰神
 aliases: []
@@ -19,7 +19,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "採固定贏分線，提供雷神與賽特兩種模式，包含全軸百搭與金框神印收集。"
+summary: "《諸神之戰：雷神VS戰神》以北歐雷神與埃及戰神賽特對決為主題，採 5×5 盤面、15 條固定賠付線，沿線組合成獎，玩法與隨處消除不同，最高獎勵為 51,000 倍。原廠提供可切換的兩種數學模式：極高波動的雷神模式，以及高波動的賽特模式。擴展百搭可延伸整軸並帶有 2～250 倍隨機倍數，免費旋轉收集金框神印則可解鎖擴展鎖定百搭與額外場次。業界資料列出的兩級購買價格在賽特模式為 75／300 倍押注，雷神模式則翻倍為 150／600 倍，另有 1.5～1,500 倍額外押分選項，切換模式後應重新確認價目。"
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 gameId: "133"
@@ -33,15 +33,23 @@ sources:
   - { label: RSG 官方《諸神之戰：雷神VS戰神》作品圖, url: https://www.rsg-games.com/assets/images/games/133/slot-GodsofWarThorVSSeth-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=133&lang=zh-TW", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2026-10-29
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-31"
 rtp: 96.22
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
+  volatility: official
+  maxWin: official
 volatilityOriginal: "雷神模式：極高波動；賽特模式：高波動"
 volatilitySourceType: "official"
 paylines: "15 線"
 releaseDate: "2026-10-28"
+reels: "5"
+bonusBuy: true
+rows: 5
+winMechanism: paylines
+winCount: 15
+features: [free-spins, bonus-buy]
 ---
 
 <details>
