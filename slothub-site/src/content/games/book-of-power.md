@@ -32,6 +32,6 @@ sources:
   - { label: Relax Gaming 官方 Client Area 600×600 PNG, url: https://clientarea.relax-gaming.com/gameassets/bookofpower/thumbnail2x/sNKzq9xPzca2mn88mWBQ/Thumbnail_Book_of_Power_600x600.png, checkedAt: 2026-09-26 }
   - { label: "Relax Gaming 2023-03-08 官方發布公告（高波動）", url: https://www.relax-gaming.com/news/2023/03/relax-gaming-and-casinogrounds-transport-players-to-ancient-egypt-in-book-of-power, checkedAt: 2026-12-30 }
 demo: { status: available, checkedAt: 2026-09-26, iframeStatus: not-tested, url: https://www.relax-gaming.com/products/casino/bookofpower, accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-09-26
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 ---

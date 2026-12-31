@@ -19,7 +19,7 @@ sources:
   - { label: RSG 官方《福娃發發》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_40.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《福娃發發》作品圖, url: https://www.rsg-games.com/assets/images/games/40/slot-FuWaFaFa-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_40.html", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 97
 rtpSourceType: "industry"

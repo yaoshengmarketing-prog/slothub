@@ -6,7 +6,7 @@ relatedGames: []
 provider: valkyrie
 primaryType: slots
 subtypes: [video-slots]
-summary: "《Waylanders Forge》以奇幻鍛造為主題，是 Valkyrie 出品的 6×4、4,096 路連鎖消除老虎機，相同符號沿相鄰軸形成得分組合，原廠公布 RTP 98.00%、高波動及最高 80,085 倍。八種特殊功能符號涵蓋向下擴展百搭、2～1,000 倍乘數百搭、2×2 與 3×3 百搭炸彈及符號分裂等，滿獎百搭只要與任一符號連線，即可達 80,085 倍上限。奪寶符號依數量開啟四種免費旋轉模式，分別圍繞符號升級、自身乘數翻倍、單軸擴張及格位乘數累積。官方列出 3 倍加注，以及 100、200、1,000 倍的三種模式買入，未將 The Soul Forge 列為直接購買選項。不同部署版本的回報率可能略有差異，實際設定及功能開放情形應以遊戲內說明為準。"
+summary: "《Waylanders Forge》以奇幻鍛造為主題，是 Valkyrie 出品的 6×4、4,096 路連鎖消除老虎機，相同符號沿相鄰軸形成得分組合，原廠公布回報率 98.00%、高波動及最高 80,085 倍。八種特殊功能符號涵蓋向下擴展百搭、2～1,000 倍乘數百搭、2×2 與 3×3 百搭炸彈及符號分裂等，滿獎百搭只要與任一符號連線，即可達 80,085 倍上限。奪寶符號依數量開啟四種免費旋轉模式，分別圍繞符號升級、自身乘數翻倍、單軸擴張及格位乘數累積。官方列出 3 倍加注，以及 100、200、1,000 倍的三種模式買入，未將 The Soul Forge 列為直接購買選項。不同部署版本的回報率可能略有差異，實際設定及功能開放情形應以遊戲內說明為準。"
 rtp: 98
 rtpVariants: [98]
 volatilityOriginal: "High"
@@ -30,7 +30,7 @@ sources:
   - { label: Valkyrie 官方網站（Provider 身份）, url: https://valkyriestudio.gg/, checkedAt: 2026-10-18 }
   - { label: 公開 Waylanders Forge 作品圖, url: https://studio.engine.io/api/asset/image/019c9895-cf20-725e-8fdb-c47989b2fed3, checkedAt: 2026-10-14 }
 demo: {"status":"not-verified","checkedAt":"2026-10-14","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-10-14
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtpSourceType: "official"
 volatilitySourceType: "official"

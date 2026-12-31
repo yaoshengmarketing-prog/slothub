@@ -7,7 +7,7 @@ provider: bng-3-oaks-catalog
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "主遊戲出現 4、5 或 6 個以上奪寶符號，分別觸發 15、20 或 25 次免費旋轉；免費旋轉內得分轉次出現的倍數持續加入總倍數槽，不會逐轉歸零。再出現 3 個以上奪寶符號可追加 5 次；初始場次與再觸發細項參考業界資料。"
-summary: "《幸運幣大亨2》以愛爾蘭精靈與金幣為主題，採 6×5 隨處支付盤面，任意位置至少 8 個相同符號即可得分並連鎖消除，玩法並非集鴻運鎖定重轉。相較初代新增神秘倍數符號，於連消結束揭曉 10～1,000 倍，並與一般便士硬幣的 2～1,000 倍相加計算；單顆 1,000 倍不等於業界資料所列整款 20,000 倍上限。奪寶符號依數量給予 15、20 或 25 次免費旋轉，得分轉次的倍數持續加入總倍數槽，直到回合結束。部分地區提供 100 倍一般購買與 500 倍超級購買，超級模式的倍數至少為 10 倍，購買成本參考業界資料。業界資料可見 94.67%～95.66% 的不同 RTP 版本，實玩前應核對遊戲內說明。"
+summary: "《幸運幣大亨2》以愛爾蘭精靈與金幣為主題，採 6×5 隨處支付盤面，任意位置至少 8 個相同符號即可得分並連鎖消除，玩法並非集鴻運鎖定重轉。相較初代新增神秘倍數符號，於連消結束揭曉 10～1,000 倍，並與一般便士硬幣的 2～1,000 倍相加計算；單顆 1,000 倍不等於業界資料所列整款 20,000 倍上限。奪寶符號依數量給予 15、20 或 25 次免費旋轉，得分轉次的倍數持續加入總倍數槽，直到回合結束。部分地區提供 100 倍一般購買與 500 倍超級購買，超級模式的倍數至少為 10 倍，購買成本參考業界資料。業界資料可見 94.67%～95.66% 的不同回報率版本，實玩前應核對遊戲內說明。"
 reels: "6"
 rows: 5
 winMechanism: "pay-anywhere"
@@ -28,7 +28,7 @@ sources:
   - { label: "BNG 官方目錄圖片", url: "https://bng.games/media/public/lucky_penny_2/lucky_penny_2_banner_ggoaq.jpg", checkedAt: 2026-12-10 }
   - { label: "3 Oaks 官方單款遊戲內規則（英文）", url: "https://static.3oaks.com/gs/clients_goreel/lucky_penny_2/3oaks.v26.11.15/assets/i18n/en.json", checkedAt: 2026-12-10 }
 demo: { status: not-verified, checkedAt: 2026-12-10, iframeStatus: not-tested, note: "2026-12-10：BNG 與 3 Oaks 精確單款 Demo 入口 GET 均回 HTTP 200；內建瀏覽器無法連線，未確認實際遊戲畫面，維持未驗證。" }
-lastVerifiedAt: 2026-12-10
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtpSourceType: "industry"
 volatilitySourceType: "industry"

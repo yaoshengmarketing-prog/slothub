@@ -36,7 +36,7 @@ sources:
   - { label: RSG 官方《有請財神》單款頁（身份、類型、20 線、最高倍數、發行時間與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_120.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《有請財神》作品圖, url: https://www.rsg-games.com/assets/images/games/120/slot-CaishenComing-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=120", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.13
 rtpSourceType: "industry"

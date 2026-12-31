@@ -7,7 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: "Pragmatic Play《魚躍龍門 – 喜迎蛇年》以蛇年賀歲為題材，採 5×3 盤面、10 條固定賠付線與極高波動設計，官方公布 RTP 為 96.71%，另有 95.67% 與 94.60% 版本。最高獎金依業界資料為投注額的 5,000 倍，金幣金錢符號單顆也可達 5,000 倍，兩者代表不同限制。本作移除了初代的 Hold & Spin 模式，核心集中於免費旋轉：開局前最多加入 5 種隨機修飾，公主百搭收集全盤金幣，再透過 4 階段晉級提高收集倍數。支援 100 倍押注購買免費旋轉與 1.5 倍加注，價目參考業界資料，實際 RTP 與功能設定應以遊戲內資訊為準。"
+summary: "Pragmatic Play《魚躍龍門 – 喜迎蛇年》以蛇年賀歲為題材，採 5×3 盤面、10 條固定賠付線與極高波動設計，官方公布回報率為 96.71%，另有 95.67% 與 94.60% 版本。最高獎金依業界資料為投注額的 5,000 倍，金幣金錢符號單顆也可達 5,000 倍，兩者代表不同限制。本作移除了初代的 Hold & Spin 模式，核心集中於免費旋轉：開局前最多加入 5 種隨機修飾，公主百搭收集全盤金幣，再透過 4 階段晉級提高收集倍數。支援 100 倍押注購買免費旋轉與 1.5 倍加注，價目參考業界資料，實際回報率與功能設定應以遊戲內資訊為準。"
 features: [wild, scatter, free-spins, multiplier, cash-collection]
 bonusFeatures: ["3～5 個龍頭奪寶觸發免費旋轉","開局前最多五種隨機修飾","公主百搭收取全盤金幣","每集四個百搭加場並提高收集倍數"]
 gameId: "vs10fdsnake"
@@ -23,7 +23,7 @@ sources:
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Floating Dragon Year of the Snake 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/12/Floating-Dragon-Year-of-the-Snake_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/floating-dragon-year-of-the-snake/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-02
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtpVariants: [96.71,95.67,94.6]
 maxWinMultiplier: 5000

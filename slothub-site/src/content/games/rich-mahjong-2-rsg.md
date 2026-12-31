@@ -37,7 +37,7 @@ sources:
   - { label: RSG 官方《麻將發了2》單款頁（身份、類型、2000 路、最高倍數、發行日期與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_118.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《麻將發了2》作品圖, url: https://www.rsg-games.com/assets/images/games/118/slot-RichMahjong2-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=118", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.15
 rtpSourceType: "industry"

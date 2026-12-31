@@ -11,7 +11,7 @@ displayNameZhHant: 十的力量
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming《十的力量》以力量轉輪為主題，採 5×5 盤面、19 條固定賠付線與極高波動設計，官方最高獎金為投注額的 10,000 倍。一般賠線結算後，力量轉輪（Power Wheel）可開出 10、100、1,000 倍或直接命中 10,000 倍滿獎，同橫列集滿 5 顆便會剔除 10 倍選項。3、4、5 個奪寶符號分別帶入免費旋轉、生命制重轉與隱藏史詩回合。購買選單包括 3 倍加注、100／200 倍獎勵回合、250 倍保底轉輪與 1,000 倍全押拚滿獎箭頭模式，5 奪寶史詩模式不可直購，價目參考業界資料。RTP 有 96.23%、94.35%、92.19% 與 86.20% 四檔，實際版本應以遊戲內資訊為準。"
+summary: "Hacksaw Gaming《十的力量》以力量轉輪為主題，採 5×5 盤面、19 條固定賠付線與極高波動設計，官方最高獎金為投注額的 10,000 倍。一般賠線結算後，力量轉輪（Power Wheel）可開出 10、100、1,000 倍或直接命中 10,000 倍滿獎，同橫列集滿 5 顆便會剔除 10 倍選項。3、4、5 個奪寶符號分別帶入免費旋轉、生命制重轉與隱藏史詩回合。購買選單包括 3 倍加注、100／200 倍獎勵回合、250 倍保底轉輪與 1,000 倍全押拚滿獎箭頭模式，5 奪寶史詩模式不可直購，價目參考業界資料。回報率有 96.23%、94.35%、92.19% 與 86.20% 四檔，實際版本應以遊戲內資訊為準。"
 features: [multiplier]
 bonusFeatures: ["力量轉輪與同列升級","三種奪寶獎勵回合","高額單轉購買功能"]
 gameId: "2234"
@@ -26,7 +26,7 @@ sources:
   - { label: "Hacksaw Gaming 官方目錄波動度", url: "https://www.hacksawgaming.com/games/slots", checkedAt: 2026-12-28 }
 
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-28
+lastVerifiedAt: 2026-12-31
 updatedAt: "2026-12-31"
 rtp: 96.23
 rtpVariants: [96.23,94.35,92.19,86.2]
