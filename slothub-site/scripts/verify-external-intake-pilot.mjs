@@ -153,7 +153,7 @@ for (const [slug, game] of [['agroculture', agro], ['ancient-tumble', ancient]])
     assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), `${slug}: industry references belong in the PR only`);
     assert.match(game.source, /原廠未公布，參考業界資料/);
   } else {
-    assert.ok(game.data.sources.some((source) => /二級來源/.test(source.label)), `${slug}: supplemental source labels missing`);
+    assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), ${slug}: industry references belong in the PR only);
   }
   assert.ok(game.data.sources.some((source) => /relax-gaming\.com/.test(source.url)), `${slug}: first-party source missing`);
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
