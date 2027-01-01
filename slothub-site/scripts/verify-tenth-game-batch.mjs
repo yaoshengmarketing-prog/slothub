@@ -52,7 +52,7 @@ assert.match(money.paylines, /do not require connecting lines|不需連線也能
 for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
-  assert.ok(game.sources.every((source) => /cq9gaming\.com|hfyali\.com|jiligames\.com|storage\.googleapis\.com/.test(source.url)), `${slug}: non-first-party source`);
+  assert.ok(game.sources.every((source) => /cq9gaming\.com|hfyali\.com|jiligames\.com|tadagaming\.com|storage\.googleapis\.com/.test(source.url)), `${slug}: non-first-party source`);
   const expectedVerifiedAt = slug === 'golden-empire' || slug === 'money-coming' ? '2027-01-01' : '2026-09-03';
   assert.equal(String(game.lastVerifiedAt).slice(0, 10), expectedVerifiedAt);
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
