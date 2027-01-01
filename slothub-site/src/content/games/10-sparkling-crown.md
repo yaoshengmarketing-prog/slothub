@@ -26,8 +26,8 @@ editorialFeatured: false
 status: published
 source: { label: JILI 官方 10 Sparkling Crown 遊戲頁, url: "https://jiligames.com/PlusIntro/526?showGame=false", checkedAt: 2027-01-01 }
 sources:
-  - { label: JILI 官方玩法說明圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bJlUiwjnw7TEKFKgaAd8wcLzVWj1WqxtJLemliaL.jpg", checkedAt: 2027-01-01 }
-  - { label: JILI 官方玩法說明圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N7P9Q4Ia96Kp2GsVuJkYM2lSzR5MzLyeJ98MK7CY.jpg", checkedAt: 2027-01-01 }
+  - { label: JILI 官方介紹圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bJlUiwjnw7TEKFKgaAd8wcLzVWj1WqxtJLemliaL.jpg", checkedAt: 2027-01-01 }
+  - { label: JILI 官方介紹圖, url: "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N7P9Q4Ia96Kp2GsVuJkYM2lSzR5MzLyeJ98MK7CY.jpg", checkedAt: 2027-01-01 }
   - { label: JILI 官方 10 Sparkling Crown Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/526?showGame=false", checkedAt: 2027-01-01 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/Zsj2cUPi9FTco1O4iYHwzMoKuibwDoKbcvs4msny.png", checkedAt: 2026-12-10 }
   - { label: JILI 官方單款資料 API（盤面、功能與規格）, url: "https://jiligames.com/api/games/526?lang=en-US", checkedAt: 2027-01-01 }
