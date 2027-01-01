@@ -5,7 +5,7 @@ heroLead: "盤面數字就是贏分線索，特別轉輪與幸運轉盤讓這款
 mechanicLabels: ["數字判獎","特別轉輪","幸運轉盤"]
 mechanicSteps: ["原廠資料欄標示一條線，但玩法說明寫出數字符號不必連線也能得獎；先看數字與當局規則。","主盤面沒有獲獎時，特別轉輪仍可在轉出對應符號後提供特殊效果，不必等待賠線中獎。","官方另列幸運轉盤，並說明提高投注可解鎖不同贏分與特別轉輪效果；各級門檻及機率未公開。"]
 seoTitle: "Money Coming 老虎機｜JILI 數字判獎與特別轉輪｜Slot Hub"
-seoDescription: "JILI Money Coming 以盤面數字判獎，主盤面沒獲獎也可能有特別轉輪效果。整理幸運轉盤、一線欄位差異、RTP 來源及初代與擴充押注版的不同。"
+seoDescription: "JILI Money Coming 以盤面數字判獎，主盤面沒獲獎也可能有特別轉輪效果。整理幸運轉盤、一線欄位差異、??? 來源及初代與擴充押注版的不同。"
 v2Explore: {"games":["money-coming-expand-bets","money-coming-2"],"guides":["slot-multiplier-explained","rtp-explained"]}
 v2Series: {"trigger":"未列固定次數免費遊戲的觸發條件","feature":"數字符號不需連線；特別轉輪與幸運轉盤"}
 name: Money Coming
@@ -16,11 +16,11 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-summary: "JILI Games 的數字盤面作品；官方 Game Info 保存 LOW-MED、10,000×、Special Wheel 與 Lucky Wheel，並同時保留 `Paylines: 1 line` 和「得獎不需連線」的原廠語意差異。"
+summary: "瘋狂錢來也以盤面數字作為贏分線索，採一線配置，原廠另說明數字符號不必連線也能得獎。特別轉輪不必等待主盤面獲獎，轉出對應符號就能帶出特殊效果。遊戲另有幸運轉盤，提高投注可解鎖不同轉輪效果。官方未列固定次數免費遊戲的觸發條件，玩法重點在數字與轉輪的搭配，最高贏分為 10,000 倍。"
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
-paylines: "Official field label: Paylines; value: 1 line; description says prizes do not require connecting lines"
+paylines: "原廠賠線欄：1 line; 玩法說明指出不需連線也能得獎"
 features: []
 bonusFeatures: [Special Wheel, Lucky Wheel]
 releasePeriod: "2023-12"
@@ -29,18 +29,23 @@ editorialFeatured: false
 status: published
 source: { label: JILI Games 官方 Money Coming 遊戲頁, url: "https://jiligames.com/PlusIntro/51?showGame=true", checkedAt: 2026-09-03 }
 sources:
+  - { label: "TaDa 同款官方遊戲規格表（已比對題材與玩法）", url: "https://wbgame.tadagaming.com/All-In-One/production/file/tadaPlusPlayer/pdf/ThAqXSbVgPq73n9G8HrP45ExTpiFJ884dBQ4aHU8.pdf", checkedAt: 2027-01-01 }
   - { label: "JILI Games 官方 Money Coming 遊戲頁（MAX WIN、LOW-MED、Paylines 原欄位、Special Wheel 與 Lucky Wheel）", url: "https://jiligames.com/PlusIntro/51?showGame=true", checkedAt: 2026-09-03 }
   - { label: "JILI Games 官方頁面橫式作品背景（1600×640 JPEG；未裁切、未加字）", url: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/BL2NJhyef9SbO0vKiz4BGrwME2Udfy8pzNGwP3pX.jpeg, checkedAt: 2026-09-03 }
-  - { label: JILI 官方單款英文玩法資料, url: "https://jiligames.com/api/games/51?lang=en-US", checkedAt: 2026-12-28 }
+  - { label: JILI 官方單款英文玩法資料, url: "https://jiligames.com/api/games/51?lang=en-US", checkedAt: 2027-01-01 }
   - { label: JILI 官方單款中文玩法資料, url: "https://jiligames.com/api/games/51?lang=zh-CN", checkedAt: 2026-12-28 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/51?showGame=true","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-09-03
+lastVerifiedAt: 2027-01-01
 rtp: 97
-rtpSourceType: industry
+rtpSourceType: official
 metricOrigin:
-  rtp: industry
+  rtp: official
+  volatility: official
+  maxWin: official
 volatilitySourceType: official
-updatedAt: 2026-12-14
+updatedAt: "2027-01-01"
+freeGameTrigger: "官方介紹未列固定次數免費遊戲的觸發門檻；已確認特別轉輪與幸運轉盤。"
+rtpVariants: [96, 96.5, 97.5]
 ---
 
 <details>
@@ -59,6 +64,6 @@ updatedAt: 2026-12-14
 </details>
 
 <details>
-<summary>RTP、低至中波動與最高倍數怎麼看？</summary>
-<p>上方 RTP 採本站既存業界資料，並非 JILI 官方公布值。低至中波動與最高倍數則來自原廠；RTP 是長期理論比例，最高倍數是上限，兩者都不能預測這次盤面。官方入口可查看原廠介紹，是否能開啟試玩依當地存取狀況而定。</p>
+<summary>???、低至中波動與最高倍數怎麼看？</summary>
+<p>上方主要 ??? 與其他版本已由同款 TaDa 官方規格表核對；JILI 產品頁本身未列此數值。低至中波動與最高倍數則來自原廠；??? 是長期理論比例，最高倍數是上限，兩者都不能預測這次盤面。官方入口可查看原廠介紹，是否能開啟試玩依當地存取狀況而定。</p>
 </details>
