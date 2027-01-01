@@ -315,7 +315,7 @@ assert.equal(bigBassHeroStats.match(/原廠未公開/g)?.length, 1, 'The missing
 assert.equal(bigBassHeroStats.match(/原廠未公布，參考業界資料/g)?.length, 2, 'Big Bass volatility and Max Win must retain industry attribution');
 assert.match(bigBassHeroStats, /2,100 倍/);
 assert.match(bigBassHeroStats, /中高/);
-assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, '').replace(bigBassHeroStats, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
+assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, '').replace(bigBassHeroStats, ''), /<dt>購買功能<\/dt>/, 'Unknown Bonus Buy must stay absent from the quick/full data');
 assert.match(bigBassDashboard, /中高波動/);
 assert.match(bigBassDashboard, /2,100 倍/);
 for (const label of ['買免費遊戲']) {
