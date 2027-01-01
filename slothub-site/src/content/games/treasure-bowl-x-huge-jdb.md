@@ -5,7 +5,7 @@ relatedGames: []
 provider: jdb-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: Treasure Bowl X-Huge™（聚寶盆 X-Huge™）以聚寶盆與財富意象呈現單線玩法，採直式操作介面。X-Huge 巨型符號出現時可帶來即時獎勵，特色在於一般連線之外的巨型圖標演出。遊戲提供免費遊戲，Extra Bet 可提高其觸發機率，Feature Buy 則保證三個 Wild 連線。官方列回報率 96.47%、低波動、最高 1,800 倍與 2019 年發行；此頁只整理 X-Huge 版本。未標示 X-Huge 的舊版頁面線數不同，不能直接當作本款的試玩入口。
+summary: Treasure Bowl X-Huge™（聚寶盆 X-Huge™）以聚寶盆與財富意象呈現單線玩法，採直式操作介面。X-Huge 巨型符號出現時可帶來即時獎勵，特色在於一般連線之外的巨型圖標演出。遊戲提供免費遊戲，Extra Bet 可提高其觸發機率，Feature Buy 則保證三個 Wild 連線。官方列回報率 96.47%、低波動、最高 1,800 倍與 2019 年發行；此頁只整理 X-Huge 版本。未標示 X-Huge 的舊版頁面線數不同，不能直接當作本款的遊戲入口。
 freeGameTrigger: "官方確認設有免費遊戲，Extra Bet 可提高觸發機率；Feature Buy 保證三個 Wild 連線。官方產品頁未列出自然觸發的完整條件與起始次數。"
 rtp: 96.47
 rtpSourceType: official
