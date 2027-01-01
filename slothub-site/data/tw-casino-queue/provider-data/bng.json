@@ -4383,7 +4383,7 @@
         "3金滿福-集鴻運"
       ],
       "matchConfidence": "high",
-      "matchNote": "2026-11-29 BNG public bilingual channel post 119 explicitly pairs Chinese and English titles; official BNG catalog and exact API HTTP 200 confirm provider bng, game ID, release date, feature description and banner path. Image HTTP 200 image/jpeg SHA256 e394999dcb7485f5058dc61cb6590dd08364bdee457a4ee835c3a4d59e8b8c37; visual title matches and local bytes match. Official specification only states a Grand Jackpot amount, not overall max win; RTP and volatility absent from checked API. Exact /play/ redirects to HTTP 200 HTML; gameplay not visually verified because built-in browser host unavailable. Queue title omits the official Hold and Win subtitle; retained as alias."
+      "matchNote": "2026-11-29 BNG public bilingual channel post 119 explicitly pairs Chinese and English titles; official BNG catalog and exact API HTTP 200 confirm provider bng, game ID, release date, feature description and banner path. Image HTTP 200 image/jpeg SHA256 e394999dcb7485f5058dc61cb6590dd08364bdee457a4ee835c3a4d59e8b8c37; visual title matches and local bytes match. Official specification only states a Grand Jackpot amount, not overall max win; RTP and volatility absent from checked API. Exact /play/ redirects to HTTP 200 HTML; gameplay not visually verified because built-in browser host unavailable. Queue title omits the official Hold and Win subtitle; retained as alias. 2027-01-01：雙目錄核對 Hold and Win 初始重轉、寶壺功能與 Grand 獎池條件。"
     },
     {
       "queueIds": [
@@ -6719,6 +6719,9 @@
         "queueId": "Q00003",
         "gameId": "lady_fortune",
         "sourceUrl": "https://bng.games/api/games/lady_fortune",
+        "comparisonSourceUrl": "https://3oaks.com/api/v1/games/lady_fortune",
+        "comparisonCheckedAt": "2027-01-01",
+        "comparisonNote": "BNG 單款 JSON 列 2～500 倍；3 Oaks 單款 JSON 列 5～500 倍並公布 100、200、300 倍購買選項。兩份目錄皆列 25% 雙倍機會加注。",
         "freeGameTrigger": "主遊戲出現 4 個天宮聖女 Scatter 時觸發免費旋轉。免費旋轉期間再出現 3 個 Scatter 可增加 5 次，落下的倍數會持續累積至回合結束。"
       },
       {
