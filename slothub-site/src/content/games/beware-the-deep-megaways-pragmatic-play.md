@@ -17,10 +17,33 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Beware The Deep Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/beware-the-deep-megaways/", checkedAt: 2026-11-04 }
 sources:
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/beware-the-deep-megaways/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/beware-the-deep-megaways/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/02/Beware-The-Deep-Megaways_339x180.png", checkedAt: 2026-11-04 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+rtpSourceType: official
+maxWinMultiplier: 10000
+releaseDate: "2024-03-11"
+metricOrigin: { rtp: official, maxWin: industry }
+winMechanism: ways-to-win
+winCount: 117649
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
+
+## 連消與兩種獎勵選擇
+
+六軸盤面的高度動態變化，最多形成 117,649 種得獎方式。得獎符號會被移除並補位，鯊魚百搭可替代基本遊戲符號以協助形成組合。
+
+至少四個分散符號可進入兩種獎勵之一：免費旋轉模式提供保證次數，倍數模式提供保證倍數。開始前另有風險選項，嘗試提高起始次數或倍數時也可能失去原先獎勵。
+
+## 數值閱讀方式
+
+官方產品頁本次列示的回報率為 97.47%。回報率描述長期統計，無法預測單次結果；局部功能倍數也不等於整款最高得獎。業界補充數值以欄位來源標記區分，原廠未公布，參考業界資料。
+
+## 常見問題
+
+### 兩種獎勵能用同一個固定次數解釋嗎？
+
+不能。官方分別以免費旋轉次數與保證倍數定義兩種模式，應先辨認所選模式再閱讀條件。
