@@ -89,7 +89,10 @@ for (const [name, slug, lastVerifiedAt] of [
 const money = await readFrontmatter(new URL('../src/content/games/money-train-2.md', import.meta.url));
 assert.equal(money.data.provider, 'relax-gaming');
 assert.deepEqual(money.data.rtpVariants, [90]);
-assert.equal(money.data.rtp, undefined, 'German RTP must not become a universal primary RTP');
+assert.equal(money.data.rtp, 90);
+assert.equal(money.data.rtpSourceType, 'official');
+assert.equal(money.data.metricOrigin.rtp, 'official');
+assert.match(money.data.summary, /90%.*德國版/, 'German return must remain explicitly market-scoped');
 assert.equal(money.data.winMechanism, 'paylines');
 assert.equal(money.data.winCount, 40);
 assert.equal(money.data.maxWinMultiplier, 50000);
@@ -121,9 +124,13 @@ assert.ok(agro.data.features.includes('cash-collection'));
 const ancient = await readFrontmatter(new URL('../src/content/games/ancient-tumble.md', import.meta.url));
 assert.equal(ancient.data.provider, 'relax-gaming');
 assert.deepEqual(ancient.data.rtpVariants, [96.1, 94]);
-assert.equal(ancient.data.rtp, undefined, 'multiple RTP versions must not create an inferred primary RTP');
-assert.match(ancient.data.volatilityOriginal, /conflict/i);
-assert.equal(ancient.data.volatilityNormalized, undefined, 'conflicting secondary volatility labels must not be normalized');
+assert.equal(ancient.data.rtp, 96.1);
+assert.equal(ancient.data.rtpSourceType, 'industry');
+assert.equal(ancient.data.metricOrigin.rtp, 'industry');
+assert.match(ancient.data.volatilityOriginal, /中高.*高波動/, 'retain the differing industry labels');
+assert.equal(ancient.data.volatilityNormalized, 'medium-high');
+assert.equal(ancient.data.volatilitySourceType, 'industry');
+assert.equal(ancient.data.metricOrigin.volatility, 'industry');
 assert.equal(ancient.data.winMechanism, 'ways-to-win');
 assert.equal(ancient.data.winCount, 46656);
 assert.equal(ancient.data.maxWinMultiplier, 10000);
@@ -132,7 +139,7 @@ assert.ok(ancient.data.features.includes('giant-symbols'));
 
 for (const game of [money, iron]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-16');
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), game === money ? '2027-01-01' : '2026-09-16');
   assert.ok(game.data.sources.length >= 4);
   assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), 'Pilot sources must remain first-party');
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
@@ -141,8 +148,13 @@ for (const game of [money, iron]) {
 
 for (const [slug, game] of [['agroculture', agro], ['ancient-tumble', ancient]]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-16');
-  assert.ok(game.data.sources.some((source) => /二級來源/.test(source.label)), `${slug}: supplemental source labels missing`);
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), game === ancient ? '2027-01-01' : '2026-09-16');
+  if (game === ancient) {
+    assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), `${slug}: industry references belong in the PR only`);
+    assert.match(game.source, /原廠未公布，參考業界資料/);
+  } else {
+    assert.ok(game.data.sources.some((source) => /二級來源/.test(source.label)), `${slug}: supplemental source labels missing`);
+  }
   assert.ok(game.data.sources.some((source) => /relax-gaming\.com/.test(source.url)), `${slug}: first-party source missing`);
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
   assert.ok(image.size > 100_000, `${game.data.name}: official image asset is unexpectedly small`);
