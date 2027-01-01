@@ -6,7 +6,7 @@ displayNameZhHant: "財神賜福"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方以財神與老虎為主題，介紹 3×3 盤面、倍數 Wild 與連鎖重轉；每輪結束後合併計算累積獎項。"
+summary: "財神與老虎坐鎮三軸三列盤面，遊戲以賠付線和最高五百倍的倍數百搭構成核心。任何百搭落下都會啟動 Wild Nudge Respin，有百搭的轉軸下移一格，其他轉軸重新旋轉。新百搭可延續這段連鎖，整段獎勵到結束時合併結算。主要額外回合是百搭推移重轉，堆疊百搭與倍數的組合比收集免費旋轉符號更關鍵。"
 rtpVariants: [96.02, 94.1, 90.45]
 volatilityOriginal: "Medium"
 volatility: medium
@@ -22,10 +22,14 @@ editorialFeatured: false
 status: published
 source: { label: "AvatarUX 官方 Blessings of Caishen 單款頁", url: "https://avatarux.com/games/blessings-of-caishen/", checkedAt: 2026-11-29 }
 sources:
+  - { label: "AvatarUX 官方單款玩法與數據重新核對", url: "https://avatarux.com/games/blessings-of-caishen/", checkedAt: 2027-01-01 }
   - { label: "AvatarUX 官方 Blessings of Caishen 玩法與數據", url: "https://avatarux.com/games/blessings-of-caishen/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2026/05/base-game_portrait-2-370x300.png", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
 ---

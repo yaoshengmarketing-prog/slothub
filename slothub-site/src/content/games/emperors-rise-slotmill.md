@@ -23,9 +23,15 @@ gameId: "19040"
 releaseDate: "2024-07-09"
 image: {"src": "/assets/games/emperors-rise-slotmill.png", "alt": "Emperor's Rise 官方遊戲主圖", "sourceUrl": "https://cms.slotmill.com/uploads/game_Logo_hires_af9bf977a2.png", "retrievedAt": "2026-12-04"}
 status: "published"
-source: {"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2026-12-30"}
-sources: [{"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2026-12-30"}, {"label": "Slotmill 官方開發者遊戲資料表", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-30"}]
+source: {"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2027-01-01"}
+sources: [{"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/emperors-rise", "checkedAt": "2027-01-01"}, {"label": "Slotmill 官方開發者遊戲資料表", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2027-01-01"}, {"label": "Slotmill 官方產品表", "url": "https://cms.slotmill.com/uploads/product_sheet_Emperors_Rise_v1_7eee147964.pdf", "checkedAt": "2027-01-01"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-04", "iframeStatus": "not-tested"}
-lastVerifiedAt: "2026-12-30"
-updatedAt: "2026-12-30"
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+metricOrigin: {"rtp": "official", "maxWin": "official"}
 ---
+
+## 官方資料差異（2027-01-01回查）
+
+官方單款頁與產品表列Medium-High，開發者清單的19040及19043版本均列Very High。波動度維持缺值，不用其他網站的分類取代原廠尚未釐清的差異。

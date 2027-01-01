@@ -11,7 +11,7 @@ primaryType: slots
 subtypes:
   - video-slots
   - megaways
-summary: FA CHAI Gaming《神燈金靈》以神燈精靈為主題，結合 Megaways、連續消除與符號升級；官方介紹列出 2025 至 32400 路。
+summary: "《神燈金靈》以尋找神燈與精靈為主題，採 2,025 至 32,400 路的 Megaways 玩法。得獎符號消除後還可升級，讓後續組合隨圖示變化接續形成。免費遊戲另有遞增倍數、再次觸發及購買特色，初始回合與進入門檻尚未確認。符號升級與連消的配合，是這款和單純掉落補符號玩法的主要差別。"
 playSummary: 官方規格將得獎方式標為 Megaways，並在介紹中說明符號可隨消除升級。玩法重點不只是移除得獎符號，還包含圖示升級後接續產生組合；2025 至 32400 路是原廠公布的方式範圍。
 rtp: 96.5
 volatility: medium-high
@@ -44,11 +44,14 @@ status: published
 source:
   label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
   url: https://fachaigaming.com/en/games/slot/golden-genie
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
     url: https://fachaigaming.com/en/games/slot/golden-genie
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文單款頁（名稱與玩法）
     url: https://fachaigaming.com/zh/games/slot/golden-genie
     checkedAt: 2026-12-14
@@ -59,9 +62,15 @@ demo:
   status: not-verified
   checkedAt: 2026-12-14
   iframeStatus: not-tested
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 bonusBuy: true
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 遊戲商：FA CHAI Gaming
@@ -82,12 +91,12 @@ bonusBuy: true
 | --- | --- |
 | Game ID | 22047 |
 | 得獎方式 | Megaways |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中高（Medium High） |
 | 最高倍數 | 10,000 倍 |
 | 發行日期 | 2022-11-23 |
 
-RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+回報率是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
 ## 原廠資料來源
 

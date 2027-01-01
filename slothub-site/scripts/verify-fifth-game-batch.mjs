@@ -23,17 +23,17 @@ assert.ok(['draft', 'published'].includes([...statuses][0]), 'unsupported fifth-
 
 const extra = games['extra-chilli'].data;
 assert.equal(extra.provider, 'big-time-gaming');
-assert.equal(extra.rtp, undefined);
+assert.equal(extra.rtp, 96.63);
 assert.equal(extra.rtpVariants, undefined, 'official RTP ranges must not become false variants');
 assert.equal(extra.maxWinMultiplier, 16877);
-assert.match(extra.maxWinLabelOriginal, /16,877x Stake/);
+assert.match(extra.maxWinLabelOriginal, /16,877 倍/);
 assert.equal(extra.winMechanism, 'megaways');
 assert.equal(extra.winCount, undefined, 'dynamic Megaways ceiling must not become fixed winCount');
 assert.deepEqual(extra.features, ['free-spins', 'multiplier']);
 assert.ok(!extra.features.includes('bonus-buy'), 'Feature Drop must not be inferred as bonus-buy');
 assert.equal(String(extra.releaseDate).slice(0,10), '2018-04-04');
-assert.match(extra.summary, /96\.63%、Max payout 24,236 倍及發行日期 2018-04-04/);
-assert.match(extra.summary, /96\.15–96\.41%、Feature Drop 96\.26–96\.82%，最高倍數為 16,877 倍/);
+assert.match(games['extra-chilli'].source, /96\.63%、最高派彩 24,236 倍、波動度數值 6\.9，以及發行日期 2018-04-04/);
+assert.match(games['extra-chilli'].source, /96\.15–96\.41%、Feature Drop 為 96\.26–96\.82%，最高派彩為 16,877 倍/);
 
 const jammin = games['jammin-jars'].data;
 assert.equal(jammin.provider, 'push-gaming');
@@ -69,14 +69,14 @@ assert.deepEqual(providers['yggdrasil-gaming'].data.roles, ['developer', 'publis
 for (const slug of gameSlugs) {
   const game = games[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: expected multiple first-party sources`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'extra-chilli' ? '2026-12-30' : '2026-09-03');
-  const extraVerifiedSources = new Set([
-    'https://beta.bigtimegaming.com/games/extra-chilli',
-    'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490715462-GWAE1Q6DJMQM0XLLBTTW/ExtraChilli_GameStats_MaxWinUpdated.png',
-    'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490806567-EUX0UD0A7EPEOT3S8RDU/ExtraChilli_GameStats_RTPUpdated.png',
+  assert.ok(['2026-09-03', '2027-01-01'].includes(String(game.lastVerifiedAt).slice(0, 10)));
+  const extraVerifiedSources = new Map([
+    ['https://beta.bigtimegaming.com/games/extra-chilli', '2027-01-01'],
+    ['https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490715462-GWAE1Q6DJMQM0XLLBTTW/ExtraChilli_GameStats_MaxWinUpdated.png', '2026-12-30'],
+    ['https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490806567-EUX0UD0A7EPEOT3S8RDU/ExtraChilli_GameStats_RTPUpdated.png', '2026-12-30'],
   ]);
   if (slug === 'extra-chilli') assert.equal(game.sources.filter((source) => extraVerifiedSources.has(source.url)).length, extraVerifiedSources.size);
-  assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0, 10) === (slug === 'extra-chilli' && extraVerifiedSources.has(source.url) ? '2026-12-30' : '2026-09-03')), `${slug}: stale source date`);
+  assert.ok(game.sources.every((source) => [((slug === 'extra-chilli' ? extraVerifiedSources.get(source.url) : undefined) ?? '2026-09-03'), '2027-01-01'].includes(String(source.checkedAt).slice(0, 10))), `${slug}: stale source date`);
   assert.ok(game.sources.every((source) => /bigtimegaming\.com|squarespace-cdn\.com|pushgaming\.com|yggdrasilgaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }
 

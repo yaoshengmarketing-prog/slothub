@@ -9,7 +9,7 @@ provider: red-tiger-gaming
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
 freeGameTrigger: "第 1、3、5 轉輪各出現 1 個 Scatter，觸發 7 次 7th Heaven 免費旋轉；之後有機會進入各加 7 次的 Win Spins 和 Wild Spins。"
-summary: Red Tiger 的 5 軸 3 列、243 Ways 老虎機；現行官方頁顯示 95.72% RTP、2,649x Max Payout 與 Feature Buy。官方 Factsheet 另列多個非 Jackpot／含 Jackpot RTP options，本站不把不同設定混成單一版本清單。
+summary: "Red Tiger《777 Super Strike》延續經典 7 符號主題，採 5 軸 3 列、243 種得獎方式。Wild 可代替一般得獎符號，Expanding Wild 會擴展覆蓋整軸；第 1、3、5 軸各有 Scatter 可觸發 7 次 7th Heaven 免費旋轉。回合結束後有機會依序進入 Win Spins 與 Wild Spins，各追加 7 次，後者的 Wild 會固定保留，另支援 Feature Buy。官方單款頁列出回報率 95.72% 與最高 2,649 倍；規格單另列不含彩金及含彩金的回報率選項，不能混成同一版本。"
 rtp: 95.72
 volatilityOriginal: 5/5 (High)
 volatilityNormalized: high
@@ -29,12 +29,15 @@ releaseDate: 2024-02-01
 image: { src: /assets/games/777-super-strike.png, alt: 777 Super Strike 官方作品圖, sourceUrl: https://fan-cdn.nolimitcity.com/777_super_strike_icon5_a891a29373.png, retrievedAt: 2026-09-17 }
 editorialFeatured: false
 status: published
-source: { label: Red Tiger 官方 777 Super Strike 遊戲頁, url: https://redtiger.com/games/777-super-strike, checkedAt: 2026-09-17 }
+source: { label: Red Tiger 官方 777 Super Strike 遊戲頁, url: https://redtiger.com/games/777-super-strike, checkedAt: 2027-01-01 }
 sources:
-  - { label: Red Tiger 官方遊戲頁（主要顯示 RTP、Max Payout、盤面、Feature Buy 與功能）, url: https://redtiger.com/games/777-super-strike, checkedAt: 2026-09-17 }
-  - { label: Red Tiger 官方 Factsheet（原廠 5/5 High、投注範圍與不同 Jackpot 設定 RTP options）, url: https://clientarea.evolution.com/red-tiger/wp-content/nfs-uploads/uploads/cdn/aba5af2aaa2fbfa13ed0ce4f4fa78fd5/777_Super_Strike_Factsheet_en.pdf, checkedAt: 2026-09-17 }
+  - { label: Red Tiger 官方遊戲頁（主要顯示回報率、Max Payout、盤面、Feature Buy 與功能）, url: https://redtiger.com/games/777-super-strike, checkedAt: 2027-01-01 }
+  - { label: Red Tiger 官方 Factsheet（原廠 5/5 High、投注範圍與不同 Jackpot 設定回報率選項）, url: https://clientarea.evolution.com/red-tiger/wp-content/nfs-uploads/uploads/cdn/aba5af2aaa2fbfa13ed0ce4f4fa78fd5/777_Super_Strike_Factsheet_en.pdf, checkedAt: 2026-09-17 }
   - { label: Red Tiger 官方 777 Super Strike 作品圖, url: https://fan-cdn.nolimitcity.com/777_super_strike_icon5_a891a29373.png, checkedAt: 2026-09-17 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://redtiger.com/games/777-super-strike","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-09-17
-updatedAt: 2026-09-17
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
 ---

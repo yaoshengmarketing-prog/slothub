@@ -7,7 +7,7 @@ provider: fa-chai-gaming
 freeGameTrigger: 出現 3 個 Scatter 時，初始免費遊戲為 5 次，獎勵倍數持續累積而不重設。
 primaryType: slots
 subtypes: [video-slots]
-summary: "FA CHAI Gaming《麻將旺旺旺》以麻將為主題，採全盤計獎，金色符號、金元寶與保留倍數共同推進連消。"
+summary: "《麻將旺旺旺》以麻將牌面搭配全盤計獎，任意位置累積至少 8 個相同符號即可得獎並推進消除。得獎金色符號會轉成百搭，其倍數也加入當局獎勵倍數。金元寶在連消期間保留，持續把一般符號升級成金色或百搭。出現 3 個 Scatter 啟動 5 次免費遊戲，第 3、4 軸每次以至少 2 倍的金色符號開始，累積獎勵倍數跨回合保留。"
 playSummary: "得獎的金色符號會轉為 Wild，符號本身的倍數也會加進當次旋轉的獎勵倍數。金元寶可在連消期間留在盤面，把符號升級成金色或 Wild。"
 rtp: 96.5
 volatility: medium-high
@@ -30,17 +30,20 @@ status: published
 source:
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/mahjong-any
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方英文發行公告（2026-12-01；初始免費遊戲回合數）
     url: https://fachaigaming.com/en/news/game/mahjong-any
-    checkedAt: 2026-12-30
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文發行公告（2026-12-01；初始免費遊戲回合數）
     url: https://fachaigaming.com/zh/news/game/mahjong-any
     checkedAt: 2026-12-30
   - label: FA CHAI Gaming 官方英文單款頁
     url: https://fachaigaming.com/en/games/slot/mahjong-any
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/mahjong-any
     checkedAt: 2026-12-14
@@ -48,8 +51,14 @@ demo:
   status: not-verified
   checkedAt: 2026-12-14
   iframeStatus: not-tested
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 遊戲商：FA CHAI Gaming
@@ -70,13 +79,13 @@ updatedAt: 2026-12-30
 | --- | --- |
 | Game ID | 22115 |
 | 得獎方式／原廠欄位 | Cascading |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中高（Medium High） |
 | 最高倍數 | 10,000 倍 |
 | 發行日期 | 尚未確認 |
 | 發行公告日期 | 2026-12-01（原廠發行公告） |
 
-RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+回報率是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
 ## 原廠資料來源
 
