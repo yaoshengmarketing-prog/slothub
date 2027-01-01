@@ -139,7 +139,7 @@ assert.ok(ancient.data.features.includes('giant-symbols'));
 
 for (const game of [money, iron]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), game === money ? '2027-01-01' : '2026-09-16');
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2027-01-01');
   assert.ok(game.data.sources.length >= 4);
   assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), 'Pilot sources must remain first-party');
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
@@ -148,7 +148,7 @@ for (const game of [money, iron]) {
 
 for (const [slug, game] of [['agroculture', agro], ['ancient-tumble', ancient]]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), game === ancient ? '2027-01-01' : '2026-09-16');
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2027-01-01');
   if (game === ancient) {
     assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), `${slug}: industry references belong in the PR only`);
     assert.match(game.source, /原廠未公布，參考業界資料/);
