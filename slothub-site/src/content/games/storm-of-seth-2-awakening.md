@@ -23,7 +23,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 freeGameTrigger: "主遊戲出現 4 個以上 SCATTER 得 15 回合，若其中有黃金 SCATTER 則進入覺醒之力；兩種模式再出現 3 個以上 SCATTER 均可加 5 回合，一般免費遊戲最多 100 回合。原廠列出的購買功能為當前投注額的 100 倍，啟動後隨機進入一般免費遊戲或覺醒之力。"
-summary: ATG 戰神賽特正式續作，採 6×5 無賠付線與全盤消除，加入覺醒之力、倍數分裂及鎖定。
+summary: "《戰神賽特2－覺醒之力》延續古埃及神話與賽特、奈芙蒂絲的角色設定，採 6×5 無固定賠線盤面，任意位置累積至少 8 個相同符號即可得分、消除並補入新符號。出現 4 個以上散佈符號可獲得 15 回合免費遊戲，若其中含黃金散佈符號，便進入覺醒之力模式。免費遊戲的倍數會累積至總倍數，覺醒之力另以賽特圖騰分裂倍數球、奈芙蒂絲圖騰鎖定倍數球，形成有別於初代的功能組合。兩種模式再次出現 3 個以上散佈符號均可追加 5 回合，主遊戲另設神祕寶箱與 JP 彩金。原廠列出返還率 96.89%、高波動及最高 81,000 倍，並提供投注額 100 倍的免費遊戲購買選項，啟動後隨機進入兩種模式之一。"
 rtp: 96.89
 volatility: high
 volatilityOriginal: Advanced
@@ -44,12 +44,16 @@ editorialFeatured: true
 status: published
 source: { label: ATG Games 官方繁中產品頁, url: https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }
 sources:
+  - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", "checkedAt": "2027-01-01"}
   - { label: ATG Games 官方產品頁, url: https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening, checkedAt: 2026-08-28 }
-  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-28 }
+  - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-14 }
+  - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/storm-of-seth-2-awakening", checkedAt: 2026-12-28 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/storm-of-seth-2-awakening","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-12-28
-updatedAt: "2026-12-28"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>

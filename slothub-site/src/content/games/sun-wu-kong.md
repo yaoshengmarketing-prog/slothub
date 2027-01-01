@@ -13,7 +13,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "收集 3 個「南天門」符號，觸發免費遊戲。"
-summary: ATG Games《孫行者》採 5×3 盤面、20 條賠線，收集南天門符號觸發免費遊戲，另有消除、倍數與購買功能。
+summary: "《孫行者》以孫悟空與二郎神的交鋒為題材，在五軸三列盤面上沿 20 條賠線計分，並結合連續消除與倍數獎勵。收集 3 個南天門符號可開啟免費遊戲，延續連消與倍數玩法；原廠公開介紹未列起始場數。除免費遊戲外，還有煉丹紅利、隨機元寶彩金與全盤獎勵等不同特色，不能將它們視為同一種觸發。遊戲也提供購買免費或特色遊戲的選項，實際費用與可用模式依遊戲內說明判讀。原廠列出返還率 96.7%、高波動及最高 3,000 倍，辨識重點是南天門觸發與多種獨立紅利玩法。"
 rtp: 96.7
 volatility: high
 volatilityOriginal: Advanced
@@ -34,12 +34,16 @@ image: { src: /assets/games/sun-wu-kong.webp, alt: Sun Wu Kong 官方遊戲圖�
 status: published
 source: { label: ATG Games 官方《孫行者》單款頁, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
 sources:
-  - { label: ATG Games 官方《孫行者》單款頁（盤面、20 線、RTP 與最高倍數）, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
-  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/son-go-ku", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", checkedAt: 2026-12-14 }
+  - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", "checkedAt": "2027-01-01"}
+  - { label: ATG Games 官方《孫行者》單款頁（盤面、20 線、回報率 與最高倍數）, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
+  - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/son-go-ku", checkedAt: 2026-12-14 }
+  - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", checkedAt: 2026-12-14 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/son-go-ku","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-12-14
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>
@@ -58,8 +62,8 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 與最高倍數能用來預測下一局嗎？</summary>
-<p>不能。RTP 是長期理論值，最高倍數是規則所列上限，均不表示單次結果或個人可獲得的報酬。</p>
+<summary>回報率 與最高倍數能用來預測下一局嗎？</summary>
+<p>不能。回報率 是長期理論值，最高倍數是規則所列上限，均不表示單次結果或個人可獲得的報酬。</p>
 </details>
 
 <details>
