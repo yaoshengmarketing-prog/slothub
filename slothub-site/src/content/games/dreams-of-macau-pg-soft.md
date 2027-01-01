@@ -27,7 +27,7 @@ source: { label: "PG SOFT 官方 Dreams of Macau 單款頁", url: "https://www.p
 sources:
   - { label: "PG SOFT 官方英文規則（數值總覽、判獎與免費遊戲）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Dreams_of_Macau_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/65/language/1/live/true", checkedAt: 2027-01-01 }
-  - { label: "PG SOFT 官方 Dreams of Macau 單款頁（身份、類型、???、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/65/", checkedAt: 2026-11-01 }
+  - { label: "PG SOFT 官方 Dreams of Macau 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/65/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Dreams of Macau 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/c074537e-b0bf-4d76-98bd-c43f8755d5c6.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
 lastVerifiedAt: 2027-01-01

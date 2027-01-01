@@ -26,7 +26,7 @@ source: { label: "PG SOFT 官方 Yakuza Honor 單款頁", url: "https://www.pgso
 sources:
   - { label: "PG SOFT 官方英文規則（數值總覽、判獎與免費遊戲）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Yakuza_Honor_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/160/language/1/live/true", checkedAt: 2027-01-01 }
-  - { label: "PG SOFT 官方 Yakuza Honor 單款頁（身份、類型、???、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/160/", checkedAt: 2026-10-31 }
+  - { label: "PG SOFT 官方 Yakuza Honor 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/160/", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Yakuza Honor 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/c961c180-e315-4985-b66d-be3dcb4ac2bd.webp", checkedAt: 2026-10-31 }
   - { label: "PG SOFT 官方 Yakuza Honor 發表公告（原廠公告日期 2024-08-05）", url: "https://www.pgsoft.com/en/news/185/", checkedAt: 2026-12-29 }
 demo: { status: not-verified, checkedAt: 2026-10-31, iframeStatus: not-tested }
