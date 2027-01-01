@@ -33,7 +33,7 @@ metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"
 playSummary: "《幸運草之戀》以至少 8 個相同符號構成得獎組合，並保留得獎符號。幸運草在同次旋轉結束時揭示升級符號或 2 至 20 倍的倍數符號：升級符號將全盤符號提升至下一級，倍數符號則放大該次獎金。"
 displayNameZhHant: "幸運草之戀"
 features: ["free-spins", "scatter", "multiplier", "sticky-symbols"]
-rows: 5
+rows: 6
 winMechanism: "pay-anywhere"
 seoTitle: "幸運草之戀老虎機｜玩法、免費旋轉與官方規格｜Slot Hub"
 seoDescription: "整理 PG SOFT《幸運草之戀》的盤面、特色玩法與免費旋轉條件，附官方規則、回報率與波動度來源，協助理解功能差異。"
