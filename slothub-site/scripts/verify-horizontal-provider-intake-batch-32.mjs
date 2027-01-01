@@ -63,7 +63,7 @@ assert.equal(blueBeard.maxWinMultiplier, 1274);
 assert.equal(blueBeard.bonusBuy, true);
 
 const tiger = (await readEntry('games', 'power-of-tiger')).data;
-assert.equal(tiger.rtp, undefined);
+assert.equal(tiger.rtp, 96.64);
 assert.equal(tiger.volatilityOriginal, undefined);
 assert.equal(tiger.maxWinMultiplier, 2500);
 assert.equal(tiger.winCount, 5);
