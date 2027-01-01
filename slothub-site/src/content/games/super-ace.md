@@ -23,7 +23,7 @@ provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "Free Game 沿用連續消除累積倍數的機制，倍率為主遊戲的 2 倍。"
-summary: JILI Games 的 1,024 Ways 老虎機；官方欄位標題寫 Paylines、數值則為 1024 ways，本筆保留兩者差異。官方發行資訊只有月份精度 2020.08，不虛構成單一日期。
+summary: "超級王牌以撲克牌與黃金鬼牌為主角，採 1,024 路組合及連續消除玩法。得獎符號消除後，連消階段會推升倍數，黃金撲克還能在原位轉成具有百搭功能的黃金鬼牌。免費遊戲沿用連消機制，消除倍數為一般遊戲的兩倍；原廠介紹未列觸發符號數與起始回合。官方規格欄雖以賠線為名，內容實際標示路數；發行資料為 2020 年 8 月，最高贏分標示為 10,000 倍。"
 playSummary: 超級王牌採用 1,024 路玩法，連續贏分消除會累積消除倍數。黃金撲克參與贏分消除後可轉換為黃金鬼牌，免費遊戲期間的消除倍數則是一般遊戲的兩倍。
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
@@ -44,14 +44,18 @@ sources:
   - { label: JILI Games 官方作品圖（原始 260×380 PNG；完整主視覺等比例置入 1200×750 PNG 中性背景，未裁切 Logo 或文字）, url: https://storage.googleapis.com/tada-cdn-asia/All-In-One/production/img/jiliPlusPlayer/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png, checkedAt: 2026-08-29 }
   - { label: JILI 官方超級王牌英文玩法資料, url: "https://jiligames.com/api/games/49?lang=en-US", checkedAt: 2026-12-28 }
   - { label: JILI 官方超級王牌中文玩法資料, url: "https://jiligames.com/api/games/49?lang=zh-CN", checkedAt: 2026-12-28 }
+  - { label: JILI 官方單款英文資料（編號 49、規格及功能）, url: "https://jiligames.com/api/games/49?lang=en-US", checkedAt: 2027-01-01 }
+  - { label: JILI 官方單款中文玩法說明, url: "https://jiligames.com/api/games/49?lang=zh-CN", checkedAt: 2027-01-01 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/49?showGame=false","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-29
+lastVerifiedAt: 2027-01-01
 rtp: 97
 rtpSourceType: industry
 metricOrigin:
   rtp: industry
+  volatility: official
+  maxWin: official
 volatilitySourceType: official
-updatedAt: 2026-12-14
+updatedAt: "2027-01-01"
 seoTitle: "超級王牌（Super Ace）老虎機｜JILI 消除與免費遊戲規則｜Slot Hub"
 seoDescription: "JILI 超級王牌怎麼玩？1,024 路搭配連續消除倍數，黃金撲克參與贏分消除後可轉換成百搭符號，免費遊戲的消除倍數為一般遊戲的兩倍。整理規則、波動度與系列差異。"
 ---
@@ -77,8 +81,8 @@ seoDescription: "JILI 超級王牌怎麼玩？1,024 路搭配連續消除倍數�
 </details>
 
 <details>
-<summary>超級王牌的規格、RTP 與波動度怎麼看？</summary>
-<p>本頁 RTP 採既存業界資料，下表的波動度、最高倍數與發行月份則來自 JILI。RTP 是長期理論比例，最高倍數是遊戲上限，都不代表單次結果。</p>
+<summary>超級王牌的規格、回報率與波動度怎麼看？</summary>
+<p>本頁回報率採既存業界資料，下表的波動度、最高倍數與發行月份則來自 JILI。回報率是長期理論比例，最高倍數是遊戲上限，都不代表單次結果。</p>
 
 | 項目 | 遊戲資料 |
 | --- | --- |

@@ -26,9 +26,12 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
 freeGameTrigger: "轉輪任意位置出現 3 個奪寶符號，觸發 12 次免費旋轉，每多 1 個奪寶符號再加 2 次；免費旋轉可再觸發，轉輪上方倍數依序為 2、4、6、10 倍。"
-summary: PG SOFT 的 5×4 多路贏法老虎機，官方規則列出 1,024 ways、金色麻將牌轉換、連鎖落下及免費旋轉等玩法。
+summary: "《麻將胡了》以麻將牌為主題，採 5 軸 4 行、1,024 路，由最左軸向右連續相同符號判定贏獎。贏獎牌消除後補入新牌，第 2 至第 4 軸參與贏獎的金色牌會在後續掉落時轉為百搭，一般連鎖倍數依序為 1、2、3、5 倍。任意位置出現 3 個奪寶符號可觸發 12 次免費旋轉，每多 1 個加 2 次，期間可再觸發。免費遊戲連鎖倍數提高為 2、4、6、10 倍，金牌轉換與連消相互配合是初代的核心特色。"
 playSummary: 麻將胡了採用 5 軸 4 行、1,024 路玩法，贏獎符號消除後，新符號會向下掉落並繼續判定，倍數也會隨連續贏獎提高。盤面任意位置出現 3 個奪寶符號（Scatter），即可觸發 12 次免費遊戲（介面稱免費旋轉），每多 1 個奪寶符號再增加 2 次。
 rtp: 96.92
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
@@ -48,14 +51,15 @@ editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Mahjong Ways 遊戲頁, url: https://www.pgsoft.com/en/games/50/, checkedAt: 2026-08-29 }
 sources:
+  - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/50/language/1/live/true", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 API 識別資料（2026-10-31 快照：gid 50／pgid 65；兩者原欄名保留）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/50/language/1/live/true", checkedAt: 2026-10-31 }
   - { label: PG SOFT 官方 Mahjong Ways 遊戲頁, url: https://www.pgsoft.com/en/games/50/, checkedAt: 2026-08-29 }
-  - { label: PG SOFT 官方 Mahjong Ways 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/MahjongWays_Gameinformation_EN.pdf, checkedAt: 2026-08-29 }
+  - { label: PG SOFT 官方 Mahjong Ways 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/MahjongWays_Gameinformation_EN.pdf, checkedAt: 2027-01-01 }
   - { label: PG SOFT 官方 Mahjong Ways 中文規則, url: https://www.pgsoft.com/uploads/Games/Pdf/MahjongWays_Gameinformation_ZH.pdf, checkedAt: 2026-08-29 }
   - { label: PG SOFT 官方 Mahjong Ways 介紹, url: https://www.pgsoft.com/en/news/81/, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/50/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-29
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -88,8 +92,8 @@ updatedAt: 2026-12-30
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬；初代最高倍數按中獎線的投注金額計算。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬；初代最高倍數按中獎線的投注金額計算。</p>
 </details>
 
 <details>

@@ -9,7 +9,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: 以魔法合成為主題的消除型老虎機，符號有機會轉為百搭，並搭配遞增倍數與免費遊戲。
+summary: "《合成與魔法》把魔法轉換帶入消除型老虎機，得獎符號移除後再補入圖示。各種符號都有機會轉成百搭，配合遞增倍數延伸後續組合。魔法啟動時的贏分加成最高 10 倍，與整款最高 1,000 倍是不同範圍。原廠另列免費遊戲、再次觸發及購買特色，但免費遊戲所需符號與回合數尚未公布。"
 playSummary: 先觀察符號組合的消除，再留意後續補入的符號與百搭轉換。官方說明各種符號都有機會轉成百搭，魔法啟動時贏分加成最高可達 10 倍。
 rtp: 96.5
 rtpSourceType: official
@@ -46,8 +46,11 @@ status: published
 source: &a1
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/merge-magic
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - *a1
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/merge-magic
@@ -60,9 +63,13 @@ demo:
   iframeStatus: not-tested
   checkedAt: 2026-12-14
   note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winMechanism: other
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 合成與魔法是 FA CHAI Gaming 的 MERGE MAGIC。以魔法合成為主題的消除型老虎機，符號有機會轉為百搭，並搭配遞增倍數與免費遊戲。
@@ -81,7 +88,7 @@ winMechanism: other
 |---|---|
 | 英文名稱 | MERGE MAGIC |
 | Game ID | 22045 |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中（Medium） |
 | 最高倍數 | 1000X |
 | 線／路 | 消除 |

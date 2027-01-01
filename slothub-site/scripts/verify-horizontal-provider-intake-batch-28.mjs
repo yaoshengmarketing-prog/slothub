@@ -24,7 +24,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['joker-never-retires', 'the-library-kitsune'].includes(gameSlug) ? '2027-01-01' : '2026-09-19');
   assert.ok(game.sources.length >= 1, `${gameSlug}: traceable source evidence is required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -55,10 +55,14 @@ assert.equal(radiate.winCount, undefined, 'Radiate must not guess an unpublished
 assert.equal(radiate.maxWinMultiplier, 25000);
 
 const library = (await readEntry('games', 'the-library-kitsune')).data;
-assert.equal(library.rtp, undefined);
-assert.equal(library.volatilityOriginal, undefined);
-assert.equal(library.maxWinMultiplier, undefined);
-assert.equal(library.winMechanism, undefined);
+assert.equal(library.rtp, 96.34);
+assert.equal(library.rtpSourceType, 'industry');
+assert.equal(library.volatilityOriginal, '高');
+assert.equal(library.volatilitySourceType, 'industry');
+assert.equal(library.maxWinMultiplier, 10000);
+assert.equal(library.metricOrigin.maxWin, 'industry');
+assert.equal(library.winMechanism, 'ways-to-win');
+assert.equal(library.winCount, 100000);
 
 const shadow = (await readEntry('games', 'shadow-treasure')).data;
 assert.equal(shadow.rtp, undefined);

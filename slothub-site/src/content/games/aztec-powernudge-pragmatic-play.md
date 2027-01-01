@@ -25,6 +25,7 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Aztec Powernudge 單款頁, url: "https://www.pragmaticplay.com/en/games/aztec-powernudge/", checkedAt: 2026-11-04 }
 sources:
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/aztec-powernudge/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/aztec-powernudge/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-04 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/03/Aztec-Powernudge_339x180.png", checkedAt: 2026-11-04 }
@@ -32,6 +33,25 @@ sources:
   - { label: "Pragmatic Play 官方單款遊戲規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20sbpnudge/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2026-12-05 }
   - { label: "Pragmatic Play 官方遊戲發布稿", url: "https://www.pragmaticplay.com/en/news/pragmatic-play-uncovers-a-diamond-in-aztec-powernudge/", checkedAt: 2026-12-05 }
 demo: { status: not-verified, checkedAt: 2026-11-04, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-05
-updatedAt: 2026-12-05
+rtpSourceType: official
+maxWinMultiplier: 5000
+metricOrigin: { rtp: official, maxWin: industry }
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
+
+## 下移轉輪與收集分散符號
+
+六乘五盤面採任意位置計獎，至少八個相同符號才形成得獎。得獎轉輪會向下移一格，補入新符號再計獎，直到沒有新得獎時結束序列。
+
+基本遊戲的鑽石倍數為五至一百倍；免費旋轉中另可能出現二百五十、五百及一千倍。同一序列累積至少四個分散符號啟動免費旋轉，獎勵中同一序列再收集三個可增加五次。
+
+## 數值閱讀方式
+
+官方產品頁本次列示的回報率為 96.46%。回報率描述長期統計，無法預測單次結果；局部功能倍數也不等於整款最高得獎。業界補充數值以欄位來源標記區分，原廠未公布，參考業界資料。
+
+## 常見問題
+
+### 免費旋轉的十五倍保證是整款上限嗎？
+
+不是。官方說明的是獎勵回合最低十五倍，未達時會增加免費旋轉；它與最高得獎倍數意義不同。

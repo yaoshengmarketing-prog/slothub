@@ -10,7 +10,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: FA CHAI Gaming《財富金蛋》採 50 條得獎線，以金蛋、銀蛋與 Wild 變化為主題，並提供特色模式選擇。
+summary: "《財富金蛋》以金蛋、銀蛋為主角，沿 50 條得獎線判定組合。金銀蛋的連結可帶來百搭變化，並延伸出整軸百搭與帶分數的蛋形符號。特色模式可選 Fortune Egg 或免費遊戲，另結合鎖定轉動與獎值累積。兩種模式的完整觸發門檻與次數尚未取得，閱讀時可先分清連線得獎與蛋形獎值。"
 playSummary: 一般遊戲沿 50 條得獎線判定。官方介紹說明，金蛋與銀蛋的連結可帶來 Wild，金蛋亦與獎勵效果有關。官方截圖分別展示整軸百搭、模式選擇及帶分數的蛋形符號。
 rtp: 96.5
 volatility: medium
@@ -46,14 +46,17 @@ status: published
 source:
   label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
   url: https://fachaigaming.com/en/games/slot/fortune-egg
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
     url: https://fachaigaming.com/en/games/slot/fortune-egg
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文單款頁（名稱與玩法）
     url: https://fachaigaming.com/zh/games/slot/fortune-egg
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方作品封面
     url: https://fachaigaming.com/uploads/912bcbfa-8c4d-4e9d-b57e-72251a00a361-22051_cover_en.webp
     checkedAt: 2026-12-14
@@ -64,10 +67,16 @@ demo:
   status: not-verified
   checkedAt: 2026-12-14
   iframeStatus: not-tested
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winCount: 50
 bonusBuy: true
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 遊戲商：FA CHAI Gaming
@@ -88,12 +97,12 @@ bonusBuy: true
 | --- | --- |
 | Game ID | 22051 |
 | 得獎方式 | 50 Lines |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中（Medium） |
 | 最高倍數 | 1,000 倍 |
 | 發行日期 | 2023-05-31 |
 
-RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+回報率是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
 ## 原廠資料來源
 

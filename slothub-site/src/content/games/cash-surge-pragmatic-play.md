@@ -20,10 +20,29 @@ status: published
 freeGameTrigger: "出現 5 個 SCATTER 並組成 SURGE 字樣，觸發至少 4 次免費旋轉；觸發時每多出現 1 個 SCATTER 可加 1 次。回合中再次組成 SURGE 可重新觸發，獲得與起始相同的免費旋轉次數。"
 source: { label: Pragmatic Play 官方 Cash Surge 單款頁, url: "https://www.pragmaticplay.com/en/games/cash-surge/", checkedAt: 2026-12-09 }
 sources:
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/cash-surge/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/cash-surge/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Cash Surge 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Cash-Surge_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/cash-surge/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-12-09
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+metricOrigin: {"rtp": "official"}
 ---
+
+## 玩法重點
+
+第 1、2、4、5 軸落下閃電時，對應軸上獎值增加投注額的 0.5 倍。閃電亦可能隨機啟動獎輪，選出其中一個累積獎項。
+
+基本遊戲出現 4 個分散符號會讓免費旋轉乘數提高 0.5 倍，5 軸皆出現分散符號則開啟免費旋轉。觸發符號在進場前可揭開額外次數或乘數。
+
+## 回報率與版本
+
+本頁記錄的回報率為96.52%。回報率是長期理論統計，不能用來預測單次旋轉或短期結果；實際設定以所開啟版本的規則為準。
+
+## 常見問題
+
+### 閃電獎輪與免費旋轉由同一符號觸發嗎？
+
+不同。閃電對應軸上獎值與隨機獎輪，分散符號則負責免費旋轉及其乘數。

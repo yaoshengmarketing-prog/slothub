@@ -6,7 +6,7 @@ aliases: ["KONG ISLAND","猩岛冰茶","猩島冰茶"]
 provider: fa-chai-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "FA CHAI Gaming《猩島冰茶》以熱帶島嶼派對為主題，採 5 條賠線，得獎連線會推升倍數。"
+summary: "《猩島冰茶》以熱帶島嶼派對為背景，採 5 條賠線判定得獎組合。每次得獎連線都可推升倍數，功能倍數最高到 10 倍。特色轉動結合同步輪軸與堆疊百搭，讓多軸符號一起參與組合。原廠另提供購買特色，尚未將特色轉動明確定義為免費遊戲；整款最高倍數為 3,000 倍。"
 playSummary: "每次得獎連線可提高倍數，官方介紹列出的倍數上限為 10X。這是玩法中的倍數，與整款最高 3,000 倍總得分不同。"
 rtp: 96.5
 volatility: medium-high
@@ -31,11 +31,14 @@ status: published
 source:
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/kong-island
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方英文單款頁
     url: https://fachaigaming.com/en/games/slot/kong-island
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/kong-island
     checkedAt: 2026-12-14
@@ -43,8 +46,14 @@ demo:
   status: not-verified
   checkedAt: 2026-12-14
   iframeStatus: not-tested
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 遊戲商：FA CHAI Gaming
@@ -65,12 +74,12 @@ Feature Spins 結合同步輪軸與堆疊 Wild，讓輪軸上的百搭符號一�
 | --- | --- |
 | Game ID | 22087 |
 | 得獎方式／原廠欄位 | 5 Lines |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中高（Medium High） |
 | 最高倍數 | 3,000 倍 |
 | 發行日期 | 2026-07-08 |
 
-RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+回報率是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
 ## 原廠資料來源
 
