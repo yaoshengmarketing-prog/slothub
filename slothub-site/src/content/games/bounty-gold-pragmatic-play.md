@@ -1,6 +1,5 @@
 ---
 name: Bounty Gold
-seoTitle: "賞金獵人（Pragmatic Play）｜官方玩法資料｜Slot Hub"
 displayNameZhHant: "賞金獵人（Pragmatic Play）"
 originalName: Bounty Gold
 aliases: ["Bounty Gold™","Bounty Gold"]
