@@ -33,7 +33,7 @@ editorialFeatured: false
 status: published
 source: { label: Relax Gaming 官方 Banana Town 產品頁, url: https://www.relax-gaming.com/products/casino/bananatown, checkedAt: 2027-01-01 }
 sources:
-  - { label: "Relax Gaming 官方 Banana Town 產品頁（玩法、回報率 版本與投注範圍）", url: https://www.relax-gaming.com/products/casino/bananatown, checkedAt: 2027-01-01 }
+  - { label: "Relax Gaming 官方 Banana Town 產品頁（玩法、回報率版本與投注範圍）", url: https://www.relax-gaming.com/products/casino/bananatown, checkedAt: 2027-01-01 }
   - { label: Relax Gaming 官方 Client Area 600×600 PNG, url: https://clientarea.relax-gaming.com/gameassets/bananatown/thumbnail2x/EYUfqpQpQxXKRpYUs3NR/Thumbnail_Banana_Town_600x600.png, checkedAt: 2026-12-10 }
   - { label: Relax Gaming 官方發布說明（發行日期與遊戲規則）, url: https://www.relax-gaming.com/news/2022/07/relax-ready-for-serious-monkey-business-with-banana-town, checkedAt: 2027-01-01 }
 demo: {"status":"available","checkedAt":"2026-12-10","iframeStatus":"not-tested","url":"https://www.relax-gaming.com/products/casino/bananatown","accessType":"official-game-page","presentation":"external"}
