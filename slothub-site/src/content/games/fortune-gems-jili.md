@@ -5,7 +5,7 @@ heroLead: "五條線搭配右側倍數輪，迦樓羅滿盤效果是初代 Fortu
 mechanicLabels: ["五線組合","右側倍數","滿盤獎勵"]
 mechanicSteps: ["依原廠列出的 5 條線判定符號組合；這款以賠線得分搭配倍數，不使用消除累積作為主要介紹。","符合得獎條件的賠線贏分再配合右側倍數輪加乘；產品頁未列倍數輪的完整數值與機率表。","官方另外介紹迦樓羅符號覆蓋盤面的滿盤獎勵；達成條件與一般賠線加乘應分開閱讀。"]
 seoTitle: "Fortune Gems 老虎機｜JILI 五線、倍數輪與滿盤獎勵｜Slot Hub"
-seoDescription: "Fortune Gems 初代採五條線與右側倍數輪，另有迦樓羅滿盤效果。整理 JILI 官方特色、??? 多版本資料與二代幸運轉盤差別，避免混用觸發規則。"
+seoDescription: "Fortune Gems 初代採五條線與右側倍數輪，另有迦樓羅滿盤效果。整理 JILI 官方特色、回報率 多版本資料與二代幸運轉盤差別，避免混用觸發規則。"
 v2Explore: {"games":["fortune-gems-2","crazy-777-jili"],"guides":["slot-multiplier-explained","rtp-explained"]}
 v2Series: {"trigger":"初代介紹未列固定次數免費遊戲","feature":"五線贏分配合右側倍數輪與迦樓羅滿盤效果"}
 name: Fortune Gems
@@ -35,7 +35,7 @@ sources:
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/109?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2027-01-01
 rtp: 96.99
-rtpVariants: [98.5, 98.01, 97.5, 96.5, 96.01]
+rtpVariants: [98.5, 98.01, 97.5, 96.99, 96.5, 96.01]
 rtpSourceType: official
 metricOrigin:
   rtp: official
@@ -62,6 +62,6 @@ freeGameTrigger: "官方規格表未列獨立固定回合免費遊戲；主要�
 </details>
 
 <details>
-<summary>多個 ??? 版本和最高倍數要怎麼讀？</summary>
-<p>本頁主要 ??? 與其他版本已由同款 TaDa 官方規格表核對，JILI 產品頁本身未列 ???；不同版本不宜混成單一保證回報。低至中波動與最高倍數是官方欄位，最高倍數也不表示滿盤一定支付該值。上方入口對應初代官方頁。</p>
+<summary>多個 回報率 版本和最高倍數要怎麼讀？</summary>
+<p>本頁主要 回報率 與其他版本已由同款 TaDa 官方規格表核對，JILI 產品頁本身未列 回報率；不同版本不宜混成單一保證回報。低至中波動與最高倍數是官方欄位，最高倍數也不表示滿盤一定支付該值。上方入口對應初代官方頁。</p>
 </details>
