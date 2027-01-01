@@ -32,7 +32,6 @@ demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested"
 mediaIds: [razor-feature-symbol, razor-reveal-video]
 lastVerifiedAt: "2027-01-01"
 updatedAt: "2027-01-01"
-rtp: 96.7
 rtpSourceType: "official"
 volatilitySourceType: "official"
 metricOrigin: {"rtp": "official", "volatility": "official"}

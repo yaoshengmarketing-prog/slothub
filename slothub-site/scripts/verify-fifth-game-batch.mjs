@@ -69,14 +69,16 @@ assert.deepEqual(providers['yggdrasil-gaming'].data.roles, ['developer', 'publis
 for (const slug of gameSlugs) {
   const game = games[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: expected multiple first-party sources`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'extra-chilli' ? '2026-12-30' : '2026-09-03');
+  const verifiedAt = slug === 'extra-chilli' ? '2026-12-30' : '2027-01-01';
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), verifiedAt);
   const extraVerifiedSources = new Set([
     'https://beta.bigtimegaming.com/games/extra-chilli',
     'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490715462-GWAE1Q6DJMQM0XLLBTTW/ExtraChilli_GameStats_MaxWinUpdated.png',
     'https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490806567-EUX0UD0A7EPEOT3S8RDU/ExtraChilli_GameStats_RTPUpdated.png',
   ]);
-  if (slug === 'extra-chilli') assert.equal(game.sources.filter((source) => extraVerifiedSources.has(source.url)).length, extraVerifiedSources.size);
-  assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0, 10) === (slug === 'extra-chilli' && extraVerifiedSources.has(source.url) ? '2026-12-30' : '2026-09-03')), `${slug}: stale source date`);
+  const verifiedSources = slug === 'extra-chilli' ? extraVerifiedSources : new Set([game.source.url]);
+  assert.equal(game.sources.filter((source) => verifiedSources.has(source.url)).length, verifiedSources.size);
+  assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0, 10) === (verifiedSources.has(source.url) ? verifiedAt : '2026-09-03')), `${slug}: stale source date`);
   assert.ok(game.sources.every((source) => /bigtimegaming\.com|squarespace-cdn\.com|pushgaming\.com|yggdrasilgaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }
 
