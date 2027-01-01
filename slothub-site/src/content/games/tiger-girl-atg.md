@@ -34,7 +34,7 @@ status: published
 source: { label: ATG Games 官方 Tiger Girl 單款頁, url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
 sources:
   - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/tiger-girl", "checkedAt": "2027-01-01"}
-  - { label: "ATG Games 官方 Tiger Girl 單款頁（身份、日期、盤面、玩法、???、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
+  - { label: "ATG Games 官方 Tiger Girl 單款頁（身份、日期、盤面、玩法、回報率、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
   - { label: ATG Games 官方繁中《虎小妹》單款頁, url: "https://atg-games.com/zh-tw/games/slot/tiger-girl", checkedAt: 2026-11-24 }
   - { label: ATG Games 官方 Tiger Girl 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/tiger-girl/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}

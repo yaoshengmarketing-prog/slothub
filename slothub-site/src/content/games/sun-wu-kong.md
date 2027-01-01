@@ -35,7 +35,7 @@ status: published
 source: { label: ATG Games 官方《孫行者》單款頁, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
 sources:
   - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", "checkedAt": "2027-01-01"}
-  - { label: ATG Games 官方《孫行者》單款頁（盤面、20 線、??? 與最高倍數）, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
+  - { label: ATG Games 官方《孫行者》單款頁（盤面、20 線、回報率 與最高倍數）, url: https://atg-games.com/zh-tw/games/slot/son-go-ku, checkedAt: 2026-11-24 }
   - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/son-go-ku", checkedAt: 2026-12-14 }
   - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/son-go-ku", checkedAt: 2026-12-14 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.atg-games.com/games/slot/son-go-ku","accessType":"official-game-page","presentation":"external"}
@@ -62,8 +62,8 @@ metricOrigin: { rtp: official, volatility: official, maxWin: official }
 </details>
 
 <details>
-<summary>??? 與最高倍數能用來預測下一局嗎？</summary>
-<p>不能。??? 是長期理論值，最高倍數是規則所列上限，均不表示單次結果或個人可獲得的報酬。</p>
+<summary>回報率 與最高倍數能用來預測下一局嗎？</summary>
+<p>不能。回報率 是長期理論值，最高倍數是規則所列上限，均不表示單次結果或個人可獲得的報酬。</p>
 </details>
 
 <details>

@@ -37,7 +37,7 @@ sources:
   - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", "checkedAt": "2027-01-01"}
   - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
   - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
-  - { label: "ATG Games 官方 Froststorm Hunter 單款頁（身份、日期、50 賠線、???、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
+  - { label: "ATG Games 官方 Froststorm Hunter 單款頁（身份、日期、50 賠線、回報率、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方繁中暴風獵手單款頁", url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方 Froststorm Hunter 標題圖", url: "https://www.atg-games.com/_ipx/f_webp/new-winter-hunter/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
