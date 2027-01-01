@@ -28,7 +28,7 @@ sources:
   - { label: "Extra Chilli 原廠新版單款規格頁（回報率、盤面、日期、最高倍數欄）", url: https://beta.bigtimegaming.com/games/extra-chilli, checkedAt: 2027-01-01 }
   - { label: "Big Time Gaming 官方 Extra Chilli 遊戲頁（Megaways、Feature Drop、Free Spins Gamble 與 Unlimited Multiplier）", url: https://www.bigtimegaming.com/games/extra-chilli, checkedAt: 2026-09-03 }
   - { label: "Big Time Gaming 官方 Max Win 資料圖（投注額的 16,877 倍）", url: https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490715462-GWAE1Q6DJMQM0XLLBTTW/ExtraChilli_GameStats_MaxWinUpdated.png, checkedAt: 2026-12-30 }
-  - { label: "Big Time Gaming 官方 回報率 資料圖（一般模式與 Feature Drop 範圍）", url: https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490806567-EUX0UD0A7EPEOT3S8RDU/ExtraChilli_GameStats_RTPUpdated.png, checkedAt: 2026-12-30 }
+  - { label: "Big Time Gaming 官方回報率資料圖（一般模式與 Feature Drop 範圍）", url: https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1633490806567-EUX0UD0A7EPEOT3S8RDU/ExtraChilli_GameStats_RTPUpdated.png, checkedAt: 2026-12-30 }
   - { label: "Big Time Gaming 官方 Ways 資料圖（117,649）", url: https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623301685371-DOBNGWT4FGXCY2S82RQW/ExtraChilli_GameStats_Ways.png, checkedAt: 2026-09-03 }
   - { label: "Big Time Gaming 官方作品圖（官方 1500×707 WebP 回應；未裁切、未加字）", url: "https://images.squarespace-cdn.com/content/v1/60aedd95a74c4c4033f9d064/1623907276259-UEJ8QOZKXND1KBD23Z62/banner_large_ExtraChilli_1600x755.jpg?format=1500w", checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.bigtimegaming.com/games/extra-chilli","accessType":"official-game-page","presentation":"external"}

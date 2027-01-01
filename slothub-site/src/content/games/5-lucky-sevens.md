@@ -5,7 +5,7 @@ displayNameZhHant: "5個幸運七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
-playSummary: "官方試玩的一般遊戲 回報率 為 96.11%，購買功能的 回報率 為 96.28%，一般投注固定為 0.05 歐元。原廠規則所列的 1,951 倍為試玩版本的模擬最高派彩。"
+playSummary: "官方試玩的一般遊戲回報率為 96.11%，購買功能的回報率為 96.28%，一般投注固定為 0.05 歐元。原廠規則所列的 1,951 倍為試玩版本的模擬最高派彩。"
 metricOrigin: {"rtp": "official", "volatility": "official"}
 rtpSourceType: "official"
 volatilitySourceType: "official"
