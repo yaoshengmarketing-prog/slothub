@@ -47,13 +47,14 @@ assert.equal(money.winMechanism, undefined, 'conflicting one-line and no-connect
 assert.equal(money.winCount, undefined);
 assert.deepEqual(money.features, []);
 assert.match(money.paylines, /1 line/);
-assert.match(money.paylines, /do not require connecting lines/);
+assert.match(money.paylines, /do not require connecting lines|不需連線也能得獎/);
 
 for (const slug of slugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
-  assert.ok(game.sources.every((source) => /cq9gaming\.com|hfyali\.com|jiligames\.com|storage\.googleapis\.com/.test(source.url)), `${slug}: non-first-party source`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  assert.ok(game.sources.every((source) => /cq9gaming\.com|hfyali\.com|jiligames\.com|tadagaming\.com|storage\.googleapis\.com/.test(source.url)), `${slug}: non-first-party source`);
+  const expectedVerifiedAt = slug === 'golden-empire' || slug === 'money-coming' ? '2027-01-01' : '2026-09-03';
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), expectedVerifiedAt);
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 4_000, `${slug}: image asset is unexpectedly small`);
   const built = readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');
