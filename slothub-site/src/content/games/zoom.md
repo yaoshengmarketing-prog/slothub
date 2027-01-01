@@ -34,7 +34,6 @@ updatedAt: "2027-01-01"
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtpSourceType: "official"
 volatilitySourceType: "official"
-maxWinMultiplier: 1500
 freeGameTrigger: "出現 Zoom 符號會觸發重轉，展開 Zoom 區域並顯示巨型符號；多個 Zoom 符號可擴大效果。官方介紹未列獨立免費旋轉模式的觸發條件。"
 ---
 
