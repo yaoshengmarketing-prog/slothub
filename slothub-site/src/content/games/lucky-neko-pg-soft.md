@@ -28,12 +28,23 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Lucky Neko 單款頁", url: "https://www.pgsoft.com/en/games/78/", checkedAt: 2026-11-01 }
 sources:
+  - { label: "PG SOFT 官方繁中單款資料（中文名、玩法與規格）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/78/language/4/live/true", checkedAt: 2027-01-01 }
+  - { label: "PG SOFT 官方英文單款資料（身份與數值核對）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/78/language/1/live/true", checkedAt: 2027-01-01 }
+  - { label: "PG SOFT 官方規則文件（盤面、特色功能與免費旋轉）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方中文版 Lucky Neko 中文規則 PDF（招财喵）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_ZH.pdf", checkedAt: 2026-11-25 }
-  - { label: "PG SOFT 官方 Lucky Neko 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/78/", checkedAt: 2026-11-01 }
+  - { label: "PG SOFT 官方 Lucky Neko 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/78/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Lucky Neko 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/1bb52586-61f5-41fc-a513-0164c34d0949.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-01
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
+playSummary: "《招財喵》的第 2 至第 5 軸上方另有轉軸，官方規則列出 2,025 至 32,400 種得獎路徑。招財貓符號在派獎前各增加 2 倍；銀框、金框符號則經由得獎後的連鎖轉換形成百搭。"
+features: ["free-spins", "wild", "scatter", "multiplier", "cascading"]
+rows: 5
+winMechanism: "ways-to-win"
+paylines: "2,025–32,400 種得獎路徑（官方規則文件）"
 ---
 
 <details>
@@ -52,11 +63,18 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
 <summary>哪裡可以看官方規則與遊戲入口？</summary>
 <p>本站尚未核實可用的精確 Demo，不能把廠商首頁當作試玩入口。可閱讀<a href="https://www.pgsoft.com/en/games/78/">PG SOFT 該款官方頁</a>與<a href="https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_ZH.pdf">官方中文規則</a>，並從頁尾查看廠商官網。</p>
 </details>
+
+## 玩法與免費旋轉補充
+
+《招財喵》的第 2 至第 5 軸上方另有轉軸，官方規則列出 2,025 至 32,400 種得獎路徑。招財貓符號在派獎前各增加 2 倍；銀框、金框符號則經由得獎後的連鎖轉換形成百搭。
+
+4 個分散符號觸發 10 次免費旋轉，每多 1 個再加 2 次，且可再次觸發。免費旋轉中，每隻招財貓仍在派獎前替贏獎倍數加 2；招財貓與分散符號的功能分開計算。
+以上依 2027 年 1 月 1 日核對的[官方規則文件](https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_EN.pdf)補充。回報率是長期理論值，最高倍數是規則所列上限，均不代表單次旋轉或個人結果。
