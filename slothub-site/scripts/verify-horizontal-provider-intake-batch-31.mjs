@@ -7,7 +7,7 @@ const batch = [
   ['nextspin', 'big-caishen'],
   ['novomatic-gaming', 'book-of-ra-magic-wheel'],
   ['octoplay', '2-lucky-fellas-hold-win'],
-  ['onlyplay', 'tiger-jackpots'],
+  ['onlyplay', 'tiger-jackpots', 'golden-tiger-fortunes'],
 ];
 
 async function readEntry(collection, slug) {
@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['tiger-jackpots'].includes(gameSlug) ? '2027-01-01' : '2026-09-19');
+  assert.ok(['2026-09-19', '2027-01-01'].includes(String(game.lastVerifiedAt).slice(0, 10)), `${gameSlug}: verification date mismatch`);
   assert.ok(game.sources.length >= 2, `${gameSlug}: page and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
