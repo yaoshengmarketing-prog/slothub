@@ -24,7 +24,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['space-bar'].includes(gameSlug) ? '2027-01-01' : '2026-09-19');
   assert.ok(game.sources.length >= 1, `${gameSlug}: traceable source evidence is required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -52,8 +52,10 @@ assert.equal(diamond.winCount, 5);
 assert.equal(diamond.maxWinMultiplier, 1000);
 
 const space = (await readEntry('games', 'space-bar')).data;
-assert.equal(space.rtp, undefined);
-assert.equal(space.maxWinMultiplier, undefined);
+assert.equal(space.rtp, 94.94);
+assert.equal(space.rtpSourceType, 'industry');
+assert.equal(space.maxWinMultiplier, 100);
+assert.equal(space.metricOrigin.maxWin, 'industry');
 assert.equal(space.volatilityOriginal, 'Low');
 assert.equal(space.volatilityNormalized, 'low');
 

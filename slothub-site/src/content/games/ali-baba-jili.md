@@ -5,7 +5,7 @@ heroLead: "寶箱出現便累積乘數，頂部轉軸還可能帶出整排阿里
 mechanicLabels: ["多路組合","寶箱累倍","頂排百搭"]
 mechanicSteps: ["本作官方列出 32,400 路，搭配上排特殊轉軸；產品頁未提供完整盤面軸列尺寸。","一般遊戲出現特殊寶箱可累積乘數；免費遊戲的寶箱效果最高 4 倍，與全局最高贏分上限不同。","上排特殊轉軸可能一次出現整排阿里巴巴百搭，協助形成組合；免費遊戲的進入條件未列在介紹中。"]
 seoTitle: "Ali Baba 老虎機｜JILI 寶箱倍數與長型百搭｜Slot Hub"
-seoDescription: "JILI Ali Baba 阿里巴巴採 32,400 路，特殊寶箱累積乘數，頂部轉軸可出現整排百搭。整理免費遊戲寶箱最高 4 倍、官方資料缺口及 RTP 來源。"
+seoDescription: "JILI Ali Baba 阿里巴巴採 32,400 路，特殊寶箱累積乘數，頂部轉軸可出現整排百搭。整理免費遊戲寶箱最高 4 倍、官方資料缺口及回報率來源。"
 v2Explore: {"games":["golden-empire","super-ace"],"guides":["slot-ways-to-win-explained","slot-multiplier-explained"]}
 name: Ali Baba
 aliases: []
@@ -13,11 +13,11 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-summary: JILI 官方將 Ali Baba 列為 Slot，標示 32,400 Ways、最高 2,000 倍，並介紹免費遊戲、倍數與長型 Wild。
+summary: "Ali Baba 以阿里巴巴與寶藏洞窟為題材，採 32,400 路組合玩法，並在盤面上方設有特殊轉軸。一般遊戲出現特殊寶箱時可累積乘數，免費遊戲的寶箱效果最高為 4 倍。上排轉軸可能帶出整排阿里巴巴百搭，是與寶箱加乘不同的特色。原廠標示最高 2,000 倍，免費遊戲的進入符號數與起始回合未列於產品介紹。"
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 2000
 maxWinLabelOriginal: "MAX WIN: 2000x"
-paylines: "Official field label Paylines; value 32,400 ways"
+paylines: "官方賠付方式：32,400 ways"
 bonusFeatures: []
 releasePeriod: "2022-01"
 gameId: "110"
@@ -30,14 +30,18 @@ sources:
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/trieiElNLzrCM5dBtXg1yteriX4r8kQxru2xrtOO.png", checkedAt: 2026-10-30 }
   - { label: JILI 官方單款英文玩法資料, url: "https://jiligames.com/api/games/110?lang=en-US", checkedAt: 2026-12-28 }
   - { label: JILI 官方單款中文玩法資料, url: "https://jiligames.com/api/games/110?lang=zh-CN", checkedAt: 2026-12-28 }
+  - { label: JILI 官方單款英文資料（編號 110、規格及功能）, url: "https://jiligames.com/api/games/110?lang=en-US", checkedAt: 2027-01-01 }
+  - { label: JILI 官方單款中文玩法說明, url: "https://jiligames.com/api/games/110?lang=zh-CN", checkedAt: 2027-01-01 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/110?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-30
+lastVerifiedAt: 2027-01-01
 rtp: 96.97
 rtpSourceType: industry
 metricOrigin:
   rtp: industry
+  volatility: official
+  maxWin: official
 volatilitySourceType: official
-updatedAt: 2026-12-14
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -56,6 +60,6 @@ updatedAt: 2026-12-14
 </details>
 
 <details>
-<summary>32,400 路、RTP 和波動度分別來自哪裡？</summary>
-<p>路數、低至中波動及最高倍數採官方單款資料；RTP 來自本站既存業界紀錄。路數是組合規格，RTP 是長期比例，都不代表這輪一定中獎。可由上方 Ali Baba 官方頁核對名稱與特色。</p>
+<summary>32,400 路、回報率和波動度分別來自哪裡？</summary>
+<p>路數、低至中波動及最高倍數採官方單款資料；回報率來自本站既存業界紀錄。路數是組合規格，回報率是長期比例，都不代表這輪一定中獎。可由上方 Ali Baba 官方頁核對名稱與特色。</p>
 </details>

@@ -7,7 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: Pragmatic Play 官方 5 Lions Megaways 由三個 Scatter 啟動獎勵遊戲，可從七種免費旋轉方案中選擇，最高二十五次免費旋轉；一般遊戲與免費旋轉的 Wild 帶有最高四十倍倍數。官方 RTP 為 96.50%。
+summary: "5金獅 Megaways 將金獅題材與變動得獎方式的轉輪結合，Wild 在一般遊戲也可帶有一至四十倍倍數。任意位置出現至少三個 Bonus 符號即可啟動獎勵遊戲。玩家可從七種方案選擇免費旋轉次數與 Wild 倍數的組合，最多二十五次免費旋轉，Wild 倍數最高四十倍。官方公布的回報率為 96.50%，特色在於免費回合開始前可選擇不同配置。"
 freeGameTrigger: 任意位置出現至少 3 個 Bonus 符號，觸發可選的 7 種免費旋轉方案，最多 25 次免費旋轉，Wild 倍數最高 40 倍。
 rtp: 96.5
 maxWinMultiplier: 5000
@@ -23,10 +23,12 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 5 Lions Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/5-lions-megaways/", checkedAt: 2026-11-29 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/5-lions-megaways/", checkedAt: 2026-11-29 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/5-lions-megaways/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/06/5_Lions_Megaways_EN_339x180-1.png", checkedAt: 2026-11-09 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayslions&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-09, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+rtpSourceType: "official"
+metricOrigin: { rtp: official }
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
