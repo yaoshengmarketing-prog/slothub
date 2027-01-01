@@ -7,7 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
-summary: "命運女巫 Megaways 以黑貓、燭火與塔羅牌營造神祕場景，六軸 Megaways 盤面會隨符號數量改變得獎方式。女巫 Wild 參與得獎組合時可使獎金加倍。三至六個 Scatter 支付投注額五至一百倍並啟動免費旋轉，由獎勵轉盤選出最多十二次旋轉及最高二十五倍的起始獎金倍數。官方公布的 ??? 為 96.56%，免費回合的次數與倍數組合是本作的核心特色。"
+summary: "命運女巫 Megaways 以黑貓、燭火與塔羅牌營造神祕場景，六軸 Megaways 盤面會隨符號數量改變得獎方式。女巫 Wild 參與得獎組合時可使獎金加倍。三至六個 Scatter 支付投注額五至一百倍並啟動免費旋轉，由獎勵轉盤選出最多十二次旋轉及最高二十五倍的起始獎金倍數。官方公布的 回報率 為 96.56%，免費回合的次數與倍數組合是本作的核心特色。"
 freeGameTrigger: "轉軸任意位置出現3個或更多SCATTER觸發免費旋轉。開始前轉輪隨機選擇5、8、10或12次免費旋轉，以及2x、3x、5x、8x、10x、15x、20x或25x乘數；回合中再出現3個或更多SCATTER，轉輪再選次數與乘數並累加至目前數值。"
 features: [wild, scatter, multiplier, free-spins]
 bonusFeatures: [Wild doubles winning combinations, three to six Scatters trigger Free Spins and pay 5x to 100x the total bet, bonus wheel offers up to twelve Free Spins and up to 25x win multiplier]

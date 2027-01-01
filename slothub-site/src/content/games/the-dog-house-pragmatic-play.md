@@ -26,7 +26,7 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 The Dog House 原作單款頁, url: "https://www.pragmaticplay.com/en/games/the-dog-house-slot/", checkedAt: 2026-11-01 }
 sources:
-  - { label: "Pragmatic Play 官方 The Dog House 原作玩法與 ??? 96.51%", url: "https://www.pragmaticplay.com/en/games/the-dog-house-slot/", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 官方 The Dog House 原作玩法與 回報率 96.51%", url: "https://www.pragmaticplay.com/en/games/the-dog-house-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方發布稿（5×3、免費旋轉與最高倍數）, url: "https://www.pragmaticplay.com/en/news/pragmatic-play-launches-the-dog-house/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方原作作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2019/02/The-Dog-House%E2%84%A2_339x180px-1-1.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/the-dog-house-slot/", accessType: official-game-page, presentation: external }

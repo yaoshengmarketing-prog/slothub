@@ -21,7 +21,7 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Wisdom of Athena™ 單款頁, url: "https://www.pragmaticplay.com/en/games/wisdom-of-athena/", checkedAt: 2026-11-05 }
 sources:
-  - { label: "Pragmatic Play 官方單款玩法、5×6 盤面與 ??? 96.07%", url: "https://www.pragmaticplay.com/en/games/wisdom-of-athena/", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 官方單款玩法、5×6 盤面與 回報率 96.07%", url: "https://www.pragmaticplay.com/en/games/wisdom-of-athena/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Wisdom_Of_Athena_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }

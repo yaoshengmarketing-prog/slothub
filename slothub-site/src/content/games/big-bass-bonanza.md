@@ -34,7 +34,7 @@ source: { label: Pragmatic Play 官方 Big Bass Bonanza 遊戲頁, url: "https:/
 sources:
   - { label: Pragmatic Play 官方 Big Bass Bonanza 遊戲頁, url: "https://www.pragmaticplay.com/en/games/big-bass-bonanza/?cur=tnd&gamelang=en", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Big Bass Bonanza 中文市場頁, url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/big-bass-bonanza-zh/", checkedAt: 2026-08-29 }
-  - { label: "Pragmatic Play Client Hub 官方發布資料（5×3、10 paylines、??? 96.71% 與 Bonus Round 規則）", url: https://clienthub.pragmaticplay.com/wp-json/wp/v2/posts/11983, checkedAt: 2026-08-29 }
+  - { label: "Pragmatic Play Client Hub 官方發布資料（5×3、10 paylines、回報率 96.71% 與 Bonus Round 規則）", url: https://clienthub.pragmaticplay.com/wp-json/wp/v2/posts/11983, checkedAt: 2026-08-29 }
   - { label: Pragmatic Play 官方發布稿（Pragmatic Play 與 Reel Kingdom 合作線索）, url: https://www.pragmaticplay.com/en/news/pragmatic-play-turns-fishing-to-spins-in-big-bass-bonanza/, checkedAt: 2026-08-29 }
   - { label: Pragmatic Play 官方 Big Bass Bonanza 縮圖（原始 339×180；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pragmaticplay.com/wp-content/uploads/2020/11/Big-Bass-Bonanza%E2%84%A2_EN_339x180_04.png, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://www.pragmaticplay.com/en/games/big-bass-bonanza/","accessType":"official-game-page","presentation":"external"}

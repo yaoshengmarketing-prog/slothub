@@ -9,7 +9,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 playSummary: "原廠單款頁將最高 100 倍列為 Bonus 符號的觸發獎勵。免費旋轉中再出現至少三個 Bonus 符號，可追加五次旋轉，原廠介紹未列再觸發次數上限。"
-summary: "王者野牛 Megaways 以北美荒野為背景，六個消除轉輪提供超過二十萬種得獎方式。四至六個 Bonus 符號可帶來最高 100 倍的觸發獎勵，並啟動十二至二十二次免費旋轉。免費旋轉的 Wild 附有二、三或五倍倍數，再出現至少三個 Bonus 可追加五次旋轉。官方公布的 ??? 為 96.52%。"
+summary: "王者野牛 Megaways 以北美荒野為背景，六個消除轉輪提供超過二十萬種得獎方式。四至六個 Bonus 符號可帶來最高 100 倍的觸發獎勵，並啟動十二至二十二次免費旋轉。免費旋轉的 Wild 附有二、三或五倍倍數，再出現至少三個 Bonus 可追加五次旋轉。官方公布的 回報率 為 96.52%。"
 maxWinMultiplier: 5000
 volatility: high
 volatilityNormalized: high
