@@ -6,7 +6,7 @@ displayNameZhHant: "那隻兔子"
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: "Hacksaw Gaming 官方介紹：中獎圖示背後會標出 Golden Squares；Rainbow 圖示可啟動這些格子並揭示硬幣及其他特殊圖示。原廠英文規則 v1.9.0 的 MAX WIN 區明載整款最高倍數為 20,000 倍；其他版本未推定。"
+summary: "Smokey 換上兔子裝，在六軸五列的復活節盤面進行群集得獎與 Super Cascades。得獎位置會標成 Golden Squares，由 Rainbow 啟動並揭示硬幣、幸運草、籃子及彩金彩蛋。3、4、5個 FS 分別開啟三種各10次的免費旋轉回合，回合中2或3個 FS 可追加2或4次。原廠英文規則 v1.9.0 的獨立最高獎金段明載整款上限20,000倍，其他版本未推定。"
 reels: "6"
 rows: 5
 winMechanism: cluster-pays
@@ -21,14 +21,21 @@ editorialFeatured: false
 status: published
 source: { label: "Hacksaw Gaming 官方 Le Bunny 單款頁", url: "https://www.hacksawgaming.com/games/le-bunny", checkedAt: 2026-12-10 }
 sources:
-  - { label: "Hacksaw Gaming 官方 Le Bunny 玩法", url: "https://www.hacksawgaming.com/games/le-bunny", checkedAt: 2026-12-10 }
-  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-12-10 }
+  - { label: "Hacksaw Gaming 官方 Le Bunny 玩法", url: "https://www.hacksawgaming.com/games/le-bunny", checkedAt: 2027-01-01 }
+  - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2027-01-01 }
   - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/2195.jpg", checkedAt: 2026-12-10 }
-  - { label: "Hacksaw Gaming 原廠遊戲規則 v1.9.0（英文 MAX WIN 區明列 20,000 倍）", url: "https://static-live.hacksawgaming.com/2195/1.9.0/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2026-12-30 }
+  - { label: "Hacksaw Gaming 原廠遊戲規則 v1.9.0（英文 MAX WIN 區明列 20,000 倍）", url: "https://static-live.hacksawgaming.com/2195/1.9.0/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2027-01-01 }
 
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-12-10
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtp: 96.14
+rtpSourceType: "industry"
+volatility: medium
+volatilityNormalized: "medium"
+volatilityOriginal: "3/5"
+volatilitySourceType: "official"
+metricOrigin: { rtp: industry, volatility: official, maxWin: official }
 ---
 
 Super Cascades 會移除參與中獎的普通圖示，讓新圖示落入空位。Golden Squares 可揭示不同硬幣、籃子、幸運草及彩蛋。
