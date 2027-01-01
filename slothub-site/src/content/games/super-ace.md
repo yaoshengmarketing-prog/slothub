@@ -30,7 +30,7 @@ maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10000x"
 winMechanism: ways-to-win
 winCount: 1024
-paylines: "官方賠付方式：1024 ways"
+paylines: "Official field label: Paylines; value: 1024 ways"
 features: [free-spins, multiplier]
 bonusFeatures: [Free Game, Free Spin, Accumulated multipliers through elimination, Free Game double multipliers, Golden Card, Golden Joker]
 releasePeriod: "2020-08"
