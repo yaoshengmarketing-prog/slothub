@@ -42,8 +42,8 @@ for (const [providerSlug, gameSlug] of batch) {
 }
 
 const frog = (await readEntry('games', 'king-fu-frog')).data;
-assert.equal(frog.rtp, undefined);
-assert.equal(frog.volatilityOriginal, undefined);
+assert.equal(frog.rtp, 95.45);
+assert.equal(frog.volatilityOriginal, '3/5（原廠波動指標）');
 assert.equal(frog.maxWinMultiplier, undefined);
 assert.equal(frog.reels, '5');
 assert.equal(frog.rows, 3);

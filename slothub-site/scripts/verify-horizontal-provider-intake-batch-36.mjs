@@ -49,9 +49,9 @@ assert.equal(frosty.winCount, 15625);
 assert.equal(frosty.maxWinMultiplier, undefined);
 
 const mania = (await readEntry('games', 'bonus-mania')).data;
-assert.equal(mania.rtp, undefined);
-assert.equal(mania.volatilityOriginal, undefined);
-assert.equal(mania.maxWinMultiplier, undefined);
+assert.equal(mania.rtp, 96);
+assert.equal(mania.volatilityOriginal, '低');
+assert.equal(mania.maxWinMultiplier, 3334);
 assert.equal(mania.reels, '3 + 1 Bonus Reel');
 assert.deepEqual(mania.features, ['multiplier', 'respins']);
 
