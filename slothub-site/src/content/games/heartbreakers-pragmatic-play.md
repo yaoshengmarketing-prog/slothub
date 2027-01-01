@@ -8,20 +8,28 @@ provider: pragmatic-play
 primaryType: slots
 rtp: 96.53
 subtypes: [video-slots]
-summary: Pragmatic Play 官方 Heartbreakers 是 5×4 遊戲，每次旋轉的五軸上方各有最高 100 倍倍數。綠、紅、黃瓶符號分別按所在軸倍數、額外隨機倍數或五軸倍數總和給獎。3 個 Scatter 啟動 3 次重轉；瓶符號落下會提高對應軸倍數並重設重轉次數，最後將五軸倍數相加計獎。
+summary: 《Heartbreakers》採歌舞秀主題及5軸4列、20條賠線，基本遊戲每軸上方會顯示最高100倍倍數。綠瓶按所在軸倍數給獎，紅瓶另帶最高100倍隨機倍數，黃瓶則按五軸倍數總和給獎。3個Scatter啟動3次重轉，回合只落下綠、紅、黃瓶及空格，各軸倍數從1倍開始。每次瓶子落下會提高對應軸倍數並把重轉次數重設為3，結束時將五軸倍數相加結算，是累積軸上倍數的獎勵玩法。
 features: [multiplier, scatter, respins]
 bonusFeatures: [5x4 grid, reel multipliers up to 100x, green red and yellow bottle collect effects, three Scatters trigger three Respins, bottle landings boost reel multipliers and reset Respins]
-freeGameTrigger: "落下 3 個 Scatter 觸發 respins bonus game，起始獲得 3 次 respins；每有瓶子符號落下，次數重設。"
+freeGameTrigger: "3個Scatter觸發3次重轉，五軸上方倍數各從1倍開始，回合中僅有綠、紅、黃瓶與空格。每次瓶子落下提高對應軸倍數，並把剩餘重轉重設為3；次數用盡後將五軸倍數相加，乘上總投注結算。"
 gameId: "vs20prizegrow"
 image: { src: /assets/games/heartbreakers-pragmatic-play.png, alt: Pragmatic Play 官方 Heartbreakers 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2026/04/Heartbreakers_339x180_EN.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
+rtpSourceType: official
+volatilityNormalized: high
+volatilityOriginal: 高
+volatilitySourceType: official
+maxWinMultiplier: 10000
+maxWinLabelOriginal: "10,000x"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 status: published
-source: { label: Pragmatic Play 官方 Heartbreakers 單款頁, url: "https://www.pragmaticplay.com/en/games/heartbreakers/", checkedAt: 2026-11-01 }
+source: { label: Pragmatic Play 官方 Heartbreakers 單款頁, url: "https://www.pragmaticplay.com/en/games/heartbreakers/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/heartbreakers/", checkedAt: 2026-11-01 }
+  - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/heartbreakers/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Heartbreakers 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/04/Heartbreakers_339x180_EN.png", checkedAt: 2026-11-01 }
+  - { label: "Pragmatic Play 官方中文規則與介紹文字（vs20prizegrow）", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20prizegrow/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2027-01-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/heartbreakers/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
