@@ -9,7 +9,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: 古羅馬競技場主題的 3×3、5 線老虎機，兩個轉輪決定當局倍數，特殊效果可將相加改為相乘。
+summary: FA CHAI Gaming《帝國競技場》以古羅馬角鬥士、猛獸與火焰為主題，採 3×3 盤面和 5 條賠付線。每次轉動除了判定連線，還會由兩個轉輪決定倍數，一般將兩輪數值相加。特殊效果發動時改為相乘，加押可提高這項效果出現的機會，官方沒有公布確切機率。本作以轉輪倍數變化為主要特色，官方未列免費遊戲功能，整款最高倍數為 8,100 倍。
 playSummary: 先看 5 條賠付線的結果，再看兩個轉輪給出的倍數。一般情況將兩輪倍數相加；特殊效果發動時改為相乘，是這款與一般 3×3 連線遊戲的重要差異。
 rtp: 96.5
 rtpSourceType: official
@@ -40,7 +40,7 @@ status: published
 source: &a1
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/roma-gladiatrix
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
   - *a1
   - label: FA CHAI Gaming 官方中文單款頁
@@ -51,17 +51,24 @@ sources:
     checkedAt: 2026-12-14
   - label: FA CHAI Gaming 官方玩法發布稿
     url: https://fachaigaming.com/en/news/game/roma-gladiatrix
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
+  - label: FA CHAI Gaming 官方遊戲目錄（回報率、波動度與最高倍數）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
 demo:
   status: not-verified
   iframeStatus: not-tested
   checkedAt: 2026-12-14
   note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winMechanism: paylines
 winCount: 5
 paylines: 5 Lines
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 帝國競技場是 FA CHAI Gaming 的 ROMA GLADIATRIX。古羅馬競技場主題的 3×3、5 線老虎機，兩個轉輪決定當局倍數，特殊效果可將相加改為相乘。
@@ -80,7 +87,7 @@ paylines: 5 Lines
 |---|---|
 | 英文名稱 | ROMA GLADIATRIX |
 | Game ID | 22066 |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中（Medium） |
 | 最高倍數 | 8100X |
 | 盤面 | 3×3 |
