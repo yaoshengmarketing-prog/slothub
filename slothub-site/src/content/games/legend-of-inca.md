@@ -11,7 +11,7 @@ primaryType: slots
 subtypes:
   - video-slots
   - megaways
-summary: FA CHAI Gaming《印加傳奇》以印加文明探險為主題的 Megaways 遊戲；免費遊戲中收集特殊圖示，可以提高倍數。
+summary: "《印加傳奇》以探索印加帝國寶藏為主題，基本遊戲採 Megaways 組合判定。進入免費遊戲後可收集特殊圖示，不斷推進倍數。鎖定轉動、倍數符號與購買特色也是原廠列出的功能，讓轉輪組合之外多了一層收集變化。免費遊戲的觸發符號數、起始回合及圖示結算順序尚未公開。"
 playSummary: 一般遊戲採 Megaways，並有倍數符號。原廠介紹的重點是進入免費遊戲後收集特殊圖示、持續提高倍數；官方畫面分別展示一般轉輪與收集式獎勵盤面。
 rtp: 96.5
 volatility: medium
@@ -44,14 +44,17 @@ status: published
 source:
   label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
   url: https://fachaigaming.com/en/games/slot/legend-of-inca
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方英文單款頁（身分、規格與功能）
     url: https://fachaigaming.com/en/games/slot/legend-of-inca
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方中文單款頁（名稱與玩法）
     url: https://fachaigaming.com/zh/games/slot/legend-of-inca
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
   - label: FA CHAI Gaming 官方作品封面
     url: https://fachaigaming.com/uploads/8e5fccf0-b58a-4dbb-afbc-785f069f706f-22053_cover_en.webp
     checkedAt: 2026-12-14
@@ -59,9 +62,15 @@ demo:
   status: not-verified
   checkedAt: 2026-12-14
   iframeStatus: not-tested
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 bonusBuy: true
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 遊戲商：FA CHAI Gaming
@@ -82,12 +91,12 @@ bonusBuy: true
 | --- | --- |
 | Game ID | 22053 |
 | 得獎方式 | Megaways |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中（Medium） |
 | 最高倍數 | 1,500 倍 |
 | 發行日期 | 2023-11-29 |
 
-RTP 是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
+回報率是長期理論返還率，不代表單次遊戲結果；最高倍數也不是每局可取得的獎勵。
 
 ## 原廠資料來源
 
