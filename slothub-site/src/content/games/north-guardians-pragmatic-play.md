@@ -32,7 +32,7 @@ metricOrigin: { rtp: official, volatility: official, maxWin: official }
 sources:
   - { label: Pragmatic Play 官方測試版本基本玩法規格, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50northgard&jurisdiction=99&lang=en&cur=USD", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 原廠同款遊戲規則與波動度, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs50northgard/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2027-01-01 }
-  - { label: "Pragmatic Play 原廠 North Guardians 技術文件第 4 頁（Game ID、50 條賠線、文件預設 回報率 96.38%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/04/Game-overview-North-Guardians.pdf#page=4", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 原廠 North Guardians 技術文件第 4 頁（Game ID、50 條賠線、文件預設回報率 96.38%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/04/Game-overview-North-Guardians.pdf#page=4", checkedAt: 2027-01-01 }
   - { label: "Pragmatic Play 原廠 North Guardians 技術文件第 13 頁（高波動度）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/04/Game-overview-North-Guardians.pdf#page=13", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/north-guardians/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }

@@ -32,9 +32,9 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/wild-beach-party/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-08 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/02/Wild_Beach_Party_EN_339x180-1.png", checkedAt: 2026-11-08 }
-  - { label: "Pragmatic Play 官方 Wild Beach Party 技術資料表（ID vs20bchprty；第 4 頁記載預設 回報率 95.45%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/01/Game-overview-Wild-Beach-Party-95.45.pdf#page=4", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 官方 Wild Beach Party 技術資料表（ID vs20bchprty；第 4 頁記載預設回報率 95.45%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/01/Game-overview-Wild-Beach-Party-95.45.pdf#page=4", checkedAt: 2027-01-01 }
   - { label: "Pragmatic Play 官方 Wild Beach Party 規則（第 11 頁最高倍數 5,000）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/01/Game-overview-Wild-Beach-Party-95.45.pdf#page=11", checkedAt: 2027-01-01 }
-  - { label: "Pragmatic Play 官方 Wild Beach Party 規則（第 12 頁高波動 5/5；畫面 回報率 96.53%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/01/Game-overview-Wild-Beach-Party-95.45.pdf#page=12", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 官方 Wild Beach Party 規則（第 12 頁高波動 5/5；畫面回報率 96.53%）", url: "https://client.pragmaticplay.com/wp-content/uploads/2022/01/Game-overview-Wild-Beach-Party-95.45.pdf#page=12", checkedAt: 2027-01-01 }
 demo: { status: not-verified, checkedAt: 2026-11-08, iframeStatus: not-tested }
 lastVerifiedAt: 2027-01-01
 updatedAt: "2027-01-01"
