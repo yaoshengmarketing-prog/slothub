@@ -12,6 +12,7 @@ maxWinLabelOriginal: "100x"
 metricOrigin: {"rtp": "industry", "volatility": "official", "maxWin": "industry"}
 rtpSourceType: "industry"
 volatilitySourceType: "official"
+playSummary: "本作沒有一般的分散符號免費旋轉回合。官方說明 2 倍與 3 倍功能會自動開啟新一轉，得獎時才套用倍數；Power-Up 則按賠付表所列雙符號數值計算。回報率 94.94% 與最高 100 倍採業界資料，100 倍對應 Power-Up 的 BAR 派彩，實際符號價值仍須核對遊戲內賠付表。"
 summary: "WorldMatch 以太空、寶石與經典 BAR 圖案組成特殊的符號投注玩法。遊戲透過對應符號及倍率計獎，並非一般由左至右連線的免費旋轉型機台。2 倍或 3 倍功能會自動開始新一轉，在得獎時套用額外倍數；Power-Up 則使用賠付表中的雙符號數值。業界資料列回報率 94.94%、最高 100 倍，既有原廠資料標示低波動度。"
 volatilityOriginal: Low
 volatilityNormalized: low

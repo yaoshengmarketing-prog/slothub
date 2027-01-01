@@ -5,7 +5,7 @@ displayNameZhHant: "10個幸運七"
 provider: gameart
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
-playSummary: "官方試玩的一般遊戲回報率為 96.14%，投注範圍為 0.10 至 100.00 歐元。原廠規則所列的 3,131 倍為試玩版本的模擬最高派彩。"
+playSummary: "官方試玩的一般遊戲回報率為 96.14%，投注範圍為 0.10 至 100.00 歐元。原廠規則所列的 3,131 倍為試玩版本的模擬最高派彩。 本作的額外旋轉是百搭觸發的重轉，不是收集分散符號後進入固定次數的免費旋轉。官方試玩設定的 Game ID 為 396，最高派彩數值 3,131 倍來自十億輪模擬；共用規則明確說明最高獎金不是固定值，因此最高倍數欄位不以模擬結果代填。"
 metricOrigin: {"rtp": "official", "volatility": "official"}
 rtpSourceType: "official"
 volatilitySourceType: "official"

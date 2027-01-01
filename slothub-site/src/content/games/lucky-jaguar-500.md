@@ -12,6 +12,7 @@ freeGameTrigger: "獎勵遊戲隨機觸發，先選定一種符號進入 Lock & 
 metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
 rtpSourceType: "official"
 volatilitySourceType: "official"
+playSummary: "原廠遊戲表將獎勵描述為隨機觸發，新聞稿補充百搭出現時可隨機啟動 Lock & Respin。回合先挑出一種指定符號，鎖定相關符號並重轉其餘位置，直到無法產生更多得獎組合；不以分散符號數量兌換一組固定免費旋轉。"
 summary: "美洲豹守護的叢林寶藏鋪在 3 軸 3 列盤面上，以 5 條固定賠線由左至右計獎。三種美洲豹百搭分別帶來現金值與倍數，中央的 Super Wild 最高可帶 500 倍。獎勵以隨機啟動的鎖定重轉為核心，開始前先選定一種符號，再以該符號、百搭及空格延續回合，直到無法形成更多得獎組合。原廠列回報率 97.00%、中波動度及最高 20,000 倍派彩。"
 rtp: 97
 volatilityOriginal: Med

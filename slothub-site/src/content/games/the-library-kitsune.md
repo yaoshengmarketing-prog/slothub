@@ -19,6 +19,7 @@ paylines: "一般遊戲最高 100,000 種贏法；獎勵最高 3,200,000 種"
 metricOrigin: {"rtp": "industry", "volatility": "industry", "maxWin": "industry"}
 rtpSourceType: "industry"
 volatilitySourceType: "industry"
+playSummary: "本筆對應 Kitsune Studios 的首作 The Library，不是後續作品 The Library Overdue。3 個書本分散符號給予 10 次 Stack the Shelves 免費旋轉及一種特殊符號；4 個給予 10 次超級模式及兩種特殊符號。Stackways 會堆疊符號以增加贏法，另有付費功能入口。 回報率 96.34%、高波動度與最高 10,000 倍均採業界資料；另有資料列出不同回報率設定，實際版本以遊戲內說明為準。免費旋轉觸發條件也依同款業界規則整理。"
 summary: "Kitsune Gaming Studios 透過 Hacksaw OpenRGS 發行的首作，把作家與神祕書庫帶入 5 軸 4 列盤面。Stackways 讓相同符號在軸上堆疊，一般遊戲最高 100,000 種贏法，獎勵期間可增至 3,200,000 種。3 個書本分散符號觸發 10 次 Stack the Shelves 免費旋轉，4 個可進入帶兩種特殊符號的超級模式。業界資料列回報率 96.34%、高波動度與最高 10,000 倍；這些數值尚未取得原廠規格表確認。"
 rtpVariants: []
 features: [free-spins, scatter, multiplier, bonus-buy]

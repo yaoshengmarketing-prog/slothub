@@ -19,11 +19,12 @@ assert.equal(white.provider, 'big-time-gaming');
 assert.equal(white.winMechanism, 'megaways');
 assert.equal(white.winCount, undefined, 'dynamic Megaways must not become fixed winCount');
 assert.equal(white.maxWinMultiplier, 17420);
-assert.equal(white.rtp, undefined, 'RTP range must not become a false primary value');
+assert.equal(white.rtp, 96.42, 'current official page RTP is scoped separately from historical ranges');
+assert.equal(white.rtpSourceType, 'official');
 assert.equal(white.rtpVariants, undefined, 'RTP range endpoints must not become variants');
 assert.equal(white.bonusBuy, true);
-assert.match(white.summary, /96\.42%、Max payout 17,416 倍/);
-assert.match(white.summary, /97\.24%、非 Feature Drop 97\.24–97\.77%，最高倍數 17,420 倍/);
+assert.match(entries['white-rabbit'].source, /回報率 96\.42%、最高派彩 17,416 倍/);
+assert.match(entries['white-rabbit'].source, /Feature Drop 回報率 97\.24%、未使用 Feature Drop 時為 97\.24–97\.77%，最高派彩為 17,420 倍/);
 
 const lil = entries['lil-devil'].data;
 assert.equal(lil.winMechanism, 'ways-to-win');
@@ -67,10 +68,10 @@ for (const slug of slugs) {
     ],
   };
   const verifiedSources = verifiedSourcesBySlug[slug];
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), verifiedSources ? '2026-12-30' : '2026-09-03');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'white-rabbit' ? '2027-01-01' : verifiedSources ? '2026-12-30' : '2026-09-03');
   if (verifiedSources) {
     assert.equal(game.sources.filter((source) => verifiedSources.includes(source.url)).length, verifiedSources.length);
-    assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0,10) === (verifiedSources.includes(source.url) ? '2026-12-30' : '2026-09-03')));
+    assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0,10) === (slug === 'white-rabbit' && source.url === 'https://beta.bigtimegaming.com/games/white-rabbit' ? '2027-01-01' : verifiedSources.includes(source.url) ? '2026-12-30' : '2026-09-03')));
   }
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 40_000, `${slug}: image asset is unexpectedly small`);
