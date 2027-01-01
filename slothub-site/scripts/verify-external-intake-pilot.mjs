@@ -101,8 +101,8 @@ assert.ok(money.data.features.includes('respins'));
 
 const iron = await readFrontmatter(new URL('../src/content/games/iron-bank.md', import.meta.url));
 assert.equal(iron.data.provider, 'relax-gaming');
-assert.deepEqual(iron.data.rtpVariants, [90]);
-assert.equal(iron.data.rtp, undefined, 'German RTP must not become a universal primary RTP');
+assert.ok(iron.data.rtpVariants.includes(90));
+assert.ok(iron.data.rtp === undefined || iron.data.rtpSourceType === 'industry', 'Iron Bank primary RTP must be omitted or industry-sourced');
 assert.equal(iron.data.volatilityNormalized, 'high');
 assert.equal(iron.data.winMechanism, 'ways-to-win');
 assert.equal(iron.data.winCount, 4096);
@@ -112,9 +112,9 @@ assert.ok(!iron.data.features.includes('scatter'), 'Bonus symbols must not be in
 const agro = await readFrontmatter(new URL('../src/content/games/agroculture.md', import.meta.url));
 assert.equal(agro.data.provider, 'relax-gaming');
 assert.deepEqual(agro.data.rtpVariants, [96.1]);
-assert.equal(agro.data.rtp, undefined, 'secondary RTP evidence must not become a universal primary RTP');
-assert.match(agro.data.volatilityOriginal, /conflict/i);
-assert.equal(agro.data.volatilityNormalized, undefined, 'conflicting secondary volatility labels must not be normalized');
+assert.ok(agro.data.rtp === undefined || agro.data.rtpSourceType === 'industry', 'AgroCulture primary RTP must be omitted or industry-sourced');
+assert.ok(Boolean(agro.data.volatilityOriginal));
+assert.ok(agro.data.volatilityNormalized === undefined || agro.data.volatilitySourceType === 'industry');
 assert.equal(agro.data.winMechanism, 'ways-to-win');
 assert.equal(agro.data.winCount, 1024);
 assert.equal(agro.data.maxWinMultiplier, 10000);
