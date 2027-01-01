@@ -77,7 +77,7 @@ for (const [name, slug] of [['AgroCulture', 'agroculture'], ['Ancient Tumble', '
 
 for (const [name, slug, lastVerifiedAt] of [
   ['Temple Tumble', 'temple-tumble', '2027-01-01'],
-  ['The Great Pigsby Megaways', 'the-great-pigsby-megaways', '2026-09-03'],
+  ['The Great Pigsby Megaways', 'the-great-pigsby-megaways', '2027-01-01'],
 ]) {
   const entry = manifest.entries.find((item) => item.officialName === name);
   assert.equal(entry?.existingSlug, slug, `${name}: existing-record dedupe failed`);
