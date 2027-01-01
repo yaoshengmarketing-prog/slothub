@@ -90,6 +90,7 @@ for (const slug of gameSlugs) {
     const isFortuneRabbitIdentifierSource = slug === 'fortune-rabbit' && source.url === fortuneIdentifierSource;
     // Later evidence is recorded on its own source date; keep all original intake dates pinned.
     const expectedDate = isDeadOrAlive2PressRelease ? '2026-12-10'
+      : slug === 'dead-or-alive-2' && source.url === 'https://games.netent.com/games/dead-or-alive-2' ? '2026-12-30'
       : isFortuneRabbitIdentifierSource ? '2026-10-31' : '2026-09-03';
     assert.equal(String(source.checkedAt).slice(0, 10), expectedDate, `${slug}: unexpected source date`);
   }
