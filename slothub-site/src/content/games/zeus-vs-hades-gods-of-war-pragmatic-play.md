@@ -35,7 +35,7 @@ sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/zeus-vs-hades-gods-of-war/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-06 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/05/Zeus-vs-Hades-Gods-of-war_339x180.png", checkedAt: 2026-11-06 }
-  - { label: Pragmatic Play 官方 Demo 遊戲內規則第 4 頁（Olympus／Hades 模式 回報率）, url: "https://demogamesfree-asia.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15godsofwar&websiteUrl=https://demogamesfree.pragmaticplay.net&jurisdiction=99&lang=zh&cur=USD", checkedAt: 2026-11-24 }
+  - { label: Pragmatic Play 官方 Demo 遊戲內規則第 4 頁（Olympus／Hades 模式回報率）, url: "https://demogamesfree-asia.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15godsofwar&websiteUrl=https://demogamesfree.pragmaticplay.net&jurisdiction=99&lang=zh&cur=USD", checkedAt: 2026-11-24 }
 demo: { status: available, checkedAt: 2026-11-24, iframeStatus: not-tested, url: "https://demogamesfree-asia.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15godsofwar&websiteUrl=https://demogamesfree.pragmaticplay.net&jurisdiction=99&lang=zh&cur=USD", accessType: direct-demo, presentation: external }
 lastVerifiedAt: 2027-01-01
 updatedAt: "2027-01-01"

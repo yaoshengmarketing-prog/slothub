@@ -8,7 +8,7 @@ provider: cq9-gaming
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "轉輪任意位置出現 3、4 或 5 個免費遊戲符號，分別觸發 10、15 或 20 次免費旋轉；期間相同條件可反覆追加對應次數，最多 100 次。 初次觸發及再次觸發時，3、4 或 5 個符號另分別獲得總押注 2、10 或 50 倍。"
-summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 223 收錄 Acrobatics（百戲），標示 回報率 96.16%、Low 波動及最高 3,000 倍。官方單款新聞描述第 2、3、4 軸的複製符號玩法與額外計分機會，並提及免費遊戲；官網沒有公開此機制的觸發機率。
+summary: CQ9 Gaming 官方 Slot 目錄以遊戲 ID 223 收錄 Acrobatics（百戲），標示回報率 96.16%、Low 波動及最高 3,000 倍。官方單款新聞描述第 2、3、4 軸的複製符號玩法與額外計分機會，並提及免費遊戲；官網沒有公開此機制的觸發機率。
 rtp: 96.16
 volatility: low
 volatilityOriginal: Low
