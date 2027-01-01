@@ -47,7 +47,7 @@ assert.equal(money.winMechanism, undefined, 'conflicting one-line and no-connect
 assert.equal(money.winCount, undefined);
 assert.deepEqual(money.features, []);
 assert.match(money.paylines, /1 line/);
-assert.match(money.paylines, /do not require connecting lines/);
+assert.match(money.paylines, /do not require connecting lines|不需連線也能得獎/);
 
 for (const slug of slugs) {
   const game = entries[slug].data;
