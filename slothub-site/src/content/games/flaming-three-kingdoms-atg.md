@@ -1,4 +1,5 @@
 ---
+
 layoutVersion: "v2"
 accentColor: "#a54432"
 heroLead: "龍王符號開啟免費遊戲，連續消除讓倍數球逐步升級，串起赤壁題材的無賠付線玩法。"
@@ -14,7 +15,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 freeGameTrigger: "轉輪出現 4 至 6 個龍王符號，觸發 15 場免費遊戲；期間連續消除會使特殊倍數球升級，最高 500 倍。"
-summary: ATG Games 官方單款頁以 Flaming Three Kingdoms 為名，標示 RTP 96.89%、Advanced 波動度及最高 51,000 倍。四至六個 Dragon King 符號可觸發 15 次免費遊戲；免費遊戲中的連續消除可提升倍數球，官方描述其局部倍數最高 500 倍。
+summary: ATG Games 官方單款頁以 Flaming Three Kingdoms 為名，標示回報率96.89%、Advanced 波動度及最高 51,000 倍。四至六個 Dragon King 符號可觸發 15 次免費遊戲；免費遊戲中的連續消除可提升倍數球，官方描述其局部倍數最高 500 倍。
 rtp: 96.89
 volatilityOriginal: Advanced
 volatilityNormalized: high
@@ -31,14 +32,19 @@ editorialFeatured: false
 status: published
 source: { label: ATG Games 官方 Flaming Three Kingdoms 單款頁, url: "https://www.atg-games.com/games/slot/scarlet-three-kingdoms", checkedAt: 2026-10-31 }
 sources:
-  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
-  - { label: "ATG Games 官方 Flaming Three Kingdoms 單款頁（身份、玩法、RTP、波動度及最高倍數）", url: "https://www.atg-games.com/games/slot/scarlet-three-kingdoms", checkedAt: 2026-10-31 }
+  - { label: "ATG Games 官方繁中《赤三國》玩法與數值回查", url: https://www.atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms, checkedAt: 2027-01-01 }
+  - { label: "ATG Games 官方英文《赤三國》玩法與數值回查", url: https://www.atg-games.com/en/games/slot/scarlet-three-kingdoms, checkedAt: 2027-01-01 }
+  - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
+  - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms", checkedAt: 2026-12-14 }
+  - { label: "ATG Games 官方 Flaming Three Kingdoms 單款頁（身份、玩法、回報率、波動度及最高倍數）", url: "https://www.atg-games.com/games/slot/scarlet-three-kingdoms", checkedAt: 2026-10-31 }
   - { label: ATG Games 官方繁中《赤三國》單款頁, url: "https://atg-games.com/zh-tw/games/slot/scarlet-three-kingdoms", checkedAt: 2026-11-24 }
   - { label: ATG Games 官方 Flaming Three Kingdoms 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/scarlet-three-kingdoms/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-12-14
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>
@@ -65,3 +71,9 @@ updatedAt: "2026-12-23"
 <summary>哪裡可以看官方資料與遊戲入口？</summary>
 <p>下方<a href="https://www.atg-games.com/games/slot/scarlet-three-kingdoms">ATG 官方單款頁</a>可核對本款資料。本站尚未核實本款精確試玩入口，因此不顯示試玩按鈕；這不代表原廠沒有提供試玩。</p>
 </details>
+
+## 一般支付與免費遊戲分開閱讀
+
+《赤三國》的官方繁中規格為無賠付線，與五軸固定賠線的同廠作品不同。龍王符號負責免費遊戲觸發，免費遊戲內的連續消除則負責特殊倍數球升級；兩者發生在不同階段。
+
+整款遊戲的最高贏分倍率請見上方規格表，與免費遊戲中的局部倍數球上限（最高 500 倍）不同。前者是整款最高倍數，後者是功能中的局部倍數，不能直接將兩個數字相乘成新的遊戲上限。官方雖確認提供購買功能，單款介紹未列購買成本及再觸發條件，本頁不依相似玩法補推。

@@ -28,14 +28,24 @@ gameId: "84"
 image: { src: /assets/games/queen-of-bounty-pg-soft.png, alt: "PG SOFT Queen of Bounty 官方遊戲圖示", sourceUrl: "https://www.pgsoft.com/uploads/Games/Images/7c545509-fb5a-47a7-ae9f-9692a26cecf8.png", retrievedAt: 2026-11-01 }
 editorialFeatured: false
 status: published
-source: { label: "PG SOFT 官方 Queen of Bounty 單款頁", url: "https://www.pgsoft.com/en/games/76/", checkedAt: 2026-11-01 }
+source: { label: "PG SOFT 官方 Queen of Bounty 單款頁", url: "https://www.pgsoft.com/en/games/76/", checkedAt: 2027-01-01 }
 sources:
+  - { label: "PG SOFT 官方英文規則（盤面、賠付方式、功能與預設投注）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Queen_of_Bounty_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方中文版 Queen of Bounty 中文規則 PDF（賞金女王）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Queen_of_Bounty_Gameinformation_ZH.pdf", checkedAt: 2026-11-25 }
-  - { label: "PG SOFT 官方 Queen of Bounty 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/76/", checkedAt: 2026-11-01 }
+  - { label: "PG SOFT 官方 Queen of Bounty 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/76/", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 Queen of Bounty 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/7c545509-fb5a-47a7-ae9f-9692a26cecf8.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-01
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
+playSummary: "一般旋轉採 20 條賠線，贏獎消除後補入新符號，連鎖倍數依序為 1、2、3、5 倍。百搭替代與分散符號的功能不同，不能用百搭替代分散符號來湊免費旋轉門檻。"
+rows: 3
+features: ["free-spins", "wild", "scatter", "multiplier", "cascading"]
+minBet: 0.2
+maxBet: 100
+betCurrency: EUR
 ---
 
 <details>
@@ -54,11 +64,23 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
 <summary>哪裡可以看官方規則與遊戲入口？</summary>
 <p>本站尚未核實可用的精確 Demo，不能把廠商首頁當作試玩入口。可閱讀<a href="https://www.pgsoft.com/en/games/76/">PG SOFT 該款官方頁</a>與<a href="https://www.pgsoft.com/uploads/Games/Pdf/Queen_of_Bounty_Gameinformation_ZH.pdf">官方中文規則</a>，並從頁尾查看廠商官網。</p>
 </details>
+
+## 玩法與功能補充
+
+一般旋轉採 20 條賠線，贏獎消除後補入新符號，連鎖倍數依序為 1、2、3、5 倍。百搭替代與分散符號的功能不同，不能用百搭替代分散符號來湊免費旋轉門檻。
+
+至少 3 個分散符號啟動免費旋轉後，可在 20 次、10 次與 5 次三種模式間選擇，搭配的倍數序列分別為 1／2／3／5、3／6／9／20 與 6／12／18／40。次數較少的模式搭配較高倍數，不代表較高得獎機率；期間仍依規則判定是否再次觸發。
+
+### 規則文件的投注範圍
+
+官方規則列出的預設最低投注為 0.20 歐元，最高為 100.00 歐元。這是文件所用幣別與預設設定，不是新臺幣金額；實際遊戲設定應以當前規則與幣別為準。
+
+以上依[PG SOFT 官方單款頁](https://www.pgsoft.com/en/games/76/)與[官方英文規則](https://www.pgsoft.com/uploads/Games/Pdf/Queen_of_Bounty_Gameinformation_EN.pdf)整理。回報率是長期理論值，波動度描述結果起伏，最高獎金是規則上限；三者都不保證單次結果。

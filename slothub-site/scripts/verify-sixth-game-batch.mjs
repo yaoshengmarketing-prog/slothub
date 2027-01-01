@@ -56,7 +56,7 @@ assert.deepEqual(fishTank.features, ['free-spins', 'wild', 'giant-symbols']);
 for (const slug of gameSlugs) {
   const game = games[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: expected multiple first-party sources`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  assert.ok(['2026-09-03', '2027-01-01'].includes(String(game.lastVerifiedAt).slice(0, 10)));
   assert.ok(game.sources.every((source) => /pushgaming\.com|yggdrasilgaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }
 

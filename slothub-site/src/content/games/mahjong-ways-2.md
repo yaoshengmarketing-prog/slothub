@@ -26,8 +26,11 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, ways-to-win, cascading-reels]
 freeGameTrigger: "轉輪任意位置出現 3 個奪寶符號，觸發 10 次免費旋轉，每多 1 個再加 2 次；免費旋轉可再觸發，轉輪上方倍數依序為 2、4、6、10 倍。"
-summary: Mahjong Ways 的正式續作；官方規則記錄 5 軸、4 個基礎列且第 2 至第 4 軸各有額外一列，並採 2,000 ways。
+summary: "《麻將胡了2》延續初代的麻將牌與金牌轉百搭玩法，5 軸各有 4 個基礎列，第 2 至第 4 軸各加一列，擴為 2,000 路。相同符號從最左軸向右組合贏獎，消除補牌後可接續判定，參與贏獎的金牌會在後續掉落時轉成百搭。3 個奪寶符號觸發 10 次免費旋轉，每多 1 個加 2 次，期間可再觸發，連鎖倍數依序為 2、4、6、10 倍。免費遊戲中第 3 軸除百搭與奪寶外均為金色牌，這是二代與初代的重要差別。"
 rtp: 96.95
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
@@ -46,14 +49,15 @@ editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Mahjong Ways 2 遊戲頁, url: https://www.pgsoft.com/en/games/60/, checkedAt: 2026-08-29 }
 sources:
+  - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/60/language/1/live/true", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 API 識別資料（2026-10-31 快照：gid 60／pgid 74；兩者原欄名保留）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/60/language/1/live/true", checkedAt: 2026-10-31 }
   - { label: PG SOFT 官方 Mahjong Ways 2 遊戲頁, url: https://www.pgsoft.com/en/games/60/, checkedAt: 2026-08-29 }
-  - { label: PG SOFT 官方 Mahjong Ways 2 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/Mahjong_Ways_2_Gameinformation_EN.pdf, checkedAt: 2026-08-29 }
+  - { label: PG SOFT 官方 Mahjong Ways 2 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/Mahjong_Ways_2_Gameinformation_EN.pdf, checkedAt: 2027-01-01 }
   - { label: PG SOFT 官方 Mahjong Ways 2 中文規則, url: https://www.pgsoft.com/uploads/Games/Pdf/Mahjong_Ways_2_Gameinformation_ZH.pdf, checkedAt: 2026-08-29 }
   - { label: PG SOFT 官方 Mahjong Ways 2 續作介紹, url: https://www.pgsoft.com/en/news/93/, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/60/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-29
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -72,8 +76,8 @@ updatedAt: 2026-12-30
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>

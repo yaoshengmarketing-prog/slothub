@@ -27,12 +27,23 @@ editorialFeatured: false
 status: published
 source: { label: "PG SOFT 官方 Treasures of Aztec 單款頁", url: "https://www.pgsoft.com/en/games/72/", checkedAt: 2026-11-01 }
 sources:
+  - {"label": "PG SOFT 官方繁中資料（中文名稱與玩法）", "url": "https://api.pgsoft.com/Game/GetGameDetails/game/72/language/4/live/true", "checkedAt": "2027-01-01"}
+  - {"label": "PG SOFT 官方英文資料（回報率、波動度、最高倍數與遊戲身分）", "url": "https://api.pgsoft.com/Game/GetGameDetails/game/72/language/1/live/true", "checkedAt": "2027-01-01"}
+  - {"label": "PG SOFT 官方完整規則（盤面與獎勵功能）", "url": "https://www.pgsoft.com/uploads/Games/Pdf/Treasures_of_Aztec_Gameinformation_EN.pdf", "checkedAt": "2027-01-01"}
   - { label: "PG SOFT 官方中文版 Treasures of Aztec 中文規則 PDF（尋寶黃金城）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Treasures_of_Aztec_Gameinformation_ZH.pdf", checkedAt: 2026-11-25 }
-  - { label: "PG SOFT 官方 Treasures of Aztec 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/72/", checkedAt: 2026-11-01 }
+  - { label: "PG SOFT 官方 Treasures of Aztec 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/72/", checkedAt: 2026-11-01 }
   - { label: "PG SOFT 官方 Treasures of Aztec 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/a3322373-822c-4001-82a4-7762bba041a3.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-01
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+playSummary: "銀框得獎後轉金框、金框再得獎轉百搭，配合連鎖掉落與一般、免費遊戲各自的遞增倍數。"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
+winMechanism: "ways-to-win"
+paylines: "2,025–32,400 種得獎方式"
+rows: 5
+features: ["free-spins", "wild", "scatter", "multiplier", "cascading"]
 ---
 
 <details>
@@ -51,11 +62,31 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
 <summary>哪裡可以看官方規則與遊戲入口？</summary>
 <p>本站尚未核實可用的精確 Demo，不能把廠商首頁當作試玩入口。可閱讀<a href="https://www.pgsoft.com/en/games/72/">PG SOFT 該款官方頁</a>與<a href="https://www.pgsoft.com/uploads/Games/Pdf/Treasures_of_Aztec_Gameinformation_ZH.pdf">官方中文規則</a>，並從頁尾查看廠商官網。</p>
 </details>
+
+## 玩法與官方規則補充
+
+官方英文規則補充，《尋寶黃金城》採 2,025 至 32,400 種得獎方式。第 2 至第 5 軸的部分符號可占據 2 至 4 格，計算派彩時仍視為一個符號，因此不能把 6 軸 5 列直接當成固定路數。
+
+一般遊戲每次新旋轉從 1 倍開始，得獎結算並掉落新符號後加 1；免費旋轉從 2 倍開始，每次符合條件的連鎖加 2。這兩組遞增規則應分開閱讀，銀框、金框與百搭則負責符號轉換。
+
+| 規則項目 | 官方說明 |
+| --- | --- |
+| 得獎方式 | 2,025–32,400 種，依實際符號配置判定 |
+| 一般遊戲倍數 | 每次新旋轉從 1 倍起，連鎖得獎後加 1 |
+| 免費旋轉倍數 | 從 2 倍起，連鎖得獎後加 2 |
+
+## 常見問題補充
+
+### 為什麼路數不是固定的？
+
+部分符號占據多格，官方規則將它們視為單一符號計算，得獎方式會隨實際配置變動。
+
+核對來源：[PG SOFT 官方繁中資料](https://api.pgsoft.com/Game/GetGameDetails/game/72/language/4/live/true)、[官方完整規則](https://www.pgsoft.com/uploads/Games/Pdf/Treasures_of_Aztec_Gameinformation_EN.pdf)。本次核對日期為 2027 年 1 月 1 日；既有試玩狀態與核對日期保持原紀錄。

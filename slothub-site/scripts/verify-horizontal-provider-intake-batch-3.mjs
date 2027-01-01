@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-17', `${gameSlug}: verification date mismatch`);
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['eye-of-horus', 'poprocks'].includes(gameSlug) ? '2027-01-01' : '2026-09-17', `${gameSlug}: verification date mismatch`);
   assert.ok(game.sources.length >= 2, `${gameSlug}: source and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -63,7 +63,8 @@ assert.ok(gameShow.features.includes('free-spins'));
 
 const horus = (await readEntry('games', 'eye-of-horus')).data;
 assert.deepEqual(horus.rtpVariants, [96.31, 94, 93, 92.04, 90.25]);
-assert.equal(horus.volatilityOriginal, undefined, 'Missing official volatility must remain missing');
+assert.equal(horus.volatilityOriginal, '高');
+assert.equal(horus.volatilitySourceType, 'industry', 'industry volatility must not be presented as official');
 assert.equal(horus.maxWinMultiplier, undefined, 'Missing official whole-game max win must remain missing');
 
 const map = await readFile(new URL('../docs/provider-candidate-map-v1.md', import.meta.url), 'utf8');

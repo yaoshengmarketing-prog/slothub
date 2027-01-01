@@ -91,7 +91,9 @@ if (representativePages['mahjong-ways'].includes('data-game-layout="v2"')) {
 if ((representativePages['mahjong-ways'].match(/data-guide-slug="rtp-explained"/g) ?? []).length !== 1) failures.push('Mahjong Ways: RTP Guide must appear once despite RTP variants');
 requireText(representativePages.reactoonz, ['data-guide-slug="slot-payout-mechanisms-explained"', 'data-guide-slug="slot-cascading-tumble-avalanche-explained"'], 'Reactoonz knowledge links');
 requireText(representativePages['sweet-bonanza'], ['data-guide-placement="core-mechanism"', 'data-guide-slug="slot-multiplier-explained"'], 'Sweet Bonanza knowledge links');
-for (const placement of ['core-volatility', 'core-max-win']) if (representativePages['big-bass-bonanza'].includes(`data-guide-placement="${placement}"`)) failures.push(`Big Bass Bonanza: missing field rendered ${placement} Guide CTA`);
+requireText(representativePages['big-bass-bonanza'], [
+  'data-guide-placement="core-volatility"', 'data-guide-placement="core-max-win"',
+], 'Big Bass Bonanza knowledge fields');
 if (representativePages['super-ace'].includes('data-guide-slug="slot-cascading-tumble-avalanche-explained"')) failures.push('Super Ace: invalid Cascading Guide relation rendered');
 for (const slug of ['bonanza', 'gates-of-olympus-1000']) requireText(representativePages[slug], ['<details class="game-guide-overflow">', '查看更多相關教學（1）'], `${slug} overflow`);
 for (const slug of ['storm-of-seth-2-awakening', 'sun-wu-kong']) {
