@@ -15,11 +15,11 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-summary: JILI 官方將 Money Coming Expand Bets 列為 Slot，標示一條線、最高 10,000 倍，並介紹加注擴充特殊輪盤、倍數與重轉。
+summary: "瘋狂錢來也擴充押注版保留數字題材與一線玩法，將變化放在特別轉輪。提高投注可以解鎖更多轉輪規格，轉輪效果包含隨機倍數、免費重轉與幸運轉盤。免費重轉是轉輪效果之一，官方未另外列出固定回合免費遊戲的完整門檻。原廠標示低至中波動、最高 10,000 倍，須與初代及二代分別核對。"
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "MAX WIN: 10,000X"
-paylines: "Official field label Paylines; value 1 Line"
+paylines: "原廠賠線欄：1 Line"
 bonusFeatures: []
 releasePeriod: "2024-06"
 gameId: "302"
@@ -30,16 +30,19 @@ source: { label: JILI 官方 Money Coming Expand Bets 遊戲頁, url: "https://j
 sources:
   - { label: JILI 官方 Money Coming Expand Bets Game Info（類型與欄位）, url: "https://jiligames.com/PlusIntro/302?showGame=false", checkedAt: 2026-10-29 }
   - { label: JILI 官方目錄作品圖, url: "https://wbgame.jlfafafa3.com/All-In-One/production/img/jiliPlusPlayer/games/n5LnxPCAJruglnvlflGwWv90X7ONRucIu6kBgNrh.png", checkedAt: 2026-10-29 }
-  - { label: JILI 官方單款英文玩法資料, url: "https://jiligames.com/api/games/302?lang=en-US", checkedAt: 2026-12-28 }
+  - { label: JILI 官方單款英文玩法資料, url: "https://jiligames.com/api/games/302?lang=en-US", checkedAt: 2027-01-01 }
   - { label: JILI 官方單款中文玩法資料, url: "https://jiligames.com/api/games/302?lang=zh-CN", checkedAt: 2026-12-28 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/302?showGame=true", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-10-29
+lastVerifiedAt: 2027-01-01
 rtp: 97
 rtpSourceType: industry
 metricOrigin:
   rtp: industry
+  volatility: official
+  maxWin: official
 volatilitySourceType: official
-updatedAt: 2026-12-14
+updatedAt: "2027-01-01"
+freeGameTrigger: "特別轉輪可給免費重轉、隨機倍數或幸運轉盤；官方未另外列出固定次數免費遊戲門檻。"
 ---
 
 <details>
@@ -59,5 +62,5 @@ updatedAt: 2026-12-14
 
 <details>
 <summary>低至中波動是否表示每次都有轉輪效果？</summary>
-<p>低至中波動是官方分類，不是每次都觸發效果的保證。本頁 RTP 仍採既存業界資料，最高倍數來自 JILI；產品介紹沒有提供特別轉輪的命中率。可由上方官方入口查看本作資料。</p>
+<p>低至中波動是官方分類，不是每次都觸發效果的保證。本頁回報率仍採既存業界資料，最高倍數來自 JILI；產品介紹沒有提供特別轉輪的命中率。可由上方官方入口查看本作資料。</p>
 </details>

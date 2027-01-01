@@ -9,7 +9,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: 243 路老虎機，以不同百搭串起爆竹、免費遊戲及紅利遊戲，包含累積門檻與再次轉動的特色。
+summary: "《招財龍炮》以龍炮與爆竹串起 243 路老虎機，不同百搭各自連動特色。收集百搭可累積爆竹進度，同種百搭同時出現 3 個可直接觸發對應的 Fortune Boom。免費遊戲把綠色符號轉為金色，保留累積進度，讓特色有機會重複啟動。另一套紅利遊戲以再次轉動及金錢符號收集延伸獎勵，與免費遊戲分開運作。"
 playSummary: 依 243 路判定組合，同時觀察百搭對應的爆竹累積。官方介紹以不同百搭對應 Fortune Boom、免費遊戲與紅利遊戲；同種百搭同時出現 3 個時，可直接達到 Fortune Boom 的觸發門檻。
 rtp: 96.5
 rtpSourceType: official
@@ -42,8 +42,11 @@ status: published
 source: &a1
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/fortune-money-boom
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - *a1
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/fortune-money-boom
@@ -53,17 +56,21 @@ sources:
     checkedAt: 2026-12-14
   - label: FA CHAI Gaming 官方玩法發布稿
     url: https://fachaigaming.com/en/news/game/fortune-money-boom
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
 demo:
   status: not-verified
   iframeStatus: not-tested
   checkedAt: 2026-12-14
   note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winMechanism: ways-to-win
 winCount: 243
 paylines: 243 Ways
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 招財龍炮是 FA CHAI Gaming 的 FORTUNE MONEY BOOM。243 路老虎機，以不同百搭串起爆竹、免費遊戲及紅利遊戲，包含累積門檻與再次轉動的特色。
@@ -82,7 +89,7 @@ paylines: 243 Ways
 |---|---|
 | 英文名稱 | FORTUNE MONEY BOOM |
 | Game ID | 22058 |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中（Medium） |
 | 最高倍數 | 1000X |
 | 線／路 | 243 Ways |

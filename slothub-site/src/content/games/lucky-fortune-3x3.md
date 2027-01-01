@@ -10,7 +10,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: 財神主題的 3×3 符號收集遊戲，透過鎖定重轉與獎值疊加累積盤面獎勵，免費遊戲可承接基本遊戲贏分。
+summary: "《財富連連 3X3》讓財神回到 3×3 符號盤面，以收集圖示上的獎值計分。盤面出現至少 3 個符號即可取得顯示獎值，並結合鎖定重轉。免費遊戲會承接基本遊戲贏分作為起始獎值，玉石再收集其他符號的分數。滿盤時有機會啟動額外倍數，核心是獎值疊加而非傳統賠線；免費遊戲完整觸發門檻仍未公開。"
 playSummary: 盤面出現至少 3 個符號時，可取得符號顯示的獎值。玩法重點是收集獎值與鎖定重轉，官方線／路欄標為無，不應把它解讀成傳統連線老虎機。
 rtp: 96.5
 rtpSourceType: official
@@ -44,8 +44,11 @@ status: published
 source: &a1
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/lucky-fortune-3x3
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - *a1
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/lucky-fortune-3x3
@@ -55,15 +58,19 @@ sources:
     checkedAt: 2026-12-14
   - label: FA CHAI Gaming 官方玩法發布稿
     url: https://fachaigaming.com/en/news/game/lucky-fortune-3x3
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
 demo:
   status: not-verified
   iframeStatus: not-tested
   checkedAt: 2026-12-14
   note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winMechanism: other
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 財富連連 3X3是 FA CHAI Gaming 的 LUCKY FORTUNES 3X3。財神主題的 3×3 符號收集遊戲，透過鎖定重轉與獎值疊加累積盤面獎勵，免費遊戲可承接基本遊戲贏分。
@@ -82,7 +89,7 @@ winMechanism: other
 |---|---|
 | 英文名稱 | LUCKY FORTUNES 3X3 |
 | Game ID | 22061 |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中低（Medium Low） |
 | 最高倍數 | 2500X |
 | 盤面 | 3×3 |

@@ -1,4 +1,17 @@
 ---
+metricOrigin: {"rtp": "industry", "volatility": "industry", "maxWin": "industry"}
+volatilityNormalized: "medium"
+volatilitySourceType: "industry"
+rtpSourceType: "industry"
+paylines: "50"
+winCount: 50
+winMechanism: "paylines"
+rows: 3
+reels: "5"
+maxWinMultiplier: 10000
+volatility: "medium"
+rtp: 96.5
+playSummary: "獎勵觸發後可選免費旋轉或重新旋轉，三種加成依所選模式改變效果，平衡加成可展開雙盤面。"
 name: Dragon’s Gate – Bonus Choice
 originalName: Dragon’s Gate – Bonus Choice
 aliases: ["Dragon's Gate - Bonus Choice"]
@@ -16,10 +29,27 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Dragon’s Gate – Bonus Choice 單款頁, url: "https://www.pragmaticplay.com/en/games/dragons-gate-bonus-choice/", checkedAt: 2026-11-01 }
 sources:
+  - { label: 原廠玩法介紹回查, url: "https://www.pragmaticplay.com/en/games/dragons-gate-bonus-choice/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/dragons-gate-bonus-choice/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Dragon’s Gate – Bonus Choice 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/05/Dragons-Gate-Bonus-Choice_339x180_EN.png", checkedAt: 2026-11-01 }
 demo: { status: available, checkedAt: 2026-11-01, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/dragons-gate-bonus-choice/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-01
-updatedAt: 2026-11-01
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
+
+## 玩法重點
+
+獎勵觸發後可選免費旋轉或重新旋轉，三種加成依所選模式改變效果，平衡加成可展開雙盤面。
+
+免費旋轉由五次開始，重新旋轉通常由三次開始。平衡加成使用兩個五軸三列盤面；重新旋轉中的金幣會重設次數，填滿十五格可獲五千倍大獎。
+
+## 常見問題
+
+### 填滿十五格的五千倍等於整款最高獎金嗎？
+
+不等於。五千倍是特定條件的大獎值，業界核對的整體最高獎金為一萬倍，兩個數字適用範圍不同。
+
+### 補充數據從哪裡來？
+
+原廠未公布、由業界資料補入的數字或分級，會另行標示來源。回報率是長期理論值，最高獎金是上限，兩者都不代表單次或短期結果，實際版本以遊戲內規則為準。

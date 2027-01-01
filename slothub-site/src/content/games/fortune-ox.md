@@ -16,8 +16,11 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Ox 功能；第 1、3 軸會共用同一符號，所有轉軸會一直重轉，直到出現得獎組合。"
-summary: PG SOFT 的三軸十條賠線老虎機，採 3／4／3 不規則盤面，包含連續重轉、全軸得獎倍數與 Fortune Ox Feature；不與 Fortune Tiger 建立正式系列或代數。
+summary: "《十倍金牛》以金牛與財富符號為主題，三軸高度為 3／4／3 格，採 10 條固定賠線判定贏獎。Fortune Ox 功能可在任意旋轉中隨機觸發，讓第 1、3 軸共用相同符號，所有轉軸重轉直到出現得獎組合。它沒有靠奪寶符號啟動的固定次數免費旋轉，特色在雙軸同步與持續重轉。同款符號及百搭填滿全軸並符合得獎條件時，贏獎乘以 10 倍；題材雖與《虎虎生財》相近，兩者不據此建立正式系列或代數。"
 rtp: 96.75
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
@@ -36,13 +39,14 @@ editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Fortune Ox 遊戲頁, url: https://www.pgsoft.com/en/games/83/, checkedAt: 2026-08-29 }
 sources:
+  - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/83/language/1/live/true", checkedAt: 2027-01-01 }
   - { label: PG SOFT 官方 Fortune Ox 遊戲頁, url: https://www.pgsoft.com/en/games/83/, checkedAt: 2026-08-29 }
-  - { label: "PG SOFT 官方 Fortune Ox 英文規則（原廠盤面原文：3 reels; irregular reel heights 3/4/3）", url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_OxGameinformation_EN.pdf, checkedAt: 2026-08-29 }
+  - { label: "PG SOFT 官方 Fortune Ox 英文規則（原廠盤面原文：3 reels; irregular reel heights 3/4/3）", url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_OxGameinformation_EN.pdf, checkedAt: 2027-01-01 }
   - { label: PG SOFT 官方 Fortune Ox 中文規則, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_OxGameinformation_ZH.pdf, checkedAt: 2026-08-29 }
   - { label: PG SOFT 官方 Fortune Ox 作品圖（原始 540×330 JPEG；未裁切、未轉檔）, url: https://www.pgsoft.com/uploads/Games/Images/2fad9820-8301-4f6c-8f81-e3163cd1022e.jpg, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/83/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-29
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -61,8 +65,8 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
