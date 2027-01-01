@@ -6,7 +6,7 @@ displayNameZhHant: "金塊"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方介紹：西部淘金主題延續 Golden Ways 玩法，結合 Gold Rush 模式、Mystery Symbols 與低價值圖示移除。"
+summary: "金塊以西部礦坑、淘金者與槍手為題，Golden Ways 將主要轉軸與上方橫向 ZapReel 結合，增加得獎組合與倍率變化。Payday 符號可啟動槍手倍率、神祕符號或低分符號移除，效果具有可持續的生命次數。進入免費旋轉前，TAKE 輪盤決定次數與起始路數，GAMBLE 輪盤則提供有風險的升級選項。獎勵中還可能啟動一次 Gold Rush，追加旋轉並提高槍手與 Payday 符號的出現頻率。"
 rtpVariants: [96, 94]
 volatilityOriginal: "Super High"
 volatility: very-high
@@ -18,14 +18,18 @@ releaseDate: 2024-02-01
 image: { src: /assets/games/nugget-avatarux.png, alt: "AvatarUX 官方 Nugget 遊戲圖", sourceUrl: "https://avatarux.com/wp-content/uploads/2023/12/Nugget_background_landscape-722x540-v3-370x300.png", retrievedAt: 2026-11-29 }
 editorialFeatured: false
 status: published
-source: { label: "AvatarUX 官方 Nugget 單款頁", url: "https://avatarux.com/games/nugget/", checkedAt: 2026-11-29 }
+source: { label: "AvatarUX 官方 Nugget 單款頁", url: "https://avatarux.com/games/nugget/", checkedAt: 2027-01-01 }
 sources:
-  - { label: "AvatarUX 官方 Nugget 玩法與數據", url: "https://avatarux.com/games/nugget/", checkedAt: 2026-11-29 }
+  - { label: "AvatarUX 官方 Nugget 玩法與數據", url: "https://avatarux.com/games/nugget/", checkedAt: 2027-01-01 }
   - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2023/12/Nugget_background_landscape-722x540-v3-370x300.png", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtp: 96
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 官方介紹玩家可在礦坑遇到 Mystery Symbols，也可使用 Low Pay Removal 提高後續形成較高價值圖示組合的機會。
