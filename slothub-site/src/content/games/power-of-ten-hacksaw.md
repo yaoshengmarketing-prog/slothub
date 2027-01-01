@@ -5,6 +5,7 @@ volatilitySourceType: official
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10 000x"
 freeGameTrigger: "依觸發奪寶符號（FS）數量進入三種不同機制回合（均為原廠規則）：3 個 FS 進入「Deck of Fortune」（10 次免費旋轉，提高轉輪出現率，2/3 個 FS 再加 2/4 次）；4 個 FS 進入生命制重轉「Whopping Wheels」（非傳統固定轉數，以 3 條生命開始，鎖定力量轉輪並可補滿生命，結束時一次全開）；5 個 FS 進入隱藏史詩「On the House」（10 次免費旋轉，每轉每軸至少保證 1 顆力量轉輪，2/3 個 FS 加 2/4 次）。"
+playSummary: "Whopping Wheels 中，每個新出現的 Power Wheel 會鎖在原位並補滿 3 條生命；回合結束時會合計已鎖定轉輪的獎金。隱藏回合 On the House 每次旋轉的每一軸至少出現一個 Power Wheel。"
 name: Power of Ten
 originalName: Power of Ten
 displayNameZhHant: 十的力量
@@ -20,7 +21,7 @@ editorialFeatured: false
 status: published
 source: { label: Hacksaw Gaming 官方 Power of Ten 單款頁, url: "https://www.hacksawgaming.com/games/power-of-ten", checkedAt: 2026-11-29 }
 sources:
-  - { label: Hacksaw Gaming 官方 Power of Ten 單款玩法, url: "https://www.hacksawgaming.com/games/power-of-ten", checkedAt: 2026-11-29 }
+  - { label: Hacksaw Gaming 官方 Power of Ten 單款玩法, url: "https://www.hacksawgaming.com/games/power-of-ten", checkedAt: 2026-12-31 }
   - { label: Hacksaw Gaming 官方遊戲目錄, url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
   - { label: Hacksaw Gaming 官方遊戲圖, url: "https://www-live.hacksawgaming.com/casino_thumbnails/2234.jpg", checkedAt: 2026-11-29 }
   - { label: "Hacksaw Gaming 官方目錄波動度", url: "https://www.hacksawgaming.com/games/slots", checkedAt: 2026-12-28 }

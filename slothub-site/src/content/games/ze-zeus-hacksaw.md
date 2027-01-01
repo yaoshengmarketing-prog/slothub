@@ -1,5 +1,6 @@
 ---
 freeGameTrigger: "3 個 FS 進入「What If Zeus Was One Of Us?」（8 次免費旋轉，神聖方格啟動後熄滅，2/3 個 FS 加 2/4 次，4 個 FS 可直接升級並加 4 次）；4 個 FS 進入「Ze Zeus Take The Wheel」（12 次免費旋轉，神聖方格全程保留不熄滅，2/3 個 FS 加 2/4 次）；5 個 FS 進入「Ze Zeus Might Superstar」（12 次免費旋轉，每轉必出宙斯之手且移除所有銅幣；三模式規則為原廠確認，初始 8/12/12 場次參考業界資料）。"
+playSummary: "第一種免費旋轉的神聖格會跨轉保留到宙斯之手啟動為止；後兩種回合的神聖格即使啟動也會保留到回合結束。Might Superstar 每次免費旋轉都會出現宙斯之手，且不會出現銅幣。"
 name: "Ze Zeus"
 originalName: "Ze Zeus"
 displayNameZhHant: "澤宙斯"
@@ -21,7 +22,7 @@ editorialFeatured: false
 status: published
 source: { label: "Hacksaw Gaming 官方 Ze Zeus 單款頁", url: "https://www.hacksawgaming.com/games/ze-zeus", checkedAt: 2026-11-29 }
 sources:
-  - { label: "Hacksaw Gaming 官方 Ze Zeus 玩法", url: "https://www.hacksawgaming.com/games/ze-zeus", checkedAt: 2026-11-29 }
+  - { label: "Hacksaw Gaming 官方 Ze Zeus 玩法", url: "https://www.hacksawgaming.com/games/ze-zeus", checkedAt: 2026-12-31 }
   - { label: "Hacksaw Gaming 官方遊戲目錄", url: "https://www.hacksawgaming.com/games", checkedAt: 2026-11-29 }
   - { label: "Hacksaw Gaming 官方遊戲圖", url: "https://www-live.hacksawgaming.com/casino_thumbnails/1508.jpg", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
