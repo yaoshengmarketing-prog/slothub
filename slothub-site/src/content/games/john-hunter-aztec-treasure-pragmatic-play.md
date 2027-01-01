@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "10900x"
 maxWinMultiplier: 10900
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -26,7 +26,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and the Aztec Treasure™ 單款頁, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-aztec-treasure-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-the-aztec-treasure/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-aztec-treasure-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2019/06/JH-and-the-Aztec-treasure™_339x180_02-2.png", checkedAt: 2026-11-10 }

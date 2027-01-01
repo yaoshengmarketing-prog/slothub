@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "20000x"
 maxWinMultiplier: 20000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Medium"
 volatilityNormalized: "medium"
 rtpSourceType: "official"
@@ -26,7 +26,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Jade Legends 單款頁, url: "https://www.pragmaticplay.com/en/games/jade-legends/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/jade-legends/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/jade-legends/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-01 }
   - { label: Pragmatic Play 官方 Jade Legends 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/07/Jade-Legends_339x180_EN.png", checkedAt: 2026-11-01 }

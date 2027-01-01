@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "5000x"
 maxWinMultiplier: 5000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "High"
 volatilityNormalized: "high"
 rtpSourceType: "official"
@@ -27,7 +27,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Jewels of Ra 單款頁, url: "https://www.pragmaticplay.com/en/games/jewels-of-ra/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/jewels-of-ra/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/jewels-of-ra/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-16 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2026/10/Jewels-of-Ra_339x180_EN.png", checkedAt: 2026-11-16 }

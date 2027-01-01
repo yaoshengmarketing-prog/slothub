@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "5000x"
 maxWinMultiplier: 5000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -27,7 +27,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Joker’s Jewels Cash 單款頁, url: "https://www.pragmaticplay.com/en/games/jokers-jewels-cash/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/joker-s-jewels-cash/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/jokers-jewels-cash/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Joker’s Jewels Cash 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/03/Jokers-Jewels-Cash_339x180.png", checkedAt: 2026-11-02 }

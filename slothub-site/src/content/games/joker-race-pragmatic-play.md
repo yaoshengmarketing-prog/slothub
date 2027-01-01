@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "2512x"
 maxWinMultiplier: 2512
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -26,7 +26,6 @@ editorialFeatured: false
 status: published
 source: { label: "Pragmatic Play 官方 Joker Race 單款頁", url: "https://www.pragmaticplay.com/id/permainan/joker-race/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/joker-race/", checkedAt: 2027-01-01 }
   - { label: "Pragmatic Play 官方 Joker Race 單款玩法", url: "https://www.pragmaticplay.com/id/permainan/joker-race/", checkedAt: 2027-01-01 }
   - { label: "Pragmatic Play 官方中文名稱", url: "https://www.pragmaticplay.com/zh/%E6%B8%B8%E6%88%8F/joker-race/", checkedAt: 2026-11-29 }
   - { label: "Pragmatic Play 官方遊戲圖", url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Joker_Race_339x180.png", checkedAt: 2026-11-29 }

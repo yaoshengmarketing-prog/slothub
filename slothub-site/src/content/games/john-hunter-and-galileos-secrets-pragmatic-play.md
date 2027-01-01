@@ -1,6 +1,6 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
-volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
+volatilitySourceType: "industry"
 volatilityOriginal: "Medium"
 volatilityNormalized: "medium"
 rtpSourceType: "official"
@@ -24,7 +24,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and Galileo’s Secrets 單款頁, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-galileos-secrets/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-galileo-s-secrets/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-galileos-secrets/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 John Hunter and Galileo’s Secrets 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2025/01/John-Hunter-and-Galileos-Secrets_339x180-1.png", checkedAt: 2026-11-02 }

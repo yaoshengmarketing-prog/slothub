@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "5000x"
 maxWinMultiplier: 5000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "High"
 volatilityNormalized: "high"
 rtpSourceType: "official"
@@ -26,7 +26,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Jewel Rush™ 單款頁, url: "https://www.pragmaticplay.com/en/games/jewel-rush/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/jewel-rush/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/jewel-rush/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-06 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/05/Jewel-Rush_339x180.png", checkedAt: 2026-11-06 }

@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "2000x"
 maxWinMultiplier: 2000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -25,7 +25,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and the Mayan Gods™ 單款頁, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-mayan-gods/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-the-mayan-gods/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-mayan-gods/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2020/11/John-Hunter-and-the-Mayan-Gods™_EN_339x180_01.png", checkedAt: 2026-11-10 }

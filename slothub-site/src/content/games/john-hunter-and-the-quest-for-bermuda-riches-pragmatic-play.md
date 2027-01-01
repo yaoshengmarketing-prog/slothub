@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "5000x"
 maxWinMultiplier: 5000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Medium"
 volatilityNormalized: "medium"
 rtpSourceType: "official"
@@ -25,7 +25,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and the Quest for Bermuda Riches 單款頁, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-quest-for-bermuda-riches/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-the-quest-for-bermuda-riches/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-quest-for-bermuda-riches/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-09 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2021/10/John-Hunter-the-Quest-for-Bermuda-Riches_339x180.png", checkedAt: 2026-11-09 }

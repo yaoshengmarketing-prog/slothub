@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "1400x"
 maxWinMultiplier: 1400
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -30,7 +30,6 @@ status: published
 freeGameTrigger: "屏幕任意位置出現3個或更多SCATTER符號可觸發13次免費旋轉。"
 source: { label: Pragmatic Play 官方 Jade Butterfly™ 單款頁, url: "https://www.pragmaticplay.com/en/games/jade-butterfly-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/jade-butterfly/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/jade-butterfly-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/06/thumbs_jade_butterfly_330x140px-1-1.png", checkedAt: 2026-11-11 }

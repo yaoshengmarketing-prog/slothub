@@ -1,8 +1,8 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
 maxWinLabelOriginal: "48000x"
 maxWinMultiplier: 48000
-volatilitySourceType: "official"
+volatilitySourceType: "industry"
 volatilityOriginal: "High"
 volatilityNormalized: "high"
 rtpSourceType: "official"
@@ -30,7 +30,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and the secrets of Da Vinci’s Treasure 單款頁, url: "https://www.pragmaticplay.com/en/games/da-vincis-treasure-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-the-secrets-of-da-vinci-s-treasure/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/da-vincis-treasure-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/08/thumb_DaVincis-Treasure_339x180_ver2.png", checkedAt: 2026-11-11 }

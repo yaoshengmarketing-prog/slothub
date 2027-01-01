@@ -1,6 +1,6 @@
 ---
-metricOrigin: { rtp: official, volatility: official, maxWin: official }
-volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: industry, maxWin: official }
+volatilitySourceType: "industry"
 volatilityOriginal: "Low"
 volatilityNormalized: "low"
 rtpSourceType: "official"
@@ -30,7 +30,6 @@ status: published
 freeGameTrigger: "出現3個SCATTER符號可觸發免費旋轉回合並贏得10次免費旋轉。"
 source: { label: Pragmatic Play 官方 Irish Crown 單款頁, url: "https://www.pragmaticplay.com/en/games/irish-crown/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/irish-crown/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/irish-crown/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Irish Crown 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/12/Irish-crown_339x180.png", checkedAt: 2026-11-02 }

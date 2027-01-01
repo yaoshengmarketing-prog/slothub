@@ -1,6 +1,6 @@
 ---
-metricOrigin: { rtp: official, volatility: official }
-volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: industry }
+volatilitySourceType: "industry"
 volatilityNormalized: "medium"
 rtpSourceType: "official"
 name: John Hunter and the Book of Tut Respin™
@@ -30,7 +30,6 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 John Hunter and the Book of Tut Respin™ 單款頁, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-book-of-tut-respin/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play Fun 官方單款規格與波動度, url: "https://www.pragmaticplay.fun/en/slots/john-hunter-and-the-book-of-tut-respin/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/john-hunter-and-the-book-of-tut-respin/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-12-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2022/09/John-Hunter-Book-of-Tut-Respin_339x180.png", checkedAt: 2026-12-10 }
