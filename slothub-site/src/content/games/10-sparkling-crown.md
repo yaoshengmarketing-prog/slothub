@@ -5,7 +5,6 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方介紹為隨機啟動的 Jackpot Poker Game；未公布獨立免費旋轉的觸發條件。"
 summary: "10 Sparkling Crown 把皇冠與水果符號放在 5 軸 3 列盤面，以 10 條賠付線判獎。皇冠 Wild 可直向擴展，協助形成連線。另一項特色是隨機啟動的 Jackpot Poker Game，官方列出的最高獎勵為 10,000 倍。這是翻牌獎勵玩法，公開介紹未列獨立免費旋轉的觸發規則。"
 volatilitySourceType: official
 volatilityNormalized: medium

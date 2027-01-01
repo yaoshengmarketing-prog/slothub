@@ -5,7 +5,6 @@ relatedGames: []
 provider: jili-games
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "官方公開介紹未列獨立免費遊戲；目前確認為 3×3 盤面的單線符號組合玩法。"
 summary: "Coin Tree 以搖錢樹和紅、藍、綠金幣為主題，使用 3×3 盤面與單一賠付線。官方說明在線上連成任意符號組合可獲得 8 倍起的獎勵，包含搖錢樹時可提高至 18 倍。三棵搖錢樹的高額組合是主要看點，官方最高贏分為 888 倍。公開玩法聚焦單線組合，未列獨立免費旋轉或 Scatter 觸發門檻。"
 volatilityOriginal: LOW-MED
 maxWinMultiplier: 888
