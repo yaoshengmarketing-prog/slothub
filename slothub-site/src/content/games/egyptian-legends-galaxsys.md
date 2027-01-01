@@ -16,8 +16,8 @@ features: ["cascading", "multiplier", "free-spins", "scatter", "wild"]
 freeGameTrigger: "出現 4 至 6 個金字塔符號會給予 10 次免費旋轉。免費回合保留神話量表進度。"
 releaseDate: "2026-09-07"
 source: {"label": "Galaxsys 原廠單款資料", "url": "https://galaxsys.co/games/Egyptian-Legends/", "checkedAt": "2026-12-27"}
-image: {"src": "/assets/games/egyptian-legends-galaxsys.jpg", "alt": "Egyptian Legends 作品圖", "sourceUrl": "https://www.slothub.com.tw/assets/games/egyptian-legends-galaxsys.jpg", "retrievedAt": "2026-12-27"}
+image: {"src": "/assets/games/egyptian-legends-galaxsys.jpg", "alt": "Egyptian Legends 原廠發行作品圖", "sourceUrl": "https://i.ytimg.com/vi/4IZY3A09phs/maxresdefault.jpg", "retrievedAt": "2027-01-01"}
 demo: {"status": "not-verified", "checkedAt": "2026-12-26"}
 lastVerifiedAt: "2026-12-27"
-updatedAt: "2026-12-27"
+updatedAt: "2027-01-01"
 ---
