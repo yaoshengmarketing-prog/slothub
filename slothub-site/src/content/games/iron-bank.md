@@ -11,7 +11,7 @@ rtpSourceType: "industry"
 volatilitySourceType: "official"
 metricOrigin: {"rtp": "industry", "volatility": "official", "maxWin": "official"}
 summary: "Iron Bank 以古巴銀行搶案為題材，6×4盤面提供4,096種得獎路線。三個 Bonus 符號會開啟免費旋轉，玩家可選黏著神祕符號、擴張重轉 Wild 或遞增倍數 Wild 三種路線。四、五、六個 Bonus 符號另有20、200、2,000倍投注額的獎項，功能購買則提供直接進入獎勵的選項。原廠確認高波動與49,998.9倍上限，三種免費旋轉策略各有不同的功能組合。"
-rtpVariants: [90]
+rtpVariants: [96.2, 90]
 volatilityOriginal: high-volatility
 volatilityNormalized: high
 maxWinMultiplier: 49998.9

@@ -9,7 +9,7 @@ rtpSourceType: "official"
 volatilitySourceType: "official"
 metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
 summary: "Blender Blitz 以海灘果汁機為題材，5×3盤面提供243種得獎路線。得分與 Eliminator 功能會逐步移除低、中價符號，朝只剩高價符號的 Super Spin 推進。免費旋轉以生命數控制持續時間，未得分會扣除生命，第五軸 Extra Life 可補充生命。Super Spin 持續至得分並可帶有最高500倍乘數，原廠確認整局上限25,000倍與高波動。"
-rtpVariants: [94]
+rtpVariants: [96.16, 94]
 rtpVariantNotes: "替代版回報率: 94.00%"
 winMechanism: ways-to-win
 paylines: 243 Ways

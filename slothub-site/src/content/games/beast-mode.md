@@ -11,7 +11,7 @@ rtpSourceType: "industry"
 volatilitySourceType: "official"
 metricOrigin: {"rtp": "industry", "volatility": "official", "maxWin": "official"}
 summary: "Beast Mode 以1980年代威尼斯海灘的動物健身風格呈現6×4盤面，基本提供4,096種得獎路線。得分後的連鎖消除搭配神祕符號，免費旋轉則可選 Mystery Symbols、Multiplier Ladder 或 Expanding Wilds。三種模式分別著重保留神祕符號、遞增倍數與擴張 Wild，也可選擇冒險升級獎勵。原廠確認高波動與最高25,000倍，功能購買價格為投注額80倍。"
-rtpVariants: [90]
+rtpVariants: [96.32, 90]
 rtpVariantNotes: "德國版回報率: 90.00%；Alternative UK GameID: beastmode_92"
 winMechanism: ways-to-win
 paylines: 4096+ Ways
