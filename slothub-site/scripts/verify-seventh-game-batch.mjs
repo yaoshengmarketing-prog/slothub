@@ -68,7 +68,7 @@ for (const slug of slugs) {
     ],
   };
   const verifiedSources = verifiedSourcesBySlug[slug];
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'white-rabbit' ? '2027-01-01' : verifiedSources ? '2026-12-30' : '2026-09-03');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['white-rabbit', 'drunken-sailors'].includes(slug) ? '2027-01-01' : verifiedSources ? '2026-12-30' : '2026-09-03');
   if (verifiedSources) {
     assert.equal(game.sources.filter((source) => verifiedSources.includes(source.url)).length, verifiedSources.length);
     assert.ok(game.sources.every((source) => String(source.checkedAt).slice(0,10) === (slug === 'white-rabbit' && source.url === 'https://beta.bigtimegaming.com/games/white-rabbit' ? '2027-01-01' : verifiedSources.includes(source.url) ? '2026-12-30' : '2026-09-03')));
