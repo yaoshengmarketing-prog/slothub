@@ -26,7 +26,7 @@ status: published
 source: { label: Donut Gaming 官方作品目錄, url: https://donut.game/, checkedAt: 2026-10-14 }
 sources:
   - { label: "Donut Gaming 官方單款頁（回報率與最高倍數）", url: https://donut.game/games/day-zero-outbreak, checkedAt: 2027-01-01 }
-  - { label: Donut Gaming 官方作品目錄（作品身份、回報率 與最高倍數）, url: https://donut.game/, checkedAt: 2026-10-14 }
+  - { label: Donut Gaming 官方作品目錄（作品身份、回報率與最高倍數）, url: https://donut.game/, checkedAt: 2026-10-14 }
   - { label: 公開 Day Zero Outbreak 作品圖, url: https://studio.engine.io/api/asset/image/01a0bac4-1e59-7974-ade6-512011c0403f, checkedAt: 2026-10-14 }
 demo: {"status":"not-verified","checkedAt":"2026-10-14","iframeStatus":"not-tested"}
 lastVerifiedAt: "2027-01-01"

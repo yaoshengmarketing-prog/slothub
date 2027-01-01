@@ -11,7 +11,7 @@ subtypes: [video-slots]
 freeGameTrigger: "維京人於主遊戲得分時累積個人怒氣，集滿即觸發免費旋轉，該維京人進入 Berzerk Mode，可擊敗海妖並化為保留至回合結束的 Wild。"
 summary: "Yggdrasil Gaming《Vikings Go Berzerk》以維京人與海妖交戰為主題，採 5 軸 4 列盤面、25 條由左至右的賠付線。維京符號在主遊戲得獎時會累積個人怒氣，集滿可觸發免費旋轉，該角色進入 Berzerk Mode 並能轉為黏著 Wild。免費旋轉另有隨機 Ragnarök 升級，可讓四名維京人一同進入狂戰狀態，第五軸也可能出現金色寶箱。官方回報率為 96.1%、波動度為中高，最高獎值維持官方歐元金額，不換算成投注倍數。"
 seoTitle: "Vikings Go Berzerk 老虎機｜96.1% 回報率、25 賠線與 Demo｜Slot Hub"
-seoDescription: "Yggdrasil 的 Vikings Go Berzerk 老虎機資料頁。官方標示 5×4、25 條賠線、96.1% 回報率 與 Medium - High 波動度，並說明 Rage metres、Sticky Wild 與 Berzerk Mode。本頁附官方遊戲頁／Demo 入口；Max Win 維持官方歐元金額，不改寫成投注倍數。"
+seoDescription: "Yggdrasil 的 Vikings Go Berzerk 老虎機資料頁。官方標示 5×4、25 條賠線、96.1% 回報率與 Medium - High 波動度，並說明 Rage metres、Sticky Wild 與 Berzerk Mode。本頁附官方遊戲頁／Demo 入口；Max Win 維持官方歐元金額，不改寫成投注倍數。"
 rtp: 96.1
 volatility: medium-high
 volatilityOriginal: Medium - High
