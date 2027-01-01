@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 winMechanism: paylines
-summary: "野狼與小豬以三隻小豬童話為題材，採 5×4 盤面與二十條支付線。堆疊的大野狼 Wild 與三隻小豬 Wild 形成兩種百搭角色，大野狼可吹動轉輪上的 Wild。六個以上 Scatter 啟動六次免費旋轉的稻草屋主題獎勵，延續吹動房屋的特色演出。官方列示中等波動度、最高獎金 3,000 倍，以及 96.48% 的 回報率。"
+summary: "野狼與小豬以三隻小豬童話為題材，採 5×4 盤面與二十條支付線。堆疊的大野狼 Wild 與三隻小豬 Wild 形成兩種百搭角色，大野狼可吹動轉輪上的 Wild。六個以上 Scatter 啟動六次免費旋轉的稻草屋主題獎勵，延續吹動房屋的特色演出。官方列示中等波動度、最高獎金 3,000 倍，以及 96.48% 的回報率。"
 releaseDate: 2022-08-04
 volatility: medium
 volatilityNormalized: medium

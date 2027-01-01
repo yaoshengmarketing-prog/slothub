@@ -6,7 +6,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: "Master Joker 以水果、金條與七號符號呈現經典機台風格，採五軸一列盤面，至少三個相同符號可在任意位置組成得獎。第 3 軸的 Joker 作為 Wild 參與得獎時，會啟動倍數轉盤，最高可把該次獎金放大一百倍。遊戲沒有免費旋轉回合，核心功能直接由一般旋轉中的 Joker 啟動。官方公布的 回報率 為 96.46%，發布稿列示最高獎金 10,000 倍。"
+summary: "Master Joker 以水果、金條與七號符號呈現經典機台風格，採五軸一列盤面，至少三個相同符號可在任意位置組成得獎。第 3 軸的 Joker 作為 Wild 參與得獎時，會啟動倍數轉盤，最高可把該次獎金放大一百倍。遊戲沒有免費旋轉回合，核心功能直接由一般旋轉中的 Joker 啟動。官方公布的回報率為 96.46%，發布稿列示最高獎金 10,000 倍。"
 reels: 5x1
 rows: 1
 winMechanism: pay-anywhere
