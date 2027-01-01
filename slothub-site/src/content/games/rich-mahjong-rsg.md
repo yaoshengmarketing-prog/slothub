@@ -18,8 +18,8 @@ relatedGames: [rich-mahjong-2-rsg]
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "《麻將發了》初代，具有連鎖消除、金色符號轉百搭與免費遊戲倍數提升。"
-freeGameTrigger: "原廠示範確認 3 個以上「胡」奪寶符號可獲至少 12 次免費遊戲，連鎖倍數為 2、4、6、10 倍。"
+summary: "《麻將發了》初代以麻將牌為符號，採 5 軸、1,024 路連鎖消除，從最左軸起在相鄰轉輪形成得分組合。第 2 至第 4 軸的金色牌參與贏分後，會在補入新符號時轉成百搭，接續下一輪消除。一般連鎖倍數依序為 1、2、3、5 倍；任意 3 個「胡」奪寶符號觸發 12 場免費遊戲，每多 1 個再加 2 場。免費遊戲的連鎖倍數提高為 2、4、6、10 倍，期間可再觸發，最多累計 200 場。"
+freeGameTrigger: "任意出現 3 個「胡」奪寶符號，觸發 12 場免費遊戲，每多 1 個加 2 場；免費遊戲中沿用相同再觸發規則，最多 200 場。免費遊戲的連鎖倍數依序為 2、4、6、10 倍。"
 maxWinMultiplier: 16000
 maxWinLabelOriginal: "最大倍數 16000X"
 winMechanism: ways-to-win
@@ -33,17 +33,20 @@ editorialFeatured: false
 status: published
 source: { label: RSG 官方《麻將發了》單款頁, url: https://www.rsg-games.com/zh-TW/games_detail_117.html, checkedAt: 2026-10-28 }
 sources:
-  - { label: RSG 官方《麻將發了》單款頁（身份、類型、1024 路、最高倍數、發行日期與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_117.html, checkedAt: 2026-10-28 }
+  - { label: RSG 官方《麻將發了》單款頁（身份、類型、1024 路、最高倍數、發行日期與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_117.html, checkedAt: 2027-01-01 }
   - { label: RSG 官方《麻將發了》免費遊戲示範, url: https://www.rsg-games.com/assets/images/games/117/slot-img-slider-3.webp, checkedAt: 2026-12-29 }
   - { label: RSG 官方《麻將發了》作品圖, url: https://www.rsg-games.com/assets/images/games/117/slot-RichMahjong-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
+  - { label: RSG 官方遊戲規則繁中文字串（免費遊戲與計分）, url: https://gameresource3.rsg-games.com/WebUI3/help/RichMahjong/js/lang.min.js, checkedAt: 2027-01-01 }
+
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=117", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-10-28
-updatedAt: "2026-12-29"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 rtp: 96.14
 rtpSourceType: "industry"
 metricOrigin:
   rtp: industry
   volatility: industry
+  maxWin: official
 volatilityOriginal: "2/5"
 volatilitySourceType: "industry"
 releaseDate: "2022-06-29"

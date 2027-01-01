@@ -276,8 +276,8 @@ const mahjongPresentation = buildGameDetailPresentation(mahjong.data);
 const bigBassPresentation = buildGameDetailPresentation(bigBass.data);
 assert.deepEqual(mahjongPresentation.full.rtpValues, [96.92], 'Mahjong Ways must retain the RTP from the rules text');
 assert.equal(mahjongPresentation.quick.rtp.hasPrimary, true, 'Mahjong Ways must retain its primary RTP');
-assert.equal(bigBassPresentation.quick.volatility.known, false, 'Big Bass volatility must remain unknown');
-assert.equal(bigBassPresentation.quick.maxWin.known, false, 'Big Bass Max Win must remain unknown');
+assert.equal(bigBassPresentation.quick.volatility.known, true, 'Big Bass industry volatility must render');
+assert.equal(bigBassPresentation.quick.maxWin.known, true, 'Big Bass industry Max Win must render');
 assert.equal(bigBassPresentation.full.bonusBuy, undefined, 'Big Bass Bonus Buy must remain unknown');
 
 const mahjongHtml = await readFile(join(distGamesDirectory, 'mahjong-ways', 'index.html'), 'utf8');
@@ -311,9 +311,17 @@ const bigBassHeroStats = bigBassHtml.match(/<dl class="vc-stats"[^>]*>[\s\S]*?<\
 assert.ok(bigBassHeroStats, 'Big Bass Bonanza must show core metrics in the hero');
 assert.deepEqual([...bigBassHeroStats.matchAll(/<dt>([^<]+)<\/dt>/g)].map(([, label]) => label),
   ['回報率', '最高倍數', '波動度', '購買免費遊戲']);
-assert.equal(bigBassHeroStats.match(/原廠未公開/g)?.length, 3, 'A missing metric must stay unpublished in the hero');
-assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, '').replace(bigBassHeroStats, ''), /<dt>(?:統一波動度|最高倍數|購買功能)<\/dt>/);
-for (const label of ['波動度', '最高倍數', '買免費遊戲']) {
+assert.equal(bigBassHeroStats.match(/原廠未公開/g)?.length, 1, 'The missing Bonus Buy metric must stay unpublished in the hero');
+assert.equal(bigBassHeroStats.match(/原廠未公布，參考業界資料/g)?.length, 2, 'Big Bass volatility and Max Win must retain industry attribution');
+assert.match(bigBassHeroStats, /2,100 倍/);
+assert.match(bigBassHeroStats, /中高/);
+const bigBassQuick = bigBassHtml.match(/<section class="game-quick-read"[^>]*>[\s\S]*?<\/section>/)?.[0] ?? '';
+assert.match(bigBassQuick, /<dt>統一波動度<\/dt><dd>中高(?:<small\b|<\/dd>)/);
+assert.match(bigBassQuick, /<dt>最高倍數<\/dt><dd>2,100×(?:<small\b|<\/dd>)/);
+assert.doesNotMatch(bigBassHtml.replace(bigBassDashboard, '').replace(bigBassHeroStats, ''), /<dt>購買功能<\/dt>/, 'Unknown Bonus Buy must stay absent from the quick/full data');
+assert.match(bigBassDashboard, /中高波動/);
+assert.match(bigBassDashboard, /2,100 倍/);
+for (const label of ['買免費遊戲']) {
   assert.match(bigBassDashboard, new RegExp(`<dt>${label}</dt>\\s*<dd class="wave-unknown">\\s*未公開\\s*</dd>`));
 }
 assert.doesNotMatch(mahjongHtml + bigBassHtml, /DNA 分數|完整度百分比|推薦指數|最值得玩|容易贏/);
@@ -397,4 +405,4 @@ assert.match(styles, /@media\(max-width:620px\)[^{]*\{\.game-quick-read[^}]*[\s\
 assert.match(styles, /@media\(forced-colors:active\)\{\.game-quick-read/, 'forced-colors support missing');
 assert.match(styles, /@media print\{\.game-quick-read/, 'print support missing');
 
-console.log(`PASS: shared Game detail presentation renders for ${published.length} Games; Mahjong Ways complete data and Big Bass Bonanza honest missing states verified.`);
+console.log(`PASS: shared Game detail presentation renders for ${published.length} Games; Mahjong Ways complete data and Big Bass Bonanza industry metrics/missing Bonus Buy verified.`);
