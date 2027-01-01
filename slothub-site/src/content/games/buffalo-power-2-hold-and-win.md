@@ -17,7 +17,7 @@ rtpSourceType: "official"
 volatilityNormalized: "high"
 volatilityOriginal: "高（8.82）"
 volatilitySourceType: "official"
-rtpVariants: [94.44]
+rtpVariants: [95.44, 94.44]
 maxWinMultiplier: 10468
 maxWinLabelOriginal: "10468x（500億次模擬觀察最高值）"
 metricOrigin: { rtp: official, volatility: official, maxWin: official }

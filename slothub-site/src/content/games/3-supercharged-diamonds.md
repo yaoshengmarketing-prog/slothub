@@ -15,7 +15,7 @@ rtpSourceType: "industry"
 volatilityNormalized: "high"
 volatilityOriginal: "高"
 volatilitySourceType: "industry"
-rtpVariants: [94.49]
+rtpVariants: [95.5, 94.49]
 maxWinMultiplier: 10000
 maxWinLabelOriginal: "10000x"
 metricOrigin: { rtp: industry, volatility: industry, maxWin: industry }
