@@ -6,8 +6,8 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
-summary: Pragmatic Play 官方 Lucky New Year™ 單款頁以 3×5、25 lines 描述盤面與賠線。狗符號是可在所有軸堆疊的 Wild；六個帶金額的燈籠可啟動重轉，期間最多可取得 15 個獎項及三種 Jackpot 之一。Blazing Reels 免費旋轉則有巨大符號。官方頁列示 RTP 96.00%。
-freeGameTrigger: 第 1、3、5 轉軸出現 3 個指定符號，觸發 5 次免費旋轉；回合中每次再出現 3 個，加 3 次，次數不限。
+summary: 狗年新春的燈籠與金色狗百搭出現在5軸3列、25條賠線的盤面，百搭可在所有軸堆疊。第1、3、5軸出現3個免費旋轉符號，可啟動5次Blazing Reels免費旋轉，中間3軸會一起轉成巨大符號。回合中再出現3個觸發符號可追加3次，追加次數不限。另有6個帶金額的燈籠觸發3次起始重轉，新燈籠落下會重設次數，最多填滿15格並取得相應累計獎金與三種Jackpot之一；官方回報率為96.00%。
+freeGameTrigger: "第1、3、5軸出現3個免費旋轉符號，觸發5次；回合中每次再出現3個，加3次且不限次數。另有6個金錢燈籠觸發3次起始重轉，新燈籠落下會重設為3次。"
 winMechanism: paylines
 winCount: 25
 paylines: "25 lines"
@@ -16,15 +16,29 @@ bonusFeatures: [Dog Wild can stack on all reels, Six money-filled festive lamps 
 gameId: "vs25newyear"
 rtpVariants: [96.00]
 jackpotType: multiple
+rtp: 96.00
+rtpSourceType: official
+maxWinMultiplier: 2500
+maxWinLabelOriginal: "2,500x"
+volatilityNormalized: low
+volatilityOriginal: "低"
+volatilitySourceType: industry
+metricOrigin: { rtp: official, volatility: industry, maxWin: industry }
 image: { src: /assets/games/lucky-new-year-pragmatic-play.png, alt: Pragmatic Play 官方 Lucky New Year™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2018/01/thumb-Lucky-New-Year_330x140px-2-1.png", retrievedAt: 2026-11-11 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Lucky New Year™ 單款頁, url: "https://www.pragmaticplay.com/en/games/lucky-new-year-slot/", checkedAt: 2026-11-11 }
+source: { label: Pragmatic Play 官方 Lucky New Year™ 單款頁, url: "https://www.pragmaticplay.com/en/games/lucky-new-year-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/lucky-new-year-slot/", checkedAt: 2026-11-11 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/lucky-new-year-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-11 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2018/01/thumb-Lucky-New-Year_330x140px-2-1.png", checkedAt: 2026-11-11 }
+  - { label: "Pragmatic Play 官方同款 Demo 設定", url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25newyear&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lang=en&cur=USD", checkedAt: 2027-01-01 }
+  - { label: "Pragmatic Play 官方同款中文規則", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs25newyear/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2027-01-01 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25newyear&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-11, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-11
-updatedAt: 2026-11-11
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
+
+## 獎勵回合規則
+
+第1、3、5軸出現3個免費旋轉符號，觸發5次；回合中每次再出現3個，加3次且不限次數。另有6個金錢燈籠觸發3次起始重轉，新燈籠落下會重設為3次。

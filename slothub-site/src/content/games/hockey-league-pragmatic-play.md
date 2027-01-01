@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 rtp: 91.93
 subtypes: [video-slots]
-summary: Pragmatic Play 官方 Hockey League 單款頁描述五轉輪、20 條賠線。免費旋轉回合最多提供 10 次旋轉，並有神秘 Scatter 符號。官方頁列示 RTP 91.93%。
+summary: Hockey League 以冰球賽場與球員角色為主題，採五轉輪、20條賠線。至少3個兼具 Scatter 與 Wild 性質的符號可觸發最有價值球員回合，官方說明最多可獲10次免費旋轉。回合開始前會隨機選出一個角色作為神秘 Scatter，讓它在免費旋轉中於任意位置支付。期間還能獲得更多免費旋轉，沒有追加次數上限；既有官方回報率記錄為91.93%。
 winMechanism: paylines
 winCount: 20
 paylines: "20 lines"
@@ -19,12 +19,20 @@ rtpVariants: [91.93]
 image: { src: /assets/games/hockey-league-pragmatic-play.png, alt: Pragmatic Play 官方 Hockey League 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/thumbs_Hockey_remake_330x140px-1.png", retrievedAt: 2026-11-12 }
 editorialFeatured: false
 status: published
-source: { label: Pragmatic Play 官方 Hockey League 單款頁, url: "https://www.pragmaticplay.com/en/games/hockey-league-slot/", checkedAt: 2026-11-12 }
+source: { label: Pragmatic Play 官方 Hockey League 單款頁, url: "https://www.pragmaticplay.com/en/games/hockey-league-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/hockey-league-slot/", checkedAt: 2026-11-12 }
+  - { label: Pragmatic Play 官方中文遊戲規則, url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vs20hockey/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2027-01-01 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/hockey-league-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-12 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2016/05/thumbs_Hockey_remake_330x140px-1.png", checkedAt: 2026-11-12 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20hockey&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-12, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-12
-updatedAt: 2026-11-12
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilityNormalized: "medium"
+volatilityOriginal: "中波動"
+volatilitySourceType: "industry"
+maxWinMultiplier: 1000
+maxWinLabelOriginal: "1000x"
+metricOrigin: { rtp: official, volatility: industry, maxWin: industry }
 ---

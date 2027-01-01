@@ -24,7 +24,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['ufc-gold-blitz-extreme'].includes(gameSlug) ? '2027-01-01' : '2026-09-19');
   assert.ok(game.sources.length >= 1, `${gameSlug}: traceable source evidence is required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -46,10 +46,13 @@ assert.equal(kingfisher.maxWinMultiplier, 5300);
 assert.deepEqual(kingfisher.features, ['free-spins', 'multiplier', 'respins']);
 
 const ufc = (await readEntry('games', 'ufc-gold-blitz-extreme')).data;
-assert.equal(ufc.rtp, undefined);
-assert.equal(ufc.winMechanism, undefined);
+assert.equal(ufc.rtp, 94);
+assert.equal(ufc.rtpSourceType, 'industry');
+assert.equal(ufc.volatilitySourceType, 'industry');
+assert.equal(ufc.winMechanism, 'ways-to-win');
+assert.equal(ufc.winCount, 4096);
 assert.equal(ufc.maxWinMultiplier, 5500);
-assert.deepEqual(ufc.features, ['respins', 'cash-collection', 'jackpot']);
+assert.deepEqual(ufc.features, ['respins', 'cash-collection', 'jackpot', 'free-spins', 'wild', 'scatter', 'multiplier']);
 
 const carnaval = (await readEntry('games', 'carnaval-drums')).data;
 assert.equal(carnaval.rtp, undefined);

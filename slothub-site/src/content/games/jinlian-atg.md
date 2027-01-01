@@ -1,4 +1,5 @@
 ---
+
 layoutVersion: "v2"
 accentColor: "#94712e"
 heroLead: "麻將題材的四十線玩法，結合擴展百搭、堆疊百搭鎖定與隨機幸運時刻。"
@@ -14,7 +15,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 freeGameTrigger: "盤面任意位置出現 3 個以上 Scatter 可觸發免費遊戲，3 個給 10 次；期間再出現 3 個可加 10 次，最多 20 次。"
-summary: ATG Games 官方單款頁確認《金蓮三缺一》（Jinlian）是五軸、40 條由左至右賠線的老虎機，列 RTP 96.38%、Advanced 波動度及 Winning ratio 20,000 倍。三個以上 Scatter 可觸發免費遊戲；其中 Wild 可擴展，四個 Stacked Wild 可鎖定至功能結束，另有 JP Jackpot 與隨機 Lucky Moment。
+summary: ATG Games 官方單款頁確認《金蓮三缺一》（Jinlian）是五軸、40 條由左至右賠線的老虎機，列回報率96.38%、Advanced 波動度及 Winning ratio 20,000 倍。三個以上 Scatter 可觸發免費遊戲；其中 Wild 可擴展，四個 Stacked Wild 可鎖定至功能結束，另有 JP Jackpot 與隨機 Lucky Moment。
 rtp: 96.38
 volatilityOriginal: Advanced
 volatilityNormalized: high
@@ -33,14 +34,19 @@ editorialFeatured: false
 status: published
 source: { label: ATG Games 官方繁中《金蓮三缺一》單款頁, url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-11-27 }
 sources:
-  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/jinlian", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-12-14 }
-  - { label: "ATG Games 官方 Jinlian 英文單款頁（日期、40 賠線、RTP、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/jinlian", checkedAt: 2026-11-27 }
+  - { label: "ATG Games 官方繁中《金蓮三缺一》玩法與數值回查", url: https://www.atg-games.com/zh-tw/games/slot/jinlian, checkedAt: 2027-01-01 }
+  - { label: "ATG Games 官方英文《金蓮三缺一》玩法與數值回查", url: https://www.atg-games.com/en/games/slot/jinlian, checkedAt: 2027-01-01 }
+  - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/jinlian", checkedAt: 2026-12-14 }
+  - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-12-14 }
+  - { label: "ATG Games 官方 Jinlian 英文單款頁（日期、40 賠線、回報率、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/jinlian", checkedAt: 2026-11-27 }
   - { label: "ATG Games 官方繁中《金蓮三缺一》單款頁（中文名稱與中獎倍率）", url: "https://www.atg-games.com/zh-tw/games/slot/jinlian", checkedAt: 2026-11-27 }
   - { label: ATG Games 官方 Jinlian 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/jinlian/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-12-14
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>
@@ -67,3 +73,9 @@ updatedAt: "2026-12-23"
 <summary>哪裡可以看官方資料與遊戲入口？</summary>
 <p>下方<a href="https://www.atg-games.com/zh-tw/games/slot/jinlian">ATG 官方單款頁</a>可核對本款資料。本站尚未核實本款精確試玩入口，因此不顯示試玩按鈕；這不代表原廠沒有提供試玩。</p>
 </details>
+
+## 百搭鎖定與彩金觸發分開判定
+
+《金蓮三缺一》的免費遊戲先由散佈符號開啟，再依百搭擴展與堆疊鎖定條件處理盤面。一般遊戲的 40 條由左至右賠線仍是辨識本款支付方式的基礎，麻將圖案不會讓它變成群組支付。
+
+本次官方繁中與英文單款頁另確認，盤面任意位置出現 2 個以上指定彩金圖案可觸發彩金大獎。這與 3 個散佈符號開啟免費遊戲是兩套不同條件；主遊戲隨機出現的幸運時刻，也不能取代符號觸發條件。官方未公開完整列數與彩金機率，保留原有缺值。

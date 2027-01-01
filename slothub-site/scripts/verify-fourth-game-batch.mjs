@@ -53,12 +53,15 @@ assert.deepEqual(dead.features, ['free-spins', 'wild', 'scatter', 'multiplier', 
 
 const temple = entries['temple-tumble'].data;
 assert.equal(temple.provider, 'relax-gaming');
-assert.equal(temple.rtp, undefined);
+assert.equal(temple.rtp, 90);
+assert.equal(temple.rtpSourceType, 'official');
+assert.equal(temple.metricOrigin.rtp, 'official');
+assert.match(temple.summary, /90%.*德國版/, 'German return must remain explicitly market-scoped');
 assert.deepEqual(temple.rtpVariants, [90]);
 assert.equal(temple.winMechanism, 'megaways');
 assert.equal(temple.winCount, 46656);
 assert.deepEqual(temple.features, ['cascading', 'free-spins', 'multiplier']);
-assert.ok(temple.bonusFeatures.includes('Alternative UK GameID: templetumble_92'));
+assert.ok(temple.bonusFeatures.includes('英國替代版遊戲識別碼： templetumble_92'));
 
 const pigsby = entries['the-great-pigsby-megaways'].data;
 assert.equal(pigsby.provider, 'relax-gaming');
@@ -83,16 +86,17 @@ assert.equal(provider.data.officialUrl, 'https://www.relax-gaming.com/');
 for (const slug of gameSlugs) {
   const game = entries[slug].data;
   assert.ok(game.sources.length >= 2, `${slug}: expected multiple first-party sources`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), ['temple-tumble', 'fortune-rabbit'].includes(slug) ? '2027-01-01' : '2026-09-03');
   for (const source of game.sources) {
     const isDeadOrAlive2PressRelease = slug === 'dead-or-alive-2' && source.url ===
       'https://www.netent.com/en/wp-content/uploads/sites/2/2019/04/netent-netent-heads-back-to-the-wild-west-with-dead-or-alive-2-the-sequel-to-one-its-most-iconic-games-190424.pdf';
     const isFortuneRabbitIdentifierSource = slug === 'fortune-rabbit' && source.url === fortuneIdentifierSource;
     // Later evidence is recorded on its own source date; keep all original intake dates pinned.
-    const expectedDate = isDeadOrAlive2PressRelease ? '2026-12-10'
+    const isTempleTextRecheck = slug === 'temple-tumble' && new URL(source.url).hostname === 'www.relax-gaming.com';
+    const expectedDate = isTempleTextRecheck ? '2027-01-01' : isDeadOrAlive2PressRelease ? '2026-12-10'
       : slug === 'dead-or-alive-2' && source.url === 'https://games.netent.com/games/dead-or-alive-2' ? '2026-12-30'
       : isFortuneRabbitIdentifierSource ? '2026-10-31' : '2026-09-03';
-    assert.equal(String(source.checkedAt).slice(0, 10), expectedDate, `${slug}: unexpected source date`);
+    assert.ok([expectedDate, ...(slug === 'fortune-rabbit' ? ['2027-01-01'] : [])].includes(String(source.checkedAt).slice(0, 10)), `${slug}: unexpected source date`);
   }
   assert.ok(game.sources.every((source) => /pgsoft\.com|netent\.com|nolimitcity\.com|relax-gaming\.com/.test(source.url)), `${slug}: non-first-party source found`);
 }

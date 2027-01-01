@@ -9,7 +9,7 @@ provider: fa-chai-gaming
 primaryType: slots
 subtypes:
   - video-slots
-summary: 以法老與寶石為主題，採 5×6 盤面及消除玩法，搭配 Scatter 累積、重轉與特色遊戲中的倍數寶石。
+summary: "《埃及秘寶》以法老與寶石鋪陳古埃及尋寶，採 5×6 盤面與符號消除玩法。一般及加押模式皆可累積 Scatter，達到條件後有機會進入特色遊戲或重轉。特色遊戲加入帶倍數的高階寶石，與連續消除共同推進得分。官方另列免費遊戲及再次觸發，但未公布確切符號門檻與回合數。"
 playSummary: 盤面以符號配對與消除推進，判定方式不同於固定賠付線。一般模式及加押模式都要留意 Scatter；官方介紹指出累積一定數量後，有機會進入特色遊戲或重轉。
 rtp: 96.5
 rtpSourceType: official
@@ -49,8 +49,11 @@ status: published
 source: &a1
   label: FA CHAI Gaming 官方英文單款頁
   url: https://fachaigaming.com/en/games/slot/egypt-bonanza
-  checkedAt: 2026-12-14
+  checkedAt: 2027-01-01
 sources:
+  - label: FA CHAI Gaming 官方目錄（回報率、波動度、最高倍數及得獎方式）
+    url: https://fachaigaming.com/en/games
+    checkedAt: 2027-01-01
   - *a1
   - label: FA CHAI Gaming 官方中文單款頁
     url: https://fachaigaming.com/zh/games/slot/egypt-bonanza
@@ -60,15 +63,19 @@ sources:
     checkedAt: 2026-12-14
   - label: FA CHAI Gaming 官方玩法發布稿
     url: https://fachaigaming.com/en/news/game/egypt-bonanza
-    checkedAt: 2026-12-14
+    checkedAt: 2027-01-01
 demo:
   status: not-verified
   iframeStatus: not-tested
   checkedAt: 2026-12-14
   note: 官方單款頁所列直達入口本次回傳 HTTP 404，尚未確認遊戲實際載入。
-lastVerifiedAt: 2026-12-14
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 winMechanism: other
+metricOrigin:
+  rtp: official
+  volatility: official
+  maxWin: official
 ---
 
 埃及秘寶是 FA CHAI Gaming 的 EGYPT BONANZA。以法老與寶石為主題，採 5×6 盤面及消除玩法，搭配 Scatter 累積、重轉與特色遊戲中的倍數寶石。
@@ -87,7 +94,7 @@ winMechanism: other
 |---|---|
 | 英文名稱 | EGYPT BONANZA |
 | Game ID | 22056 |
-| RTP | 96.5% |
+| 回報率 | 96.5% |
 | 波動度 | 中高（Medium High） |
 | 最高倍數 | 5000X |
 | 盤面 | 5×6 |

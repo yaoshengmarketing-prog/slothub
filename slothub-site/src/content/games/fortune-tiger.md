@@ -16,8 +16,11 @@ provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
 freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Tiger 功能；期間轉軸只會出現隨機選定的符號、Wild 或空白。若再出現額外符號（選定符號或 Wild），全部轉軸會再重轉，已出現的符號留在原位，直到沒有新符號才結束並派獎。"
-summary: PG SOFT 的 3×3、5 條賠線老虎機，官方規則記錄 Respins、倍數、Wild 與 Fortune Tiger Feature。
+summary: "《虎虎生財》以金虎與招財意象呈現 3 軸 3 行、5 條固定賠線的簡潔盤面，百搭可協助組合。任意旋轉可隨機觸發 Fortune Tiger 功能，轉軸只會出現隨機選定的符號、百搭或空白。功能期間已出現的符號留在原位，每有新增選定符號或百搭便再次重轉，直到沒有新符號才結束並派獎。它以鎖符重轉取代固定次數的免費遊戲，符合全盤得獎條件時，贏獎再乘以 10 倍。"
 rtp: 96.81
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtpVariants: []
 volatility: medium
 volatilityOriginal: "Session Volatility: Medium"
@@ -37,14 +40,15 @@ editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Fortune Tiger 遊戲頁, url: https://www.pgsoft.com/en/games/110/, checkedAt: 2026-08-29 }
 sources:
+  - { label: "PG SOFT 官方單款資料 API（遊戲身份、玩法與數值回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/110/language/1/live/true", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 API 識別資料（2026-10-31 快照：gid 110／pgid 126；兩者原欄名保留）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/110/language/1/live/true", checkedAt: 2026-10-31 }
   - { label: PG SOFT 官方 Fortune Tiger 遊戲頁, url: https://www.pgsoft.com/en/games/110/, checkedAt: 2026-08-29 }
-  - { label: PG SOFT 官方 Fortune Tiger 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_EN.pdf, checkedAt: 2026-08-29 }
+  - { label: PG SOFT 官方 Fortune Tiger 英文規則（主圖原始 1686×1192；等比縮放置中為 600×500 PNG，未裁切）, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_EN.pdf, checkedAt: 2027-01-01 }
   - { label: PG SOFT 官方 Fortune Tiger 中文規則, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_ZH.pdf, checkedAt: 2026-08-29 }
   - { label: PG SOFT 官方 Fortune Tiger 介紹, url: https://www.pgsoft.com/news/88/, checkedAt: 2026-08-29 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/110/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-08-29
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -63,8 +67,8 @@ updatedAt: 2026-12-30
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
