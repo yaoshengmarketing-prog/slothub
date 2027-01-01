@@ -41,7 +41,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "182"
 playSummary: "《雷神2》採 243 路，免費遊戲需要雷神百搭參與指定高分圖標的五輪得分組合，起始給予 5 場。主遊戲中的一般分散圖標獎勵與這個觸發條件分開，不應看到分散圖標就直接認定已進入免費遊戲。"
-seoTitle: "雷神2｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《雷神2》的指定五輪組合與雷神之錘，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

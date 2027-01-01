@@ -45,7 +45,6 @@ rtpSourceType: official
 volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 playSummary: "夜店舞台與堆疊金球構成《跳起來》的辨識重點。基本玩法採 243 路，判斷連線時看圖標是否從最左輪向右連續出現，不要求沿固定給獎線排列。百搭可以替代分散圖標以外的圖標。"
-seoTitle: "跳起來｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《跳起來》的金球分布與免費遊戲倍數，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

@@ -43,7 +43,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "109"
 playSummary: "《單手跳起來》使用直式手機介面，保留夜店主題與堆疊金球。官方將它列為獨立遊戲 ID 109，與《跳起來》的 ID 7 分開；核對規則或入口時，應確認是手機版，而非只憑相近名稱認定為同一款。"
-seoTitle: "單手跳起來｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《單手跳起來》的直式畫面與五輪金球條件，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

@@ -43,7 +43,6 @@ rtpSourceType: official
 volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 playSummary: "《雷神》採五輪三列的 243 路玩法。百搭只出現在第 3、4、5 輪，當它參與指定高分圖標的五輪得分組合時，才會觸發 5 場免費遊戲。一般分散圖標另按數量給分，並非免費遊戲的直接入口。"
-seoTitle: "雷神｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《雷神》的百搭五輪組合與錘子獎勵，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

@@ -40,7 +40,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "8"
 playSummary: "《甜蜜蜜》以糖果樂園呈現 243 路玩法。它以從左至右跨輪形成組合計分，與另一款糖果主題《甜蜜暴擊》的任意位置消除玩法不同；相似美術主題不代表採用相同的中獎機制。"
-seoTitle: "甜蜜蜜｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《甜蜜蜜》的243 路糖果連線與三倍加成，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

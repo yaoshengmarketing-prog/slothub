@@ -40,7 +40,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "57"
 playSummary: "《神獸爭霸》採 40 條給獎線，以守護神、巨型圖標與大量堆疊構成功能特色。免費遊戲開始前可選圖標與對應場數；選定後，功能中只出現該選項的巨型圖標及超級堆疊。"
-seoTitle: "神獸爭霸｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《神獸爭霸》的守護神選擇與巨型圖標，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

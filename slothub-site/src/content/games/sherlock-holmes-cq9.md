@@ -40,7 +40,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "42"
 playSummary: "偵探書房主題之外，《福爾摩斯》的主要差異在於五種免費遊戲選項。選擇的免費場數越少，百搭可抽到的倍數越高；閱讀選項時需要一起比較場數與倍數，不能只拿最高倍數判斷模式。"
-seoTitle: "福爾摩斯｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《福爾摩斯》的免費場數與百搭隨機倍數，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

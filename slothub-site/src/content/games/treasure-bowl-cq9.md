@@ -48,7 +48,6 @@ rtpSourceType: official
 volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 playSummary: "《聚寶盆》採 243 路。一般百搭位於第 2、3、4 輪，能替代花朵分散圖標以外的圖標。從最左輪起連續出現至少 3 個花朵，便可得到 8 場免費遊戲；出現 3、4、5 個時另分別給總押注 5、10、50 倍分數。"
-seoTitle: "聚寶盆｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《聚寶盆》的花朵分散圖標與聚寶盆加倍，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

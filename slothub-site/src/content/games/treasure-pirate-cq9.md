@@ -39,7 +39,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "242"
 playSummary: "《海盜尋寶》採 10 條給獎線，金錢圖標會顯示隨機分數。主遊戲從左到右在得分線上連續出現五個指定金錢圖標，便可取得該線上的金錢分數；免費遊戲則改由船長圖標收集盤面上的分數。"
-seoTitle: "海盜尋寶｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《海盜尋寶》的金錢收集與延後生效的倍數，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 winMechanism: paylines
 winCount: 10

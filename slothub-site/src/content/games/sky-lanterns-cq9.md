@@ -40,7 +40,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "146"
 playSummary: "《九連寶燈》採 50 條給獎線。寶燈在隨機百搭特色啟動時，由第 2 或第 4 輪底部出現，之後每次旋轉向上移一格，離開頂部才消失。寶燈停留位置會在旋轉結束時轉成百搭參與計分。"
-seoTitle: "九連寶燈｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《九連寶燈》的向上移動的寶燈與百搭擴張，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

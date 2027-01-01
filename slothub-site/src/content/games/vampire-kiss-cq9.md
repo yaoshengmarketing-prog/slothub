@@ -38,7 +38,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "3"
 playSummary: "《血之吻》採五輪三列、40 條給獎線。主遊戲任意位置出現 3、4、5 個免費遊戲圖標時，分別取得一個、兩個或三個等級的免費遊戲，每個等級各 5 場，並另給總押注 5、10、50 倍分數。"
-seoTitle: "血之吻｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《血之吻》的分階段免費遊戲與百搭升級，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

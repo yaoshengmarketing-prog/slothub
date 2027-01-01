@@ -42,7 +42,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "115"
 playSummary: "《冰雪女王》使用三輪三列、5 條給獎線的小型盤面。免費遊戲的入口是九格相同圖標填滿盤面，與常見的三個分散圖標觸發不同；觸發時的連線分數也會成為後續獎勵計算的基礎。"
-seoTitle: "冰雪女王｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《冰雪女王》的滿盤觸發與凍結累加，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

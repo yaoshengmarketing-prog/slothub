@@ -41,7 +41,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "206"
 playSummary: "《甜蜜暴擊》是直式呈現的消除遊戲。官方以任意八個相同圖標作為計分條件，不要求沿傳統固定給獎線排列。符合條件的圖標移除後，新圖標補入盤面，若再次達成條件便能接續計分。"
-seoTitle: "甜蜜暴擊｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《甜蜜暴擊》的任意八個消除與連續掉落，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 winMechanism: pay-anywhere
 ---

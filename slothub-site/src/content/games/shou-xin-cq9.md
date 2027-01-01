@@ -40,7 +40,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "150"
 playSummary: "《壽星大發》採 25 條給獎線，核心功能是免費遊戲中的倍數輪盤。輪盤在產生連線得分後啟動，把該次連線分數乘上選中的倍數；並不是每一轉都自動有分數可乘。"
-seoTitle: "壽星大發｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《壽星大發》的連線得分後的倍數輪盤，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 

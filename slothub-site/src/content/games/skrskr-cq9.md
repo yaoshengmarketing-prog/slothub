@@ -38,7 +38,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "118"
 playSummary: "賽車主題的《老司機》採 243 路，主遊戲每次旋轉都有機會啟動整輪百搭功能，至少一輪、最多五輪轉成百搭。一般得分組合含百搭時可額外乘 2 倍，但純百搭連線不適用這項加成。"
-seoTitle: "老司機｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《老司機》的整輪百搭與兩種免費遊戲，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 winMechanism: ways-to-win
 winCount: 243
