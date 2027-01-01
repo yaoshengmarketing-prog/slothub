@@ -25,7 +25,7 @@ bonusFeatures:
   - "Cash 符號需要與 Grab ’em Scatter 同一轉出現才會被收集。倍數符號會影響其周圍 3×3 範圍內已收集的 Cash。同一個 Cash 若落在多個倍數的作用範圍內，適用倍數會相乘。兩種 Vault 回合都會保留已啟用的倍數位置，剩餘每轉會在這些位置重新給出倍數。"
 image: { src: /assets/games/cash-crew.jpg, alt: Cash Crew 官方遊戲主圖, sourceUrl: https://www-live.hacksawgaming.com/casino_thumbnails/1456.jpg, retrievedAt: 2026-08-28 }
 status: published
-source: { label: Hacksaw Gaming 官方產品頁（來源層級：官方產品頁；版本未公開；公開頁未列 回報率／波動度）, url: https://www.hacksawgaming.com/games/cash-crew, checkedAt: 2027-01-01 }
+source: { label: Hacksaw Gaming 官方產品頁（來源層級：官方產品頁；版本未公開；公開頁未列回報率／波動度）, url: https://www.hacksawgaming.com/games/cash-crew, checkedAt: 2027-01-01 }
 sources:
   - { label: "Hacksaw Gaming 官方 Cash Crew 單款頁", url: "https://www.hacksawgaming.com/games/cash-crew", checkedAt: 2027-01-01 }
   - { label: "Hacksaw Gaming 官方 Cash Crew 1.30.4 遊戲規則", url: "https://static-live.hacksawgaming.com/1456/1.30.4/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2027-01-01 }
