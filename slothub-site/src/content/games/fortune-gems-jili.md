@@ -43,7 +43,6 @@ metricOrigin:
   maxWin: official
 volatilitySourceType: official
 updatedAt: "2027-01-01"
-freeGameTrigger: "官方規格表未列獨立固定回合免費遊戲；主要特色為五線得獎、右側倍數與滿盤獎勵。"
 ---
 
 <details>
