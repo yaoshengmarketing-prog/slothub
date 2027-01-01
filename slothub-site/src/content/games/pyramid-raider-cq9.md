@@ -38,7 +38,6 @@ volatilitySourceType: official
 metricOrigin: { rtp: official, volatility: official, maxWin: official }
 gameId: "112"
 playSummary: "古埃及陵墓主題的重點是盤面高度會變動。主遊戲可由三列成長至四、五或六列，因此官方介紹的最高 7,776 路是擴張後的連線上限，不能當成每次旋轉固定採用的路數。百搭只出現在第 2、3、4 轉輪。"
-seoTitle: "盜法老墓｜玩法、免費遊戲與回報率｜CQ9 Gaming"
 seoDescription: "整理 CQ9 Gaming《盜法老墓》的可變轉輪與免費遊戲選項，對照官方規則說明觸發條件、倍數計算、回報率與版本差異。"
 ---
 
