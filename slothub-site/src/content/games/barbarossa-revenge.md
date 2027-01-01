@@ -8,7 +8,12 @@ relatedGames: []
 provider: peter-and-sons
 primaryType: slots
 subtypes: [video-slots, ways-to-win]
-summary: Peter & Sons 的 5 軸 3 列、243 Ways 老虎機；現行官方頁記錄 96.43% RTP、VERY-HIGH 波動度、30,000x Max Payout，並包含 Wild Cascades、Multiplier Jumps、Free Spins 與 Feature Buy-In。
+freeGameTrigger: "3／4／5 個分散符號分別觸發 7／9／11 次免費旋轉；倍數在免費旋轉間保留，不能再次觸發免費旋轉。"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
+rtpSourceType: "official"
+volatilitySourceType: "official"
+playSummary: "免費旋轉沿用觸發時的投注額，並保留一般遊戲的百搭連鎖與倍數跳升；累積倍數不會在各次免費旋轉之間歸零。3、4、5 個分散符號分別給予 7、9、11 次，這一輪不能再觸發新的免費旋轉。"
+summary: "以紅鬍子海盜的海戰為主題，5 軸 3 列盤面提供 243 種贏法。得獎後的連鎖消除會加入百搭，並配合倍數跳升延續同一輪攻勢。3 個分散符號可開啟 7 次免費旋轉，每多一個再加 2 次，期間倍數不會在每次旋轉後重設。原廠既有資料列回報率 96.43%、極高波動度與最高 30,000 倍派彩，另有購買獎勵入口。"
 rtp: 96.43
 volatilityOriginal: VERY-HIGH
 volatilityNormalized: very-high
@@ -30,9 +35,14 @@ editorialFeatured: false
 status: published
 source: { label: Peter & Sons 官方 Barbarossa Revenge 遊戲頁, url: https://peterandsonsgames.com/games/barbarossa-revenge, checkedAt: 2026-09-17 }
 sources:
-  - { label: Peter & Sons 現行官方遊戲頁（RTP、原廠波動度、30,000x、盤面、Ways、Feature Buy-In 與功能）, url: https://peterandsonsgames.com/games/barbarossa-revenge, checkedAt: 2026-09-17 }
+  - {"label": "Peter & Sons 官方 Barbarossa Revenge 介紹影片（百搭連鎖、免費旋轉與 30,000 倍）", "url": "https://www.youtube.com/watch?v=jYr_dieQAww", "checkedAt": "2027-01-01"}
+  - { label: Peter & Sons 現行官方遊戲頁（回報率、原廠波動度、30,000x、盤面、Ways、Feature Buy-In 與功能）, url: https://peterandsonsgames.com/games/barbarossa-revenge, checkedAt: 2026-09-17 }
   - { label: Peter & Sons 官方 Barbarossa Revenge 作品縮圖, url: https://res.cloudinary.com/dvdvr52pj/image/upload/pas-media/Barbarossa-revenge_thumbnail-png.png, checkedAt: 2026-09-17 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://peterandsonsgames.com/games/barbarossa-revenge","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-09-17
-updatedAt: 2026-09-17
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
 ---
+
+## 玩法與獎勵規則
+
+免費旋轉沿用觸發時的投注額，並保留一般遊戲的百搭連鎖與倍數跳升；累積倍數不會在各次免費旋轉之間歸零。3、4、5 個分散符號分別給予 7、9、11 次，這一輪不能再觸發新的免費旋轉。

@@ -34,8 +34,22 @@ for (const slug of ['rise-of-olympus', 'moon-princess-100']) {
   assert.equal(game.winMechanism, 'cluster-pays');
   assert.ok(game.features.includes('cascading'));
   assert.ok(game.features.includes('free-spins'));
-  assert.equal(game.rtp, undefined, `${slug}: missing official RTP must stay unknown`);
-  assert.equal(game.maxWinMultiplier, undefined, `${slug}: Feature prize must not become whole-game Max Win`);
+  if (slug === 'rise-of-olympus') {
+    assert.equal(game.rtp, 96.5);
+    assert.equal(game.rtpSourceType, 'official');
+    assert.equal(game.maxWinMultiplier, 5000, 'DE rules state a whole-round cap, separate from the 100x feature prize');
+    assert.deepEqual(game.metricOrigin, { rtp: 'official', volatility: 'industry', maxWin: 'official' });
+    assert.equal(game.volatilityNormalized, 'high');
+    assert.equal(game.volatilitySourceType, 'industry');
+    for (const jurisdiction of ['MT', 'DE']) {
+      assert.ok(game.sources.some((source) => source.url ===
+        `https://released.playngonetwork.com/casino/gamehelp?pid=2&gameid=352&lang=en_GB&jurisdiction=${jurisdiction}` &&
+        String(source.checkedAt).slice(0, 10) === '2027-01-01'), `missing ${jurisdiction} rules evidence`);
+    }
+  } else {
+    assert.equal(game.rtp, undefined, `${slug}: missing official RTP must stay unknown`);
+    assert.equal(game.maxWinMultiplier, undefined, `${slug}: Feature prize must not become whole-game Max Win`);
+  }
 }
 
 for (const slug of slugs) {
@@ -43,12 +57,13 @@ for (const slug of slugs) {
   assert.ok(game.sources.length >= 2, `${slug}: insufficient first-party sources`);
   const moonPrincess100IdSource = 'https://released.playngonetwork.com/games/getgamebygid/moonprincess100';
   assert.ok(game.sources.every((source) => /hacksawgaming\.com|playngo\.com|wixstatic\.com/.test(source.url) ||
-    (slug === 'moon-princess-100' && source.url === moonPrincess100IdSource)), `${slug}: non-first-party source`);
+    (slug === 'moon-princess-100' && source.url === moonPrincess100IdSource) ||
+    (slug === 'rise-of-olympus' && new URL(source.url).hostname === 'released.playngonetwork.com')), `${slug}: non-first-party source`);
   if (slug === 'moon-princess-100') {
     assert.equal(game.gameId, '603');
     assert.ok(game.sources.some((source) => source.url === moonPrincess100IdSource), 'Moon Princess 100: missing official ID API evidence');
   }
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-03');
+  assert.equal(String(game.lastVerifiedAt).slice(0, 10), slug === 'rise-of-olympus' ? '2027-01-01' : '2026-09-03');
   const info = await stat(new URL(`../public${game.image.src}`, import.meta.url));
   assert.ok(info.size > 25_000, `${slug}: image asset is unexpectedly small`);
   const built = readFile(new URL(`../dist/games/${slug}/index.html`, import.meta.url), 'utf8');

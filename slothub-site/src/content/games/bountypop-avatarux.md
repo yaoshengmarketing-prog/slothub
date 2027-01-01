@@ -6,7 +6,7 @@ displayNameZhHant: "賞金Pop"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方介紹：海盜題材的 PopWins 遊戲結合連續消除、免費旋轉與 Mystery Wheel。"
+summary: "明亮街機風格的海盜尋寶遊戲，以相鄰轉軸組合計獎，並用 PopWins 把每個中獎符號換成兩個新符號。基本遊戲轉軸可長到六格高，擴展盤面還能開啟 Mystery Wheel。三、四、五個以上散佈符號分別給予六、九、十二次免費旋轉，獎勵轉軸最高九格、共五萬九千零四十九種獲勝組合。免費旋轉結束時的完整擴展盤面可解鎖進階轉盤，轉盤層級與內外圈獎勵是本作的辨識重點。"
 rtpVariants: [96.2]
 volatilityOriginal: "Super High"
 volatility: very-high
@@ -20,12 +20,17 @@ editorialFeatured: false
 status: published
 source: { label: "AvatarUX 官方 BountyPop™ 單款頁", url: "https://avatarux.com/games/bountypop/", checkedAt: 2026-11-29 }
 sources:
+  - { label: "AvatarUX 官方單款玩法與數據重新核對", url: "https://avatarux.com/games/bountypop/", checkedAt: 2027-01-01 }
   - { label: "AvatarUX 官方 BountyPop™ 玩法與數據", url: "https://avatarux.com/games/bountypop/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2021/10/bounty_pop_promo_background_square-370x300.jpg", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
+rtp: 96.2
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: {"rtp": "official", "volatility": "official", "maxWin": "official"}
 ---
 
 官方將 BountyPop 列為 PopWins 系列作品，並介紹免費旋轉與 Mystery Wheel。官方 Win Potential 明示整款最高為投注額 55,000 倍。

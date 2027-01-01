@@ -6,8 +6,12 @@ displayNameZhHant: "詭秘神廟之Tiki彈"
 provider: avatarux
 primaryType: slots
 subtypes: [video-slots]
-summary: "AvatarUX 官方介紹：Tiki 神廟主題結合 PopWins 消除與擴展轉軸玩法。"
+summary: "TikiPop Spooky Temples 把萬聖節鬼魅放進叢林中的瑪雅神廟，採 PopWins 與 Ways 中獎。每個得獎符號消除後換成兩個新符號，基本盤面最高五格，獎勵盤面最高七格。三個以上散布符號可觸發分為三個等級的免費旋轉，起始一倍倍率會隨獲勝消除回合增加。完全解鎖轉軸可追加二至四次旋轉，之後倍率每次增加兩倍。"
+rtp: 96
+rtpSourceType: official
 rtpVariants: [96, 94, 90.5]
+volatilitySourceType: official
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 volatilityOriginal: "High"
 volatility: high
 volatilityNormalized: high
@@ -20,12 +24,26 @@ editorialFeatured: false
 status: published
 source: { label: "AvatarUX 官方 TikiPop Spooky Temples 單款頁", url: "https://avatarux.com/games/tikipop-spooky-temples/", checkedAt: 2026-11-29 }
 sources:
+  - { label: "AvatarUX 官方單款規格與玩法（回報率、波動度、最高倍數與獎勵機制）", url: "https://avatarux.com/games/tikipop-spooky-temples/", checkedAt: 2027-01-01 }
   - { label: "AvatarUX 官方 TikiPop Spooky Temples 玩法與數據", url: "https://avatarux.com/games/tikipop-spooky-temples/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲目錄", url: "https://avatarux.com/games/", checkedAt: 2026-11-29 }
   - { label: "AvatarUX 官方遊戲圖", url: "https://avatarux.com/wp-content/uploads/2024/09/TikiPop-ST-Web-Background-AvatarUX-1600x900px--370x300.jpg", checkedAt: 2026-11-29 }
 demo: { status: not-verified, checkedAt: 2026-11-29, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 Tiki 神廟主題結合 PopWins 消除與擴展轉軸玩法。
+
+## 獎勵玩法補充
+
+<details>
+<summary>獎勵如何觸發，回合中會保留什麼？</summary>
+
+三個以上散布符號可觸發免費旋轉，官方列有三個等級，但未公布各級固定次數。起始倍率一倍，獲勝消除回合結算後加一倍；完全解鎖後追加二至四次旋轉，倍率改為每次加兩倍。選擇升級轉盤失敗會失去該次免費旋轉。
+
+</details>
+
+## 回報率配置
+
+官方規格列出的回報率配置為96%、94%、90.5%。本站主要數值採其中最高的96%，並保留全部已列配置；實際版本請核對遊戲內規則。

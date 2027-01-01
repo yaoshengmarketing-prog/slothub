@@ -15,8 +15,7 @@ relatedGames: []
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots]
-freeGameTrigger: "任意一次旋轉期間，可隨機觸發 Fortune Rabbit 功能，並獲得 8 次 Fortune Spins；期間轉軸只會出現 Prize 符號。"
-summary: PG SOFT 的 3 軸、10 條賠線作品；官方 Game Information 記錄 3／4／3 列盤面、RTP 多版本、Medium 波動度、5,000× 上限與 Wild。
+summary: PG SOFT 的 3 軸、10 條賠線作品；官方 Game Information 記錄 3／4／3 列盤面、回報率多版本、Medium 波動度、5,000× 上限與 Wild。
 rtp: 96.75
 rtpVariants: []
 volatility: medium
@@ -36,14 +35,20 @@ editorialFeatured: false
 status: published
 source: { label: PG SOFT 官方 Fortune Rabbit 遊戲頁, url: https://www.pgsoft.com/en/games/129/, checkedAt: 2026-09-03 }
 sources:
+  - { label: "PG SOFT 官方繁中資料（名稱、玩法與本次回查）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/129/language/4/live/true", checkedAt: 2027-01-01 }
+  - { label: "PG SOFT 官方技術文件（規格表與玩法章節；保留文件和產品資料差異）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 API 識別資料（2026-10-31 快照：gid 129／pgid 1543462；兩者原欄名保留）", url: "https://api.pgsoft.com/Game/GetGameDetails/game/129/language/1/live/true", checkedAt: 2026-10-31 }
   - { label: PG SOFT 官方 Fortune Rabbit 遊戲頁, url: https://www.pgsoft.com/en/games/129/, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 英文 Game Information, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_EN.pdf, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 中文 Game Information（主圖為第一頁內嵌 1686×1192 PNG；未裁切、未轉檔）, url: https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_ZH.pdf, checkedAt: 2026-09-03 }
   - { label: PG SOFT 官方 Fortune Rabbit 介紹, url: https://www.pgsoft.com/news/153/, checkedAt: 2026-09-03 }
 demo: {"status":"available","checkedAt":"2026-11-29","iframeStatus":"not-tested","url":"https://www.pgsoft.com/en/games/129/","accessType":"official-game-page","presentation":"external"}
-lastVerifiedAt: 2026-09-03
-updatedAt: 2026-12-30
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+playSummary: "一般賠線之外，另以獎金符號與專屬財富旋轉計算獎勵。"
+rtpSourceType: official
+volatilitySourceType: official
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>
@@ -62,11 +67,17 @@ updatedAt: 2026-12-30
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>
 <summary>哪裡可以看官方規則與遊戲入口？</summary>
 <p>上方按鈕前往 PG SOFT 該款官方遊戲頁；它是站外介紹頁，實際 Demo 是否可開啟仍依原廠頁面與地區狀態為準。<a href="https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Rabbit_Gameinformation_ZH.pdf">官方中文規則</a>可核對詳細玩法。</p>
 </details>
+
+## 玩法重點
+
+《金錢兔》的 3 軸盤面採 3／4／3 格配置，固定賠線與獎金符號是兩種不同的判讀重點。官方產品資料另介紹最高 500 倍的獎金符號，不能將單一符號的獎勵上限與整局最高 獎勵混為一談。
+
+專屬模式隨機觸發後提供 8 次財富旋轉，期間只出現獎金符號。本頁保留既有十線玩法、獎金符號門檻與官方入口，並將財富旋轉從一般免費旋轉欄位分開記錄。 原有功能記錄：任意一次旋轉期間，可隨機觸發 Fortune Rabbit 功能，並獲得 8 次 Fortune Spins；期間轉軸只會出現 Prize 符號。

@@ -13,10 +13,13 @@ displayNameZhHant: 賞金船長
 provider: pg-soft
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
-summary: "5 軸 3 列、20 條賠線的海盜主題老虎機，贏獎後消除掉落並遞增倍數；3 個 Scatter 可觸發 10 次免費旋轉。"
+summary: "賞金船長以海盜尋寶為主題，採 5 軸 3 列、20 條賠線，得獎符號消除後由上方補入新符號繼續判定。一般旋轉的連鎖倍數依序為 1、2、3、5 倍，第 4 輪之後維持 5 倍。3 個 Scatter 觸發 10 次免費旋轉，每多 1 個再加 5 次，期間可再觸發。免費模式的連鎖倍數改成 3、6、9、15 倍，讓同一輪消除接續得獎成為主要特色。"
 winMechanism: paylines
 winCount: 20
 paylines: "20 條賠線"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 rtp: 96.15
 volatility: medium
 volatilityOriginal: Medium
@@ -29,15 +32,16 @@ image: { src: /assets/games/captain-s-bounty-pg-soft.png, alt: "PG SOFT Captain�
 editorialFeatured: false
 status: published
 freeGameTrigger: "任意位置出現 3 個 Scatter 符號，觸發 10 次免費旋轉；每多 1 個 Scatter 符號再加 5 次。期間轉輪上方倍率依序增加至 x3、x6、x9、x15，免費旋轉可再次觸發。"
-source: { label: "PG SOFT 官方 Captain’s Bounty 單款頁", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2026-11-29 }
+source: { label: "PG SOFT 官方 Captain’s Bounty 單款頁", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2027-01-01 }
 sources:
+  - { label: "PG SOFT 官方英文規則（v1.0.r608；05/09/2025；規格、賠付與獎勵規則）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Captains_Bounty_Gameinformation_EN.pdf", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方中文版 Captain’s Bounty 中文規則 PDF（赏金船长）", url: "https://www.pgsoft.com/uploads/Games/Pdf/Captains_Bounty_Gameinformation_ZH.pdf", checkedAt: 2026-11-29 }
-  - { label: "PG SOFT 官方 Captain’s Bounty 單款頁（身份、類型、RTP、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2026-11-01 }
+  - { label: "PG SOFT 官方 Captain’s Bounty 單款頁（身份、類型、回報率、波動度、最高倍數與遊戲 ID）", url: "https://www.pgsoft.com/en/games/43/", checkedAt: 2027-01-01 }
   - { label: "PG SOFT 官方 Captain’s Bounty 遊戲圖示", url: "https://www.pgsoft.com/uploads/Games/Images/d21582d6-3caf-4201-9896-c23a3d6560e0.png", checkedAt: 2026-11-01 }
 demo: { status: not-verified, checkedAt: 2026-11-01, iframeStatus: not-tested }
 releaseDate: 2019-07-25
-lastVerifiedAt: 2026-11-29
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
 
 <details>
@@ -56,8 +60,8 @@ updatedAt: "2026-12-23"
 </details>
 
 <details>
-<summary>RTP 和最高倍數代表每次都能拿到嗎？</summary>
-<p>規格表保留原廠已核實的 RTP、波動度與最高倍數。RTP 是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
+<summary>回報率和最高倍數代表每次都能拿到嗎？</summary>
+<p>規格表保留原廠已核實的回報率、波動度與最高倍數。回報率是長期理論值，最高倍數是規則上限，兩者都不代表單次結果或個人報酬。</p>
 </details>
 
 <details>

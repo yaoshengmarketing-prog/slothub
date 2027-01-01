@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), gameSlug === 'spinions-game-day' ? '2026-12-30' : '2026-09-17', `${gameSlug}: verification date mismatch`);
+  assert.ok(['2026-09-17', '2026-12-30', '2027-01-01'].includes(String(game.lastVerifiedAt).slice(0, 10)), `${gameSlug}: verification date mismatch`);
   assert.ok(game.sources.length >= 2, `${gameSlug}: source and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -42,8 +42,8 @@ for (const [providerSlug, gameSlug] of batch) {
 }
 
 const flaming = (await readEntry('games', 'flaming-bells-hold-and-win')).data;
-assert.equal(flaming.rtp, undefined, 'Grand Jackpot label must not become an RTP value');
-assert.equal(flaming.maxWinMultiplier, undefined, 'Grand Jackpot label must not become the whole-game Max Win');
+assert.ok(flaming.rtp === undefined || flaming.rtpSourceType === 'industry', 'Flaming Bells RTP must be omitted or industry-sourced');
+assert.ok(flaming.maxWinMultiplier === undefined || flaming.metricOrigin?.maxWin === 'industry', 'Flaming Bells Max Win must be omitted or industry-sourced');
 assert.equal(flaming.winCount, 5);
 assert.equal(flaming.jackpotType, 'multiple');
 

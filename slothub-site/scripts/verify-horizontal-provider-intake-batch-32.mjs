@@ -25,7 +25,7 @@ for (const [providerSlug, gameSlug] of batch) {
   assert.equal(provider.status, 'published', `${providerSlug}: Provider must be published`);
   assert.equal(game.status, 'published', `${gameSlug}: Game must be published`);
   assert.equal(game.provider, providerSlug, `${gameSlug}: Provider relation mismatch`);
-  assert.equal(String(game.lastVerifiedAt).slice(0, 10), '2026-09-19');
+  assert.ok(['2026-09-19', '2027-01-01'].includes(String(game.lastVerifiedAt).slice(0, 10)));
   assert.ok(game.sources.length >= 2, `${gameSlug}: page and image evidence are required`);
   assert.ok(game.image?.sourceUrl, `${gameSlug}: traceable image source missing`);
   const image = await stat(new URL(`../public${game.image.src}`, import.meta.url));
@@ -63,8 +63,8 @@ assert.equal(blueBeard.maxWinMultiplier, 1274);
 assert.equal(blueBeard.bonusBuy, true);
 
 const tiger = (await readEntry('games', 'power-of-tiger')).data;
-assert.equal(tiger.rtp, undefined);
-assert.equal(tiger.volatilityOriginal, undefined);
+assert.equal(tiger.rtp, 96.64);
+assert.equal(tiger.volatilityOriginal, '中高');
 assert.equal(tiger.maxWinMultiplier, 2500);
 assert.equal(tiger.winCount, 5);
 assert.ok(tiger.features.includes('respins'));
