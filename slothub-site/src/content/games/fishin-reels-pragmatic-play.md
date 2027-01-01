@@ -17,7 +17,7 @@ rtpVariants: [96.50]
 image: { src: /assets/games/fishin-reels-pragmatic-play.png, alt: Pragmatic Play 官方 Fishin’ Reels™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2021/02/Fishin_Reels_EN_339x180.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "出現 3 個或更多 BONUS 符號即可觸發免費旋轉功能。 3個BONUS符號獎勵10次免費旋轉 4個BONUS符號獎勵12次免費旋轉 5個BONUS符號獎勵15次免費旋轉 觸發後可選金額收集或 Big Catch 模式；後者出現 3 個金色旗魚可追加 2 次免費旋轉及釣魚小遊戲。"
+freeGameTrigger: "出現 3 個或更多 BONUS 符號即可觸發免費旋轉功能。 3個BONUS符號獎勵10次免費旋轉 4個BONUS符號獎勵12次免費旋轉 5個BONUS符號獎勵15次免費旋轉 觸發後可選金額收集或 Big Catch 模式；後者出現 3 個金色旗魚可追加 2 次免費旋轉及釣魚小遊戲。 金額收集模式中，末軸漁夫可收走畫面上帶 0.5 至 250 倍數值的魚；此模式波動較低，Big Catch 模式的波動較高。"
 source: { label: Pragmatic Play 官方 Fishin’ Reels™ 單款頁, url: "https://www.pragmaticplay.com/en/games/fishin-reels/", checkedAt: 2027-01-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/fishin-reels/", checkedAt: 2027-01-01 }

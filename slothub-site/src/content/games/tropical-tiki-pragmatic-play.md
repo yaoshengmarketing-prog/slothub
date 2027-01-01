@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: "熱帶島嶼的水果與摩艾石像落在 6 軸 3 列盤面，從左起相鄰轉軸的相同符號形成得獎組合。反向消除會保留中獎符號、移走其餘符號，再補入新圖案延長組合。至少 4 個金色摩艾散佈符號觸發 8 次免費旋轉，盤面可擴張至 6 軸 5 列並逐步開放格位。最高獎金為投注額的 3,000 倍，回報率資料為 96.43%；免費旋轉無法重新觸發。"
-freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉回合並贏得8次免費旋轉。 功能無法重新觸發。"
+freeGameTrigger: "出現4個或更多SCATTER符號可觸發免費旋轉回合並贏得8次免費旋轉。 功能無法重新觸發。 獎勵盤面擴為 6 軸 5 列，部分格位起初鎖定，隨功能進行逐步開放；反向消除會留下得獎符號，再替換其餘圖案。"
 features: ["cascading", "free-spins", "scatter", "bonus-buy"]
 bonusFeatures: [3x6 reels, Non-winning symbols disappear in tumbling feature, Expanding grid during Free Spins, 3000x maximum win]
 reels: "6×3"

@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "轉軸上任意位置出現 3 個或更多 BONUS 符號，觸發 FREE SPINS FEATURE，回合從 12 次免費旋轉開始。回合期間再出現 3 個或更多 BONUS 符號，可再獲得 8 次免費旋轉。"
+freeGameTrigger: "轉軸上任意位置出現 3 個或更多 BONUS 符號，觸發 FREE SPINS FEATURE，回合從 12 次免費旋轉開始。回合期間再出現 3 個或更多 BONUS 符號，可再獲得 8 次免費旋轉。 金色符號會標記落下的格位，直到本輪結束，該格都只會出現金色符號；金色符號須參與得獎組合，才提供額外獎勵。"
 name: Panda’s Fortune 2
 originalName: Panda’s Fortune 2
 aliases: [Panda's Fortune 2, Panda’s Fortune 2™]

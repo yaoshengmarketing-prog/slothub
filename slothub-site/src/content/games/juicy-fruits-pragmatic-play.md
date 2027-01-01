@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: "多汁水果把草莓、檸檬與幸運 7 放進 5×5 盤面，以 50 條賠付線判定得獎。皇冠百搭可替代一般符號，免費旋轉則圍繞會移動、會變大的百搭展開。至少 3 個鑽石散佈符號啟動 6 次免費旋轉，收集散佈符號可追加次數，並讓漫遊百搭逐步擴張至 5×5。回報率資料為 96.51%，玩法重點是讓百搭持續成長並擴大覆蓋範圍。"
-freeGameTrigger: "3個或更多SCATTER即可觸發免費旋轉回合。 回合將從6次免費旋轉開始。 免費旋轉中出現的所有SCATTER符號都會被收集，直至回合結束。 每收集3個SCATTER符號即可重新觸發功能，隨機獎勵1-3次免費旋轉， 並且漫遊WILD符號會逐漸變大成2x2、3x3、4x4和5x5。"
+freeGameTrigger: "3個或更多SCATTER即可觸發免費旋轉回合。 回合將從6次免費旋轉開始。 免費旋轉中出現的所有SCATTER符號都會被收集，直至回合結束。 每收集3個SCATTER符號即可重新觸發功能，隨機獎勵1-3次免費旋轉， 並且漫遊WILD符號會逐漸變大成2x2、3x3、4x4和5x5。 漫遊百搭每次旋轉會改變位置；官方發行新聞說明免費旋轉最多可達 18 次。"
 features: [wild, scatter, free-spins]
 bonusFeatures: [Progressive Free Spins, Scatters award additional Free Games, expanding Wilds up to a 5x5 format]
 gameId: "vs50juicyfr"

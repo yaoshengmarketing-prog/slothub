@@ -8,7 +8,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: "小丑與寶石的復古舞台採 5 軸 3 列盤面，以 5 條固定賠付線判定一般得獎。小丑百搭一落下便會向上下擴張，覆蓋整條轉軸並替代一般符號。至少 3 個散佈符號在任意位置出現可直接給獎，特別散佈符號則依第 1、3、5 軸的組合給獎。本作沒有免費旋轉，特色集中在單次旋轉的擴展百搭與散佈獎勵。"
-freeGameTrigger: "官方規則沒有免費遊戲功能"
+freeGameTrigger: "官方規則沒有免費遊戲功能 小丑百搭落下後會擴展至整條轉軸；至少 3 個散佈符號在任意位置可直接給獎，特別散佈符號依第 1、3、5 軸的出現條件給獎，均不觸發免費旋轉。"
 features: [wild, scatter]
 bonusFeatures: [Joker Wild expands vertically across its reel, three or more Scatters award instant wins, special Scatters pay on reels one three and five]
 gameId: "vs5jjwild"

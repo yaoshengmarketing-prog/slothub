@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots]
 summary: "埃及豔后與寶庫收藏是本作的主軸，5 軸 4 列盤面提供 1,024 種得獎方式。3 至 5 個蓮花散佈符號啟動 10 次免費旋轉，期間百搭可帶 2 倍倍數，百搭與散佈符號也能提高初始 20 倍的寶庫數值。第一圈先在第 2 至 4 軸標記 8 個鑰匙格，後續埃及豔后符號會增加標記。回合結束時若全盤 20 格都有鑰匙，便在免費旋轉獎金之外加發寶庫獎勵。"
-freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。"
+freeGameTrigger: "出現3、4或5個SCATTER符號可觸發免費旋轉功能並贏得10次免費旋轉。 獎勵期間百搭可帶 2 倍倍數，並與散佈符號一起提高初始 20 倍的寶庫。第一圈先在第 2 至 4 軸標記 8 個鑰匙位置；後續埃及豔后符號增加標記，回合結束時全部 20 格有鑰匙才額外發放寶庫獎勵。"
 features: [wild, multiplier, scatter, free-spins, other]
 bonusFeatures: [3-5 lotus Scatter, ten Free Spins, 2x Wild multipliers, vault starting at 20x, Wild and Scatter add vault values, Cleopatra key-marked positions, all twenty keys unlock vault prize]
 gameId: "vswaysladythf"

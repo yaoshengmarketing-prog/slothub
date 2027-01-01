@@ -7,7 +7,7 @@ provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways, cascading-reels]
 summary: "梅林的法杖、藥水與貓頭鷹進入六軸 Megaways 盤面，各軸符號數量會變動，最多提供 117,649 種得獎方式。得獎符號消除後補入新符號，閃電事件還可把隨機一種符號轉成百搭。至少 4 個散佈符號啟動免費旋轉，起始次數隨散佈數量增加，開始前也可選擇帶有失敗風險的加次數機會。免費旋轉的回合倍數由 1 倍起，每次得獎消除增加 1 倍並持續累積。"
-freeGameTrigger: "出現4、5、6、7、8、9個或更多SCATTER，分別觸發10、14、18、22、26、30次免費旋轉。回合中出現3個SCATTER再加4次。回合獎金乘數由1x起，每次翻轉加1x。開始前的博一博若成功，每次加4次免費旋轉；失敗失去所有次數。"
+freeGameTrigger: "出現4、5、6、7、8、9個或更多SCATTER，分別觸發10、14、18、22、26、30次免費旋轉。回合中出現3個SCATTER再加4次。回合獎金乘數由1x起，每次翻轉加1x。開始前的博一博若成功，每次加4次免費旋轉；失敗失去所有次數。 閃電可將隨機一種符號轉為百搭；若得獎消除使閃電換位，可再次轉換另一種符號。"
 features: [wild, scatter, cascading, free-spins, multiplier]
 bonusFeatures: [tumbling wins, fiery Wild, Lightning Bolt transforms random symbols to Wilds, four or more Scatters trigger Free Spins, each bonus tumble raises multiplier by x1, option to gamble for more Free Spins]
 gameId: "vswayspowzeus"

@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現 3、4 或 5 個 SCATTER 符號，觸發共 25 次免費旋轉；選擇不同鬥士可使用帶 2、3 或 5 倍乘數的 WILD。綠色鬥士參與全部 25 次，Wild 為 2 倍；紅色參與最後 20 次，Wild 為 2 或 3 倍；藍色參與最後 15 次，Wild 為 3 或 5 倍；紫色參與最後 10 次，Wild 為 5 倍。"
+freeGameTrigger: "出現 3、4 或 5 個 SCATTER 符號，觸發共 25 次免費旋轉；選擇不同鬥士可使用帶 2、3 或 5 倍乘數的 WILD。綠色鬥士參與全部 25 次，Wild 為 2 倍；紅色參與最後 20 次，Wild 為 2 或 3 倍；藍色參與最後 15 次，Wild 為 3 或 5 倍；紫色參與最後 10 次，Wild 為 5 倍。 四位鬥士分別累積硬幣，重置符號會清空目前硬幣最多者的收藏；所選鬥士若於結束時收集最多硬幣，可取得四方在整輪累積的獎勵。"
 name: Chase for Glory™
 originalName: Chase for Glory™
 aliases: [Chase for Glory]

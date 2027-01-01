@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "出現紅色 WILD 可觸發 RESPINS 功能；獎勵轉輪決定重新旋轉次數，可能包括 5、6、7、8、10、12、15、20、30 或 50 次。"
+freeGameTrigger: "出現紅色 WILD 可觸發 RESPINS 功能；獎勵轉輪決定重新旋轉次數，可能包括 5、6、7、8、10、12、15、20、30 或 50 次。 本功能屬於重轉，紅色百搭的出現不代表必定啟動。重轉盤面只有收集與金額符號，每次得獎可套用最高 10 倍倍數；紫色與綠色百搭可組合升級或額外獎勵效果。"
 name: Mummy’s Jewels
 displayNameZhHant: 古墓秘寶
 originalName: Mummy’s Jewels

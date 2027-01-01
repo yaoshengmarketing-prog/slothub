@@ -14,7 +14,7 @@ gameId: "vswaysstrlght"
 image: { src: /assets/games/fortunes-of-aztec-pragmatic-play.png, alt: Pragmatic Play 官方 Fortunes of Aztec™ 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2023/09/Fortunes-of-the-Aztec_339x180.png", retrievedAt: 2026-11-05 }
 editorialFeatured: false
 status: published
-freeGameTrigger: "出現3、4、5或6個SCATTER符號即可觸發免費旋轉功能，並分別獲得12、15、20或25次免費旋轉。 在回合期間，出現3、4、5或6個SCATTER符號可重新觸發免費旋轉功能，並分別贏得5、7、10或12次額外的免費旋轉。"
+freeGameTrigger: "出現3、4、5或6個SCATTER符號即可觸發免費旋轉功能，並分別獲得12、15、20或25次免費旋轉。 在回合期間，出現3、4、5或6個SCATTER符號可重新觸發免費旋轉功能，並分別贏得5、7、10或12次額外的免費旋轉。 每次一整軸符號全部被消除，總倍數增加 1 倍；免費旋轉中此倍數跨旋轉保留，只消除部分符號不會達成加倍數條件。"
 source: { label: Pragmatic Play 官方 Fortunes of Aztec™ 單款頁, url: "https://www.pragmaticplay.com/en/games/fortunes-of-aztec/", checkedAt: 2027-01-01 }
 sources:
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/fortunes-of-aztec/", checkedAt: 2027-01-01 }
