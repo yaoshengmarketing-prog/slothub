@@ -64,7 +64,7 @@ assert.equal(blueBeard.bonusBuy, true);
 
 const tiger = (await readEntry('games', 'power-of-tiger')).data;
 assert.equal(tiger.rtp, 96.64);
-assert.equal(tiger.volatilityOriginal, undefined);
+assert.equal(tiger.volatilityOriginal, '中高');
 assert.equal(tiger.maxWinMultiplier, 2500);
 assert.equal(tiger.winCount, 5);
 assert.ok(tiger.features.includes('respins'));
