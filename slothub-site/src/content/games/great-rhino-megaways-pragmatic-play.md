@@ -7,7 +7,7 @@ relatedGames: []
 provider: pragmatic-play
 primaryType: slots
 subtypes: [video-slots, megaways]
-summary: Pragmatic Play 官方 Great Rhino® Megaways 採 Megaways 與連消轉輪，提供超過 200,000 種得獎方式。四至六個 Scatter 可開啟免費旋轉選項，對應 15 至 23 次旋轉與不同起始倍率；獎勵中每次連消得獎會提高倍率。官方頁列示 RTP 96.50% 與最高 20,000 倍。
+summary: 《巨大犀牛Megaways》把非洲草原動物帶入6軸可變列數盤面，最多提供200,704種得獎方式。相鄰轉輪組成得獎後會消除補位，讓同一輪可接續得獎。4至6個Scatter開啟免費旋轉選項，可選較多次數或較高起始倍數，其中次數最多的選項為15至23次。免費旋轉每次連消得獎都讓倍數增加1倍，期間至少3個Scatter再追加5次，持續累加的倍數是主要特色。官方列出的最高得獎為20,000倍。
 rtp: 96.5
 winCount: 200704
 releaseDate: 2020-04-30
@@ -20,14 +20,20 @@ gameId: "vswaysrhino"
 rtpVariants: [96.50]
 image: { src: /assets/games/great-rhino-megaways-pragmatic-play.png, alt: Pragmatic Play 官方 Great Rhino® Megaways 作品圖, sourceUrl: "https://www.pragmaticplay.com/wp-content/uploads/2020/04/Great-Rhino-Megaways™_EN_339x180_02-2.png", retrievedAt: 2026-11-10 }
 editorialFeatured: false
+rtpSourceType: official
+volatilityNormalized: high
+volatilityOriginal: 高
+volatilitySourceType: official
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 status: published
-freeGameTrigger: "轉軸任意位置出現4個或更多SCATTER符號可觸發免費旋轉回合"
-source: { label: Pragmatic Play 官方 Great Rhino® Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2026-11-10 }
+freeGameTrigger: "任意位置出現4、5或6個Scatter觸發免費旋轉選項：4個可選15次／1倍、10次／5倍、5次／10倍；5個可選19次／1倍、14次／5倍、9次／10倍；6個可選23次／1倍、18次／5倍、13次／10倍，各另有隨機選項。每次連消得獎倍數增加1倍，回合中至少3個Scatter追加5次，追加次數不限。"
+source: { label: Pragmatic Play 官方 Great Rhino® Megaways 單款頁, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2027-01-01 }
 sources:
-  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2026-11-10 }
+  - { label: Pragmatic Play 官方單款玩法與 Demo 入口, url: "https://www.pragmaticplay.com/en/games/great-rhino-megaways-slot/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方 SLOTS 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-10 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2020/04/Great-Rhino-Megaways™_EN_339x180_02-2.png", checkedAt: 2026-11-10 }
+  - { label: "Pragmatic Play 官方中文規則與介紹文字（vswaysrhino）", url: "https://demogamesfree.pragmaticplay.net/gs2c/common/v3/games-html5/games/vs/vswaysrhino/desktop/packages/zh_desktop.json?key=82168", checkedAt: 2027-01-01 }
 demo: { status: available, url: "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysrhino&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD", accessType: direct-demo, presentation: external, checkedAt: 2026-11-10, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-10
-updatedAt: 2026-11-10
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
