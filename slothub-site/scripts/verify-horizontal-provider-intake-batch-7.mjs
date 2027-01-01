@@ -6,7 +6,7 @@ const batch = [
   ['spinomenal', 'spinning-beers'],
   ['stakelogic', 'origins'],
   ['swintt', 'pyramid-of-light'],
-  ['tada-gaming', 'lucky-jaguar-500'],
+  ['tada-gaming', 'lucky-jaguar-500', 'pyramid-of-light'],
   ['wazdan', 'spectrum'],
 ];
 

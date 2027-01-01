@@ -7,7 +7,7 @@ const batch = [
   ['nextspin', 'big-caishen'],
   ['novomatic-gaming', 'book-of-ra-magic-wheel'],
   ['octoplay', '2-lucky-fellas-hold-win'],
-  ['onlyplay', 'tiger-jackpots'],
+  ['onlyplay', 'tiger-jackpots', 'golden-tiger-fortunes'],
 ];
 
 async function readEntry(collection, slug) {
