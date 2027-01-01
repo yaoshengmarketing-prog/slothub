@@ -6,7 +6,7 @@ provider: "at-gaming"
 primaryType: "slots"
 subtypes: ["video-slots"]
 status: "published"
-summary: "AT Gaming《水果盤》以經典水果符號與懷舊機台為主題，沿 8 條賠付線連線得分。除了賠線，原廠也列出特殊符號數量與全盤類條件，讓同一盤面有額外計數獎勵。官方規格為回報率 95.68%、中波動及最高 1,200 倍。公開介紹未提供獨立免費旋轉回合或觸發門檻，不能把免費試玩當作免費旋轉功能。"
+summary: "AT Gaming《水果盤》以經典水果符號與懷舊機台為主題，沿 8 條賠付線連線得分。除了賠線，原廠也列出特殊符號數量與全盤類條件，讓同一盤面有額外計數獎勵。官方規格為回報率 95.68%、中波動及最高 1,200 倍。公開介紹未提供免費旋轉回合或觸發門檻。"
 rtp: 95.68
 rtpSourceType: "official"
 volatilityOriginal: "Medium"
