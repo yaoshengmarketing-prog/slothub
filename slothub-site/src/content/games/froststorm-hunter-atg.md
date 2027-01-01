@@ -15,7 +15,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 freeGameTrigger: "主遊戲盤面任意位置出現 3 個 SCATTER，觸發 10 次免費遊戲；期間同樣條件再加 10 次，雪怪冰球擊中指定位置時可鎖定 Wild。"
-summary: ATG Games 官方單款頁確認 Froststorm Hunter（暴風獵手）是五軸、50 條由左至右賠線的老虎機，列 RTP 96.6%、Medium 波動度及 Winning ratio 10,000 倍。三個 Scatter 可觸發 10 次免費遊戲，免費遊戲中可再觸發；雪怪投擲的冰球會啟動鎖定 Wild，另有隨機 Lucky Moment 與 JP Jackpot。官方目錄卡片曾以 Winter Hunter 記錄，本站依正式單款頁與標題圖使用 Froststorm Hunter。
+summary: "《暴風獵手》以冰封雪原與追捕雪怪為題材，五軸盤面採 50 條由左至右計分的賠線，相鄰滾輪連續出現至少 3 個相同圖案即可得分。任意位置出現 3 個散佈符號便開啟 10 次免費遊戲，期間再次符合條件可追加 10 次。免費遊戲中的雪怪會投擲冰球，擊中指定位置時鎖定百搭，讓該位置繼續參與後續對獎。主遊戲另有隨機幸運時刻與 JP 彩金，與冰球鎖定分開運作。原廠列出返還率 96.6%、中波動及最高 10,000 倍，特色在於固定賠線與免費遊戲的鎖定效果相互搭配。"
 rtp: 96.6
 volatilityOriginal: Medium
 volatilityNormalized: medium
@@ -34,14 +34,18 @@ editorialFeatured: false
 status: published
 source: { label: ATG Games 官方 Froststorm Hunter 單款頁, url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
 sources:
-  - { label: ATG Games official English game specification, url: "https://www.atg-games.com/en/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
-  - { label: ATG Games official Traditional Chinese game specification, url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
-  - { label: "ATG Games 官方 Froststorm Hunter 單款頁（身份、日期、50 賠線、RTP、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
+  - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", "checkedAt": "2027-01-01"}
+  - { label: ATG Games 官方英文遊戲規格, url: "https://www.atg-games.com/en/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
+  - { label: ATG Games 官方繁中遊戲規格, url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-12-14 }
+  - { label: "ATG Games 官方 Froststorm Hunter 單款頁（身份、日期、50 賠線、???、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方繁中暴風獵手單款頁", url: "https://www.atg-games.com/zh-tw/games/slot/new-winter-hunter", checkedAt: 2026-10-31 }
   - { label: "ATG Games 官方 Froststorm Hunter 標題圖", url: "https://www.atg-games.com/_ipx/f_webp/new-winter-hunter/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-12-14
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>

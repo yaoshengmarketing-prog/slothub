@@ -14,7 +14,7 @@ provider: atg-games
 primaryType: slots
 subtypes: [video-slots, cascading-reels]
 freeGameTrigger: "出現 4 個以上酒桶觸發免費遊戲；其中若有黃金酒桶，還會觸發特殊機制。"
-summary: ATG Games 官方單款頁確認 Tiger Girl 是 6×5、消除補位與 Pay Anywhere 玩法的老虎機。四個以上 Wine Barrel 符號可開啟免費遊戲；官方列 RTP 96.89%、Advanced 波動度及 Winning ratio 81,000 倍，並介紹倍數球分割與鎖定機制。
+summary: "《虎小妹》以奇幻午夜酒館、少女與小老虎的覺醒變身為題材，採 6×5 無固定賠線的全盤消除玩法，得分後以新符號補位。出現 4 個以上酒桶可開啟免費遊戲，若其中有黃金酒桶，則可啟動額外的特殊機制。免費遊戲的特色是倍數持續累積，並以貓娘分裂與萌虎鎖定改變倍數球的數量或保留狀態。主遊戲還搭配隨機神祕寶箱、JP 彩金，並提供購買免費遊戲的選項。原廠列出返還率 96.89%、高波動與最高 81,000 倍，公開介紹未列免費遊戲起始場數，閱讀時應將一般酒桶觸發與黃金酒桶的特殊效果分開。"
 rtp: 96.89
 volatilityOriginal: Advanced
 volatilityNormalized: high
@@ -33,12 +33,16 @@ editorialFeatured: false
 status: published
 source: { label: ATG Games 官方 Tiger Girl 單款頁, url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
 sources:
-  - { label: "ATG Games 官方 Tiger Girl 單款頁（身份、日期、盤面、玩法、RTP、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
+  - {"label": "ATG Games 官方繁中單款規格與玩法（返還率、波動度、最高倍數與免費遊戲）", "url": "https://www.atg-games.com/zh-tw/games/slot/tiger-girl", "checkedAt": "2027-01-01"}
+  - { label: "ATG Games 官方 Tiger Girl 單款頁（身份、日期、盤面、玩法、???、波動度與 Winning ratio）", url: "https://www.atg-games.com/games/slot/tiger-girl", checkedAt: 2026-10-31 }
   - { label: ATG Games 官方繁中《虎小妹》單款頁, url: "https://atg-games.com/zh-tw/games/slot/tiger-girl", checkedAt: 2026-11-24 }
   - { label: ATG Games 官方 Tiger Girl 標題圖, url: "https://www.atg-games.com/_ipx/f_webp/tiger-girl/en/game_icon.png", checkedAt: 2026-10-31 }
 demo: {"status":"not-verified","checkedAt":"2026-10-31","iframeStatus":"not-tested"}
-lastVerifiedAt: 2026-11-24
-updatedAt: "2026-12-23"
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+volatilitySourceType: "official"
+metricOrigin: { rtp: official, volatility: official, maxWin: official }
 ---
 
 <details>
