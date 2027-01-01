@@ -19,10 +19,33 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Candy Corner 單款頁, url: "https://www.pragmaticplay.com/en/games/candy-corner/", checkedAt: 2026-11-02 }
 sources:
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/candy-corner/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/candy-corner/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Candy Corner 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/09/Candy-Corner_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/candy-corner/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-12-13
-updatedAt: 2026-12-14
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+metricOrigin: {"rtp": "official"}
+playSummary: "七乘七盤面以六個以上相鄰同符號組成群集，四個角落可隨機加入不同增益。"
+reels: "7×7"
+rows: 7
+winMechanism: "cluster-pays"
 ---
+
+## 玩法重點
+
+至少 6 個相鄰相同符號組成得獎群集。四角的特殊位置可能落下巧克力、綠色糖果、大砲或火箭，分別改變即時獎值、乘數或百搭配置。
+
+百搭可替代分散符號以外的符號。角落效果會影響當次盤面，但落下增益符號並不代表盤面已形成得獎群集。
+
+## 回報率與版本
+
+本頁記錄的回報率為96.50%。回報率是長期理論統計，不能用來預測單次旋轉或短期結果；實際設定以所開啟版本的規則為準。
+
+## 常見問題
+
+### 四種角落效果相同嗎？
+
+不同。巧克力提供即時金額、綠色糖果加乘，大砲加入百搭，火箭產生擴張百搭。

@@ -19,11 +19,32 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Cash Box™ 單款頁, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-11-05 }
 sources:
-  - { label: Pragmatic Play 官方單款 Basic Game Info（RTP）, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-12-29 }
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2027-01-01 }
+  - { label: Pragmatic Play 官方單款 Basic Game Info（回報率）, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-12-29 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/cash-box/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-05 }
   - { label: Pragmatic Play 官方作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2023/06/Cash-Box_339x180.png", checkedAt: 2026-11-05 }
 demo: { status: not-verified, checkedAt: 2026-11-05, iframeStatus: not-tested }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-12-29
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
+metricOrigin: {"rtp": "official"}
+playSummary: "保險箱打開後可能顯示金額、獎項或免費旋轉符號，依揭開結果決定獎勵。"
+reels: "5×3"
+rows: 3
 ---
+
+## 玩法重點
+
+五軸三列的保險箱在旋轉結束後可能打開。至少 3 個金額同時出現，便支付其合計數值；保險箱也可能揭開不同級別的獎項符號。
+
+至少 3 個免費旋轉符號啟動獎勵，起始提供 10 次免費旋轉；功能中仍可透過更多免費旋轉符號追加次數。
+
+## 回報率與版本
+
+本頁記錄的回報率為96.02%。回報率是長期理論統計，不能用來預測單次旋轉或短期結果；實際設定以所開啟版本的規則為準。
+
+## 常見問題
+
+### 只出現保險箱就會支付金額嗎？
+
+須先揭開金額，且同次至少出現 3 個金額才會支付其總和。

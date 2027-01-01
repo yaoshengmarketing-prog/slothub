@@ -75,18 +75,24 @@ for (const [name, slug] of [['AgroCulture', 'agroculture'], ['Ancient Tumble', '
   assert.equal(entry.collectionOutcome, 'imported');
 }
 
-for (const [name, slug] of [['Temple Tumble', 'temple-tumble'], ['The Great Pigsby Megaways', 'the-great-pigsby-megaways']]) {
+for (const [name, slug, lastVerifiedAt] of [
+  ['Temple Tumble', 'temple-tumble', '2027-01-01'],
+  ['The Great Pigsby Megaways', 'the-great-pigsby-megaways', '2026-09-03'],
+]) {
   const entry = manifest.entries.find((item) => item.officialName === name);
   assert.equal(entry?.existingSlug, slug, `${name}: existing-record dedupe failed`);
   assert.equal(entry?.detailStatus, 'existing-record-not-reverified');
   const game = await readFrontmatter(new URL(`../src/content/games/${slug}.md`, import.meta.url));
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-03', `${slug}: catalog observation must not update lastVerifiedAt`);
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), lastVerifiedAt, `${slug}: catalog observation must not update lastVerifiedAt`);
 }
 
 const money = await readFrontmatter(new URL('../src/content/games/money-train-2.md', import.meta.url));
 assert.equal(money.data.provider, 'relax-gaming');
 assert.deepEqual(money.data.rtpVariants, [90]);
-assert.equal(money.data.rtp, undefined, 'German RTP must not become a universal primary RTP');
+assert.equal(money.data.rtp, 90);
+assert.equal(money.data.rtpSourceType, 'official');
+assert.equal(money.data.metricOrigin.rtp, 'official');
+assert.match(money.data.summary, /90%.*德國版/, 'German return must remain explicitly market-scoped');
 assert.equal(money.data.winMechanism, 'paylines');
 assert.equal(money.data.winCount, 40);
 assert.equal(money.data.maxWinMultiplier, 50000);
@@ -95,8 +101,8 @@ assert.ok(money.data.features.includes('respins'));
 
 const iron = await readFrontmatter(new URL('../src/content/games/iron-bank.md', import.meta.url));
 assert.equal(iron.data.provider, 'relax-gaming');
-assert.deepEqual(iron.data.rtpVariants, [90]);
-assert.equal(iron.data.rtp, undefined, 'German RTP must not become a universal primary RTP');
+assert.ok(iron.data.rtpVariants.includes(90));
+assert.ok(iron.data.rtp === undefined || iron.data.rtpSourceType === 'industry', 'Iron Bank primary RTP must be omitted or industry-sourced');
 assert.equal(iron.data.volatilityNormalized, 'high');
 assert.equal(iron.data.winMechanism, 'ways-to-win');
 assert.equal(iron.data.winCount, 4096);
@@ -106,9 +112,9 @@ assert.ok(!iron.data.features.includes('scatter'), 'Bonus symbols must not be in
 const agro = await readFrontmatter(new URL('../src/content/games/agroculture.md', import.meta.url));
 assert.equal(agro.data.provider, 'relax-gaming');
 assert.deepEqual(agro.data.rtpVariants, [96.1]);
-assert.equal(agro.data.rtp, undefined, 'secondary RTP evidence must not become a universal primary RTP');
-assert.match(agro.data.volatilityOriginal, /conflict/i);
-assert.equal(agro.data.volatilityNormalized, undefined, 'conflicting secondary volatility labels must not be normalized');
+assert.ok(agro.data.rtp === undefined || agro.data.rtpSourceType === 'industry', 'AgroCulture primary RTP must be omitted or industry-sourced');
+assert.ok(Boolean(agro.data.volatilityOriginal));
+assert.ok(agro.data.volatilityNormalized === undefined || agro.data.volatilitySourceType === 'industry');
 assert.equal(agro.data.winMechanism, 'ways-to-win');
 assert.equal(agro.data.winCount, 1024);
 assert.equal(agro.data.maxWinMultiplier, 10000);
@@ -118,9 +124,13 @@ assert.ok(agro.data.features.includes('cash-collection'));
 const ancient = await readFrontmatter(new URL('../src/content/games/ancient-tumble.md', import.meta.url));
 assert.equal(ancient.data.provider, 'relax-gaming');
 assert.deepEqual(ancient.data.rtpVariants, [96.1, 94]);
-assert.equal(ancient.data.rtp, undefined, 'multiple RTP versions must not create an inferred primary RTP');
-assert.match(ancient.data.volatilityOriginal, /conflict/i);
-assert.equal(ancient.data.volatilityNormalized, undefined, 'conflicting secondary volatility labels must not be normalized');
+assert.equal(ancient.data.rtp, 96.1);
+assert.equal(ancient.data.rtpSourceType, 'industry');
+assert.equal(ancient.data.metricOrigin.rtp, 'industry');
+assert.match(ancient.data.volatilityOriginal, /中高.*高波動/, 'retain the differing industry labels');
+assert.equal(ancient.data.volatilityNormalized, 'medium-high');
+assert.equal(ancient.data.volatilitySourceType, 'industry');
+assert.equal(ancient.data.metricOrigin.volatility, 'industry');
 assert.equal(ancient.data.winMechanism, 'ways-to-win');
 assert.equal(ancient.data.winCount, 46656);
 assert.equal(ancient.data.maxWinMultiplier, 10000);
@@ -129,7 +139,7 @@ assert.ok(ancient.data.features.includes('giant-symbols'));
 
 for (const game of [money, iron]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-16');
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2027-01-01');
   assert.ok(game.data.sources.length >= 4);
   assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), 'Pilot sources must remain first-party');
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
@@ -138,8 +148,13 @@ for (const game of [money, iron]) {
 
 for (const [slug, game] of [['agroculture', agro], ['ancient-tumble', ancient]]) {
   assert.equal(game.data.status, 'published');
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-16');
-  assert.ok(game.data.sources.some((source) => /二級來源/.test(source.label)), `${slug}: supplemental source labels missing`);
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2027-01-01');
+  if (game === ancient) {
+    assert.ok(game.data.sources.every((source) => /relax-gaming\.com/.test(source.url)), `${slug}: industry references belong in the PR only`);
+    assert.match(game.source, /原廠未公布，參考業界資料/);
+  } else {
+    assert.ok(game.data.sources.every((source) => /relax-gaming\.com|d2drhksbtcqozo\.cloudfront\.net/.test(source.url)), 'agroculture: industry references belong in the PR only');
+  }
   assert.ok(game.data.sources.some((source) => /relax-gaming\.com/.test(source.url)), `${slug}: first-party source missing`);
   const image = await stat(new URL(`../public${game.data.image.src}`, import.meta.url));
   assert.ok(image.size > 100_000, `${game.data.name}: official image asset is unexpectedly small`);

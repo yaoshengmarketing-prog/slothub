@@ -18,10 +18,31 @@ editorialFeatured: false
 status: published
 source: { label: Pragmatic Play 官方 Aztec Treasure Hunt 單款頁, url: "https://www.pragmaticplay.com/en/games/aztec-treasure-hunt/", checkedAt: 2026-11-02 }
 sources:
+  - { label: "Pragmatic Play 官方玩法與回報率複核", url: "https://www.pragmaticplay.com/en/games/aztec-treasure-hunt/", checkedAt: 2027-01-01 }
   - { label: Pragmatic Play 官方單款玩法與試玩入口, url: "https://www.pragmaticplay.com/en/games/aztec-treasure-hunt/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Slot 目錄, url: "https://www.pragmaticplay.com/en/games/", checkedAt: 2026-11-02 }
   - { label: Pragmatic Play 官方 Aztec Treasure Hunt 作品圖, url: "https://www.pragmaticplay.com/wp-content/uploads/2024/07/Aztec-Treasure-Hunt_339x180.png", checkedAt: 2026-11-02 }
 demo: { status: available, checkedAt: 2026-11-02, iframeStatus: not-tested, url: "https://www.pragmaticplay.com/en/games/aztec-treasure-hunt/", accessType: official-game-page, presentation: external }
-lastVerifiedAt: 2026-11-29
-updatedAt: 2026-11-29
+rtpSourceType: official
+maxWinMultiplier: 5000
+releaseDate: "2024-08-22"
+metricOrigin: { rtp: official, maxWin: official }
+lastVerifiedAt: 2027-01-01
+updatedAt: "2027-01-01"
 ---
+
+## 面具收集與寶箱累積
+
+面具同時具有百搭與收集功能，可能附帶最高五十倍乘數。一般遊戲的金額符號可為十至一千倍，與百搭同時出現時才由百搭收集並派發。
+
+五個金額符號可帶來九次免費旋轉，期間金額累積到寶箱，每次出現百搭都會派發寶箱總值。官方列出的整款最高得獎為投注額的 5,000 倍。
+
+## 數值閱讀方式
+
+官方產品頁本次列示的回報率為 96.03%。回報率描述長期統計，無法預測單次結果；局部功能倍數也不等於整款最高得獎。
+
+## 常見問題
+
+### 金額符號與分散符號的觸發條件相同嗎？
+
+不能混用。本作官方明確以金額符號數量作為免費旋轉入口，並以百搭收集金額。

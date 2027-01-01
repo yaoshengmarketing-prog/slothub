@@ -23,9 +23,15 @@ bonusBuy: true
 gameId: "19057"
 image: {"src": "/assets/games/eternal-dusk.png", "alt": "Slotmill 官方 Eternal Dusk 遊戲標誌", "sourceUrl": "https://cms.slotmill.com/uploads/Eternal_Dusk_9215d0f9e4.png", "retrievedAt": "2026-12-04"}
 status: "published"
-source: {"label": "Slotmill 官方 Eternal Dusk 單款頁", "url": "https://slotmill.com/games/eternal-dusk", "checkedAt": "2026-12-30"}
-sources: [{"label": "Slotmill 官方 Eternal Dusk 產品表", "url": "https://cms.slotmill.com/uploads/Slotmill_Eternal_Dusk_Product_Sheet_v1_0_07c76f80b3.pdf", "checkedAt": "2026-12-04"}, {"label": "Slotmill 官方開發者遊戲清單（Game ID、中文名及版本）", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2026-12-30"}]
+source: {"label": "Slotmill 官方 Eternal Dusk 單款頁", "url": "https://slotmill.com/games/eternal-dusk", "checkedAt": "2027-01-01"}
+sources: [{"label": "Slotmill 官方 Eternal Dusk 產品表", "url": "https://cms.slotmill.com/uploads/Slotmill_Eternal_Dusk_Product_Sheet_v1_0_07c76f80b3.pdf", "checkedAt": "2027-01-01"}, {"label": "Slotmill 官方開發者遊戲清單（Game ID、中文名及版本）", "url": "https://developer.slotmill.com/gamelist/assets/game-info.js", "checkedAt": "2027-01-01"}, {"label": "Slotmill 官方單款頁", "url": "https://slotmill.com/games/eternal-dusk", "checkedAt": "2027-01-01"}]
 demo: {"status": "not-verified", "checkedAt": "2026-12-04", "iframeStatus": "not-tested"}
-lastVerifiedAt: "2026-12-30"
-updatedAt: "2026-12-30"
+lastVerifiedAt: "2027-01-01"
+updatedAt: "2027-01-01"
+rtpSourceType: "official"
+metricOrigin: {"rtp": "official", "maxWin": "official"}
 ---
+
+## 官方資料差異（2027-01-01回查）
+
+官方單款頁與產品表的波動度列High，開發者清單的19057及19058版本列Very High。單款頁日期為2025-03-10，產品表與開發者清單則為2025-02-25；波動度及發行日期維持缺值，兩種回報率與最高10,000倍則相符。
