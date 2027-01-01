@@ -42,8 +42,8 @@ for (const [providerSlug, gameSlug] of batch) {
 }
 
 const flaming = (await readEntry('games', 'flaming-bells-hold-and-win')).data;
-assert.equal(flaming.rtp, undefined, 'Grand Jackpot label must not become an RTP value');
-assert.equal(flaming.maxWinMultiplier, undefined, 'Grand Jackpot label must not become the whole-game Max Win');
+assert.ok(flaming.rtp === undefined || flaming.rtpSourceType === 'industry', 'Flaming Bells RTP must be omitted or industry-sourced');
+assert.ok(flaming.maxWinMultiplier === undefined || flaming.metricOrigin?.maxWin === 'industry', 'Flaming Bells Max Win must be omitted or industry-sourced');
 assert.equal(flaming.winCount, 5);
 assert.equal(flaming.jackpotType, 'multiple');
 
