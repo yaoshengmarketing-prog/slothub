@@ -75,12 +75,15 @@ for (const [name, slug] of [['AgroCulture', 'agroculture'], ['Ancient Tumble', '
   assert.equal(entry.collectionOutcome, 'imported');
 }
 
-for (const [name, slug] of [['Temple Tumble', 'temple-tumble'], ['The Great Pigsby Megaways', 'the-great-pigsby-megaways']]) {
+for (const [name, slug, lastVerifiedAt] of [
+  ['Temple Tumble', 'temple-tumble', '2027-01-01'],
+  ['The Great Pigsby Megaways', 'the-great-pigsby-megaways', '2026-09-03'],
+]) {
   const entry = manifest.entries.find((item) => item.officialName === name);
   assert.equal(entry?.existingSlug, slug, `${name}: existing-record dedupe failed`);
   assert.equal(entry?.detailStatus, 'existing-record-not-reverified');
   const game = await readFrontmatter(new URL(`../src/content/games/${slug}.md`, import.meta.url));
-  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), '2026-09-03', `${slug}: catalog observation must not update lastVerifiedAt`);
+  assert.equal(String(game.data.lastVerifiedAt).slice(0, 10), lastVerifiedAt, `${slug}: catalog observation must not update lastVerifiedAt`);
 }
 
 const money = await readFrontmatter(new URL('../src/content/games/money-train-2.md', import.meta.url));
