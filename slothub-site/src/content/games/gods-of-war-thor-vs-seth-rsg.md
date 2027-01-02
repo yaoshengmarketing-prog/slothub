@@ -6,12 +6,12 @@ mechanicLabels: ["選模式，看百搭", "奪寶觸發", "收金框推進"]
 mechanicSteps:
   - "雷神與賽特各用不同造型的神印與奪寶符號。擴展百搭可覆蓋整軸，並帶有額外倍數。兩種模式的波動度見遊戲資料。"
   - "免費旋轉符號只出現在第 1、3、5 轉輪。這些轉輪各出現該符號時，觸發 6 場免費旋轉。"
-  - "免費旋轉的收集條共有 5 個階段，每收集 5 個金框符號完成一個階段。下一次旋轉會出現 1 個擴展鎖定百搭，並增加 2 場免費旋轉，最多 16 場。"
+  - "收集條共 5 階段。每集滿 5 個金框符號，下一轉出現 1 個擴展鎖定百搭並追加 2 場，合計最多 16 場。當局達 51,000 倍就結算，剩餘免費旋轉會取消。"
 screenshots:
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-main.webp", "alt": "諸神之戰：雷神VS戰神：雷神模式的轉輪、百搭符號及模式切換區", "caption": "雷神模式的轉輪、百搭符號及模式切換區", "width": 1200, "height": 670}
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-rules-1.webp", "alt": "諸神之戰：雷神VS戰神：兩種模式的奪寶符號位置及配分表", "caption": "兩種模式的奪寶符號位置及配分表", "width": 1200, "height": 670}
   - {"src": "/assets/games/screens/gods-of-war-thor-vs-seth-rsg-rules-2.webp", "alt": "諸神之戰：雷神VS戰神：兩種模式的免費旋轉與金框收集條示意", "caption": "兩種模式的免費旋轉與金框收集條示意", "width": 1200, "height": 670}
-freeGameTrigger: "第 1、3、5 軸同時出現免費旋轉符號觸發 6 場免費旋轉；期間收集金框神印釋放 5 顆戰源寶石能量（每 5 個完成 1 階段），每階段增加 2 場免費旋轉並在下一轉新增 1 軸終極擴展鎖定百搭，5 階段全完成最高可達 16 場（場數與顆數細項參考業界規則資料）。"
+freeGameTrigger: "第 1、3、5 軸各出現免費旋轉符號，觸發 6 場免費旋轉。每收集 5 個金框符號完成一個階段，下一轉出現 1 個擴展鎖定百搭並追加 2 場。收集條共 5 階段，免費旋轉最多 16 場。若當局總獎金達 51,000 倍，取消剩餘免費旋轉並結算。"
 name: 諸神之戰：雷神VS戰神
 displayNameZhHant: 諸神之戰：雷神VS戰神
 aliases: []
@@ -19,7 +19,7 @@ relatedGames: []
 provider: rsg
 primaryType: slots
 subtypes: [video-slots]
-summary: "《諸神之戰：雷神VS戰神》以北歐雷神與埃及戰神賽特對決為主題，採 5×5 盤面、15 條固定賠付線，沿線組合成獎，玩法與隨處消除不同，最高獎勵為 51,000 倍。原廠提供可切換的兩種數學模式：極高波動的雷神模式，以及高波動的賽特模式。擴展百搭可延伸整軸並帶有 2～250 倍隨機倍數，免費旋轉收集金框神印則可解鎖擴展鎖定百搭與額外場次。業界資料列出的兩級購買價格在賽特模式為 75／300 倍押注，雷神模式則翻倍為 150／600 倍，另有 1.5～1,500 倍額外押分選項，切換模式後應重新確認價目。"
+summary: "《諸神之戰：雷神VS戰神》採 5×5 盤面及 15 條固定賠付線。雷神模式為極高波動，賽特模式為高波動。擴展百搭可延伸整軸並帶有 2～250 倍隨機倍數。免費旋轉期間收集金框符號，可取得擴展鎖定百搭與額外場次。原廠規則列出一般／超級獎勵的購買條件，賽特模式為當前投注額的 75／300 倍，雷神模式為 150／600 倍。當局總獎金達 51,000 倍便結束並結算，剩餘免費旋轉會取消。"
 maxWinMultiplier: 51000
 maxWinLabelOriginal: "最大倍數 51000X"
 gameId: "133"
@@ -28,12 +28,12 @@ editorialFeatured: false
 status: published
 source: { label: RSG 官方《諸神之戰：雷神VS戰神》單款頁, url: https://www.rsg-games.com/zh-TW/games_detail_133.html, checkedAt: 2026-10-29 }
 sources:
-  - {"label": "RSG 原廠試玩規則（免費遊戲）", "url": "https://gameresource3.rsg-games.com/WebUI3/help/GodsofWarThorVSSeth/help.html", "checkedAt": "2026-12-19"}
+  - {"label": "RSG 原廠試玩規則（免費遊戲）", "url": "https://gameresource3.rsg-games.com/WebUI3/help/GodsofWarThorVSSeth/help.html", "checkedAt": "2027-01-03"}
   - { label: RSG 官方《諸神之戰：雷神VS戰神》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_133.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《諸神之戰：雷神VS戰神》作品圖, url: https://www.rsg-games.com/assets/images/games/133/slot-GodsofWarThorVSSeth-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?gameid=133&lang=zh-TW", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-12-31
-updatedAt: "2026-12-31"
+lastVerifiedAt: "2027-01-03"
+updatedAt: "2027-01-03"
 rtp: 96.22
 rtpSourceType: "industry"
 metricOrigin:

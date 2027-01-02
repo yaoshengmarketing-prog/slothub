@@ -19,7 +19,7 @@ provider: rsg
 primaryType: slots
 subtypes: [video-slots, fixed-paylines]
 summary: "《有請財神》以財神招財為主題，採 5×3 盤面、20 條固定賠付線，沿線成獎後連鎖消除，業界評級為低波動，原廠最高獎勵為 4,000 倍。主遊戲可隨機觸發「喜從天降」神秘寶箱，同一轉連消達 5 次起則開啟免費遊戲。免費遊戲跨場累積消除進度，依序將 J、Q、K、A 納入百搭，並提升得分倍數。本作無購買免費遊戲功能，與同廠《聚寶財神》及他廠同名作品各有不同規則。"
-freeGameTrigger: "同一轉連續消除 5、6、7 或 8 次以上，分別獲得 5、6、7 或 8 場免費遊戲；免費遊戲期間消除次數跨場累積，達 3 次時 J 轉百搭並套用 2 倍、6 次時 J/Q 轉百搭並套用 4 倍、9 次時 J/Q/K 轉百搭並套用 6 倍、12 次以上時 J/Q/K/A 全轉百搭並套用 8 倍（場次與階梯細項參考業界規則資料，原廠未明載可否再觸發）。"
+freeGameTrigger: "同一轉連續消除 5、6、7 或至少 8 次，依序觸發 5、6、7 或 8 場免費遊戲。免費遊戲期間消除次數跨場累積，達 3、6、9 或至少 12 次時，依序將 J、J／Q、J／Q／K、J／Q／K／A 轉為百搭，連線得分分別乘以 2、4、6、8 倍。已解鎖的百搭和倍數保留至該回合結束。"
 maxWinMultiplier: 4000
 maxWinLabelOriginal: "最大倍數 4000X"
 winMechanism: paylines
@@ -33,11 +33,12 @@ editorialFeatured: false
 status: published
 source: { label: RSG 官方《有請財神》單款頁, url: https://www.rsg-games.com/zh-TW/games_detail_120.html, checkedAt: 2026-10-28 }
 sources:
+  - { label: RSG 原廠繁中試玩規則, url: "https://gameresource3.rsg-games.com/WebUI3/help/CaishenComing/help.html", checkedAt: 2027-01-03 }
   - { label: RSG 官方《有請財神》單款頁（身份、類型、20 線、最高倍數、發行時間與玩法）, url: https://www.rsg-games.com/zh-TW/games_detail_120.html, checkedAt: 2026-10-28 }
   - { label: RSG 官方《有請財神》作品圖, url: https://www.rsg-games.com/assets/images/games/120/slot-CaishenComing-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-28 }
 demo: { status: available, checkedAt: 2026-10-28, iframeStatus: not-tested, url: "https://www.rsg-games.com/TryGame?lang=zh-TW&gameid=120", accessType: direct-demo, presentation: external }
-lastVerifiedAt: 2026-12-31
-updatedAt: "2026-12-31"
+lastVerifiedAt: "2027-01-03"
+updatedAt: "2027-01-03"
 rtp: 96.13
 rtpSourceType: "industry"
 metricOrigin:
