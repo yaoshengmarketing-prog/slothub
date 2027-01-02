@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "主遊戲出現 3 個免費旋轉符號觸發 Underworld 10 次免費旋轉，每啟動一個倍數加 3 次；出現 4 個觸發 Judgment，以 3 次可重置的旋轉進行。"
+freeGameTrigger: "主遊戲出現 3 個免費旋轉符號觸發 Underworld 10 次免費旋轉，綠色靈魂球每啟動一個輪軸的倍數即加 3 次。出現 4 個符號觸發 Judgment，初始 3 次旋轉，落下倍數方塊、倍數修正方塊或粉碎方塊會將剩餘次數重置為 3 次。"
 gameId: "1164"
 name: Hand of Anubis
 displayNameZhHant: 阿努比斯之手
@@ -7,7 +7,7 @@ aliases: ["Hand of Anubis"]
 provider: hacksaw-gaming
 primaryType: slots
 subtypes: [video-slots]
-summary: Hacksaw Gaming 官方遊戲庫收錄的老虎機作品，數值欄位待後續核對。
+summary: "格內至少 5 個同款符號上下左右相連即可得分並消除。Underworld 由綠色靈魂球啟動輪軸倍數，Judgment 則以方塊堆疊及重置旋轉進行。原廠規則列出整款最高獎勵為投注額的 10,000 倍，公開規則未提供可核實的回報率數值。"
 volatilityOriginal: High volatility
 volatility: high
 volatilityNormalized: high
@@ -27,8 +27,8 @@ source: { label: Hacksaw Gaming 官方遊戲庫, url: https://www.hacksawgaming.
 sources:
   - { label: Hacksaw Gaming 官方遊戲庫, url: https://www.hacksawgaming.com/games, checkedAt: 2026-08-28 }
   - { label: Hacksaw Gaming 官方發行摘要, url: https://www.hacksawgaming.com/news/new-game-release-april-summary, checkedAt: 2026-08-28 }
-  - { label: "Hacksaw Gaming 官方 Hand of Anubis 遊戲規則", url: "https://static-live.hacksawgaming.com/1164/1.78.0/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2026-12-04 }
+  - { label: "Hacksaw Gaming 官方 Hand of Anubis 遊戲規則", url: "https://static-live.hacksawgaming.com/1164/1.78.0/gameinfoassets/templates/en-us/en-us-gameinfo.html", checkedAt: 2027-01-01 }
 demo: {"status":"not-verified","checkedAt":"2026-09-19","iframeStatus":"not-tested"}
 lastVerifiedAt: 2026-12-04
-updatedAt: 2026-12-04
+updatedAt: 2027-01-01
 ---
