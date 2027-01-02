@@ -94,6 +94,7 @@ for (const slug of gameSlugs) {
     // Later evidence is recorded on its own source date; keep all original intake dates pinned.
     const isTempleTextRecheck = slug === 'temple-tumble' && new URL(source.url).hostname === 'www.relax-gaming.com';
     const expectedDate = isTempleTextRecheck ? '2027-01-01' : isDeadOrAlive2PressRelease ? '2026-12-10'
+      : slug === 'dead-or-alive-2' && source.url === 'https://games.netent.com/games/dead-or-alive-2' ? '2026-12-30'
       : isFortuneRabbitIdentifierSource ? '2026-10-31' : '2026-09-03';
     assert.ok([expectedDate, ...(slug === 'fortune-rabbit' ? ['2027-01-01'] : [])].includes(String(source.checkedAt).slice(0, 10)), `${slug}: unexpected source date`);
   }
