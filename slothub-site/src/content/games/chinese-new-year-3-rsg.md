@@ -1,5 +1,5 @@
 ---
-freeGameTrigger: "5 軸均出現免費遊戲符號時觸發，可自選 18 場／2 倍起至 8 倍、13 場／3 倍起至 12 倍、8 場／6 倍起至 24 倍、5 場／9 倍起至 36 倍，或 3 場／18 倍起至 72 倍。五種方案細項參考業界試玩規則資料，再觸發可累加至最高 100 場與 72 倍，這兩項上限已由原廠公開。"
+freeGameTrigger: "5 軸均出現免費遊戲符號時觸發，可自選 18 場／2 倍起至 8 倍、13 場／3 倍起至 12 倍、8 場／6 倍起至 24 倍、5 場／9 倍起至 36 倍，或 3 場／18 倍起至 72 倍。原廠規則列出，免費遊戲中若 5 軸再出現免費遊戲符號，會增加倍數並追加原先所選方案的場次，累計上限為 100 場與 72 倍。"
 name: 大過年3
 displayNameZhHant: 大過年3
 aliases: []
@@ -19,11 +19,12 @@ editorialFeatured: false
 status: published
 source: { label: RSG 官方《大過年3》單款頁, url: https://www.rsg-games.com/zh-TW/games_detail_127.html, checkedAt: 2026-10-29 }
 sources:
+  - { label: "RSG 原廠遊戲規則（五種免費遊戲方案及再觸發）", url: "https://gameresource3.rsg-games.com/WebUI3/help/ChineseNewYear3/help.html", checkedAt: 2027-01-01 }
   - { label: RSG 官方《大過年3》單款頁（名稱、類型、遊戲規則與最高倍數）, url: https://www.rsg-games.com/zh-TW/games_detail_127.html, checkedAt: 2026-10-29 }
   - { label: RSG 官方《大過年3》作品圖, url: https://www.rsg-games.com/assets/images/games/127/slot-ChineseNewYear3-rsg-detail-banner-desktop-bg.webp, checkedAt: 2026-10-29 }
 demo: { status: available, checkedAt: 2026-10-29, iframeStatus: not-tested, url: "https://www.rsg-games.com/zh-TW/games_detail_127.html", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2026-12-31
-updatedAt: "2026-12-31"
+updatedAt: 2027-01-01
 rtp: 96.1
 rtpSourceType: "industry"
 metricOrigin:
