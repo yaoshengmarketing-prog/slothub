@@ -36,7 +36,6 @@ sources:
   - { label: JILI 官方單款中文玩法資料, url: "https://jiligames.com/api/games/51?lang=zh-CN", checkedAt: 2026-12-28 }
 demo: {"status":"available","checkedAt":"2026-09-19","iframeStatus":"not-tested","url":"https://jiligames.com/PlusIntro/51?showGame=true","accessType":"official-game-page","presentation":"external"}
 lastVerifiedAt: 2027-01-01
-rtp: 97
 rtpSourceType: official
 metricOrigin:
   rtp: official
@@ -44,7 +43,6 @@ metricOrigin:
   maxWin: official
 volatilitySourceType: official
 updatedAt: "2027-01-01"
-freeGameTrigger: "官方介紹未列固定次數免費遊戲的觸發門檻；已確認特別轉輪與幸運轉盤。"
 rtpVariants: [96, 96.5, 97, 97.5]
 ---
 
@@ -65,5 +63,5 @@ rtpVariants: [96, 96.5, 97, 97.5]
 
 <details>
 <summary>回報率、低至中波動與最高倍數怎麼看？</summary>
-<p>上方主要回報率與其他版本已由同款 TaDa 官方規格表核對；JILI 產品頁本身未列此數值。低至中波動與最高倍數則來自原廠；回報率是長期理論比例，最高倍數是上限，兩者都不能預測這次盤面。官方入口可查看原廠介紹，是否能開啟試玩依當地存取狀況而定。</p>
+<p>同款 TaDa 官方規格表列出 96%、96.5%、97%、97.5% 四個總回報率數值，未指定普遍適用的預設值；JILI 產品頁本身未列此數值。規格表的主遊戲 74.60% 與獎勵 21.40% 是分項口徑，不是另外兩個總回報率版本。低至中波動與最高倍數則來自原廠；回報率是長期理論比例，最高倍數是上限，兩者都不能預測這次盤面。官方入口可查看原廠介紹，是否能開啟試玩依當地存取狀況而定。</p>
 </details>

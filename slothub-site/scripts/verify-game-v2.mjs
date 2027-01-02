@@ -368,8 +368,24 @@ for (const { name: slug } of routes) {
     const details = [...faq.matchAll(/<details\b[^>]*>[\s\S]*?<\/details>/g)].map(([item]) => item);
     assert.ok(details.length >= 4 && details.length <= 5);
     for (const item of details) assert.match(item, /<summary>.+<\/summary>\s*<p>/);
+    // These two official sheets list configurations but do not identify a
+    // universal primary. Preserve and render all reported values.
+    const variantsOnly = {
+      'fortune-gems-jili': [98.5, 98.01, 97.5, 96.99, 96.5, 96.01],
+      'money-coming': [96, 96.5, 97, 97.5],
+    }[slug];
+    if (variantsOnly) {
+      assert.equal(data.rtp, undefined, `${slug}: no provider-confirmed universal primary`);
+      assert.deepEqual(data.rtpVariants, variantsOnly, `${slug}: official total RTP variants`);
+      assert.equal(data.rtpSourceType ?? data.metricOrigin?.rtp, 'official');
+      assert.equal(data.freeGameTrigger, undefined, `${slug}: unknown trigger must not be encoded as a feature`);
+      assert.match(data.summary, /未列固定/);
+    }
+    const rtpValue = variantsOnly
+      ? variantsOnly.map((value) => `${value.toFixed(2)}%`).join('／')
+      : data.rtp ? `${data.rtp.toFixed(2)}%` : undefined;
     const values = [
-      describeMetric(data.rtp ? `${data.rtp.toFixed(2)}%` : undefined, data.rtpSourceType ?? data.metricOrigin?.rtp),
+      describeMetric(rtpValue, data.rtpSourceType ?? data.metricOrigin?.rtp),
       describeMetric(formatCatalogVolatility(data.volatilityOriginal), data.volatilitySourceType ?? data.metricOrigin?.volatility),
       describeMetric(formatMaxWin(data.maxWinMultiplier, data.maxWinLabelOriginal), data.metricOrigin?.maxWin),
     ];

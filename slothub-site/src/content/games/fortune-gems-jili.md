@@ -34,7 +34,6 @@ sources:
   - { label: JILI 官方單款中文玩法資料, url: "https://jiligames.com/api/games/109?lang=zh-CN", checkedAt: 2026-12-28 }
 demo: { status: available, checkedAt: 2026-10-30, iframeStatus: not-tested, url: "https://jiligames.com/PlusIntro/109?showGame=true", accessType: official-game-page, presentation: external }
 lastVerifiedAt: 2027-01-01
-rtp: 96.99
 rtpVariants: [98.5, 98.01, 97.5, 96.99, 96.5, 96.01]
 rtpSourceType: official
 metricOrigin:
@@ -62,5 +61,5 @@ updatedAt: "2027-01-01"
 
 <details>
 <summary>多個回報率版本和最高倍數要怎麼讀？</summary>
-<p>本頁主要回報率與其他版本已由同款 TaDa 官方規格表核對，JILI 產品頁本身未列回報率；不同版本不宜混成單一保證回報。低至中波動與最高倍數是官方欄位，最高倍數也不表示滿盤一定支付該值。上方入口對應初代官方頁。</p>
+<p>同款 TaDa 官方規格表列出 98.50%、98.01%、97.50%、96.99%、96.50%、96.01% 六個回報率數值，未指定普遍適用的預設值；JILI 產品頁本身未列回報率。規格表另列主遊戲回報率 96.50%，不把這個欄位當成所有版本的總回報率。低至中波動與最高倍數是官方欄位，最高倍數也不表示滿盤一定支付該值。上方入口對應初代官方頁。</p>
 </details>
