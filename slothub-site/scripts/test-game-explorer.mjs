@@ -109,14 +109,18 @@ assert.equal(paginateExplorerResults([], 9).page, 1, 'Zero results must stay on 
 assert.deepEqual(visibleExplorerPages(2, 16), [1, 2, 3, 4, null, 16]);
 assert.deepEqual(visibleExplorerPages(16, 16), [1, null, 14, 15, 16]);
 
+const recoveryFixtures = [
+  { slug: 'megaways-example', name: 'Megaways example', winMechanism: 'megaways', features: [] },
+  { slug: 'symbol-splitting-example', name: 'Symbol splitting example', winMechanism: 'ways-to-win', features: ['symbol-splitting'] },
+];
 const zeroState = state({ mechanism: 'megaways', features: ['symbol-splitting'] });
-assert.equal(filterAndSortGames(games, zeroState).length, 0, 'Recovery fixture must start from a truthful zero-result state');
-const recoveryOptions = zeroResultRecoveryOptions(games, zeroState);
+assert.equal(filterAndSortGames(recoveryFixtures, zeroState).length, 0, 'Recovery fixture must start from a truthful zero-result state');
+const recoveryOptions = zeroResultRecoveryOptions(recoveryFixtures, zeroState);
 assert.deepEqual(recoveryOptions.map(({ field, value, count }) => ({ field, value, count })), [
-  { field: 'mechanism', value: 'megaways', count: games.filter((game) => game.features.includes('symbol-splitting')).length },
-  { field: 'feature', value: 'symbol-splitting', count: games.filter((game) => game.winMechanism === 'megaways').length },
+  { field: 'mechanism', value: 'megaways', count: 1 },
+  { field: 'feature', value: 'symbol-splitting', count: 1 },
 ], 'Recovery options must remove exactly one condition and report the resulting real count');
-assert.ok(recoveryOptions.every((option) => filterAndSortGames(games, option.state).length === option.count && option.count > 0), 'Every recovery option must lead to its reported non-zero result');
+assert.ok(recoveryOptions.every((option) => filterAndSortGames(recoveryFixtures, option.state).length === option.count && option.count > 0), 'Every recovery option must lead to its reported non-zero result');
 assert.deepEqual(zeroResultRecoveryOptions([], zeroState), [], 'A relaxation that remains at zero must not appear as a recovery option');
 assert.equal(zeroResultRecoveryOptions(games, state({ q: '__no-such-game__' }))[0]?.state.q, '', 'Clearing a zero-result text query must be a reversible option');
 

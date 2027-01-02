@@ -87,6 +87,7 @@ const volatilitySourceNotes = new Map([
   ['olympus / hades (more volatile)', '奧林帕斯模式／黑帝斯模式（波動較高）'],
   ['low→med/high', '低波動至中／高波動'],
   ['low→ultra', '低波動至極高波動'],
+  ['high very high', '高波動至極高波動'],
 ]);
 
 export function formatCatalogVolatility(value) {

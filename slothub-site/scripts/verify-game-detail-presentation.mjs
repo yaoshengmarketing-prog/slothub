@@ -154,6 +154,7 @@ for (const [input, label] of [
   ['14.10', '14.10'], ['★★☆☆☆', '★★☆☆☆'],
   ['Olympus / Hades (more volatile)', '奧林帕斯模式／黑帝斯模式（波動較高）'],
   ['Low→Med/High', '低波動至中／高波動'], ['Low→Ultra', '低波動至極高波動'],
+  ['High - Very High', '高波動至極高波動'],
   ['-', undefined], ['unrecognized wording', undefined],
 ]) assert.equal(formatCatalogVolatility(input), label);
 for (const { slug, data } of records) {
